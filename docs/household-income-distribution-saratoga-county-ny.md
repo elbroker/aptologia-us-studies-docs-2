@@ -1,0 +1,120 @@
+---
+title: "Household Income Distribution in Saratoga County, NY"
+description: "In Saratoga County, NY, 17.5% of households earn $200,000 or more. That is 4.1 percentage points above the U.S. share (13.4%). Saratoga County has the"
+---
+
+# Household Income Distribution in Saratoga County, NY
+
+In Saratoga County, NY, 17.5% of households earn $200,000 or more. That is 4.1 percentage points above the U.S. share (13.4%). Saratoga County has the 9th…
+
+In Saratoga County, NY, 17.5% of households earn $200,000 or more. That is 4.1 percentage points above the U.S. share (13.4%).
+
+Saratoga County has the 9th highest share of 62 New York counties.
+
+It is higher than in about 95% of U.S. counties.
+
+It also stands out on “Under $25,000”: 9.4%, against 14.6% nationwide.
+
+## How it compares
+
+Saratoga County 17.5% New York 17.1% United States 13.4%
+
+## The full picture in Saratoga County
+
+The dark line marks the U.S. share.
+
+Under $25,000 9.4% $25,000–$49,999 13.0% $50,000–$74,999 14.0% $75,000–$99,999 13.4% $100,000–$149,999 20.1% $150,000–$199,999 12.8% $200,000 or more 17.5% Group Households Share New York U.S.
+
+Under $25,000 9,541 9.4% 16.0% 14.6%
+
+$25,000–$49,999 13,214 13.0% 15.1% 16.7%
+
+$50,000–$74,999 14,269 14.0% 13.6% 15.5%
+
+$75,000–$99,999 13,609 13.4% 11.4% 12.6%
+
+$100,000–$149,999 20,483 20.1% 16.7% 17.5%
+
+$150,000–$199,999 13,000 12.8% 10.1% 9.6%
+
+$200,000 or more 17,795 17.5% 17.1% 13.4%
+
+## Where Saratoga County falls among New York counties
+
+Each bar counts New York counties. The purple bar is where Saratoga County falls. The ends group the lowest and highest 1%.
+
+## Saratoga County breaks a New York pattern
+
+Across 62 New York counties with 1,000 or more residents, those with a higher share of renters paying $2,000 or more tend to have a higher share of households earning $200,000 or more (correlation 0.92). Saratoga County's share of renters paying $2,000 or more is 18.0%. Going by that alone, you would expect its share of households earning $200,000 or more to be about 12.7%. It is 17.5%, much higher than expected.
+
+↑ Share of households earning $200,000 or more (3.7% to 34.3%) Share of renters paying $2,000 or more (0.0% to 62.6%) → Each dot is one of the New York counties. The purple dot is Saratoga County. Two things moving together does not mean one causes the other.
+
+## Saratoga County's statistical twins
+
+We compared Saratoga County with 61 other New York counties across up to 35 measures of housing, income, work and daily life. The closest match is Ontario County.
+
+County Residents Share of households earning $200,000 or more
+
+Saratoga County 238,284 17.5%
+
+Ontario County 112,625 10.7%
+
+Rensselaer County 160,332 11.3%
+
+Albany County 317,018 12.6%
+
+Dutchess County 298,220 18.8%
+
+Warren County 65,517 10.1%
+
+## What else is unusual about Saratoga County
+
+Measure Saratoga County Against U.S. counties
+
+Share of residents without health insurance 2.6% lower than about 99%
+
+Share of workers in management, science and arts 52.3% higher than about 98%
+
+Share of households with only a smartphone 5.5% lower than about 95%
+
+Share of adults with a bachelor's degree 45.4% higher than about 95%
+
+## Cities and towns in Saratoga County
+
+City or town Residents Share of households earning $200,000 or more
+
+Saratoga Springs 28,631 19.7%
+
+Country Knolls 5,445 26.7%
+
+Mechanicville 5,124 2.9%
+
+Ballston Spa 5,027 10.8%
+
+South Glens Falls 3,737 6.4%
+
+Clifton Knolls-Mill Creek 3,349 40.4%
+
+Corinth 2,592 4.7%
+
+Clifton Gardens 2,420 8.3%
+
+Waterford 2,085 2.0%
+
+Stillwater 1,874 11.1%
+
+Schuylerville 1,571 3.9%
+
+North Ballston Spa 1,299 14.8%
+
+Hadley 1,170 2.2%
+
+Round Lake 915 13.9%
+
+Victory 754 11.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/saratoga-county-ny](https://www.aptologia.com/us/studies/household-income-distribution/saratoga-county-ny)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
