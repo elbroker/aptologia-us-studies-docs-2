@@ -1,0 +1,74 @@
+---
+title: "Household Size in Scottsboro, AL: 29.5% Live Alone"
+description: "In Scottsboro, AL, 29.5% of households are one person living alone. That is about the same as the U.S. share (28.7%). It also stands out on “3 people”"
+---
+
+# Household Size in Scottsboro, AL: 29.5% Live Alone
+
+In Scottsboro, AL, 29.5% of households are one person living alone. That is about the same as the U.S. share (28.7%). It also stands out on “3 people”…
+
+## Household Size in Scottsboro, AL
+
+In Scottsboro, AL, 29.5% of households are one person living alone. That is about the same as the U.S. share (28.7%).
+
+It also stands out on “3 people”: 21.8%, against 15.3% nationwide.
+
+Scottsboro has the 141st lowest share of 283 Alabama cities and towns.
+
+## How it compares
+
+Scottsboro 29.5% Jackson County 30.1% Alabama 30.8% United States 28.7%
+
+## The full picture in Scottsboro
+
+The dark line marks the U.S. share.
+
+1 person 29.5% 2 people 34.6% 3 people 21.8% 4 people 10.0% 5 people 3.1% 6 people 0.8% 7 or more 0.1% Group Households Share Alabama U.S.
+
+1 person 1,910 29.5% 30.8% 28.7%
+
+2 people 2,243 34.6% 34.5% 33.8%
+
+3 people 1,411 21.8% 15.4% 15.3%
+
+4 people 650 10.0% 11.6% 12.6%
+
+5 people 204 3.1% 5.1% 5.9%
+
+6 people 55 0.8% 1.7% 2.2%
+
+7 or more 9 0.1% 0.9% 1.4%
+
+## Where Scottsboro falls among Alabama cities and towns
+
+Each bar counts Alabama cities and towns. The purple bar is where Scottsboro falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 318 Alabama cities and towns with 1,000 or more residents, those with a higher median household income tend to have a lower share of one-person households (correlation -0.60). Scottsboro's median household income is $53,929. Going by that alone, you would expect its share of one-person households to be about 31.4%. It is 29.5%, close to what you would expect.
+
+↑ Share of one-person households (12.2% to 51.4%) Median household income ($24,236 to $151,842) → Each dot is one of the Alabama cities and towns; 159 of 318 are drawn. The purple dot is Scottsboro. Two things moving together does not mean one causes the other.
+
+## Scottsboro's statistical twins
+
+We compared Scottsboro with 319 other Alabama cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Arab.
+
+City or town Residents Share of one-person households
+
+Scottsboro 15,712 29.5%
+
+Arab 8,679 30.1%
+
+Oxford 22,063 27.2%
+
+Glencoe 5,353 25.8%
+
+Albertville 22,813 26.1%
+
+Jasper 14,442 29.6%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/scottsboro-al](https://www.aptologia.com/us/studies/household-size/scottsboro-al)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
