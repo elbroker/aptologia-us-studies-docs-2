@@ -28021,3 +28021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Homeowner Cost Burden in ZIP Code 52218 (Coggon, IA): 13.5% Spend 30% or More](homeowner-cost-burden-52218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52218>
 - [Homeowner Cost Burden in ZIP Code 52223 (Delhi, IA): 15.2% Spend 30% or More](homeowner-cost-burden-52223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52223>
 - [Homeowner Cost Burden in ZIP Code 52224 (Dysart, IA): 23.2% Spend 30% or More](homeowner-cost-burden-52224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52224>
+- [Homeowner Cost Burden in ZIP Code 52227 (Ely, IA): 10.8% Spend 30% or More](homeowner-cost-burden-52227.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52227>
+- [Homeowner Cost Burden in ZIP Code 52228 (Fairfax, IA): 18.0% Spend 30% or More](homeowner-cost-burden-52228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52228>
+- [Homeowner Cost Burden in ZIP Code 52233 (Hiawatha, IA)](homeowner-cost-burden-52233.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52233>
+- [Homeowner Cost Burden in ZIP Code 52237 (Hopkinton, IA)](homeowner-cost-burden-52237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52237>
+- [Homeowner Cost Burden in ZIP Code 52240 (Iowa City, IA)](homeowner-cost-burden-52240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52240>
+- [Homeowner Cost Burden in ZIP Code 52241 (Coralville, IA)](homeowner-cost-burden-52241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52241>
+- [Homeowner Cost Burden in ZIP Code 52247 (Kalona, IA): 13.2% Spend 30% or More](homeowner-cost-burden-52247.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52247>
+- [Homeowner Cost Burden in ZIP Code 52248 (Keota, IA): 13.4% Spend 30% or More](homeowner-cost-burden-52248.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52248>
+- [Homeowner Cost Burden in ZIP Code 52253 (Lisbon, IA): 15.1% Spend 30% or More](homeowner-cost-burden-52253.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52253>
+- [Homeowner Cost Burden in ZIP Code 52301 (Marengo, IA): 23.1% Spend 30% or More](homeowner-cost-burden-52301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52301>
+- [Homeowner Cost Burden in ZIP Code 52302 (Marion, IA): 14.4% Spend 30% or More](homeowner-cost-burden-52302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52302>
+- [Homeowner Cost Burden in ZIP Code 52306 (Mechanicsville, IA)](homeowner-cost-burden-52306.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52306>
+- [Homeowner Cost Burden in ZIP Code 52310 (Monticello, IA)](homeowner-cost-burden-52310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52310>
+- [Homeowner Cost Burden in ZIP Code 52314 (Mount Vernon, IA)](homeowner-cost-burden-52314.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52314>
+- [Homeowner Cost Burden in ZIP Code 52317 (North Liberty, IA)](homeowner-cost-burden-52317.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52317>
+- [Homeowner Cost Burden in ZIP Code 52322 (Oxford, IA): 35.6% Spend 30% or More](homeowner-cost-burden-52322.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52322>
+- [Homeowner Cost Burden in ZIP Code 52324 (Palo, IA): 22.5% Spend 30% or More](homeowner-cost-burden-52324.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52324>
+- [Homeowner Cost Burden in ZIP Code 52327 (Riverside, IA)](homeowner-cost-burden-52327.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52327>
+- [Homeowner Cost Burden in ZIP Code 52328 (Robins, IA): 13.1% Spend 30% or More](homeowner-cost-burden-52328.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52328>
+- [Homeowner Cost Burden in ZIP Code 52332 (Shellsburg, IA)](homeowner-cost-burden-52332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52332>
+- [Homeowner Cost Burden in ZIP Code 52333 (Solon, IA): 15.7% Spend 30% or More](homeowner-cost-burden-52333.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52333>
+- [Homeowner Cost Burden in ZIP Code 52336 (Springville, IA)](homeowner-cost-burden-52336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52336>
+- [Homeowner Cost Burden in ZIP Code 52338 (Swisher, IA): 14.7% Spend 30% or More](homeowner-cost-burden-52338.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52338>
+- [Homeowner Cost Burden in ZIP Code 52339 (Tama, IA): 16.2% Spend 30% or More](homeowner-cost-burden-52339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52339>
+- [Homeowner Cost Burden in ZIP Code 52340 (Tiffin, IA): 20.6% Spend 30% or More](homeowner-cost-burden-52340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52340>
+- [Homeowner Cost Burden in ZIP Code 52342 (Toledo, IA): 13.9% Spend 30% or More](homeowner-cost-burden-52342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52342>
+- [Homeowner Cost Burden in ZIP Code 52349 (Vinton, IA): 21.5% Spend 30% or More](homeowner-cost-burden-52349.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52349>
+- [Homeowner Cost Burden in ZIP Code 52352 (Walker, IA): 7.2% Spend 30% or More](homeowner-cost-burden-52352.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52352>
+- [Homeowner Cost Burden in ZIP Code 52353 (Washington, IA)](homeowner-cost-burden-52353.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52353>
+- [Homeowner Cost Burden in ZIP Code 52356 (Wellman, IA): 34.3% Spend 30% or More](homeowner-cost-burden-52356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52356>
+- [Homeowner Cost Burden in ZIP Code 52358 (West Branch, IA)](homeowner-cost-burden-52358.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52358>
+- [Homeowner Cost Burden in ZIP Code 52361 (Williamsburg, IA)](homeowner-cost-burden-52361.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52361>
+- [Homeowner Cost Burden in ZIP Code 52402 (Cedar Rapids, IA)](homeowner-cost-burden-52402.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52402>
+- [Homeowner Cost Burden in ZIP Code 52403 (Cedar Rapids, IA)](homeowner-cost-burden-52403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52403>
+- [Homeowner Cost Burden in ZIP Code 52404 (Cedar Rapids, IA)](homeowner-cost-burden-52404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52404>
+- [Homeowner Cost Burden in ZIP Code 52405 (Cedar Rapids, IA)](homeowner-cost-burden-52405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52405>
+- [Homeowner Cost Burden in ZIP Code 52411 (Cedar Rapids, IA)](homeowner-cost-burden-52411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52411>
+- [Homeowner Cost Burden in ZIP Code 52531 (Albia, IA): 13.9% Spend 30% or More](homeowner-cost-burden-52531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52531>
+- [Homeowner Cost Burden in ZIP Code 52537 (Bloomfield, IA)](homeowner-cost-burden-52537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52537>
+- [Homeowner Cost Burden in ZIP Code 52544 (Centerville, IA)](homeowner-cost-burden-52544.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52544>
+- [Homeowner Cost Burden in ZIP Code 52553 (Eddyville, IA)](homeowner-cost-burden-52553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52553>
+- [Homeowner Cost Burden in ZIP Code 52565 (Keosauqua, IA)](homeowner-cost-burden-52565.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52565>
+- [Homeowner Cost Burden in ZIP Code 52571 (Moravia, IA): 15.8% Spend 30% or More](homeowner-cost-burden-52571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52571>
+- [Homeowner Cost Burden in ZIP Code 52577 (Oskaloosa, IA)](homeowner-cost-burden-52577.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52577>
+- [Homeowner Cost Burden in ZIP Code 52591 (Sigourney, IA)](homeowner-cost-burden-52591.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52591>
+- [Homeowner Cost Burden in ZIP Code 52601 (Burlington, IA)](homeowner-cost-burden-52601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52601>
+- [Homeowner Cost Burden in ZIP Code 52623 (Danville, IA)](homeowner-cost-burden-52623.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52623>
+- [Homeowner Cost Burden in ZIP Code 52625 (Donnellson, IA)](homeowner-cost-burden-52625.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52625>
+- [Homeowner Cost Burden in ZIP Code 52637 (Mediapolis, IA)](homeowner-cost-burden-52637.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52637>
+- [Homeowner Cost Burden in ZIP Code 52639 (Montrose, IA)](homeowner-cost-burden-52639.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52639>
+- [Homeowner Cost Burden in ZIP Code 52641 (Mount Pleasant, IA)](homeowner-cost-burden-52641.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52641>
+- [Homeowner Cost Burden in ZIP Code 52645 (New London, IA)](homeowner-cost-burden-52645.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52645>
+- [Homeowner Cost Burden in ZIP Code 52653 (Wapello, IA): 12.1% Spend 30% or More](homeowner-cost-burden-52653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52653>
+- [Homeowner Cost Burden in ZIP Code 52654 (Wayland, IA): 10.9% Spend 30% or More](homeowner-cost-burden-52654.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52654>
+- [Homeowner Cost Burden in ZIP Code 52655 (West Burlington, IA)](homeowner-cost-burden-52655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52655>
+- [Homeowner Cost Burden in ZIP Code 52656 (West Point, IA)](homeowner-cost-burden-52656.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52656>
+- [Homeowner Cost Burden in ZIP Code 52722 (Bettendorf, IA)](homeowner-cost-burden-52722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52722>
+- [Homeowner Cost Burden in ZIP Code 52726 (Blue Grass, IA)](homeowner-cost-burden-52726.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52726>
+- [Homeowner Cost Burden in ZIP Code 52730 (Camanche, IA)](homeowner-cost-burden-52730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52730>
+- [Homeowner Cost Burden in ZIP Code 52732 (Clinton, IA): 17.0% Spend 30% or More](homeowner-cost-burden-52732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52732>
+- [Homeowner Cost Burden in ZIP Code 52738 (Columbus Junction, IA)](homeowner-cost-burden-52738.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52738>
+- [Homeowner Cost Burden in ZIP Code 52742 (De Witt, IA): 10.4% Spend 30% or More](homeowner-cost-burden-52742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52742>
+- [Homeowner Cost Burden in ZIP Code 52747 (Durant, IA): 9.0% Spend 30% or More](homeowner-cost-burden-52747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52747>
+- [Homeowner Cost Burden in ZIP Code 52748 (Eldridge, IA)](homeowner-cost-burden-52748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52748>
+- [Homeowner Cost Burden in ZIP Code 52753 (Le Claire, IA)](homeowner-cost-burden-52753.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52753>
+- [Homeowner Cost Burden in ZIP Code 52754 (Letts, IA): 9.9% Spend 30% or More](homeowner-cost-burden-52754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52754>
+- [Homeowner Cost Burden in ZIP Code 52755 (Lone Tree, IA)](homeowner-cost-burden-52755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52755>
+- [Homeowner Cost Burden in ZIP Code 52756 (Long Grove, IA)](homeowner-cost-burden-52756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52756>
+- [Homeowner Cost Burden in ZIP Code 52761 (Muscatine, IA)](homeowner-cost-burden-52761.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52761>
+- [Homeowner Cost Burden in ZIP Code 52772 (Tipton, IA): 8.4% Spend 30% or More](homeowner-cost-burden-52772.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52772>
+- [Homeowner Cost Burden in ZIP Code 52773 (Walcott, IA): 13.7% Spend 30% or More](homeowner-cost-burden-52773.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52773>
+- [Homeowner Cost Burden in ZIP Code 52776 (West Liberty, IA)](homeowner-cost-burden-52776.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52776>
+- [Homeowner Cost Burden in ZIP Code 52777 (Wheatland, IA)](homeowner-cost-burden-52777.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52777>
+- [Homeowner Cost Burden in ZIP Code 52778 (Wilton, IA): 16.5% Spend 30% or More](homeowner-cost-burden-52778.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52778>
+- [Homeowner Cost Burden in ZIP Code 52802 (Davenport, IA)](homeowner-cost-burden-52802.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52802>
+- [Homeowner Cost Burden in ZIP Code 52803 (Davenport, IA)](homeowner-cost-burden-52803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52803>
+- [Homeowner Cost Burden in ZIP Code 52804 (Davenport, IA)](homeowner-cost-burden-52804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52804>
+- [Homeowner Cost Burden in ZIP Code 52806 (Davenport, IA)](homeowner-cost-burden-52806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52806>
+- [Homeowner Cost Burden in ZIP Code 53001 (Adell, WI): 16.5% Spend 30% or More](homeowner-cost-burden-53001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53001>
+- [Homeowner Cost Burden in ZIP Code 53002 (Allenton, WI)](homeowner-cost-burden-53002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53002>
+- [Homeowner Cost Burden in ZIP Code 53004 (Belgium, WI): 25.6% Spend 30% or More](homeowner-cost-burden-53004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53004>
+- [Homeowner Cost Burden in ZIP Code 53005 (Brookfield, WI)](homeowner-cost-burden-53005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53005>
+- [Homeowner Cost Burden in ZIP Code 53006 (Brownsville, WI)](homeowner-cost-burden-53006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53006>
+- [Homeowner Cost Burden in ZIP Code 53010 (Campbellsport, WI)](homeowner-cost-burden-53010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53010>
+- [Homeowner Cost Burden in ZIP Code 53011 (Cascade, WI): 14.0% Spend 30% or More](homeowner-cost-burden-53011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53011>
+- [Homeowner Cost Burden in ZIP Code 53012 (Cedarburg, WI)](homeowner-cost-burden-53012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53012>
+- [Homeowner Cost Burden in ZIP Code 53013 (Cedar Grove, WI)](homeowner-cost-burden-53013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53013>
+- [Homeowner Cost Burden in ZIP Code 53014 (Chilton, WI): 14.4% Spend 30% or More](homeowner-cost-burden-53014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53014>
+- [Homeowner Cost Burden in ZIP Code 53015 (Cleveland, WI)](homeowner-cost-burden-53015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53015>
+- [Homeowner Cost Burden in ZIP Code 53017 (Colgate, WI): 10.9% Spend 30% or More](homeowner-cost-burden-53017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53017>
+- [Homeowner Cost Burden in ZIP Code 53018 (Delafield, WI)](homeowner-cost-burden-53018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53018>
+- [Homeowner Cost Burden in ZIP Code 53019 (Eden, WI): 13.3% Spend 30% or More](homeowner-cost-burden-53019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53019>
+- [Homeowner Cost Burden in ZIP Code 53020 (Elkhart Lake, WI)](homeowner-cost-burden-53020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53020>
+- [Homeowner Cost Burden in ZIP Code 53021 (Fredonia, WI)](homeowner-cost-burden-53021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53021>
+- [Homeowner Cost Burden in ZIP Code 53022 (Germantown, WI)](homeowner-cost-burden-53022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53022>
+- [Homeowner Cost Burden in ZIP Code 53023 (Glenbeulah, WI)](homeowner-cost-burden-53023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53023>
+- [Homeowner Cost Burden in ZIP Code 53024 (Grafton, WI): 17.6% Spend 30% or More](homeowner-cost-burden-53024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53024>
+- [Homeowner Cost Burden in ZIP Code 53027 (Hartford, WI)](homeowner-cost-burden-53027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53027>
+- [Homeowner Cost Burden in ZIP Code 53029 (Hartland, WI)](homeowner-cost-burden-53029.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53029>
+- [Homeowner Cost Burden in ZIP Code 53032 (Horicon, WI): 31.8% Spend 30% or More](homeowner-cost-burden-53032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53032>
+- [Homeowner Cost Burden in ZIP Code 53033 (Hubertus, WI)](homeowner-cost-burden-53033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53033>
+- [Homeowner Cost Burden in ZIP Code 53035 (Iron Ridge, WI)](homeowner-cost-burden-53035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53035>
+- [Homeowner Cost Burden in ZIP Code 53036 (Ixonia, WI): 9.9% Spend 30% or More](homeowner-cost-burden-53036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53036>
+- [Homeowner Cost Burden in ZIP Code 53037 (Jackson, WI): 16.8% Spend 30% or More](homeowner-cost-burden-53037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53037>
+- [Homeowner Cost Burden in ZIP Code 53038 (Johnson Creek, WI)](homeowner-cost-burden-53038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53038>
+- [Homeowner Cost Burden in ZIP Code 53039 (Juneau, WI): 17.5% Spend 30% or More](homeowner-cost-burden-53039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53039>
+- [Homeowner Cost Burden in ZIP Code 53040 (Kewaskum, WI)](homeowner-cost-burden-53040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53040>
+- [Homeowner Cost Burden in ZIP Code 53042 (Kiel, WI): 15.0% Spend 30% or More](homeowner-cost-burden-53042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53042>
+- [Homeowner Cost Burden in ZIP Code 53044 (Kohler, WI): 10.5% Spend 30% or More](homeowner-cost-burden-53044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53044>
+- [Homeowner Cost Burden in ZIP Code 53045 (Brookfield, WI)](homeowner-cost-burden-53045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53045>
+- [Homeowner Cost Burden in ZIP Code 53046 (Lannon, WI): 10.2% Spend 30% or More](homeowner-cost-burden-53046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53046>
+- [Homeowner Cost Burden in ZIP Code 53048 (Lomira, WI): 11.6% Spend 30% or More](homeowner-cost-burden-53048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53048>
+- [Homeowner Cost Burden in ZIP Code 53049 (Malone, WI): 15.7% Spend 30% or More](homeowner-cost-burden-53049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53049>
+- [Homeowner Cost Burden in ZIP Code 53051 (Menomonee Falls, WI)](homeowner-cost-burden-53051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53051>
+- [Homeowner Cost Burden in ZIP Code 53058 (Nashotah, WI)](homeowner-cost-burden-53058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53058>
+- [Homeowner Cost Burden in ZIP Code 53059 (Neosho, WI): 18.9% Spend 30% or More](homeowner-cost-burden-53059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53059>
+- [Homeowner Cost Burden in ZIP Code 53061 (New Holstein, WI)](homeowner-cost-burden-53061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53061>
+- [Homeowner Cost Burden in ZIP Code 53065 (Oakfield, WI)](homeowner-cost-burden-53065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53065>
+- [Homeowner Cost Burden in ZIP Code 53066 (Oconomowoc, WI)](homeowner-cost-burden-53066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53066>
+- [Homeowner Cost Burden in ZIP Code 53070 (Oostburg, WI)](homeowner-cost-burden-53070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53070>
+- [Homeowner Cost Burden in ZIP Code 53074 (Port Washington, WI)](homeowner-cost-burden-53074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53074>
+- [Homeowner Cost Burden in ZIP Code 53076 (Richfield, WI)](homeowner-cost-burden-53076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53076>
+- [Homeowner Cost Burden in ZIP Code 53080 (Saukville, WI)](homeowner-cost-burden-53080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53080>
+- [Homeowner Cost Burden in ZIP Code 53083 (Sheboygan, WI)](homeowner-cost-burden-53083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53083>
+- [Homeowner Cost Burden in ZIP Code 53085 (Sheboygan Falls, WI)](homeowner-cost-burden-53085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53085>
+- [Homeowner Cost Burden in ZIP Code 53089 (Sussex, WI): 18.8% Spend 30% or More](homeowner-cost-burden-53089.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53089>
+- [Homeowner Cost Burden in ZIP Code 53090 (West Bend, WI)](homeowner-cost-burden-53090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53090>
+- [Homeowner Cost Burden in ZIP Code 53092 (Mequon, WI): 20.2% Spend 30% or More](homeowner-cost-burden-53092.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53092>
+- [Homeowner Cost Burden in ZIP Code 53094 (Watertown, WI)](homeowner-cost-burden-53094.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53094>
+- [Homeowner Cost Burden in ZIP Code 53103 (Big Bend, WI)](homeowner-cost-burden-53103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53103>
+- [Homeowner Cost Burden in ZIP Code 53104 (Bristol, WI): 16.2% Spend 30% or More](homeowner-cost-burden-53104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53104>
+- [Homeowner Cost Burden in ZIP Code 53105 (Burlington, WI)](homeowner-cost-burden-53105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53105>
+- [Homeowner Cost Burden in ZIP Code 53108 (Caledonia, WI)](homeowner-cost-burden-53108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53108>
+- [Homeowner Cost Burden in ZIP Code 53114 (Darien, WI): 22.3% Spend 30% or More](homeowner-cost-burden-53114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53114>
+- [Homeowner Cost Burden in ZIP Code 53115 (Delavan, WI): 17.0% Spend 30% or More](homeowner-cost-burden-53115.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53115>
+- [Homeowner Cost Burden in ZIP Code 53119 (Eagle, WI): 16.3% Spend 30% or More](homeowner-cost-burden-53119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53119>
+- [Homeowner Cost Burden in ZIP Code 53121 (Elkhorn, WI): 18.2% Spend 30% or More](homeowner-cost-burden-53121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53121>
+- [Homeowner Cost Burden in ZIP Code 53126 (Franksville, WI)](homeowner-cost-burden-53126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53126>
+- [Homeowner Cost Burden in ZIP Code 53128 (Genoa City, WI)](homeowner-cost-burden-53128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53128>
+- [Homeowner Cost Burden in ZIP Code 53129 (Greendale, WI)](homeowner-cost-burden-53129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53129>
+- [Homeowner Cost Burden in ZIP Code 53132 (Franklin, WI)](homeowner-cost-burden-53132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53132>
+- [Homeowner Cost Burden in ZIP Code 53137 (Helenville, WI)](homeowner-cost-burden-53137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53137>
+- [Homeowner Cost Burden in ZIP Code 53139 (Kansasville, WI)](homeowner-cost-burden-53139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53139>
+- [Homeowner Cost Burden in ZIP Code 53140 (Kenosha, WI): 27.6% Spend 30% or More](homeowner-cost-burden-53140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53140>
+- [Homeowner Cost Burden in ZIP Code 53142 (Kenosha, WI): 16.5% Spend 30% or More](homeowner-cost-burden-53142.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53142>
+- [Homeowner Cost Burden in ZIP Code 53144 (Kenosha, WI): 16.9% Spend 30% or More](homeowner-cost-burden-53144.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53144>
+- [Homeowner Cost Burden in ZIP Code 53146 (New Berlin, WI)](homeowner-cost-burden-53146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53146>
+- [Homeowner Cost Burden in ZIP Code 53149 (Mukwonago, WI)](homeowner-cost-burden-53149.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53149>
+- [Homeowner Cost Burden in ZIP Code 53150 (Muskego, WI): 20.0% Spend 30% or More](homeowner-cost-burden-53150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53150>
+- [Homeowner Cost Burden in ZIP Code 53154 (Oak Creek, WI)](homeowner-cost-burden-53154.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53154>
+- [Homeowner Cost Burden in ZIP Code 53158 (Pleasant Prairie, WI)](homeowner-cost-burden-53158.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53158>
+- [Homeowner Cost Burden in ZIP Code 53168 (Salem, WI): 18.1% Spend 30% or More](homeowner-cost-burden-53168.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53168>
+- [Homeowner Cost Burden in ZIP Code 53170 (Silver Lake, WI)](homeowner-cost-burden-53170.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53170>
+- [Homeowner Cost Burden in ZIP Code 53177 (Sturtevant, WI)](homeowner-cost-burden-53177.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53177>
+- [Homeowner Cost Burden in ZIP Code 53178 (Sullivan, WI)](homeowner-cost-burden-53178.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53178>
+- [Homeowner Cost Burden in ZIP Code 53181 (Twin Lakes, WI)](homeowner-cost-burden-53181.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53181>
+- [Homeowner Cost Burden in ZIP Code 53183 (Wales, WI): 13.7% Spend 30% or More](homeowner-cost-burden-53183.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53183>
+- [Homeowner Cost Burden in ZIP Code 53186 (Waukesha, WI)](homeowner-cost-burden-53186.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53186>
+- [Homeowner Cost Burden in ZIP Code 53190 (Whitewater, WI)](homeowner-cost-burden-53190.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53190>
+- [Homeowner Cost Burden in ZIP Code 53191 (Williams Bay, WI)](homeowner-cost-burden-53191.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53191>
+- [Homeowner Cost Burden in ZIP Code 53202 (Milwaukee, WI)](homeowner-cost-burden-53202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53202>
+- [Homeowner Cost Burden in ZIP Code 53204 (Milwaukee, WI)](homeowner-cost-burden-53204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53204>
+- [Homeowner Cost Burden in ZIP Code 53205 (Milwaukee, WI)](homeowner-cost-burden-53205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53205>
+- [Homeowner Cost Burden in ZIP Code 53207 (Milwaukee, WI)](homeowner-cost-burden-53207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53207>
+- [Homeowner Cost Burden in ZIP Code 53208 (Milwaukee, WI)](homeowner-cost-burden-53208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53208>
+- [Homeowner Cost Burden in ZIP Code 53209 (Milwaukee, WI)](homeowner-cost-burden-53209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53209>
+- [Homeowner Cost Burden in ZIP Code 53210 (Milwaukee, WI)](homeowner-cost-burden-53210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53210>
+- [Homeowner Cost Burden in ZIP Code 53211 (Milwaukee, WI)](homeowner-cost-burden-53211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53211>
+- [Homeowner Cost Burden in ZIP Code 53214 (Milwaukee, WI)](homeowner-cost-burden-53214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53214>
+- [Homeowner Cost Burden in ZIP Code 53215 (Milwaukee, WI)](homeowner-cost-burden-53215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53215>
+- [Homeowner Cost Burden in ZIP Code 53218 (Milwaukee, WI)](homeowner-cost-burden-53218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53218>
+- [Homeowner Cost Burden in ZIP Code 53219 (Milwaukee, WI)](homeowner-cost-burden-53219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53219>
+- [Homeowner Cost Burden in ZIP Code 53220 (Milwaukee, WI)](homeowner-cost-burden-53220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53220>
+- [Homeowner Cost Burden in ZIP Code 53221 (Milwaukee, WI)](homeowner-cost-burden-53221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53221>
+- [Homeowner Cost Burden in ZIP Code 53222 (Milwaukee, WI)](homeowner-cost-burden-53222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53222>
+- [Homeowner Cost Burden in ZIP Code 53223 (Milwaukee, WI)](homeowner-cost-burden-53223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53223>
+- [Homeowner Cost Burden in ZIP Code 53224 (Milwaukee, WI)](homeowner-cost-burden-53224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53224>
+- [Homeowner Cost Burden in ZIP Code 53225 (Milwaukee, WI)](homeowner-cost-burden-53225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53225>
+- [Homeowner Cost Burden in ZIP Code 53227 (Milwaukee, WI)](homeowner-cost-burden-53227.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53227>
+- [Homeowner Cost Burden in ZIP Code 53235 (Saint Francis, WI)](homeowner-cost-burden-53235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53235>
+- [Homeowner Cost Burden in ZIP Code 53403 (Racine, WI): 29.2% Spend 30% or More](homeowner-cost-burden-53403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53403>
+- [Homeowner Cost Burden in ZIP Code 53405 (Racine, WI): 22.1% Spend 30% or More](homeowner-cost-burden-53405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53405>
+- [Homeowner Cost Burden in ZIP Code 53503 (Arena, WI): 21.8% Spend 30% or More](homeowner-cost-burden-53503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53503>
+- [Homeowner Cost Burden in ZIP Code 53504 (Argyle, WI): 20.8% Spend 30% or More](homeowner-cost-burden-53504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53504>
+- [Homeowner Cost Burden in ZIP Code 53507 (Barneveld, WI)](homeowner-cost-burden-53507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53507>
+- [Homeowner Cost Burden in ZIP Code 53515 (Black Earth, WI)](homeowner-cost-burden-53515.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53515>
+- [Homeowner Cost Burden in ZIP Code 53516 (Blanchardville, WI)](homeowner-cost-burden-53516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53516>
+- [Homeowner Cost Burden in ZIP Code 53518 (Blue River, WI)](homeowner-cost-burden-53518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53518>
+- [Homeowner Cost Burden in ZIP Code 53521 (Brooklyn, WI)](homeowner-cost-burden-53521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53521>
+- [Homeowner Cost Burden in ZIP Code 53527 (Cottage Grove, WI)](homeowner-cost-burden-53527.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53527>
+- [Homeowner Cost Burden in ZIP Code 53528 (Cross Plains, WI)](homeowner-cost-burden-53528.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53528>
+- [Homeowner Cost Burden in ZIP Code 53529 (Dane, WI): 20.7% Spend 30% or More](homeowner-cost-burden-53529.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53529>
+- [Homeowner Cost Burden in ZIP Code 53531 (Deerfield, WI)](homeowner-cost-burden-53531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53531>
+- [Homeowner Cost Burden in ZIP Code 53532 (Deforest, WI)](homeowner-cost-burden-53532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53532>
+- [Homeowner Cost Burden in ZIP Code 53534 (Edgerton, WI)](homeowner-cost-burden-53534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53534>
+- [Homeowner Cost Burden in ZIP Code 53538 (Fort Atkinson, WI)](homeowner-cost-burden-53538.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53538>
+- [Homeowner Cost Burden in ZIP Code 53546 (Janesville, WI)](homeowner-cost-burden-53546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53546>
+- [Homeowner Cost Burden in ZIP Code 53549 (Jefferson, WI)](homeowner-cost-burden-53549.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53549>
+- [Homeowner Cost Burden in ZIP Code 53551 (Lake Mills, WI)](homeowner-cost-burden-53551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53551>
+- [Homeowner Cost Burden in ZIP Code 53555 (Lodi, WI): 13.6% Spend 30% or More](homeowner-cost-burden-53555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53555>
+- [Homeowner Cost Burden in ZIP Code 53558 (Mc Farland, WI)](homeowner-cost-burden-53558.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53558>
+- [Homeowner Cost Burden in ZIP Code 53559 (Marshall, WI)](homeowner-cost-burden-53559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53559>
+- [Homeowner Cost Burden in ZIP Code 53561 (Merrimac, WI)](homeowner-cost-burden-53561.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53561>
+- [Homeowner Cost Burden in ZIP Code 53562 (Middleton, WI)](homeowner-cost-burden-53562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53562>
+- [Homeowner Cost Burden in ZIP Code 53565 (Mineral Point, WI)](homeowner-cost-burden-53565.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53565>
+- [Homeowner Cost Burden in ZIP Code 53572 (Mount Horeb, WI)](homeowner-cost-burden-53572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53572>
+- [Homeowner Cost Burden in ZIP Code 53573 (Muscoda, WI): 18.9% Spend 30% or More](homeowner-cost-burden-53573.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53573>
+- [Homeowner Cost Burden in ZIP Code 53574 (New Glarus, WI)](homeowner-cost-burden-53574.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53574>
+- [Homeowner Cost Burden in ZIP Code 53576 (Orfordville, WI)](homeowner-cost-burden-53576.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53576>
+- [Homeowner Cost Burden in ZIP Code 53578 (Prairie Du Sac, WI)](homeowner-cost-burden-53578.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53578>
+- [Homeowner Cost Burden in ZIP Code 53581 (Richland Center, WI)](homeowner-cost-burden-53581.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53581>
+- [Homeowner Cost Burden in ZIP Code 53585 (Sharon, WI): 18.4% Spend 30% or More](homeowner-cost-burden-53585.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53585>
+- [Homeowner Cost Burden in ZIP Code 53589 (Stoughton, WI)](homeowner-cost-burden-53589.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53589>
+- [Homeowner Cost Burden in ZIP Code 53590 (Sun Prairie, WI)](homeowner-cost-burden-53590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53590>
+- [Homeowner Cost Burden in ZIP Code 53593 (Verona, WI): 16.2% Spend 30% or More](homeowner-cost-burden-53593.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53593>
+- [Homeowner Cost Burden in ZIP Code 53594 (Waterloo, WI)](homeowner-cost-burden-53594.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53594>
+- [Homeowner Cost Burden in ZIP Code 53597 (Waunakee, WI)](homeowner-cost-burden-53597.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53597>
+- [Homeowner Cost Burden in ZIP Code 53703 (Madison, WI): 26.8% Spend 30% or More](homeowner-cost-burden-53703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53703>
+- [Homeowner Cost Burden in ZIP Code 53704 (Madison, WI): 19.4% Spend 30% or More](homeowner-cost-burden-53704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53704>
+- [Homeowner Cost Burden in ZIP Code 53711 (Madison, WI): 17.9% Spend 30% or More](homeowner-cost-burden-53711.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53711>
+- [Homeowner Cost Burden in ZIP Code 53713 (Madison, WI): 29.4% Spend 30% or More](homeowner-cost-burden-53713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53713>
+- [Homeowner Cost Burden in ZIP Code 53714 (Madison, WI): 15.7% Spend 30% or More](homeowner-cost-burden-53714.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53714>
+- [Homeowner Cost Burden in ZIP Code 53716 (Madison, WI): 22.5% Spend 30% or More](homeowner-cost-burden-53716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53716>
+- [Homeowner Cost Burden in ZIP Code 53718 (Madison, WI): 20.5% Spend 30% or More](homeowner-cost-burden-53718.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53718>
+- [Homeowner Cost Burden in ZIP Code 53719 (Madison, WI): 20.6% Spend 30% or More](homeowner-cost-burden-53719.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53719>
+- [Homeowner Cost Burden in ZIP Code 53806 (Cassville, WI)](homeowner-cost-burden-53806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53806>
+- [Homeowner Cost Burden in ZIP Code 53807 (Cuba City, WI)](homeowner-cost-burden-53807.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53807>
+- [Homeowner Cost Burden in ZIP Code 53809 (Fennimore, WI)](homeowner-cost-burden-53809.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53809>
+- [Homeowner Cost Burden in ZIP Code 53813 (Lancaster, WI)](homeowner-cost-burden-53813.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53813>
+- [Homeowner Cost Burden in ZIP Code 53818 (Platteville, WI)](homeowner-cost-burden-53818.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53818>
+- [Homeowner Cost Burden in ZIP Code 53821 (Prairie Du Chien, WI)](homeowner-cost-burden-53821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53821>
+- [Homeowner Cost Burden in ZIP Code 53910 (Adams, WI): 19.6% Spend 30% or More](homeowner-cost-burden-53910.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53910>
+- [Homeowner Cost Burden in ZIP Code 53919 (Brandon, WI): 10.5% Spend 30% or More](homeowner-cost-burden-53919.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53919>
+- [Homeowner Cost Burden in ZIP Code 53923 (Cambria, WI): 22.0% Spend 30% or More](homeowner-cost-burden-53923.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53923>
+- [Homeowner Cost Burden in ZIP Code 53925 (Columbus, WI)](homeowner-cost-burden-53925.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53925>
+- [Homeowner Cost Burden in ZIP Code 53929 (Elroy, WI): 21.9% Spend 30% or More](homeowner-cost-burden-53929.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53929>
+- [Homeowner Cost Burden in ZIP Code 53932 (Fall River, WI)](homeowner-cost-burden-53932.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53932>
+- [Homeowner Cost Burden in ZIP Code 53934 (Friendship, WI)](homeowner-cost-burden-53934.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53934>
+- [Homeowner Cost Burden in ZIP Code 53941 (La Valle, WI)](homeowner-cost-burden-53941.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53941>
+- [Homeowner Cost Burden in ZIP Code 53948 (Mauston, WI): 24.8% Spend 30% or More](homeowner-cost-burden-53948.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53948>
+- [Homeowner Cost Burden in ZIP Code 53949 (Montello, WI)](homeowner-cost-burden-53949.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53949>
+- [Homeowner Cost Burden in ZIP Code 53950 (New Lisbon, WI)](homeowner-cost-burden-53950.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53950>
+- [Homeowner Cost Burden in ZIP Code 53952 (Oxford, WI): 24.4% Spend 30% or More](homeowner-cost-burden-53952.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53952>
+- [Homeowner Cost Burden in ZIP Code 53954 (Pardeeville, WI)](homeowner-cost-burden-53954.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53954>
+- [Homeowner Cost Burden in ZIP Code 53956 (Randolph, WI)](homeowner-cost-burden-53956.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53956>
+- [Homeowner Cost Burden in ZIP Code 53960 (Rio, WI): 19.7% Spend 30% or More](homeowner-cost-burden-53960.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53960>
+- [Homeowner Cost Burden in ZIP Code 53965 (Wisconsin Dells, WI)](homeowner-cost-burden-53965.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53965>
+- [Homeowner Cost Burden in ZIP Code 53968 (Wonewoc, WI): 19.1% Spend 30% or More](homeowner-cost-burden-53968.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53968>
+- [Homeowner Cost Burden in ZIP Code 54001 (Amery, WI): 17.2% Spend 30% or More](homeowner-cost-burden-54001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54001>
+- [Homeowner Cost Burden in ZIP Code 54004 (Clayton, WI): 27.4% Spend 30% or More](homeowner-cost-burden-54004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54004>
+- [Homeowner Cost Burden in ZIP Code 54005 (Clear Lake, WI)](homeowner-cost-burden-54005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54005>
+- [Homeowner Cost Burden in ZIP Code 54011 (Ellsworth, WI)](homeowner-cost-burden-54011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54011>
+- [Homeowner Cost Burden in ZIP Code 54014 (Hager City, WI)](homeowner-cost-burden-54014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54014>
+- [Homeowner Cost Burden in ZIP Code 54020 (Osceola, WI): 24.2% Spend 30% or More](homeowner-cost-burden-54020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54020>
+- [Homeowner Cost Burden in ZIP Code 54021 (Prescott, WI)](homeowner-cost-burden-54021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54021>
+- [Homeowner Cost Burden in ZIP Code 54023 (Roberts, WI): 20.3% Spend 30% or More](homeowner-cost-burden-54023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54023>
+- [Homeowner Cost Burden in ZIP Code 54025 (Somerset, WI)](homeowner-cost-burden-54025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54025>
+- [Homeowner Cost Burden in ZIP Code 54026 (Star Prairie, WI)](homeowner-cost-burden-54026.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54026>
+- [Homeowner Cost Burden in ZIP Code 54082 (Houlton, WI): 35.1% Spend 30% or More](homeowner-cost-burden-54082.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54082>
+- [Homeowner Cost Burden in ZIP Code 54104 (Athelstane, WI)](homeowner-cost-burden-54104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54104>
+- [Homeowner Cost Burden in ZIP Code 54110 (Brillion, WI)](homeowner-cost-burden-54110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54110>
+- [Homeowner Cost Burden in ZIP Code 54111 (Cecil, WI): 17.6% Spend 30% or More](homeowner-cost-burden-54111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54111>
+- [Homeowner Cost Burden in ZIP Code 54112 (Coleman, WI): 10.0% Spend 30% or More](homeowner-cost-burden-54112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54112>
+- [Homeowner Cost Burden in ZIP Code 54114 (Crivitz, WI): 22.9% Spend 30% or More](homeowner-cost-burden-54114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54114>
+- [Homeowner Cost Burden in ZIP Code 54115 (De Pere, WI): 14.8% Spend 30% or More](homeowner-cost-burden-54115.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54115>
+- [Homeowner Cost Burden in ZIP Code 54121 (Florence, WI)](homeowner-cost-burden-54121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54121>
+- [Homeowner Cost Burden in ZIP Code 54126 (Greenleaf, WI)](homeowner-cost-burden-54126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54126>
+- [Homeowner Cost Burden in ZIP Code 54129 (Hilbert, WI): 28.2% Spend 30% or More](homeowner-cost-burden-54129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54129>
+- [Homeowner Cost Burden in ZIP Code 54130 (Kaukauna, WI)](homeowner-cost-burden-54130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54130>
+- [Homeowner Cost Burden in ZIP Code 54139 (Lena, WI): 15.2% Spend 30% or More](homeowner-cost-burden-54139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54139>
+- [Homeowner Cost Burden in ZIP Code 54140 (Little Chute, WI)](homeowner-cost-burden-54140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54140>
+- [Homeowner Cost Burden in ZIP Code 54141 (Little Suamico, WI)](homeowner-cost-burden-54141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54141>
+- [Homeowner Cost Burden in ZIP Code 54149 (Mountain, WI)](homeowner-cost-burden-54149.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54149>
+- [Homeowner Cost Burden in ZIP Code 54151 (Niagara, WI): 13.5% Spend 30% or More](homeowner-cost-burden-54151.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54151>
+- [Homeowner Cost Burden in ZIP Code 54154 (Oconto Falls, WI)](homeowner-cost-burden-54154.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54154>
+- [Homeowner Cost Burden in ZIP Code 54156 (Pembine, WI): 21.4% Spend 30% or More](homeowner-cost-burden-54156.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54156>
+- [Homeowner Cost Burden in ZIP Code 54161 (Pound, WI): 17.3% Spend 30% or More](homeowner-cost-burden-54161.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54161>
+- [Homeowner Cost Burden in ZIP Code 54162 (Pulaski, WI): 17.3% Spend 30% or More](homeowner-cost-burden-54162.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54162>
+- [Homeowner Cost Burden in ZIP Code 54165 (Seymour, WI): 21.7% Spend 30% or More](homeowner-cost-burden-54165.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54165>
+- [Homeowner Cost Burden in ZIP Code 54169 (Sherwood, WI)](homeowner-cost-burden-54169.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54169>
+- [Homeowner Cost Burden in ZIP Code 54170 (Shiocton, WI)](homeowner-cost-burden-54170.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54170>
+- [Homeowner Cost Burden in ZIP Code 54173 (Suamico, WI): 21.6% Spend 30% or More](homeowner-cost-burden-54173.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54173>
+- [Homeowner Cost Burden in ZIP Code 54175 (Townsend, WI)](homeowner-cost-burden-54175.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54175>
+- [Homeowner Cost Burden in ZIP Code 54201 (Algoma, WI): 22.0% Spend 30% or More](homeowner-cost-burden-54201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54201>
+- [Homeowner Cost Burden in ZIP Code 54202 (Baileys Harbor, WI)](homeowner-cost-burden-54202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54202>
+- [Homeowner Cost Burden in ZIP Code 54204 (Brussels, WI)](homeowner-cost-burden-54204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54204>
+- [Homeowner Cost Burden in ZIP Code 54208 (Denmark, WI): 19.6% Spend 30% or More](homeowner-cost-burden-54208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54208>
+- [Homeowner Cost Burden in ZIP Code 54209 (Egg Harbor, WI)](homeowner-cost-burden-54209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54209>
+- [Homeowner Cost Burden in ZIP Code 54217 (Luxemburg, WI)](homeowner-cost-burden-54217.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54217>
+- [Homeowner Cost Burden in ZIP Code 54220 (Manitowoc, WI)](homeowner-cost-burden-54220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54220>
+- [Homeowner Cost Burden in ZIP Code 54228 (Mishicot, WI)](homeowner-cost-burden-54228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54228>
+- [Homeowner Cost Burden in ZIP Code 54234 (Sister Bay, WI)](homeowner-cost-burden-54234.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54234>
+- [Homeowner Cost Burden in ZIP Code 54235 (Sturgeon Bay, WI)](homeowner-cost-burden-54235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54235>
+- [Homeowner Cost Burden in ZIP Code 54241 (Two Rivers, WI)](homeowner-cost-burden-54241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54241>
+- [Homeowner Cost Burden in ZIP Code 54247 (Whitelaw, WI)](homeowner-cost-burden-54247.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54247>
+- [Homeowner Cost Burden in ZIP Code 54301 (Green Bay, WI)](homeowner-cost-burden-54301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54301>
+- [Homeowner Cost Burden in ZIP Code 54302 (Green Bay, WI)](homeowner-cost-burden-54302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54302>
+- [Homeowner Cost Burden in ZIP Code 54303 (Green Bay, WI)](homeowner-cost-burden-54303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54303>
+- [Homeowner Cost Burden in ZIP Code 54304 (Green Bay, WI)](homeowner-cost-burden-54304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54304>
+- [Homeowner Cost Burden in ZIP Code 54401 (Wausau, WI): 16.1% Spend 30% or More](homeowner-cost-burden-54401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54401>
+- [Homeowner Cost Burden in ZIP Code 54403 (Wausau, WI): 16.1% Spend 30% or More](homeowner-cost-burden-54403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54403>
+- [Homeowner Cost Burden in ZIP Code 54406 (Amherst, WI): 13.1% Spend 30% or More](homeowner-cost-burden-54406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54406>
+- [Homeowner Cost Burden in ZIP Code 54409 (Antigo, WI): 12.9% Spend 30% or More](homeowner-cost-burden-54409.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54409>
+- [Homeowner Cost Burden in ZIP Code 54412 (Auburndale, WI)](homeowner-cost-burden-54412.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54412>
+- [Homeowner Cost Burden in ZIP Code 54414 (Birnamwood, WI)](homeowner-cost-burden-54414.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54414>
+- [Homeowner Cost Burden in ZIP Code 54416 (Bowler, WI): 20.0% Spend 30% or More](homeowner-cost-burden-54416.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54416>
+- [Homeowner Cost Burden in ZIP Code 54423 (Custer, WI): 15.8% Spend 30% or More](homeowner-cost-burden-54423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54423>
+- [Homeowner Cost Burden in ZIP Code 54424 (Deerbrook, WI)](homeowner-cost-burden-54424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54424>
+- [Homeowner Cost Burden in ZIP Code 54426 (Edgar, WI): 16.3% Spend 30% or More](homeowner-cost-burden-54426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54426>
+- [Homeowner Cost Burden in ZIP Code 54435 (Gleason, WI): 16.9% Spend 30% or More](homeowner-cost-burden-54435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54435>
+- [Homeowner Cost Burden in ZIP Code 54440 (Hatley, WI): 15.4% Spend 30% or More](homeowner-cost-burden-54440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54440>
+- [Homeowner Cost Burden in ZIP Code 54442 (Irma, WI): 26.2% Spend 30% or More](homeowner-cost-burden-54442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54442>
+- [Homeowner Cost Burden in ZIP Code 54443 (Junction City, WI)](homeowner-cost-burden-54443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54443>
+- [Homeowner Cost Burden in ZIP Code 54448 (Marathon, WI)](homeowner-cost-burden-54448.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54448>
+- [Homeowner Cost Burden in ZIP Code 54451 (Medford, WI): 15.6% Spend 30% or More](homeowner-cost-burden-54451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54451>
+- [Homeowner Cost Burden in ZIP Code 54455 (Mosinee, WI): 12.0% Spend 30% or More](homeowner-cost-burden-54455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54455>
+- [Homeowner Cost Burden in ZIP Code 54457 (Nekoosa, WI): 22.8% Spend 30% or More](homeowner-cost-burden-54457.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54457>
+- [Homeowner Cost Burden in ZIP Code 54466 (Pittsville, WI)](homeowner-cost-burden-54466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54466>
+- [Homeowner Cost Burden in ZIP Code 54467 (Plover, WI): 8.8% Spend 30% or More](homeowner-cost-burden-54467.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54467>
+- [Homeowner Cost Burden in ZIP Code 54469 (Port Edwards, WI)](homeowner-cost-burden-54469.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54469>
+- [Homeowner Cost Burden in ZIP Code 54471 (Ringle, WI): 20.0% Spend 30% or More](homeowner-cost-burden-54471.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54471>
+- [Homeowner Cost Burden in ZIP Code 54473 (Rosholt, WI): 18.7% Spend 30% or More](homeowner-cost-burden-54473.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54473>
+- [Homeowner Cost Burden in ZIP Code 54475 (Rudolph, WI): 15.7% Spend 30% or More](homeowner-cost-burden-54475.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54475>
+- [Homeowner Cost Burden in ZIP Code 54479 (Spencer, WI): 14.5% Spend 30% or More](homeowner-cost-burden-54479.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54479>
+- [Homeowner Cost Burden in ZIP Code 54486 (Tigerton, WI)](homeowner-cost-burden-54486.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54486>
+- [Homeowner Cost Burden in ZIP Code 54487 (Tomahawk, WI)](homeowner-cost-burden-54487.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54487>
+- [Homeowner Cost Burden in ZIP Code 54489 (Vesper, WI): 14.5% Spend 30% or More](homeowner-cost-burden-54489.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54489>
+- [Homeowner Cost Burden in ZIP Code 54494 (Wisconsin Rapids, WI)](homeowner-cost-burden-54494.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54494>
+- [Homeowner Cost Burden in ZIP Code 54495 (Wisconsin Rapids, WI)](homeowner-cost-burden-54495.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54495>
+- [Homeowner Cost Burden in ZIP Code 54498 (Withee, WI): 23.2% Spend 30% or More](homeowner-cost-burden-54498.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54498>
+- [Homeowner Cost Burden in ZIP Code 54501 (Rhinelander, WI)](homeowner-cost-burden-54501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54501>
+- [Homeowner Cost Burden in ZIP Code 54512 (Boulder Junction, WI)](homeowner-cost-burden-54512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54512>
+- [Homeowner Cost Burden in ZIP Code 54520 (Crandon, WI): 18.7% Spend 30% or More](homeowner-cost-burden-54520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54520>
+- [Homeowner Cost Burden in ZIP Code 54521 (Eagle River, WI)](homeowner-cost-burden-54521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54521>
+- [Homeowner Cost Burden in ZIP Code 54531 (Hazelhurst, WI)](homeowner-cost-burden-54531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54531>
+- [Homeowner Cost Burden in ZIP Code 54538 (Lac Du Flambeau, WI)](homeowner-cost-burden-54538.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54538>
+- [Homeowner Cost Burden in ZIP Code 54539 (Lake Tomahawk, WI)](homeowner-cost-burden-54539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54539>
+- [Homeowner Cost Burden in ZIP Code 54548 (Minocqua, WI)](homeowner-cost-burden-54548.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54548>
+- [Homeowner Cost Burden in ZIP Code 54555 (Phillips, WI)](homeowner-cost-burden-54555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54555>
+- [Homeowner Cost Burden in ZIP Code 54566 (Wabeno, WI): 22.9% Spend 30% or More](homeowner-cost-burden-54566.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54566>
+- [Homeowner Cost Burden in ZIP Code 54568 (Woodruff, WI)](homeowner-cost-burden-54568.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54568>
+- [Homeowner Cost Burden in ZIP Code 54601 (La Crosse, WI)](homeowner-cost-burden-54601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54601>
+- [Homeowner Cost Burden in ZIP Code 54603 (La Crosse, WI)](homeowner-cost-burden-54603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54603>
+- [Homeowner Cost Burden in ZIP Code 54612 (Arcadia, WI): 16.9% Spend 30% or More](homeowner-cost-burden-54612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54612>
+- [Homeowner Cost Burden in ZIP Code 54613 (Arkdale, WI): 25.6% Spend 30% or More](homeowner-cost-burden-54613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54613>
+- [Homeowner Cost Burden in ZIP Code 54615 (Black River Falls, WI)](homeowner-cost-burden-54615.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54615>
+- [Homeowner Cost Burden in ZIP Code 54618 (Camp Douglas, WI)](homeowner-cost-burden-54618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54618>
+- [Homeowner Cost Burden in ZIP Code 54623 (Coon Valley, WI)](homeowner-cost-burden-54623.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54623>
+- [Homeowner Cost Burden in ZIP Code 54624 (De Soto, WI): 19.8% Spend 30% or More](homeowner-cost-burden-54624.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54624>
+- [Homeowner Cost Burden in ZIP Code 54626 (Eastman, WI): 20.6% Spend 30% or More](homeowner-cost-burden-54626.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54626>
+- [Homeowner Cost Burden in ZIP Code 54629 (Fountain City, WI)](homeowner-cost-burden-54629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54629>
+- [Homeowner Cost Burden in ZIP Code 54630 (Galesville, WI)](homeowner-cost-burden-54630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54630>
+- [Homeowner Cost Burden in ZIP Code 54634 (Hillsboro, WI)](homeowner-cost-burden-54634.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54634>
+- [Homeowner Cost Burden in ZIP Code 54636 (Holmen, WI): 12.6% Spend 30% or More](homeowner-cost-burden-54636.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54636>
+- [Homeowner Cost Burden in ZIP Code 54646 (Necedah, WI): 27.3% Spend 30% or More](homeowner-cost-burden-54646.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54646>
+- [Homeowner Cost Burden in ZIP Code 54650 (Onalaska, WI)](homeowner-cost-burden-54650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54650>
+- [Homeowner Cost Burden in ZIP Code 54655 (Soldiers Grove, WI)](homeowner-cost-burden-54655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54655>
+- [Homeowner Cost Burden in ZIP Code 54656 (Sparta, WI): 16.8% Spend 30% or More](homeowner-cost-burden-54656.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54656>
+- [Homeowner Cost Burden in ZIP Code 54660 (Tomah, WI): 16.0% Spend 30% or More](homeowner-cost-burden-54660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54660>
+- [Homeowner Cost Burden in ZIP Code 54661 (Trempealeau, WI)](homeowner-cost-burden-54661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54661>
+- [Homeowner Cost Burden in ZIP Code 54665 (Viroqua, WI): 16.6% Spend 30% or More](homeowner-cost-burden-54665.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54665>
+- [Homeowner Cost Burden in ZIP Code 54667 (Westby, WI): 19.4% Spend 30% or More](homeowner-cost-burden-54667.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54667>
+- [Homeowner Cost Burden in ZIP Code 54701 (Eau Claire, WI)](homeowner-cost-burden-54701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54701>
+- [Homeowner Cost Burden in ZIP Code 54703 (Eau Claire, WI)](homeowner-cost-burden-54703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54703>
+- [Homeowner Cost Burden in ZIP Code 54722 (Augusta, WI): 23.5% Spend 30% or More](homeowner-cost-burden-54722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54722>
+- [Homeowner Cost Burden in ZIP Code 54724 (Bloomer, WI): 18.2% Spend 30% or More](homeowner-cost-burden-54724.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54724>
+- [Homeowner Cost Burden in ZIP Code 54725 (Boyceville, WI)](homeowner-cost-burden-54725.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54725>
+- [Homeowner Cost Burden in ZIP Code 54727 (Cadott, WI): 22.4% Spend 30% or More](homeowner-cost-burden-54727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54727>
+- [Homeowner Cost Burden in ZIP Code 54728 (Chetek, WI): 19.1% Spend 30% or More](homeowner-cost-burden-54728.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54728>
+- [Homeowner Cost Burden in ZIP Code 54729 (Chippewa Falls, WI)](homeowner-cost-burden-54729.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54729>
+- [Homeowner Cost Burden in ZIP Code 54732 (Cornell, WI): 22.1% Spend 30% or More](homeowner-cost-burden-54732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54732>
+- [Homeowner Cost Burden in ZIP Code 54738 (Eleva, WI): 18.0% Spend 30% or More](homeowner-cost-burden-54738.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54738>
+- [Homeowner Cost Burden in ZIP Code 54741 (Fairchild, WI)](homeowner-cost-burden-54741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54741>
+- [Homeowner Cost Burden in ZIP Code 54742 (Fall Creek, WI)](homeowner-cost-burden-54742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54742>
+- [Homeowner Cost Burden in ZIP Code 54745 (Holcombe, WI)](homeowner-cost-burden-54745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54745>
+- [Homeowner Cost Burden in ZIP Code 54748 (Jim Falls, WI)](homeowner-cost-burden-54748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54748>
+- [Homeowner Cost Burden in ZIP Code 54751 (Menomonie, WI)](homeowner-cost-burden-54751.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54751>
+- [Homeowner Cost Burden in ZIP Code 54755 (Mondovi, WI): 23.7% Spend 30% or More](homeowner-cost-burden-54755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54755>
+- [Homeowner Cost Burden in ZIP Code 54758 (Osseo, WI): 23.3% Spend 30% or More](homeowner-cost-burden-54758.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54758>
+- [Homeowner Cost Burden in ZIP Code 54766 (Sheldon, WI): 23.9% Spend 30% or More](homeowner-cost-burden-54766.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54766>
+- [Homeowner Cost Burden in ZIP Code 54770 (Strum, WI): 15.9% Spend 30% or More](homeowner-cost-burden-54770.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54770>
+- [Homeowner Cost Burden in ZIP Code 54771 (Thorp, WI): 15.5% Spend 30% or More](homeowner-cost-burden-54771.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54771>
+- [Homeowner Cost Burden in ZIP Code 54773 (Whitehall, WI)](homeowner-cost-burden-54773.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54773>
+- [Homeowner Cost Burden in ZIP Code 54806 (Ashland, WI): 18.8% Spend 30% or More](homeowner-cost-burden-54806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54806>
+- [Homeowner Cost Burden in ZIP Code 54810 (Balsam Lake, WI)](homeowner-cost-burden-54810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54810>
+- [Homeowner Cost Burden in ZIP Code 54814 (Bayfield, WI)](homeowner-cost-burden-54814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54814>
+- [Homeowner Cost Burden in ZIP Code 54819 (Bruce, WI): 21.5% Spend 30% or More](homeowner-cost-burden-54819.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54819>
+- [Homeowner Cost Burden in ZIP Code 54824 (Centuria, WI)](homeowner-cost-burden-54824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54824>
+- [Homeowner Cost Burden in ZIP Code 54829 (Cumberland, WI)](homeowner-cost-burden-54829.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54829>
+- [Homeowner Cost Burden in ZIP Code 54830 (Danbury, WI): 19.3% Spend 30% or More](homeowner-cost-burden-54830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54830>
+- [Homeowner Cost Burden in ZIP Code 54838 (Gordon, WI): 17.9% Spend 30% or More](homeowner-cost-burden-54838.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54838>
+- [Homeowner Cost Burden in ZIP Code 54840 (Grantsburg, WI)](homeowner-cost-burden-54840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54840>
+- [Homeowner Cost Burden in ZIP Code 54847 (Iron River, WI)](homeowner-cost-burden-54847.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54847>
+- [Homeowner Cost Burden in ZIP Code 54849 (Lake Nebagamon, WI)](homeowner-cost-burden-54849.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54849>
+- [Homeowner Cost Burden in ZIP Code 54858 (Milltown, WI)](homeowner-cost-burden-54858.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54858>
+- [Homeowner Cost Burden in ZIP Code 54859 (Minong, WI): 16.1% Spend 30% or More](homeowner-cost-burden-54859.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54859>
+- [Homeowner Cost Burden in ZIP Code 54864 (Poplar, WI): 13.2% Spend 30% or More](homeowner-cost-burden-54864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54864>
+- [Homeowner Cost Burden in ZIP Code 54870 (Sarona, WI): 26.5% Spend 30% or More](homeowner-cost-burden-54870.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54870>
+- [Homeowner Cost Burden in ZIP Code 54871 (Shell Lake, WI)](homeowner-cost-burden-54871.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54871>
+- [Homeowner Cost Burden in ZIP Code 54873 (Solon Springs, WI)](homeowner-cost-burden-54873.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54873>
+- [Homeowner Cost Burden in ZIP Code 54876 (Stone Lake, WI)](homeowner-cost-burden-54876.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54876>
+- [Homeowner Cost Burden in ZIP Code 54891 (Washburn, WI)](homeowner-cost-burden-54891.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54891>
+- [Homeowner Cost Burden in ZIP Code 54893 (Webster, WI): 27.5% Spend 30% or More](homeowner-cost-burden-54893.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54893>
+- [Homeowner Cost Burden in ZIP Code 54896 (Winter, WI): 18.1% Spend 30% or More](homeowner-cost-burden-54896.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54896>
+- [Homeowner Cost Burden in ZIP Code 54901 (Oshkosh, WI): 14.7% Spend 30% or More](homeowner-cost-burden-54901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54901>
+- [Homeowner Cost Burden in ZIP Code 54904 (Oshkosh, WI): 16.0% Spend 30% or More](homeowner-cost-burden-54904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54904>
+- [Homeowner Cost Burden in ZIP Code 54909 (Almond, WI): 13.7% Spend 30% or More](homeowner-cost-burden-54909.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54909>
+- [Homeowner Cost Burden in ZIP Code 54911 (Appleton, WI)](homeowner-cost-burden-54911.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54911>
+- [Homeowner Cost Burden in ZIP Code 54923 (Berlin, WI): 14.1% Spend 30% or More](homeowner-cost-burden-54923.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54923>
+- [Homeowner Cost Burden in ZIP Code 54930 (Coloma, WI): 22.7% Spend 30% or More](homeowner-cost-burden-54930.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54930>
+- [Homeowner Cost Burden in ZIP Code 54935 (Fond Du Lac, WI)](homeowner-cost-burden-54935.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54935>
+- [Homeowner Cost Burden in ZIP Code 54941 (Green Lake, WI)](homeowner-cost-burden-54941.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54941>
+- [Homeowner Cost Burden in ZIP Code 54942 (Greenville, WI)](homeowner-cost-burden-54942.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54942>
+- [Homeowner Cost Burden in ZIP Code 54943 (Hancock, WI): 26.6% Spend 30% or More](homeowner-cost-burden-54943.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54943>
+- [Homeowner Cost Burden in ZIP Code 54945 (Iola, WI): 21.4% Spend 30% or More](homeowner-cost-burden-54945.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54945>
+- [Homeowner Cost Burden in ZIP Code 54947 (Larsen, WI): 17.3% Spend 30% or More](homeowner-cost-burden-54947.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54947>
+- [Homeowner Cost Burden in ZIP Code 54950 (Marion, WI): 18.7% Spend 30% or More](homeowner-cost-burden-54950.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54950>
+- [Homeowner Cost Burden in ZIP Code 54952 (Menasha, WI): 16.2% Spend 30% or More](homeowner-cost-burden-54952.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54952>
+- [Homeowner Cost Burden in ZIP Code 54956 (Neenah, WI): 13.8% Spend 30% or More](homeowner-cost-burden-54956.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54956>
+- [Homeowner Cost Burden in ZIP Code 54961 (New London, WI)](homeowner-cost-burden-54961.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54961>
+- [Homeowner Cost Burden in ZIP Code 54966 (Plainfield, WI)](homeowner-cost-burden-54966.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54966>
+- [Homeowner Cost Burden in ZIP Code 54968 (Princeton, WI)](homeowner-cost-burden-54968.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54968>
+- [Homeowner Cost Burden in ZIP Code 54970 (Redgranite, WI)](homeowner-cost-burden-54970.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54970>
+- [Homeowner Cost Burden in ZIP Code 54974 (Rosendale, WI)](homeowner-cost-burden-54974.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54974>
+- [Homeowner Cost Burden in ZIP Code 54977 (Scandinavia, WI)](homeowner-cost-burden-54977.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54977>
+- [Homeowner Cost Burden in ZIP Code 54981 (Waupaca, WI): 19.1% Spend 30% or More](homeowner-cost-burden-54981.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54981>
+- [Homeowner Cost Burden in ZIP Code 54983 (Weyauwega, WI)](homeowner-cost-burden-54983.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/54983>
+- [Homeowner Cost Burden in ZIP Code 55001 (Afton, MN): 24.4% Spend 30% or More](homeowner-cost-burden-55001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55001>
+- [Homeowner Cost Burden in ZIP Code 55003 (Bayport, MN): 18.8% Spend 30% or More](homeowner-cost-burden-55003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55003>
+- [Homeowner Cost Burden in ZIP Code 55005 (Bethel, MN): 17.8% Spend 30% or More](homeowner-cost-burden-55005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55005>
+- [Homeowner Cost Burden in ZIP Code 55007 (Brook Park, MN)](homeowner-cost-burden-55007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55007>
+- [Homeowner Cost Burden in ZIP Code 55008 (Cambridge, MN)](homeowner-cost-burden-55008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55008>
+- [Homeowner Cost Burden in ZIP Code 55011 (Cedar, MN): 13.4% Spend 30% or More](homeowner-cost-burden-55011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55011>
+- [Homeowner Cost Burden in ZIP Code 55013 (Chisago City, MN)](homeowner-cost-burden-55013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55013>
+- [Homeowner Cost Burden in ZIP Code 55014 (Circle Pines, MN)](homeowner-cost-burden-55014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55014>
+- [Homeowner Cost Burden in ZIP Code 55016 (Cottage Grove, MN)](homeowner-cost-burden-55016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55016>
+- [Homeowner Cost Burden in ZIP Code 55021 (Faribault, MN)](homeowner-cost-burden-55021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55021>
+- [Homeowner Cost Burden in ZIP Code 55025 (Forest Lake, MN)](homeowner-cost-burden-55025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55025>
+- [Homeowner Cost Burden in ZIP Code 55027 (Goodhue, MN): 17.7% Spend 30% or More](homeowner-cost-burden-55027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55027>
+- [Homeowner Cost Burden in ZIP Code 55030 (Grasston, MN)](homeowner-cost-burden-55030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55030>
+- [Homeowner Cost Burden in ZIP Code 55031 (Hampton, MN): 17.0% Spend 30% or More](homeowner-cost-burden-55031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55031>
+- [Homeowner Cost Burden in ZIP Code 55033 (Hastings, MN)](homeowner-cost-burden-55033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55033>
+- [Homeowner Cost Burden in ZIP Code 55037 (Hinckley, MN)](homeowner-cost-burden-55037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55037>
+- [Homeowner Cost Burden in ZIP Code 55040 (Isanti, MN): 22.1% Spend 30% or More](homeowner-cost-burden-55040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55040>
+- [Homeowner Cost Burden in ZIP Code 55042 (Lake Elmo, MN)](homeowner-cost-burden-55042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55042>
+- [Homeowner Cost Burden in ZIP Code 55045 (Lindstrom, MN)](homeowner-cost-burden-55045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55045>
+- [Homeowner Cost Burden in ZIP Code 55049 (Medford, MN): 18.5% Spend 30% or More](homeowner-cost-burden-55049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55049>
+- [Homeowner Cost Burden in ZIP Code 55051 (Mora, MN): 25.1% Spend 30% or More](homeowner-cost-burden-55051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55051>
+- [Homeowner Cost Burden in ZIP Code 55052 (Morristown, MN)](homeowner-cost-burden-55052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55052>
+- [Homeowner Cost Burden in ZIP Code 55055 (Newport, MN): 26.8% Spend 30% or More](homeowner-cost-burden-55055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55055>
+- [Homeowner Cost Burden in ZIP Code 55056 (North Branch, MN)](homeowner-cost-burden-55056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55056>
+- [Homeowner Cost Burden in ZIP Code 55057 (Northfield, MN)](homeowner-cost-burden-55057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55057>
+- [Homeowner Cost Burden in ZIP Code 55060 (Owatonna, MN)](homeowner-cost-burden-55060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55060>
+- [Homeowner Cost Burden in ZIP Code 55066 (Red Wing, MN)](homeowner-cost-burden-55066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55066>
+- [Homeowner Cost Burden in ZIP Code 55068 (Rosemount, MN)](homeowner-cost-burden-55068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55068>
+- [Homeowner Cost Burden in ZIP Code 55070 (Saint Francis, MN)](homeowner-cost-burden-55070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55070>
+- [Homeowner Cost Burden in ZIP Code 55073 (Scandia, MN): 15.2% Spend 30% or More](homeowner-cost-burden-55073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55073>
+- [Homeowner Cost Burden in ZIP Code 55074 (Shafer, MN): 18.0% Spend 30% or More](homeowner-cost-burden-55074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55074>
+- [Homeowner Cost Burden in ZIP Code 55075 (South Saint Paul, MN)](homeowner-cost-burden-55075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55075>
+- [Homeowner Cost Burden in ZIP Code 55077 (Inver Grove Heights, MN)](homeowner-cost-burden-55077.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55077>
+- [Homeowner Cost Burden in ZIP Code 55079 (Stacy, MN): 17.0% Spend 30% or More](homeowner-cost-burden-55079.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55079>
+- [Homeowner Cost Burden in ZIP Code 55082 (Stillwater, MN)](homeowner-cost-burden-55082.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55082>
+- [Homeowner Cost Burden in ZIP Code 55084 (Taylors Falls, MN)](homeowner-cost-burden-55084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55084>
+- [Homeowner Cost Burden in ZIP Code 55092 (Wyoming, MN): 19.4% Spend 30% or More](homeowner-cost-burden-55092.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55092>
+- [Homeowner Cost Burden in ZIP Code 55103 (Saint Paul, MN)](homeowner-cost-burden-55103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55103>
+- [Homeowner Cost Burden in ZIP Code 55104 (Saint Paul, MN)](homeowner-cost-burden-55104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55104>
+- [Homeowner Cost Burden in ZIP Code 55105 (Saint Paul, MN)](homeowner-cost-burden-55105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55105>
+- [Homeowner Cost Burden in ZIP Code 55107 (Saint Paul, MN)](homeowner-cost-burden-55107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55107>
+- [Homeowner Cost Burden in ZIP Code 55108 (Saint Paul, MN)](homeowner-cost-burden-55108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55108>
+- [Homeowner Cost Burden in ZIP Code 55110 (Saint Paul, MN)](homeowner-cost-burden-55110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55110>
+- [Homeowner Cost Burden in ZIP Code 55112 (Saint Paul, MN)](homeowner-cost-burden-55112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55112>
+- [Homeowner Cost Burden in ZIP Code 55117 (Saint Paul, MN)](homeowner-cost-burden-55117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55117>
+- [Homeowner Cost Burden in ZIP Code 55118 (Saint Paul, MN)](homeowner-cost-burden-55118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55118>
+- [Homeowner Cost Burden in ZIP Code 55119 (Saint Paul, MN)](homeowner-cost-burden-55119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55119>
+- [Homeowner Cost Burden in ZIP Code 55120 (Saint Paul, MN)](homeowner-cost-burden-55120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55120>
+- [Homeowner Cost Burden in ZIP Code 55121 (Saint Paul, MN)](homeowner-cost-burden-55121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55121>
+- [Homeowner Cost Burden in ZIP Code 55122 (Saint Paul, MN)](homeowner-cost-burden-55122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55122>
+- [Homeowner Cost Burden in ZIP Code 55123 (Saint Paul, MN)](homeowner-cost-burden-55123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55123>
+- [Homeowner Cost Burden in ZIP Code 55124 (Saint Paul, MN)](homeowner-cost-burden-55124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55124>
+- [Homeowner Cost Burden in ZIP Code 55125 (Saint Paul, MN)](homeowner-cost-burden-55125.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55125>
+- [Homeowner Cost Burden in ZIP Code 55128 (Saint Paul, MN)](homeowner-cost-burden-55128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55128>
+- [Homeowner Cost Burden in ZIP Code 55129 (Saint Paul, MN)](homeowner-cost-burden-55129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55129>
+- [Homeowner Cost Burden in ZIP Code 55130 (Saint Paul, MN)](homeowner-cost-burden-55130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55130>
+- [Homeowner Cost Burden in ZIP Code 55302 (Annandale, MN)](homeowner-cost-burden-55302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55302>
+- [Homeowner Cost Burden in ZIP Code 55307 (Arlington, MN)](homeowner-cost-burden-55307.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55307>
+- [Homeowner Cost Burden in ZIP Code 55308 (Becker, MN): 18.7% Spend 30% or More](homeowner-cost-burden-55308.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55308>
+- [Homeowner Cost Burden in ZIP Code 55309 (Big Lake, MN)](homeowner-cost-burden-55309.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55309>
+- [Homeowner Cost Burden in ZIP Code 55313 (Buffalo, MN): 25.9% Spend 30% or More](homeowner-cost-burden-55313.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55313>
+- [Homeowner Cost Burden in ZIP Code 55315 (Carver, MN): 18.7% Spend 30% or More](homeowner-cost-burden-55315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55315>
+- [Homeowner Cost Burden in ZIP Code 55316 (Champlin, MN)](homeowner-cost-burden-55316.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55316>
+- [Homeowner Cost Burden in ZIP Code 55318 (Chaska, MN): 18.0% Spend 30% or More](homeowner-cost-burden-55318.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55318>
+- [Homeowner Cost Burden in ZIP Code 55319 (Clear Lake, MN)](homeowner-cost-burden-55319.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55319>
+- [Homeowner Cost Burden in ZIP Code 55321 (Cokato, MN): 19.5% Spend 30% or More](homeowner-cost-burden-55321.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55321>
+- [Homeowner Cost Burden in ZIP Code 55327 (Dayton, MN): 17.3% Spend 30% or More](homeowner-cost-burden-55327.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55327>
+- [Homeowner Cost Burden in ZIP Code 55328 (Delano, MN): 23.6% Spend 30% or More](homeowner-cost-burden-55328.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55328>
+- [Homeowner Cost Burden in ZIP Code 55329 (Eden Valley, MN)](homeowner-cost-burden-55329.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55329>
+- [Homeowner Cost Burden in ZIP Code 55330 (Elk River, MN)](homeowner-cost-burden-55330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55330>
+- [Homeowner Cost Burden in ZIP Code 55332 (Fairfax, MN): 19.7% Spend 30% or More](homeowner-cost-burden-55332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55332>
+- [Homeowner Cost Burden in ZIP Code 55334 (Gaylord, MN): 15.6% Spend 30% or More](homeowner-cost-burden-55334.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55334>
+- [Homeowner Cost Burden in ZIP Code 55336 (Glencoe, MN): 20.9% Spend 30% or More](homeowner-cost-burden-55336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55336>
+- [Homeowner Cost Burden in ZIP Code 55337 (Burnsville, MN)](homeowner-cost-burden-55337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55337>
+- [Homeowner Cost Burden in ZIP Code 55341 (Hanover, MN): 18.7% Spend 30% or More](homeowner-cost-burden-55341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55341>
+- [Homeowner Cost Burden in ZIP Code 55343 (Hopkins, MN): 24.4% Spend 30% or More](homeowner-cost-burden-55343.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55343>
+- [Homeowner Cost Burden in ZIP Code 55345 (Minnetonka, MN)](homeowner-cost-burden-55345.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55345>
+- [Homeowner Cost Burden in ZIP Code 55346 (Eden Prairie, MN)](homeowner-cost-burden-55346.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55346>
+- [Homeowner Cost Burden in ZIP Code 55347 (Eden Prairie, MN)](homeowner-cost-burden-55347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55347>
+- [Homeowner Cost Burden in ZIP Code 55349 (Howard Lake, MN)](homeowner-cost-burden-55349.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55349>
+- [Homeowner Cost Burden in ZIP Code 55352 (Jordan, MN): 19.9% Spend 30% or More](homeowner-cost-burden-55352.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55352>
+- [Homeowner Cost Burden in ZIP Code 55353 (Kimball, MN): 21.8% Spend 30% or More](homeowner-cost-burden-55353.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55353>
+- [Homeowner Cost Burden in ZIP Code 55355 (Litchfield, MN)](homeowner-cost-burden-55355.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55355>
+- [Homeowner Cost Burden in ZIP Code 55357 (Loretto, MN): 16.2% Spend 30% or More](homeowner-cost-burden-55357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55357>
+- [Homeowner Cost Burden in ZIP Code 55360 (Mayer, MN): 14.0% Spend 30% or More](homeowner-cost-burden-55360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55360>
+- [Homeowner Cost Burden in ZIP Code 55362 (Monticello, MN)](homeowner-cost-burden-55362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55362>
+- [Homeowner Cost Burden in ZIP Code 55363 (Montrose, MN)](homeowner-cost-burden-55363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55363>
+- [Homeowner Cost Burden in ZIP Code 55368 (Norwood Young America, MN)](homeowner-cost-burden-55368.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55368>
+- [Homeowner Cost Burden in ZIP Code 55371 (Princeton, MN)](homeowner-cost-burden-55371.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55371>
+- [Homeowner Cost Burden in ZIP Code 55372 (Prior Lake, MN)](homeowner-cost-burden-55372.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55372>
+- [Homeowner Cost Burden in ZIP Code 55374 (Rogers, MN): 17.5% Spend 30% or More](homeowner-cost-burden-55374.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55374>
+- [Homeowner Cost Burden in ZIP Code 55376 (Saint Michael, MN)](homeowner-cost-burden-55376.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55376>
+- [Homeowner Cost Burden in ZIP Code 55378 (Savage, MN): 21.2% Spend 30% or More](homeowner-cost-burden-55378.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55378>
+- [Homeowner Cost Burden in ZIP Code 55386 (Victoria, MN): 6.5% Spend 30% or More](homeowner-cost-burden-55386.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55386>
+- [Homeowner Cost Burden in ZIP Code 55387 (Waconia, MN): 22.3% Spend 30% or More](homeowner-cost-burden-55387.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55387>
+- [Homeowner Cost Burden in ZIP Code 55388 (Watertown, MN)](homeowner-cost-burden-55388.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55388>
+- [Homeowner Cost Burden in ZIP Code 55390 (Waverly, MN): 23.4% Spend 30% or More](homeowner-cost-burden-55390.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55390>
+- [Homeowner Cost Burden in ZIP Code 55391 (Wayzata, MN): 25.4% Spend 30% or More](homeowner-cost-burden-55391.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55391>
+- [Homeowner Cost Burden in ZIP Code 55396 (Winthrop, MN)](homeowner-cost-burden-55396.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55396>
+- [Homeowner Cost Burden in ZIP Code 55398 (Zimmerman, MN)](homeowner-cost-burden-55398.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55398>
+- [Homeowner Cost Burden in ZIP Code 55405 (Minneapolis, MN)](homeowner-cost-burden-55405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55405>
+- [Homeowner Cost Burden in ZIP Code 55406 (Minneapolis, MN)](homeowner-cost-burden-55406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55406>
+- [Homeowner Cost Burden in ZIP Code 55407 (Minneapolis, MN)](homeowner-cost-burden-55407.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55407>
+- [Homeowner Cost Burden in ZIP Code 55408 (Minneapolis, MN)](homeowner-cost-burden-55408.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55408>
+- [Homeowner Cost Burden in ZIP Code 55409 (Minneapolis, MN)](homeowner-cost-burden-55409.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55409>
+- [Homeowner Cost Burden in ZIP Code 55410 (Minneapolis, MN)](homeowner-cost-burden-55410.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55410>
+- [Homeowner Cost Burden in ZIP Code 55411 (Minneapolis, MN)](homeowner-cost-burden-55411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55411>
+- [Homeowner Cost Burden in ZIP Code 55413 (Minneapolis, MN)](homeowner-cost-burden-55413.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55413>
+- [Homeowner Cost Burden in ZIP Code 55414 (Minneapolis, MN)](homeowner-cost-burden-55414.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55414>
+- [Homeowner Cost Burden in ZIP Code 55415 (Minneapolis, MN)](homeowner-cost-burden-55415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55415>
+- [Homeowner Cost Burden in ZIP Code 55416 (Minneapolis, MN)](homeowner-cost-burden-55416.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55416>
+- [Homeowner Cost Burden in ZIP Code 55419 (Minneapolis, MN)](homeowner-cost-burden-55419.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55419>
+- [Homeowner Cost Burden in ZIP Code 55421 (Minneapolis, MN)](homeowner-cost-burden-55421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55421>
+- [Homeowner Cost Burden in ZIP Code 55424 (Minneapolis, MN)](homeowner-cost-burden-55424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55424>
+- [Homeowner Cost Burden in ZIP Code 55426 (Minneapolis, MN)](homeowner-cost-burden-55426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55426>
+- [Homeowner Cost Burden in ZIP Code 55427 (Minneapolis, MN)](homeowner-cost-burden-55427.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55427>
+- [Homeowner Cost Burden in ZIP Code 55428 (Minneapolis, MN)](homeowner-cost-burden-55428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55428>
+- [Homeowner Cost Burden in ZIP Code 55429 (Minneapolis, MN)](homeowner-cost-burden-55429.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55429>
+- [Homeowner Cost Burden in ZIP Code 55432 (Minneapolis, MN)](homeowner-cost-burden-55432.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55432>
+- [Homeowner Cost Burden in ZIP Code 55433 (Minneapolis, MN)](homeowner-cost-burden-55433.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55433>
+- [Homeowner Cost Burden in ZIP Code 55434 (Minneapolis, MN)](homeowner-cost-burden-55434.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55434>
+- [Homeowner Cost Burden in ZIP Code 55435 (Minneapolis, MN)](homeowner-cost-burden-55435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55435>
+- [Homeowner Cost Burden in ZIP Code 55436 (Minneapolis, MN)](homeowner-cost-burden-55436.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55436>
+- [Homeowner Cost Burden in ZIP Code 55437 (Minneapolis, MN)](homeowner-cost-burden-55437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55437>
+- [Homeowner Cost Burden in ZIP Code 55439 (Minneapolis, MN)](homeowner-cost-burden-55439.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55439>
+- [Homeowner Cost Burden in ZIP Code 55441 (Minneapolis, MN)](homeowner-cost-burden-55441.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55441>
+- [Homeowner Cost Burden in ZIP Code 55443 (Minneapolis, MN)](homeowner-cost-burden-55443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55443>
+- [Homeowner Cost Burden in ZIP Code 55444 (Minneapolis, MN)](homeowner-cost-burden-55444.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55444>
+- [Homeowner Cost Burden in ZIP Code 55447 (Minneapolis, MN)](homeowner-cost-burden-55447.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55447>
+- [Homeowner Cost Burden in ZIP Code 55448 (Minneapolis, MN)](homeowner-cost-burden-55448.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55448>
+- [Homeowner Cost Burden in ZIP Code 55449 (Minneapolis, MN)](homeowner-cost-burden-55449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55449>
+- [Homeowner Cost Burden in ZIP Code 55616 (Two Harbors, MN)](homeowner-cost-burden-55616.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55616>
+- [Homeowner Cost Burden in ZIP Code 55705 (Aurora, MN): 16.6% Spend 30% or More](homeowner-cost-burden-55705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55705>
+- [Homeowner Cost Burden in ZIP Code 55706 (Babbitt, MN): 25.1% Spend 30% or More](homeowner-cost-burden-55706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55706>
+- [Homeowner Cost Burden in ZIP Code 55709 (Bovey, MN): 23.0% Spend 30% or More](homeowner-cost-burden-55709.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55709>
+- [Homeowner Cost Burden in ZIP Code 55710 (Britt, MN): 12.4% Spend 30% or More](homeowner-cost-burden-55710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55710>
+- [Homeowner Cost Burden in ZIP Code 55719 (Chisholm, MN)](homeowner-cost-burden-55719.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55719>
+- [Homeowner Cost Burden in ZIP Code 55721 (Cohasset, MN)](homeowner-cost-burden-55721.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55721>
+- [Homeowner Cost Burden in ZIP Code 55732 (Embarrass, MN)](homeowner-cost-burden-55732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55732>
+- [Homeowner Cost Burden in ZIP Code 55733 (Esko, MN): 14.3% Spend 30% or More](homeowner-cost-burden-55733.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55733>
+- [Homeowner Cost Burden in ZIP Code 55734 (Eveleth, MN): 20.8% Spend 30% or More](homeowner-cost-burden-55734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55734>
+- [Homeowner Cost Burden in ZIP Code 55736 (Floodwood, MN)](homeowner-cost-burden-55736.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55736>
+- [Homeowner Cost Burden in ZIP Code 55741 (Gilbert, MN): 19.4% Spend 30% or More](homeowner-cost-burden-55741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55741>
+- [Homeowner Cost Burden in ZIP Code 55746 (Hibbing, MN): 16.7% Spend 30% or More](homeowner-cost-burden-55746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55746>
+- [Homeowner Cost Burden in ZIP Code 55750 (Hoyt Lakes, MN)](homeowner-cost-burden-55750.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55750>
+- [Homeowner Cost Burden in ZIP Code 55767 (Moose Lake, MN)](homeowner-cost-burden-55767.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55767>
+- [Homeowner Cost Burden in ZIP Code 55768 (Mountain Iron, MN)](homeowner-cost-burden-55768.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55768>
+- [Homeowner Cost Burden in ZIP Code 55769 (Nashwauk, MN)](homeowner-cost-burden-55769.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55769>
+- [Homeowner Cost Burden in ZIP Code 55775 (Pengilly, MN)](homeowner-cost-burden-55775.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55775>
+- [Homeowner Cost Burden in ZIP Code 55779 (Saginaw, MN): 22.9% Spend 30% or More](homeowner-cost-burden-55779.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55779>
+- [Homeowner Cost Burden in ZIP Code 55790 (Tower, MN): 16.8% Spend 30% or More](homeowner-cost-burden-55790.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55790>
+- [Homeowner Cost Burden in ZIP Code 55795 (Willow River, MN)](homeowner-cost-burden-55795.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55795>
+- [Homeowner Cost Burden in ZIP Code 55804 (Duluth, MN): 16.8% Spend 30% or More](homeowner-cost-burden-55804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55804>
+- [Homeowner Cost Burden in ZIP Code 55805 (Duluth, MN): 21.9% Spend 30% or More](homeowner-cost-burden-55805.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55805>
+- [Homeowner Cost Burden in ZIP Code 55806 (Duluth, MN): 21.8% Spend 30% or More](homeowner-cost-burden-55806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55806>
+- [Homeowner Cost Burden in ZIP Code 55808 (Duluth, MN): 20.0% Spend 30% or More](homeowner-cost-burden-55808.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55808>
+- [Homeowner Cost Burden in ZIP Code 55810 (Duluth, MN): 20.4% Spend 30% or More](homeowner-cost-burden-55810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55810>
+- [Homeowner Cost Burden in ZIP Code 55904 (Rochester, MN)](homeowner-cost-burden-55904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55904>
+- [Homeowner Cost Burden in ZIP Code 55906 (Rochester, MN)](homeowner-cost-burden-55906.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55906>
+- [Homeowner Cost Burden in ZIP Code 55912 (Austin, MN): 17.2% Spend 30% or More](homeowner-cost-burden-55912.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55912>
+- [Homeowner Cost Burden in ZIP Code 55917 (Blooming Prairie, MN)](homeowner-cost-burden-55917.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55917>
+- [Homeowner Cost Burden in ZIP Code 55923 (Chatfield, MN)](homeowner-cost-burden-55923.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55923>
+- [Homeowner Cost Burden in ZIP Code 55927 (Dodge Center, MN)](homeowner-cost-burden-55927.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55927>
+- [Homeowner Cost Burden in ZIP Code 55932 (Elgin, MN): 13.8% Spend 30% or More](homeowner-cost-burden-55932.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55932>
+- [Homeowner Cost Burden in ZIP Code 55936 (Grand Meadow, MN)](homeowner-cost-burden-55936.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55936>
+- [Homeowner Cost Burden in ZIP Code 55939 (Harmony, MN): 16.9% Spend 30% or More](homeowner-cost-burden-55939.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55939>
+- [Homeowner Cost Burden in ZIP Code 55943 (Houston, MN): 20.1% Spend 30% or More](homeowner-cost-burden-55943.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55943>
+- [Homeowner Cost Burden in ZIP Code 55946 (Kenyon, MN): 18.6% Spend 30% or More](homeowner-cost-burden-55946.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55946>
+- [Homeowner Cost Burden in ZIP Code 55952 (Lewiston, MN)](homeowner-cost-burden-55952.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55952>
+- [Homeowner Cost Burden in ZIP Code 55955 (Mantorville, MN)](homeowner-cost-burden-55955.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55955>
+- [Homeowner Cost Burden in ZIP Code 55956 (Mazeppa, MN): 22.9% Spend 30% or More](homeowner-cost-burden-55956.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55956>
+- [Homeowner Cost Burden in ZIP Code 55960 (Oronoco, MN): 13.9% Spend 30% or More](homeowner-cost-burden-55960.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55960>
+- [Homeowner Cost Burden in ZIP Code 55963 (Pine Island, MN)](homeowner-cost-burden-55963.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55963>
+- [Homeowner Cost Burden in ZIP Code 55965 (Preston, MN): 19.5% Spend 30% or More](homeowner-cost-burden-55965.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55965>
+- [Homeowner Cost Burden in ZIP Code 55972 (Saint Charles, MN)](homeowner-cost-burden-55972.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55972>
+- [Homeowner Cost Burden in ZIP Code 55976 (Stewartville, MN)](homeowner-cost-burden-55976.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55976>
+- [Homeowner Cost Burden in ZIP Code 55981 (Wabasha, MN): 15.3% Spend 30% or More](homeowner-cost-burden-55981.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55981>
+- [Homeowner Cost Burden in ZIP Code 55983 (Wanamingo, MN)](homeowner-cost-burden-55983.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55983>
+- [Homeowner Cost Burden in ZIP Code 55987 (Winona, MN): 15.4% Spend 30% or More](homeowner-cost-burden-55987.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55987>
+- [Homeowner Cost Burden in ZIP Code 55991 (Zumbro Falls, MN)](homeowner-cost-burden-55991.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55991>
+- [Homeowner Cost Burden in ZIP Code 55992 (Zumbrota, MN)](homeowner-cost-burden-55992.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55992>
+- [Homeowner Cost Burden in ZIP Code 56001 (Mankato, MN): 19.7% Spend 30% or More](homeowner-cost-burden-56001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56001>
+- [Homeowner Cost Burden in ZIP Code 56007 (Albert Lea, MN)](homeowner-cost-burden-56007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56007>
+- [Homeowner Cost Burden in ZIP Code 56011 (Belle Plaine, MN)](homeowner-cost-burden-56011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56011>
+- [Homeowner Cost Burden in ZIP Code 56024 (Eagle Lake, MN)](homeowner-cost-burden-56024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56024>
+- [Homeowner Cost Burden in ZIP Code 56026 (Ellendale, MN)](homeowner-cost-burden-56026.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56026>
+- [Homeowner Cost Burden in ZIP Code 56031 (Fairmont, MN)](homeowner-cost-burden-56031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56031>
+- [Homeowner Cost Burden in ZIP Code 56037 (Good Thunder, MN)](homeowner-cost-burden-56037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56037>
+- [Homeowner Cost Burden in ZIP Code 56044 (Henderson, MN)](homeowner-cost-burden-56044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56044>
+- [Homeowner Cost Burden in ZIP Code 56055 (Lake Crystal, MN)](homeowner-cost-burden-56055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56055>
+- [Homeowner Cost Burden in ZIP Code 56058 (Le Sueur, MN)](homeowner-cost-burden-56058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56058>
+- [Homeowner Cost Burden in ZIP Code 56065 (Mapleton, MN)](homeowner-cost-burden-56065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56065>
+- [Homeowner Cost Burden in ZIP Code 56069 (Montgomery, MN)](homeowner-cost-burden-56069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56069>
+- [Homeowner Cost Burden in ZIP Code 56071 (New Prague, MN)](homeowner-cost-burden-56071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56071>
+- [Homeowner Cost Burden in ZIP Code 56073 (New Ulm, MN): 16.1% Spend 30% or More](homeowner-cost-burden-56073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56073>
+- [Homeowner Cost Burden in ZIP Code 56074 (Nicollet, MN)](homeowner-cost-burden-56074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56074>
+- [Homeowner Cost Burden in ZIP Code 56082 (Saint Peter, MN)](homeowner-cost-burden-56082.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56082>
+- [Homeowner Cost Burden in ZIP Code 56087 (Springfield, MN)](homeowner-cost-burden-56087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56087>
+- [Homeowner Cost Burden in ZIP Code 56096 (Waterville, MN)](homeowner-cost-burden-56096.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56096>
+- [Homeowner Cost Burden in ZIP Code 56097 (Wells, MN): 16.7% Spend 30% or More](homeowner-cost-burden-56097.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56097>
+- [Homeowner Cost Burden in ZIP Code 56098 (Winnebago, MN)](homeowner-cost-burden-56098.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56098>
+- [Homeowner Cost Burden in ZIP Code 56110 (Adrian, MN): 22.1% Spend 30% or More](homeowner-cost-burden-56110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56110>
+- [Homeowner Cost Burden in ZIP Code 56128 (Edgerton, MN): 9.7% Spend 30% or More](homeowner-cost-burden-56128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56128>
+- [Homeowner Cost Burden in ZIP Code 56143 (Jackson, MN): 12.3% Spend 30% or More](homeowner-cost-burden-56143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56143>
+- [Homeowner Cost Burden in ZIP Code 56156 (Luverne, MN): 12.5% Spend 30% or More](homeowner-cost-burden-56156.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56156>
+- [Homeowner Cost Burden in ZIP Code 56171 (Sherburn, MN)](homeowner-cost-burden-56171.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56171>
+- [Homeowner Cost Burden in ZIP Code 56172 (Slayton, MN): 11.8% Spend 30% or More](homeowner-cost-burden-56172.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56172>
+- [Homeowner Cost Burden in ZIP Code 56175 (Tracy, MN): 22.6% Spend 30% or More](homeowner-cost-burden-56175.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56175>
+- [Homeowner Cost Burden in ZIP Code 56187 (Worthington, MN)](homeowner-cost-burden-56187.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56187>
+- [Homeowner Cost Burden in ZIP Code 56201 (Willmar, MN): 22.1% Spend 30% or More](homeowner-cost-burden-56201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56201>
+- [Homeowner Cost Burden in ZIP Code 56208 (Appleton, MN)](homeowner-cost-burden-56208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56208>
+- [Homeowner Cost Burden in ZIP Code 56215 (Benson, MN): 20.7% Spend 30% or More](homeowner-cost-burden-56215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56215>
+- [Homeowner Cost Burden in ZIP Code 56222 (Clara City, MN)](homeowner-cost-burden-56222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56222>
+- [Homeowner Cost Burden in ZIP Code 56241 (Granite Falls, MN)](homeowner-cost-burden-56241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56241>
+- [Homeowner Cost Burden in ZIP Code 56243 (Grove City, MN)](homeowner-cost-burden-56243.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56243>
+- [Homeowner Cost Burden in ZIP Code 56256 (Madison, MN): 15.0% Spend 30% or More](homeowner-cost-burden-56256.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56256>
+- [Homeowner Cost Burden in ZIP Code 56264 (Minneota, MN)](homeowner-cost-burden-56264.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56264>
+- [Homeowner Cost Burden in ZIP Code 56265 (Montevideo, MN)](homeowner-cost-burden-56265.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56265>
+- [Homeowner Cost Burden in ZIP Code 56267 (Morris, MN): 8.2% Spend 30% or More](homeowner-cost-burden-56267.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56267>
+- [Homeowner Cost Burden in ZIP Code 56277 (Olivia, MN): 17.7% Spend 30% or More](homeowner-cost-burden-56277.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56277>
+- [Homeowner Cost Burden in ZIP Code 56284 (Renville, MN)](homeowner-cost-burden-56284.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56284>
+- [Homeowner Cost Burden in ZIP Code 56288 (Spicer, MN): 18.5% Spend 30% or More](homeowner-cost-burden-56288.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56288>
+- [Homeowner Cost Burden in ZIP Code 56296 (Wheaton, MN): 23.7% Spend 30% or More](homeowner-cost-burden-56296.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56296>
+- [Homeowner Cost Burden in ZIP Code 56301 (Saint Cloud, MN)](homeowner-cost-burden-56301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56301>
+- [Homeowner Cost Burden in ZIP Code 56307 (Albany, MN): 19.3% Spend 30% or More](homeowner-cost-burden-56307.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56307>
+- [Homeowner Cost Burden in ZIP Code 56308 (Alexandria, MN)](homeowner-cost-burden-56308.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56308>
+- [Homeowner Cost Burden in ZIP Code 56310 (Avon, MN): 18.6% Spend 30% or More](homeowner-cost-burden-56310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56310>
+- [Homeowner Cost Burden in ZIP Code 56315 (Brandon, MN): 16.6% Spend 30% or More](homeowner-cost-burden-56315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56315>
+- [Homeowner Cost Burden in ZIP Code 56319 (Carlos, MN): 18.1% Spend 30% or More](homeowner-cost-burden-56319.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56319>
+- [Homeowner Cost Burden in ZIP Code 56329 (Foley, MN): 20.3% Spend 30% or More](homeowner-cost-burden-56329.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56329>
+- [Homeowner Cost Burden in ZIP Code 56330 (Foreston, MN)](homeowner-cost-burden-56330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56330>
+- [Homeowner Cost Burden in ZIP Code 56331 (Freeport, MN)](homeowner-cost-burden-56331.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56331>
+- [Homeowner Cost Burden in ZIP Code 56334 (Glenwood, MN)](homeowner-cost-burden-56334.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56334>
+- [Homeowner Cost Burden in ZIP Code 56336 (Grey Eagle, MN)](homeowner-cost-burden-56336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56336>
+- [Homeowner Cost Burden in ZIP Code 56340 (Holdingford, MN)](homeowner-cost-burden-56340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56340>
+- [Homeowner Cost Burden in ZIP Code 56345 (Little Falls, MN)](homeowner-cost-burden-56345.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56345>
+- [Homeowner Cost Burden in ZIP Code 56353 (Milaca, MN): 23.9% Spend 30% or More](homeowner-cost-burden-56353.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56353>
+- [Homeowner Cost Burden in ZIP Code 56358 (Ogilvie, MN): 23.4% Spend 30% or More](homeowner-cost-burden-56358.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56358>
+- [Homeowner Cost Burden in ZIP Code 56359 (Onamia, MN): 22.6% Spend 30% or More](homeowner-cost-burden-56359.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56359>
+- [Homeowner Cost Burden in ZIP Code 56361 (Parkers Prairie, MN)](homeowner-cost-burden-56361.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56361>
+- [Homeowner Cost Burden in ZIP Code 56362 (Paynesville, MN)](homeowner-cost-burden-56362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56362>
+- [Homeowner Cost Burden in ZIP Code 56367 (Rice, MN): 13.9% Spend 30% or More](homeowner-cost-burden-56367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56367>
+- [Homeowner Cost Burden in ZIP Code 56373 (Royalton, MN)](homeowner-cost-burden-56373.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56373>
+- [Homeowner Cost Burden in ZIP Code 56378 (Sauk Centre, MN)](homeowner-cost-burden-56378.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56378>
+- [Homeowner Cost Burden in ZIP Code 56379 (Sauk Rapids, MN)](homeowner-cost-burden-56379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56379>
+- [Homeowner Cost Burden in ZIP Code 56381 (Starbuck, MN)](homeowner-cost-burden-56381.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56381>
+- [Homeowner Cost Burden in ZIP Code 56401 (Brainerd, MN)](homeowner-cost-burden-56401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56401>
+- [Homeowner Cost Burden in ZIP Code 56425 (Baxter, MN): 24.5% Spend 30% or More](homeowner-cost-burden-56425.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56425>
+- [Homeowner Cost Burden in ZIP Code 56431 (Aitkin, MN): 23.4% Spend 30% or More](homeowner-cost-burden-56431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56431>
+- [Homeowner Cost Burden in ZIP Code 56435 (Backus, MN): 24.5% Spend 30% or More](homeowner-cost-burden-56435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56435>
+- [Homeowner Cost Burden in ZIP Code 56441 (Crosby, MN): 18.4% Spend 30% or More](homeowner-cost-burden-56441.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56441>
+- [Homeowner Cost Burden in ZIP Code 56444 (Deerwood, MN)](homeowner-cost-burden-56444.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56444>
+- [Homeowner Cost Burden in ZIP Code 56446 (Eagle Bend, MN)](homeowner-cost-burden-56446.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56446>
+- [Homeowner Cost Burden in ZIP Code 56449 (Fort Ripley, MN)](homeowner-cost-burden-56449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56449>
+- [Homeowner Cost Burden in ZIP Code 56455 (Ironton, MN): 11.9% Spend 30% or More](homeowner-cost-burden-56455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56455>
+- [Homeowner Cost Burden in ZIP Code 56461 (Laporte, MN): 27.6% Spend 30% or More](homeowner-cost-burden-56461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56461>
+- [Homeowner Cost Burden in ZIP Code 56465 (Merrifield, MN)](homeowner-cost-burden-56465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56465>
+- [Homeowner Cost Burden in ZIP Code 56467 (Nevis, MN): 24.0% Spend 30% or More](homeowner-cost-burden-56467.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56467>
+- [Homeowner Cost Burden in ZIP Code 56472 (Pequot Lakes, MN)](homeowner-cost-burden-56472.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56472>
+- [Homeowner Cost Burden in ZIP Code 56473 (Pillager, MN)](homeowner-cost-burden-56473.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56473>
+- [Homeowner Cost Burden in ZIP Code 56474 (Pine River, MN)](homeowner-cost-burden-56474.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56474>
+- [Homeowner Cost Burden in ZIP Code 56477 (Sebeka, MN): 24.6% Spend 30% or More](homeowner-cost-burden-56477.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56477>
+- [Homeowner Cost Burden in ZIP Code 56479 (Staples, MN): 16.6% Spend 30% or More](homeowner-cost-burden-56479.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56479>
+- [Homeowner Cost Burden in ZIP Code 56482 (Wadena, MN): 16.7% Spend 30% or More](homeowner-cost-burden-56482.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56482>
+- [Homeowner Cost Burden in ZIP Code 56501 (Detroit Lakes, MN)](homeowner-cost-burden-56501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56501>
+- [Homeowner Cost Burden in ZIP Code 56514 (Barnesville, MN)](homeowner-cost-burden-56514.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56514>
+- [Homeowner Cost Burden in ZIP Code 56515 (Battle Lake, MN)](homeowner-cost-burden-56515.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56515>
+- [Homeowner Cost Burden in ZIP Code 56520 (Breckenridge, MN)](homeowner-cost-burden-56520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56520>
+- [Homeowner Cost Burden in ZIP Code 56529 (Dilworth, MN)](homeowner-cost-burden-56529.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56529>
+- [Homeowner Cost Burden in ZIP Code 56531 (Elbow Lake, MN)](homeowner-cost-burden-56531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56531>
+- [Homeowner Cost Burden in ZIP Code 56540 (Fertile, MN): 20.0% Spend 30% or More](homeowner-cost-burden-56540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56540>
+- [Homeowner Cost Burden in ZIP Code 56544 (Frazee, MN): 16.6% Spend 30% or More](homeowner-cost-burden-56544.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56544>
+- [Homeowner Cost Burden in ZIP Code 56551 (Henning, MN): 23.3% Spend 30% or More](homeowner-cost-burden-56551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56551>
+- [Homeowner Cost Burden in ZIP Code 56554 (Lake Park, MN)](homeowner-cost-burden-56554.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56554>
+- [Homeowner Cost Burden in ZIP Code 56557 (Mahnomen, MN)](homeowner-cost-burden-56557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56557>
+- [Homeowner Cost Burden in ZIP Code 56571 (Ottertail, MN)](homeowner-cost-burden-56571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56571>
+- [Homeowner Cost Burden in ZIP Code 56572 (Pelican Rapids, MN)](homeowner-cost-burden-56572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56572>
+- [Homeowner Cost Burden in ZIP Code 56586 (Underwood, MN)](homeowner-cost-burden-56586.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56586>
+- [Homeowner Cost Burden in ZIP Code 56589 (Waubun, MN): 22.6% Spend 30% or More](homeowner-cost-burden-56589.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56589>
+- [Homeowner Cost Burden in ZIP Code 56628 (Bigfork, MN): 35.1% Spend 30% or More](homeowner-cost-burden-56628.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56628>
+- [Homeowner Cost Burden in ZIP Code 56630 (Blackduck, MN)](homeowner-cost-burden-56630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56630>
+- [Homeowner Cost Burden in ZIP Code 56633 (Cass Lake, MN)](homeowner-cost-burden-56633.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56633>
+- [Homeowner Cost Burden in ZIP Code 56649 (International Falls, MN)](homeowner-cost-burden-56649.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56649>
+- [Homeowner Cost Burden in ZIP Code 56655 (Longville, MN)](homeowner-cost-burden-56655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56655>
+- [Homeowner Cost Burden in ZIP Code 56672 (Remer, MN): 26.2% Spend 30% or More](homeowner-cost-burden-56672.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56672>
+- [Homeowner Cost Burden in ZIP Code 56678 (Solway, MN): 18.1% Spend 30% or More](homeowner-cost-burden-56678.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56678>
+- [Homeowner Cost Burden in ZIP Code 56721 (East Grand Forks, MN)](homeowner-cost-burden-56721.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56721>
+- [Homeowner Cost Burden in ZIP Code 56726 (Greenbush, MN)](homeowner-cost-burden-56726.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56726>
+- [Homeowner Cost Burden in ZIP Code 56750 (Red Lake Falls, MN)](homeowner-cost-burden-56750.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56750>
+- [Homeowner Cost Burden in ZIP Code 56762 (Warren, MN): 18.0% Spend 30% or More](homeowner-cost-burden-56762.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56762>
+- [Homeowner Cost Burden in ZIP Code 56763 (Warroad, MN): 17.3% Spend 30% or More](homeowner-cost-burden-56763.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56763>
+- [Homeowner Cost Burden in ZIP Code 57002 (Aurora, SD): 25.0% Spend 30% or More](homeowner-cost-burden-57002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57002>
+- [Homeowner Cost Burden in ZIP Code 57003 (Baltic, SD): 16.4% Spend 30% or More](homeowner-cost-burden-57003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57003>
+- [Homeowner Cost Burden in ZIP Code 57004 (Beresford, SD)](homeowner-cost-burden-57004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57004>
+- [Homeowner Cost Burden in ZIP Code 57005 (Brandon, SD): 13.1% Spend 30% or More](homeowner-cost-burden-57005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57005>
+- [Homeowner Cost Burden in ZIP Code 57006 (Brookings, SD)](homeowner-cost-burden-57006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57006>
+- [Homeowner Cost Burden in ZIP Code 57013 (Canton, SD): 19.2% Spend 30% or More](homeowner-cost-burden-57013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57013>
+- [Homeowner Cost Burden in ZIP Code 57020 (Crooks, SD): 12.8% Spend 30% or More](homeowner-cost-burden-57020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57020>
+- [Homeowner Cost Burden in ZIP Code 57022 (Dell Rapids, SD)](homeowner-cost-burden-57022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57022>
+- [Homeowner Cost Burden in ZIP Code 57029 (Freeman, SD): 16.3% Spend 30% or More](homeowner-cost-burden-57029.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57029>
+- [Homeowner Cost Burden in ZIP Code 57030 (Garretson, SD)](homeowner-cost-burden-57030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57030>
+- [Homeowner Cost Burden in ZIP Code 57032 (Harrisburg, SD)](homeowner-cost-burden-57032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57032>
+- [Homeowner Cost Burden in ZIP Code 57033 (Hartford, SD)](homeowner-cost-burden-57033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57033>
+- [Homeowner Cost Burden in ZIP Code 57038 (Jefferson, SD)](homeowner-cost-burden-57038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57038>
+- [Homeowner Cost Burden in ZIP Code 57039 (Lennox, SD): 8.7% Spend 30% or More](homeowner-cost-burden-57039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57039>
+- [Homeowner Cost Burden in ZIP Code 57042 (Madison, SD): 17.3% Spend 30% or More](homeowner-cost-burden-57042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57042>
+- [Homeowner Cost Burden in ZIP Code 57049 (North Sioux City, SD)](homeowner-cost-burden-57049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57049>
+- [Homeowner Cost Burden in ZIP Code 57053 (Parker, SD): 14.6% Spend 30% or More](homeowner-cost-burden-57053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57053>
+- [Homeowner Cost Burden in ZIP Code 57066 (Tyndall, SD): 25.4% Spend 30% or More](homeowner-cost-burden-57066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57066>
+- [Homeowner Cost Burden in ZIP Code 57071 (Volga, SD): 12.9% Spend 30% or More](homeowner-cost-burden-57071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57071>
+- [Homeowner Cost Burden in ZIP Code 57075 (Wentworth, SD)](homeowner-cost-burden-57075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57075>
+- [Homeowner Cost Burden in ZIP Code 57078 (Yankton, SD): 15.4% Spend 30% or More](homeowner-cost-burden-57078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57078>
+- [Homeowner Cost Burden in ZIP Code 57103 (Sioux Falls, SD)](homeowner-cost-burden-57103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57103>
+- [Homeowner Cost Burden in ZIP Code 57104 (Sioux Falls, SD)](homeowner-cost-burden-57104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57104>
+- [Homeowner Cost Burden in ZIP Code 57105 (Sioux Falls, SD)](homeowner-cost-burden-57105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57105>
+- [Homeowner Cost Burden in ZIP Code 57106 (Sioux Falls, SD)](homeowner-cost-burden-57106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57106>
+- [Homeowner Cost Burden in ZIP Code 57108 (Sioux Falls, SD)](homeowner-cost-burden-57108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57108>
+- [Homeowner Cost Burden in ZIP Code 57110 (Sioux Falls, SD)](homeowner-cost-burden-57110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57110>
+- [Homeowner Cost Burden in ZIP Code 57225 (Clark, SD): 18.7% Spend 30% or More](homeowner-cost-burden-57225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57225>
+- [Homeowner Cost Burden in ZIP Code 57226 (Clear Lake, SD)](homeowner-cost-burden-57226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57226>
+- [Homeowner Cost Burden in ZIP Code 57231 (De Smet, SD): 9.9% Spend 30% or More](homeowner-cost-burden-57231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57231>
+- [Homeowner Cost Burden in ZIP Code 57252 (Milbank, SD): 13.1% Spend 30% or More](homeowner-cost-burden-57252.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57252>
+- [Homeowner Cost Burden in ZIP Code 57262 (Sisseton, SD): 8.1% Spend 30% or More](homeowner-cost-burden-57262.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57262>
+- [Homeowner Cost Burden in ZIP Code 57274 (Webster, SD): 12.5% Spend 30% or More](homeowner-cost-burden-57274.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57274>
+- [Homeowner Cost Burden in ZIP Code 57350 (Huron, SD): 25.1% Spend 30% or More](homeowner-cost-burden-57350.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57350>
+- [Homeowner Cost Burden in ZIP Code 57362 (Miller, SD): 19.3% Spend 30% or More](homeowner-cost-burden-57362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57362>
+- [Homeowner Cost Burden in ZIP Code 57380 (Wagner, SD): 16.6% Spend 30% or More](homeowner-cost-burden-57380.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57380>
+- [Homeowner Cost Burden in ZIP Code 57401 (Aberdeen, SD)](homeowner-cost-burden-57401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57401>
+- [Homeowner Cost Burden in ZIP Code 57430 (Britton, SD): 15.1% Spend 30% or More](homeowner-cost-burden-57430.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57430>
+- [Homeowner Cost Burden in ZIP Code 57442 (Gettysburg, SD)](homeowner-cost-burden-57442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57442>
+- [Homeowner Cost Burden in ZIP Code 57445 (Groton, SD): 16.4% Spend 30% or More](homeowner-cost-burden-57445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57445>
+- [Homeowner Cost Burden in ZIP Code 57451 (Ipswich, SD): 14.6% Spend 30% or More](homeowner-cost-burden-57451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57451>
+- [Homeowner Cost Burden in ZIP Code 57469 (Redfield, SD)](homeowner-cost-burden-57469.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57469>
+- [Homeowner Cost Burden in ZIP Code 57532 (Fort Pierre, SD)](homeowner-cost-burden-57532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57532>
+- [Homeowner Cost Burden in ZIP Code 57555 (Mission, SD): 9.9% Spend 30% or More](homeowner-cost-burden-57555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57555>
+- [Homeowner Cost Burden in ZIP Code 57638 (Lemmon, SD): 16.9% Spend 30% or More](homeowner-cost-burden-57638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57638>
+- [Homeowner Cost Burden in ZIP Code 57701 (Rapid City, SD)](homeowner-cost-burden-57701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57701>
+- [Homeowner Cost Burden in ZIP Code 57702 (Rapid City, SD)](homeowner-cost-burden-57702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57702>
+- [Homeowner Cost Burden in ZIP Code 57703 (Rapid City, SD)](homeowner-cost-burden-57703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57703>
+- [Homeowner Cost Burden in ZIP Code 57717 (Belle Fourche, SD)](homeowner-cost-burden-57717.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57717>
+- [Homeowner Cost Burden in ZIP Code 57718 (Black Hawk, SD)](homeowner-cost-burden-57718.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57718>
+- [Homeowner Cost Burden in ZIP Code 57730 (Custer, SD): 29.9% Spend 30% or More](homeowner-cost-burden-57730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57730>
+- [Homeowner Cost Burden in ZIP Code 57732 (Deadwood, SD)](homeowner-cost-burden-57732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57732>
+- [Homeowner Cost Burden in ZIP Code 57745 (Hill City, SD)](homeowner-cost-burden-57745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57745>
+- [Homeowner Cost Burden in ZIP Code 57747 (Hot Springs, SD)](homeowner-cost-burden-57747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57747>
+- [Homeowner Cost Burden in ZIP Code 57754 (Lead, SD): 26.0% Spend 30% or More](homeowner-cost-burden-57754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57754>
+- [Homeowner Cost Burden in ZIP Code 57769 (Piedmont, SD)](homeowner-cost-burden-57769.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57769>
+- [Homeowner Cost Burden in ZIP Code 57770 (Pine Ridge, SD)](homeowner-cost-burden-57770.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57770>
+- [Homeowner Cost Burden in ZIP Code 57783 (Spearfish, SD)](homeowner-cost-burden-57783.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57783>
+- [Homeowner Cost Burden in ZIP Code 58012 (Casselton, ND)](homeowner-cost-burden-58012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58012>
+- [Homeowner Cost Burden in ZIP Code 58027 (Enderlin, ND)](homeowner-cost-burden-58027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58027>
+- [Homeowner Cost Burden in ZIP Code 58045 (Hillsboro, ND)](homeowner-cost-burden-58045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58045>
+- [Homeowner Cost Burden in ZIP Code 58047 (Horace, ND): 12.4% Spend 30% or More](homeowner-cost-burden-58047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58047>
+- [Homeowner Cost Burden in ZIP Code 58051 (Kindred, ND): 18.6% Spend 30% or More](homeowner-cost-burden-58051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58051>
+- [Homeowner Cost Burden in ZIP Code 58054 (Lisbon, ND): 16.8% Spend 30% or More](homeowner-cost-burden-58054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58054>
+- [Homeowner Cost Burden in ZIP Code 58059 (Mapleton, ND)](homeowner-cost-burden-58059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58059>
+- [Homeowner Cost Burden in ZIP Code 58072 (Valley City, ND)](homeowner-cost-burden-58072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58072>
+- [Homeowner Cost Burden in ZIP Code 58075 (Wahpeton, ND)](homeowner-cost-burden-58075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58075>
+- [Homeowner Cost Burden in ZIP Code 58102 (Fargo, ND): 19.4% Spend 30% or More](homeowner-cost-burden-58102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58102>
+- [Homeowner Cost Burden in ZIP Code 58103 (Fargo, ND): 16.1% Spend 30% or More](homeowner-cost-burden-58103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58103>
+- [Homeowner Cost Burden in ZIP Code 58220 (Cavalier, ND)](homeowner-cost-burden-58220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58220>
+- [Homeowner Cost Burden in ZIP Code 58237 (Grafton, ND): 20.2% Spend 30% or More](homeowner-cost-burden-58237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58237>
+- [Homeowner Cost Burden in ZIP Code 58249 (Langdon, ND): 13.4% Spend 30% or More](homeowner-cost-burden-58249.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58249>
+- [Homeowner Cost Burden in ZIP Code 58251 (Larimore, ND)](homeowner-cost-burden-58251.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58251>
+- [Homeowner Cost Burden in ZIP Code 58270 (Park River, ND)](homeowner-cost-burden-58270.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58270>
+- [Homeowner Cost Burden in ZIP Code 58278 (Thompson, ND)](homeowner-cost-burden-58278.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58278>
+- [Homeowner Cost Burden in ZIP Code 58316 (Belcourt, ND)](homeowner-cost-burden-58316.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58316>
+- [Homeowner Cost Burden in ZIP Code 58318 (Bottineau, ND)](homeowner-cost-burden-58318.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58318>
+- [Homeowner Cost Burden in ZIP Code 58368 (Rugby, ND): 17.8% Spend 30% or More](homeowner-cost-burden-58368.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58368>
+- [Homeowner Cost Burden in ZIP Code 58401 (Jamestown, ND)](homeowner-cost-burden-58401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58401>
+- [Homeowner Cost Burden in ZIP Code 58421 (Carrington, ND)](homeowner-cost-burden-58421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58421>
+- [Homeowner Cost Burden in ZIP Code 58474 (Oakes, ND): 16.2% Spend 30% or More](homeowner-cost-burden-58474.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58474>
+- [Homeowner Cost Burden in ZIP Code 58501 (Bismarck, ND)](homeowner-cost-burden-58501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58501>
+- [Homeowner Cost Burden in ZIP Code 58503 (Bismarck, ND)](homeowner-cost-burden-58503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58503>
+- [Homeowner Cost Burden in ZIP Code 58540 (Garrison, ND)](homeowner-cost-burden-58540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58540>
+- [Homeowner Cost Burden in ZIP Code 58545 (Hazen, ND): 11.6% Spend 30% or More](homeowner-cost-burden-58545.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58545>
+- [Homeowner Cost Burden in ZIP Code 58563 (New Salem, ND)](homeowner-cost-burden-58563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58563>
+- [Homeowner Cost Burden in ZIP Code 58577 (Washburn, ND)](homeowner-cost-burden-58577.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58577>
+- [Homeowner Cost Burden in ZIP Code 58601 (Dickinson, ND)](homeowner-cost-burden-58601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58601>
+- [Homeowner Cost Burden in ZIP Code 58622 (Belfield, ND)](homeowner-cost-burden-58622.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58622>
+- [Homeowner Cost Burden in ZIP Code 58623 (Bowman, ND): 7.7% Spend 30% or More](homeowner-cost-burden-58623.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58623>
+- [Homeowner Cost Burden in ZIP Code 58639 (Hettinger, ND)](homeowner-cost-burden-58639.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58639>
+- [Homeowner Cost Burden in ZIP Code 58701 (Minot, ND): 15.8% Spend 30% or More](homeowner-cost-burden-58701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58701>
+- [Homeowner Cost Burden in ZIP Code 58746 (Kenmare, ND): 14.4% Spend 30% or More](homeowner-cost-burden-58746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58746>
+- [Homeowner Cost Burden in ZIP Code 58763 (New Town, ND): 9.0% Spend 30% or More](homeowner-cost-burden-58763.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58763>
+- [Homeowner Cost Burden in ZIP Code 58854 (Watford City, ND)](homeowner-cost-burden-58854.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58854>
+- [Homeowner Cost Burden in ZIP Code 59011 (Big Timber, MT)](homeowner-cost-burden-59011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59011>
+- [Homeowner Cost Burden in ZIP Code 59019 (Columbus, MT)](homeowner-cost-burden-59019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59019>
+- [Homeowner Cost Burden in ZIP Code 59034 (Hardin, MT): 27.1% Spend 30% or More](homeowner-cost-burden-59034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59034>
+- [Homeowner Cost Burden in ZIP Code 59037 (Huntley, MT): 13.9% Spend 30% or More](homeowner-cost-burden-59037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59037>
+- [Homeowner Cost Burden in ZIP Code 59041 (Joliet, MT): 20.3% Spend 30% or More](homeowner-cost-burden-59041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59041>
+- [Homeowner Cost Burden in ZIP Code 59047 (Livingston, MT)](homeowner-cost-burden-59047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59047>
+- [Homeowner Cost Burden in ZIP Code 59063 (Park City, MT)](homeowner-cost-burden-59063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59063>
+- [Homeowner Cost Burden in ZIP Code 59068 (Red Lodge, MT)](homeowner-cost-burden-59068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59068>
+- [Homeowner Cost Burden in ZIP Code 59101 (Billings, MT)](homeowner-cost-burden-59101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59101>
+- [Homeowner Cost Burden in ZIP Code 59102 (Billings, MT)](homeowner-cost-burden-59102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59102>
+- [Homeowner Cost Burden in ZIP Code 59105 (Billings, MT)](homeowner-cost-burden-59105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59105>
+- [Homeowner Cost Burden in ZIP Code 59106 (Billings, MT)](homeowner-cost-burden-59106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59106>
+- [Homeowner Cost Burden in ZIP Code 59201 (Wolf Point, MT)](homeowner-cost-burden-59201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59201>
+- [Homeowner Cost Burden in ZIP Code 59221 (Fairview, MT)](homeowner-cost-burden-59221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59221>
+- [Homeowner Cost Burden in ZIP Code 59230 (Glasgow, MT): 10.4% Spend 30% or More](homeowner-cost-burden-59230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59230>
+- [Homeowner Cost Burden in ZIP Code 59254 (Plentywood, MT)](homeowner-cost-burden-59254.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59254>
+- [Homeowner Cost Burden in ZIP Code 59323 (Colstrip, MT)](homeowner-cost-burden-59323.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59323>
+- [Homeowner Cost Burden in ZIP Code 59327 (Forsyth, MT): 32.8% Spend 30% or More](homeowner-cost-burden-59327.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59327>
+- [Homeowner Cost Burden in ZIP Code 59330 (Glendive, MT)](homeowner-cost-burden-59330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59330>
+- [Homeowner Cost Burden in ZIP Code 59405 (Great Falls, MT)](homeowner-cost-burden-59405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59405>
+- [Homeowner Cost Burden in ZIP Code 59412 (Belt, MT): 19.6% Spend 30% or More](homeowner-cost-burden-59412.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59412>
+- [Homeowner Cost Burden in ZIP Code 59417 (Browning, MT)](homeowner-cost-burden-59417.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59417>
+- [Homeowner Cost Burden in ZIP Code 59422 (Choteau, MT): 13.8% Spend 30% or More](homeowner-cost-burden-59422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59422>
+- [Homeowner Cost Burden in ZIP Code 59425 (Conrad, MT): 23.2% Spend 30% or More](homeowner-cost-burden-59425.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59425>
+- [Homeowner Cost Burden in ZIP Code 59427 (Cut Bank, MT)](homeowner-cost-burden-59427.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59427>
+- [Homeowner Cost Burden in ZIP Code 59436 (Fairfield, MT)](homeowner-cost-burden-59436.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59436>
+- [Homeowner Cost Burden in ZIP Code 59457 (Lewistown, MT)](homeowner-cost-burden-59457.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59457>
+- [Homeowner Cost Burden in ZIP Code 59474 (Shelby, MT): 25.0% Spend 30% or More](homeowner-cost-burden-59474.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59474>
+- [Homeowner Cost Burden in ZIP Code 59487 (Vaughn, MT): 24.1% Spend 30% or More](homeowner-cost-burden-59487.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59487>
+- [Homeowner Cost Burden in ZIP Code 59523 (Chinook, MT): 22.1% Spend 30% or More](homeowner-cost-burden-59523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59523>
+- [Homeowner Cost Burden in ZIP Code 59538 (Malta, MT): 12.1% Spend 30% or More](homeowner-cost-burden-59538.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59538>
+- [Homeowner Cost Burden in ZIP Code 59634 (Clancy, MT): 14.3% Spend 30% or More](homeowner-cost-burden-59634.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59634>
+- [Homeowner Cost Burden in ZIP Code 59635 (East Helena, MT)](homeowner-cost-burden-59635.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59635>
+- [Homeowner Cost Burden in ZIP Code 59644 (Townsend, MT)](homeowner-cost-burden-59644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59644>
+- [Homeowner Cost Burden in ZIP Code 59701 (Butte, MT): 22.6% Spend 30% or More](homeowner-cost-burden-59701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59701>
+- [Homeowner Cost Burden in ZIP Code 59711 (Anaconda, MT)](homeowner-cost-burden-59711.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59711>
+- [Homeowner Cost Burden in ZIP Code 59714 (Belgrade, MT)](homeowner-cost-burden-59714.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59714>
+- [Homeowner Cost Burden in ZIP Code 59718 (Bozeman, MT): 23.8% Spend 30% or More](homeowner-cost-burden-59718.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59718>
+- [Homeowner Cost Burden in ZIP Code 59722 (Deer Lodge, MT)](homeowner-cost-burden-59722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59722>
+- [Homeowner Cost Burden in ZIP Code 59730 (Gallatin Gateway, MT)](homeowner-cost-burden-59730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59730>
+- [Homeowner Cost Burden in ZIP Code 59741 (Manhattan, MT)](homeowner-cost-burden-59741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59741>
+- [Homeowner Cost Burden in ZIP Code 59749 (Sheridan, MT)](homeowner-cost-burden-59749.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59749>
+- [Homeowner Cost Burden in ZIP Code 59752 (Three Forks, MT)](homeowner-cost-burden-59752.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59752>
+- [Homeowner Cost Burden in ZIP Code 59759 (Whitehall, MT)](homeowner-cost-burden-59759.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59759>
+- [Homeowner Cost Burden in ZIP Code 59801 (Missoula, MT)](homeowner-cost-burden-59801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59801>
+- [Homeowner Cost Burden in ZIP Code 59802 (Missoula, MT)](homeowner-cost-burden-59802.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59802>
+- [Homeowner Cost Burden in ZIP Code 59808 (Missoula, MT)](homeowner-cost-burden-59808.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59808>
+- [Homeowner Cost Burden in ZIP Code 59820 (Alberton, MT)](homeowner-cost-burden-59820.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59820>
+- [Homeowner Cost Burden in ZIP Code 59821 (Arlee, MT): 25.5% Spend 30% or More](homeowner-cost-burden-59821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59821>
+- [Homeowner Cost Burden in ZIP Code 59823 (Bonner, MT): 27.3% Spend 30% or More](homeowner-cost-burden-59823.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59823>
+- [Homeowner Cost Burden in ZIP Code 59829 (Darby, MT): 25.8% Spend 30% or More](homeowner-cost-burden-59829.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59829>
+- [Homeowner Cost Burden in ZIP Code 59833 (Florence, MT)](homeowner-cost-burden-59833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59833>
+- [Homeowner Cost Burden in ZIP Code 59834 (Frenchtown, MT)](homeowner-cost-burden-59834.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59834>
+- [Homeowner Cost Burden in ZIP Code 59840 (Hamilton, MT)](homeowner-cost-burden-59840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59840>
+- [Homeowner Cost Burden in ZIP Code 59847 (Lolo, MT): 27.4% Spend 30% or More](homeowner-cost-burden-59847.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59847>
+- [Homeowner Cost Burden in ZIP Code 59859 (Plains, MT): 28.2% Spend 30% or More](homeowner-cost-burden-59859.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59859>
+- [Homeowner Cost Burden in ZIP Code 59860 (Polson, MT): 30.5% Spend 30% or More](homeowner-cost-burden-59860.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59860>
+- [Homeowner Cost Burden in ZIP Code 59865 (Saint Ignatius, MT)](homeowner-cost-burden-59865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59865>
+- [Homeowner Cost Burden in ZIP Code 59868 (Seeley Lake, MT)](homeowner-cost-burden-59868.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59868>
+- [Homeowner Cost Burden in ZIP Code 59870 (Stevensville, MT)](homeowner-cost-burden-59870.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59870>
+- [Homeowner Cost Burden in ZIP Code 59875 (Victor, MT): 29.6% Spend 30% or More](homeowner-cost-burden-59875.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59875>
+- [Homeowner Cost Burden in ZIP Code 59901 (Kalispell, MT)](homeowner-cost-burden-59901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59901>
+- [Homeowner Cost Burden in ZIP Code 59911 (Bigfork, MT): 26.3% Spend 30% or More](homeowner-cost-burden-59911.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59911>
+- [Homeowner Cost Burden in ZIP Code 59912 (Columbia Falls, MT)](homeowner-cost-burden-59912.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59912>
+- [Homeowner Cost Burden in ZIP Code 59917 (Eureka, MT): 30.6% Spend 30% or More](homeowner-cost-burden-59917.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59917>
+- [Homeowner Cost Burden in ZIP Code 59920 (Kila, MT): 23.1% Spend 30% or More](homeowner-cost-burden-59920.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59920>
+- [Homeowner Cost Burden in ZIP Code 59922 (Lakeside, MT)](homeowner-cost-burden-59922.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59922>
+- [Homeowner Cost Burden in ZIP Code 59935 (Troy, MT): 16.2% Spend 30% or More](homeowner-cost-burden-59935.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59935>
+- [Homeowner Cost Burden in ZIP Code 59937 (Whitefish, MT)](homeowner-cost-burden-59937.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59937>
+- [Homeowner Cost Burden in ZIP Code 60002 (Antioch, IL): 20.6% Spend 30% or More](homeowner-cost-burden-60002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60002>
+- [Homeowner Cost Burden in ZIP Code 60007 (Elk Grove Village, IL)](homeowner-cost-burden-60007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60007>
+- [Homeowner Cost Burden in ZIP Code 60013 (Cary, IL): 21.0% Spend 30% or More](homeowner-cost-burden-60013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60013>
+- [Homeowner Cost Burden in ZIP Code 60014 (Crystal Lake, IL)](homeowner-cost-burden-60014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60014>
+- [Homeowner Cost Burden in ZIP Code 60015 (Deerfield, IL)](homeowner-cost-burden-60015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60015>
+- [Homeowner Cost Burden in ZIP Code 60016 (Des Plaines, IL)](homeowner-cost-burden-60016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60016>
+- [Homeowner Cost Burden in ZIP Code 60018 (Des Plaines, IL)](homeowner-cost-burden-60018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60018>
+- [Homeowner Cost Burden in ZIP Code 60021 (Fox River Grove, IL)](homeowner-cost-burden-60021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60021>
+- [Homeowner Cost Burden in ZIP Code 60022 (Glencoe, IL): 31.3% Spend 30% or More](homeowner-cost-burden-60022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60022>
+- [Homeowner Cost Burden in ZIP Code 60025 (Glenview, IL)](homeowner-cost-burden-60025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60025>
+- [Homeowner Cost Burden in ZIP Code 60030 (Grayslake, IL)](homeowner-cost-burden-60030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60030>
+- [Homeowner Cost Burden in ZIP Code 60033 (Harvard, IL): 25.4% Spend 30% or More](homeowner-cost-burden-60033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60033>
+- [Homeowner Cost Burden in ZIP Code 60040 (Highwood, IL)](homeowner-cost-burden-60040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60040>
+- [Homeowner Cost Burden in ZIP Code 60041 (Ingleside, IL)](homeowner-cost-burden-60041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60041>
+- [Homeowner Cost Burden in ZIP Code 60042 (Island Lake, IL)](homeowner-cost-burden-60042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60042>
+- [Homeowner Cost Burden in ZIP Code 60044 (Lake Bluff, IL)](homeowner-cost-burden-60044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60044>
+- [Homeowner Cost Burden in ZIP Code 60045 (Lake Forest, IL)](homeowner-cost-burden-60045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60045>
+- [Homeowner Cost Burden in ZIP Code 60047 (Lake Zurich, IL)](homeowner-cost-burden-60047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60047>
+- [Homeowner Cost Burden in ZIP Code 60048 (Libertyville, IL)](homeowner-cost-burden-60048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60048>
+- [Homeowner Cost Burden in ZIP Code 60051 (Mchenry, IL): 20.9% Spend 30% or More](homeowner-cost-burden-60051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60051>
+- [Homeowner Cost Burden in ZIP Code 60056 (Mount Prospect, IL)](homeowner-cost-burden-60056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60056>
+- [Homeowner Cost Burden in ZIP Code 60061 (Vernon Hills, IL)](homeowner-cost-burden-60061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60061>
+- [Homeowner Cost Burden in ZIP Code 60062 (Northbrook, IL)](homeowner-cost-burden-60062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60062>
+- [Homeowner Cost Burden in ZIP Code 60064 (North Chicago, IL)](homeowner-cost-burden-60064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60064>
+- [Homeowner Cost Burden in ZIP Code 60067 (Palatine, IL)](homeowner-cost-burden-60067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60067>
+- [Homeowner Cost Burden in ZIP Code 60069 (Lincolnshire, IL)](homeowner-cost-burden-60069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60069>
+- [Homeowner Cost Burden in ZIP Code 60070 (Prospect Heights, IL)](homeowner-cost-burden-60070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60070>
+- [Homeowner Cost Burden in ZIP Code 60074 (Palatine, IL)](homeowner-cost-burden-60074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60074>
+- [Homeowner Cost Burden in ZIP Code 60077 (Skokie, IL): 32.3% Spend 30% or More](homeowner-cost-burden-60077.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60077>
+- [Homeowner Cost Burden in ZIP Code 60084 (Wauconda, IL)](homeowner-cost-burden-60084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60084>
+- [Homeowner Cost Burden in ZIP Code 60087 (Waukegan, IL)](homeowner-cost-burden-60087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60087>
+- [Homeowner Cost Burden in ZIP Code 60089 (Buffalo Grove, IL)](homeowner-cost-burden-60089.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60089>
+- [Homeowner Cost Burden in ZIP Code 60090 (Wheeling, IL)](homeowner-cost-burden-60090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60090>
+- [Homeowner Cost Burden in ZIP Code 60093 (Winnetka, IL)](homeowner-cost-burden-60093.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60093>
+- [Homeowner Cost Burden in ZIP Code 60096 (Winthrop Harbor, IL)](homeowner-cost-burden-60096.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60096>
+- [Homeowner Cost Burden in ZIP Code 60098 (Woodstock, IL)](homeowner-cost-burden-60098.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60098>
+- [Homeowner Cost Burden in ZIP Code 60101 (Addison, IL): 24.5% Spend 30% or More](homeowner-cost-burden-60101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60101>
+- [Homeowner Cost Burden in ZIP Code 60103 (Bartlett, IL)](homeowner-cost-burden-60103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60103>
+- [Homeowner Cost Burden in ZIP Code 60106 (Bensenville, IL)](homeowner-cost-burden-60106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60106>
+- [Homeowner Cost Burden in ZIP Code 60108 (Bloomingdale, IL)](homeowner-cost-burden-60108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60108>
+- [Homeowner Cost Burden in ZIP Code 60110 (Carpentersville, IL)](homeowner-cost-burden-60110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60110>
+- [Homeowner Cost Burden in ZIP Code 60118 (Dundee, IL): 23.0% Spend 30% or More](homeowner-cost-burden-60118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60118>
+- [Homeowner Cost Burden in ZIP Code 60119 (Elburn, IL): 22.6% Spend 30% or More](homeowner-cost-burden-60119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60119>
+- [Homeowner Cost Burden in ZIP Code 60120 (Elgin, IL): 28.7% Spend 30% or More](homeowner-cost-burden-60120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60120>
+- [Homeowner Cost Burden in ZIP Code 60123 (Elgin, IL): 25.8% Spend 30% or More](homeowner-cost-burden-60123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60123>
+- [Homeowner Cost Burden in ZIP Code 60126 (Elmhurst, IL)](homeowner-cost-burden-60126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60126>
+- [Homeowner Cost Burden in ZIP Code 60130 (Forest Park, IL)](homeowner-cost-burden-60130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60130>
+- [Homeowner Cost Burden in ZIP Code 60133 (Hanover Park, IL)](homeowner-cost-burden-60133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60133>
+- [Homeowner Cost Burden in ZIP Code 60136 (Gilberts, IL)](homeowner-cost-burden-60136.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60136>
+- [Homeowner Cost Burden in ZIP Code 60137 (Glen Ellyn, IL)](homeowner-cost-burden-60137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60137>
+- [Homeowner Cost Burden in ZIP Code 60139 (Glendale Heights, IL)](homeowner-cost-burden-60139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60139>
+- [Homeowner Cost Burden in ZIP Code 60142 (Huntley, IL): 27.4% Spend 30% or More](homeowner-cost-burden-60142.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60142>
+- [Homeowner Cost Burden in ZIP Code 60143 (Itasca, IL): 32.3% Spend 30% or More](homeowner-cost-burden-60143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60143>
+- [Homeowner Cost Burden in ZIP Code 60146 (Kirkland, IL)](homeowner-cost-burden-60146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60146>
+- [Homeowner Cost Burden in ZIP Code 60148 (Lombard, IL): 22.7% Spend 30% or More](homeowner-cost-burden-60148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60148>
+- [Homeowner Cost Burden in ZIP Code 60152 (Marengo, IL): 25.3% Spend 30% or More](homeowner-cost-burden-60152.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60152>
+- [Homeowner Cost Burden in ZIP Code 60155 (Broadview, IL)](homeowner-cost-burden-60155.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60155>
+- [Homeowner Cost Burden in ZIP Code 60156 (Lake In The Hills, IL)](homeowner-cost-burden-60156.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60156>
+- [Homeowner Cost Burden in ZIP Code 60157 (Medinah, IL): 20.2% Spend 30% or More](homeowner-cost-burden-60157.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60157>
+- [Homeowner Cost Burden in ZIP Code 60162 (Hillside, IL)](homeowner-cost-burden-60162.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60162>
+- [Homeowner Cost Burden in ZIP Code 60163 (Berkeley, IL)](homeowner-cost-burden-60163.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60163>
+- [Homeowner Cost Burden in ZIP Code 60165 (Stone Park, IL)](homeowner-cost-burden-60165.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60165>
+- [Homeowner Cost Burden in ZIP Code 60171 (River Grove, IL)](homeowner-cost-burden-60171.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60171>
+- [Homeowner Cost Burden in ZIP Code 60174 (Saint Charles, IL)](homeowner-cost-burden-60174.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60174>
+- [Homeowner Cost Burden in ZIP Code 60175 (Saint Charles, IL)](homeowner-cost-burden-60175.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60175>
+- [Homeowner Cost Burden in ZIP Code 60176 (Schiller Park, IL)](homeowner-cost-burden-60176.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60176>
+- [Homeowner Cost Burden in ZIP Code 60178 (Sycamore, IL)](homeowner-cost-burden-60178.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60178>
+- [Homeowner Cost Burden in ZIP Code 60180 (Union, IL): 18.6% Spend 30% or More](homeowner-cost-burden-60180.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60180>
+- [Homeowner Cost Burden in ZIP Code 60184 (Wayne, IL): 31.0% Spend 30% or More](homeowner-cost-burden-60184.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60184>
+- [Homeowner Cost Burden in ZIP Code 60187 (Wheaton, IL): 22.8% Spend 30% or More](homeowner-cost-burden-60187.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60187>
+- [Homeowner Cost Burden in ZIP Code 60188 (Carol Stream, IL)](homeowner-cost-burden-60188.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60188>
+- [Homeowner Cost Burden in ZIP Code 60191 (Wood Dale, IL)](homeowner-cost-burden-60191.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60191>
+- [Homeowner Cost Burden in ZIP Code 60192 (Hoffman Estates, IL)](homeowner-cost-burden-60192.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60192>
+- [Homeowner Cost Burden in ZIP Code 60193 (Schaumburg, IL)](homeowner-cost-burden-60193.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60193>
+- [Homeowner Cost Burden in ZIP Code 60194 (Schaumburg, IL)](homeowner-cost-burden-60194.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60194>
+- [Homeowner Cost Burden in ZIP Code 60201 (Evanston, IL)](homeowner-cost-burden-60201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60201>
+- [Homeowner Cost Burden in ZIP Code 60202 (Evanston, IL)](homeowner-cost-burden-60202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60202>
+- [Homeowner Cost Burden in ZIP Code 60203 (Evanston, IL)](homeowner-cost-burden-60203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60203>
+- [Homeowner Cost Burden in ZIP Code 60304 (Oak Park, IL)](homeowner-cost-burden-60304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60304>
+- [Homeowner Cost Burden in ZIP Code 60401 (Beecher, IL): 21.5% Spend 30% or More](homeowner-cost-burden-60401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60401>
+- [Homeowner Cost Burden in ZIP Code 60406 (Blue Island, IL)](homeowner-cost-burden-60406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60406>
+- [Homeowner Cost Burden in ZIP Code 60407 (Braceville, IL)](homeowner-cost-burden-60407.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60407>
+- [Homeowner Cost Burden in ZIP Code 60408 (Braidwood, IL)](homeowner-cost-burden-60408.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60408>
+- [Homeowner Cost Burden in ZIP Code 60410 (Channahon, IL)](homeowner-cost-burden-60410.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60410>
+- [Homeowner Cost Burden in ZIP Code 60411 (Chicago Heights, IL)](homeowner-cost-burden-60411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60411>
+- [Homeowner Cost Burden in ZIP Code 60415 (Chicago Ridge, IL)](homeowner-cost-burden-60415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60415>
+- [Homeowner Cost Burden in ZIP Code 60417 (Crete, IL): 31.0% Spend 30% or More](homeowner-cost-burden-60417.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60417>
+- [Homeowner Cost Burden in ZIP Code 60419 (Dolton, IL): 37.6% Spend 30% or More](homeowner-cost-burden-60419.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60419>
+- [Homeowner Cost Burden in ZIP Code 60422 (Flossmoor, IL)](homeowner-cost-burden-60422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60422>
+- [Homeowner Cost Burden in ZIP Code 60423 (Frankfort, IL)](homeowner-cost-burden-60423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60423>
+- [Homeowner Cost Burden in ZIP Code 60424 (Gardner, IL): 20.6% Spend 30% or More](homeowner-cost-burden-60424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60424>
+- [Homeowner Cost Burden in ZIP Code 60426 (Harvey, IL): 29.0% Spend 30% or More](homeowner-cost-burden-60426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60426>
+- [Homeowner Cost Burden in ZIP Code 60428 (Markham, IL): 26.6% Spend 30% or More](homeowner-cost-burden-60428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60428>
+- [Homeowner Cost Burden in ZIP Code 60430 (Homewood, IL)](homeowner-cost-burden-60430.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60430>
+- [Homeowner Cost Burden in ZIP Code 60432 (Joliet, IL): 22.3% Spend 30% or More](homeowner-cost-burden-60432.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60432>
+- [Homeowner Cost Burden in ZIP Code 60435 (Joliet, IL): 20.9% Spend 30% or More](homeowner-cost-burden-60435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60435>
+- [Homeowner Cost Burden in ZIP Code 60438 (Lansing, IL): 28.7% Spend 30% or More](homeowner-cost-burden-60438.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60438>
+- [Homeowner Cost Burden in ZIP Code 60439 (Lemont, IL): 21.2% Spend 30% or More](homeowner-cost-burden-60439.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60439>
+- [Homeowner Cost Burden in ZIP Code 60441 (Lockport, IL)](homeowner-cost-burden-60441.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60441>
+- [Homeowner Cost Burden in ZIP Code 60443 (Matteson, IL)](homeowner-cost-burden-60443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60443>
+- [Homeowner Cost Burden in ZIP Code 60444 (Mazon, IL): 20.5% Spend 30% or More](homeowner-cost-burden-60444.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60444>
+- [Homeowner Cost Burden in ZIP Code 60447 (Minooka, IL): 24.3% Spend 30% or More](homeowner-cost-burden-60447.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60447>
+- [Homeowner Cost Burden in ZIP Code 60449 (Monee, IL): 24.1% Spend 30% or More](homeowner-cost-burden-60449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60449>
+- [Homeowner Cost Burden in ZIP Code 60452 (Oak Forest, IL)](homeowner-cost-burden-60452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60452>
+- [Homeowner Cost Burden in ZIP Code 60455 (Bridgeview, IL)](homeowner-cost-burden-60455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60455>
+- [Homeowner Cost Burden in ZIP Code 60456 (Hometown, IL)](homeowner-cost-burden-60456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60456>
+- [Homeowner Cost Burden in ZIP Code 60458 (Justice, IL): 35.1% Spend 30% or More](homeowner-cost-burden-60458.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60458>
+- [Homeowner Cost Burden in ZIP Code 60459 (Burbank, IL): 30.8% Spend 30% or More](homeowner-cost-burden-60459.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60459>
+- [Homeowner Cost Burden in ZIP Code 60462 (Orland Park, IL)](homeowner-cost-burden-60462.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60462>
+- [Homeowner Cost Burden in ZIP Code 60463 (Palos Heights, IL)](homeowner-cost-burden-60463.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60463>
+- [Homeowner Cost Burden in ZIP Code 60465 (Palos Hills, IL)](homeowner-cost-burden-60465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60465>
+- [Homeowner Cost Burden in ZIP Code 60468 (Peotone, IL): 19.0% Spend 30% or More](homeowner-cost-burden-60468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60468>
+- [Homeowner Cost Burden in ZIP Code 60469 (Posen, IL): 28.1% Spend 30% or More](homeowner-cost-burden-60469.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60469>
+- [Homeowner Cost Burden in ZIP Code 60471 (Richton Park, IL)](homeowner-cost-burden-60471.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60471>
+- [Homeowner Cost Burden in ZIP Code 60473 (South Holland, IL)](homeowner-cost-burden-60473.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60473>
+- [Homeowner Cost Burden in ZIP Code 60475 (Steger, IL): 25.0% Spend 30% or More](homeowner-cost-burden-60475.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60475>
+- [Homeowner Cost Burden in ZIP Code 60477 (Tinley Park, IL)](homeowner-cost-burden-60477.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60477>
+- [Homeowner Cost Burden in ZIP Code 60480 (Willow Springs, IL)](homeowner-cost-burden-60480.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60480>
