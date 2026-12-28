@@ -31021,3 +31021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Homeowner Cost Burden in ZIP Code 78218 (San Antonio, TX)](homeowner-cost-burden-78218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78218>
 - [Homeowner Cost Burden in ZIP Code 78219 (San Antonio, TX)](homeowner-cost-burden-78219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78219>
 - [Homeowner Cost Burden in ZIP Code 78221 (San Antonio, TX)](homeowner-cost-burden-78221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78221>
+- [Homeowner Cost Burden in ZIP Code 78222 (San Antonio, TX)](homeowner-cost-burden-78222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78222>
+- [Homeowner Cost Burden in ZIP Code 78224 (San Antonio, TX)](homeowner-cost-burden-78224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78224>
+- [Homeowner Cost Burden in ZIP Code 78226 (San Antonio, TX)](homeowner-cost-burden-78226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78226>
+- [Homeowner Cost Burden in ZIP Code 78229 (San Antonio, TX)](homeowner-cost-burden-78229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78229>
+- [Homeowner Cost Burden in ZIP Code 78230 (San Antonio, TX)](homeowner-cost-burden-78230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78230>
+- [Homeowner Cost Burden in ZIP Code 78231 (San Antonio, TX)](homeowner-cost-burden-78231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78231>
+- [Homeowner Cost Burden in ZIP Code 78233 (San Antonio, TX)](homeowner-cost-burden-78233.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78233>
+- [Homeowner Cost Burden in ZIP Code 78237 (San Antonio, TX)](homeowner-cost-burden-78237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78237>
+- [Homeowner Cost Burden in ZIP Code 78239 (San Antonio, TX)](homeowner-cost-burden-78239.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78239>
+- [Homeowner Cost Burden in ZIP Code 78242 (San Antonio, TX)](homeowner-cost-burden-78242.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78242>
+- [Homeowner Cost Burden in ZIP Code 78245 (San Antonio, TX)](homeowner-cost-burden-78245.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78245>
+- [Homeowner Cost Burden in ZIP Code 78248 (San Antonio, TX)](homeowner-cost-burden-78248.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78248>
+- [Homeowner Cost Burden in ZIP Code 78249 (San Antonio, TX)](homeowner-cost-burden-78249.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78249>
+- [Homeowner Cost Burden in ZIP Code 78250 (San Antonio, TX)](homeowner-cost-burden-78250.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78250>
+- [Homeowner Cost Burden in ZIP Code 78251 (San Antonio, TX)](homeowner-cost-burden-78251.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78251>
+- [Homeowner Cost Burden in ZIP Code 78252 (San Antonio, TX)](homeowner-cost-burden-78252.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78252>
+- [Homeowner Cost Burden in ZIP Code 78253 (San Antonio, TX)](homeowner-cost-burden-78253.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78253>
+- [Homeowner Cost Burden in ZIP Code 78254 (San Antonio, TX)](homeowner-cost-burden-78254.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78254>
+- [Homeowner Cost Burden in ZIP Code 78256 (San Antonio, TX)](homeowner-cost-burden-78256.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78256>
+- [Homeowner Cost Burden in ZIP Code 78257 (San Antonio, TX)](homeowner-cost-burden-78257.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78257>
+- [Homeowner Cost Burden in ZIP Code 78259 (San Antonio, TX)](homeowner-cost-burden-78259.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78259>
+- [Homeowner Cost Burden in ZIP Code 78261 (San Antonio, TX)](homeowner-cost-burden-78261.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78261>
+- [Homeowner Cost Burden in ZIP Code 78266 (San Antonio, TX)](homeowner-cost-burden-78266.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78266>
+- [Homeowner Cost Burden in ZIP Code 78332 (Alice, TX): 20.4% Spend 30% or More](homeowner-cost-burden-78332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78332>
+- [Homeowner Cost Burden in ZIP Code 78336 (Aransas Pass, TX)](homeowner-cost-burden-78336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78336>
+- [Homeowner Cost Burden in ZIP Code 78355 (Falfurrias, TX)](homeowner-cost-burden-78355.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78355>
+- [Homeowner Cost Burden in ZIP Code 78357 (Freer, TX): 11.8% Spend 30% or More](homeowner-cost-burden-78357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78357>
+- [Homeowner Cost Burden in ZIP Code 78362 (Ingleside, TX)](homeowner-cost-burden-78362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78362>
+- [Homeowner Cost Burden in ZIP Code 78368 (Mathis, TX): 10.5% Spend 30% or More](homeowner-cost-burden-78368.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78368>
+- [Homeowner Cost Burden in ZIP Code 78373 (Port Aransas, TX)](homeowner-cost-burden-78373.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78373>
+- [Homeowner Cost Burden in ZIP Code 78374 (Portland, TX)](homeowner-cost-burden-78374.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78374>
+- [Homeowner Cost Burden in ZIP Code 78375 (Premont, TX): 19.0% Spend 30% or More](homeowner-cost-burden-78375.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78375>
+- [Homeowner Cost Burden in ZIP Code 78379 (Riviera, TX): 15.5% Spend 30% or More](homeowner-cost-burden-78379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78379>
+- [Homeowner Cost Burden in ZIP Code 78380 (Robstown, TX)](homeowner-cost-burden-78380.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78380>
+- [Homeowner Cost Burden in ZIP Code 78383 (Sandia, TX): 32.4% Spend 30% or More](homeowner-cost-burden-78383.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78383>
+- [Homeowner Cost Burden in ZIP Code 78387 (Sinton, TX): 17.7% Spend 30% or More](homeowner-cost-burden-78387.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78387>
+- [Homeowner Cost Burden in ZIP Code 78393 (Woodsboro, TX)](homeowner-cost-burden-78393.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78393>
+- [Homeowner Cost Burden in ZIP Code 78404 (Corpus Christi, TX)](homeowner-cost-burden-78404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78404>
+- [Homeowner Cost Burden in ZIP Code 78405 (Corpus Christi, TX)](homeowner-cost-burden-78405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78405>
+- [Homeowner Cost Burden in ZIP Code 78409 (Corpus Christi, TX)](homeowner-cost-burden-78409.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78409>
+- [Homeowner Cost Burden in ZIP Code 78410 (Corpus Christi, TX)](homeowner-cost-burden-78410.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78410>
+- [Homeowner Cost Burden in ZIP Code 78412 (Corpus Christi, TX)](homeowner-cost-burden-78412.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78412>
+- [Homeowner Cost Burden in ZIP Code 78414 (Corpus Christi, TX)](homeowner-cost-burden-78414.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78414>
+- [Homeowner Cost Burden in ZIP Code 78417 (Corpus Christi, TX)](homeowner-cost-burden-78417.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78417>
+- [Homeowner Cost Burden in ZIP Code 78418 (Corpus Christi, TX)](homeowner-cost-burden-78418.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78418>
+- [Homeowner Cost Burden in ZIP Code 78501 (Mcallen, TX): 22.9% Spend 30% or More](homeowner-cost-burden-78501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78501>
+- [Homeowner Cost Burden in ZIP Code 78504 (Mcallen, TX): 20.7% Spend 30% or More](homeowner-cost-burden-78504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78504>
+- [Homeowner Cost Burden in ZIP Code 78516 (Alamo, TX): 22.2% Spend 30% or More](homeowner-cost-burden-78516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78516>
+- [Homeowner Cost Burden in ZIP Code 78526 (Brownsville, TX)](homeowner-cost-burden-78526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78526>
+- [Homeowner Cost Burden in ZIP Code 78537 (Donna, TX): 21.6% Spend 30% or More](homeowner-cost-burden-78537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78537>
+- [Homeowner Cost Burden in ZIP Code 78539 (Edinburg, TX)](homeowner-cost-burden-78539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78539>
+- [Homeowner Cost Burden in ZIP Code 78542 (Edinburg, TX)](homeowner-cost-burden-78542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78542>
+- [Homeowner Cost Burden in ZIP Code 78543 (Elsa, TX): 12.7% Spend 30% or More](homeowner-cost-burden-78543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78543>
+- [Homeowner Cost Burden in ZIP Code 78557 (Hidalgo, TX): 29.0% Spend 30% or More](homeowner-cost-burden-78557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78557>
+- [Homeowner Cost Burden in ZIP Code 78559 (La Feria, TX)](homeowner-cost-burden-78559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78559>
+- [Homeowner Cost Burden in ZIP Code 78560 (La Joya, TX): 20.8% Spend 30% or More](homeowner-cost-burden-78560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78560>
+- [Homeowner Cost Burden in ZIP Code 78566 (Los Fresnos, TX)](homeowner-cost-burden-78566.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78566>
+- [Homeowner Cost Burden in ZIP Code 78569 (Lyford, TX): 20.9% Spend 30% or More](homeowner-cost-burden-78569.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78569>
+- [Homeowner Cost Burden in ZIP Code 78573 (Mission, TX): 23.5% Spend 30% or More](homeowner-cost-burden-78573.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78573>
+- [Homeowner Cost Burden in ZIP Code 78576 (Penitas, TX): 25.9% Spend 30% or More](homeowner-cost-burden-78576.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78576>
+- [Homeowner Cost Burden in ZIP Code 78577 (Pharr, TX): 22.2% Spend 30% or More](homeowner-cost-burden-78577.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78577>
+- [Homeowner Cost Burden in ZIP Code 78582 (Rio Grande City, TX)](homeowner-cost-burden-78582.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78582>
+- [Homeowner Cost Burden in ZIP Code 78583 (Rio Hondo, TX)](homeowner-cost-burden-78583.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78583>
+- [Homeowner Cost Burden in ZIP Code 78584 (Roma, TX): 19.4% Spend 30% or More](homeowner-cost-burden-78584.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78584>
+- [Homeowner Cost Burden in ZIP Code 78589 (San Juan, TX)](homeowner-cost-burden-78589.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78589>
+- [Homeowner Cost Burden in ZIP Code 78593 (Santa Rosa, TX)](homeowner-cost-burden-78593.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78593>
+- [Homeowner Cost Burden in ZIP Code 78596 (Weslaco, TX): 14.4% Spend 30% or More](homeowner-cost-burden-78596.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78596>
+- [Homeowner Cost Burden in ZIP Code 78599 (Weslaco, TX): 17.5% Spend 30% or More](homeowner-cost-burden-78599.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78599>
+- [Homeowner Cost Burden in ZIP Code 78606 (Blanco, TX): 23.4% Spend 30% or More](homeowner-cost-burden-78606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78606>
+- [Homeowner Cost Burden in ZIP Code 78609 (Buchanan Dam, TX)](homeowner-cost-burden-78609.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78609>
+- [Homeowner Cost Burden in ZIP Code 78610 (Buda, TX): 25.5% Spend 30% or More](homeowner-cost-burden-78610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78610>
+- [Homeowner Cost Burden in ZIP Code 78612 (Cedar Creek, TX)](homeowner-cost-burden-78612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78612>
+- [Homeowner Cost Burden in ZIP Code 78613 (Cedar Park, TX)](homeowner-cost-burden-78613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78613>
+- [Homeowner Cost Burden in ZIP Code 78616 (Dale, TX): 19.0% Spend 30% or More](homeowner-cost-burden-78616.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78616>
+- [Homeowner Cost Burden in ZIP Code 78619 (Driftwood, TX)](homeowner-cost-burden-78619.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78619>
+- [Homeowner Cost Burden in ZIP Code 78621 (Elgin, TX): 28.1% Spend 30% or More](homeowner-cost-burden-78621.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78621>
+- [Homeowner Cost Burden in ZIP Code 78626 (Georgetown, TX)](homeowner-cost-burden-78626.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78626>
+- [Homeowner Cost Burden in ZIP Code 78628 (Georgetown, TX)](homeowner-cost-burden-78628.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78628>
+- [Homeowner Cost Burden in ZIP Code 78629 (Gonzales, TX)](homeowner-cost-burden-78629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78629>
+- [Homeowner Cost Burden in ZIP Code 78633 (Georgetown, TX)](homeowner-cost-burden-78633.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78633>
+- [Homeowner Cost Burden in ZIP Code 78634 (Hutto, TX): 27.8% Spend 30% or More](homeowner-cost-burden-78634.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78634>
+- [Homeowner Cost Burden in ZIP Code 78638 (Kingsbury, TX)](homeowner-cost-burden-78638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78638>
+- [Homeowner Cost Burden in ZIP Code 78640 (Kyle, TX): 28.1% Spend 30% or More](homeowner-cost-burden-78640.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78640>
+- [Homeowner Cost Burden in ZIP Code 78641 (Leander, TX): 18.7% Spend 30% or More](homeowner-cost-burden-78641.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78641>
+- [Homeowner Cost Burden in ZIP Code 78642 (Liberty Hill, TX)](homeowner-cost-burden-78642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78642>
+- [Homeowner Cost Burden in ZIP Code 78645 (Leander, TX): 26.9% Spend 30% or More](homeowner-cost-burden-78645.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78645>
+- [Homeowner Cost Burden in ZIP Code 78648 (Luling, TX): 15.7% Spend 30% or More](homeowner-cost-burden-78648.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78648>
+- [Homeowner Cost Burden in ZIP Code 78650 (Mc Dade, TX): 27.9% Spend 30% or More](homeowner-cost-burden-78650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78650>
+- [Homeowner Cost Burden in ZIP Code 78653 (Manor, TX): 29.8% Spend 30% or More](homeowner-cost-burden-78653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78653>
+- [Homeowner Cost Burden in ZIP Code 78654 (Marble Falls, TX)](homeowner-cost-burden-78654.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78654>
+- [Homeowner Cost Burden in ZIP Code 78656 (Maxwell, TX): 24.0% Spend 30% or More](homeowner-cost-burden-78656.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78656>
+- [Homeowner Cost Burden in ZIP Code 78659 (Paige, TX): 26.7% Spend 30% or More](homeowner-cost-burden-78659.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78659>
+- [Homeowner Cost Burden in ZIP Code 78660 (Pflugerville, TX)](homeowner-cost-burden-78660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78660>
+- [Homeowner Cost Burden in ZIP Code 78664 (Round Rock, TX)](homeowner-cost-burden-78664.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78664>
+- [Homeowner Cost Burden in ZIP Code 78665 (Round Rock, TX)](homeowner-cost-burden-78665.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78665>
+- [Homeowner Cost Burden in ZIP Code 78676 (Wimberley, TX)](homeowner-cost-burden-78676.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78676>
+- [Homeowner Cost Burden in ZIP Code 78681 (Round Rock, TX)](homeowner-cost-burden-78681.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78681>
+- [Homeowner Cost Burden in ZIP Code 78701 (Austin, TX): 25.4% Spend 30% or More](homeowner-cost-burden-78701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78701>
+- [Homeowner Cost Burden in ZIP Code 78703 (Austin, TX): 36.3% Spend 30% or More](homeowner-cost-burden-78703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78703>
+- [Homeowner Cost Burden in ZIP Code 78704 (Austin, TX): 29.9% Spend 30% or More](homeowner-cost-burden-78704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78704>
+- [Homeowner Cost Burden in ZIP Code 78717 (Austin, TX): 16.4% Spend 30% or More](homeowner-cost-burden-78717.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78717>
+- [Homeowner Cost Burden in ZIP Code 78722 (Austin, TX): 32.8% Spend 30% or More](homeowner-cost-burden-78722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78722>
+- [Homeowner Cost Burden in ZIP Code 78725 (Austin, TX): 17.0% Spend 30% or More](homeowner-cost-burden-78725.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78725>
+- [Homeowner Cost Burden in ZIP Code 78726 (Austin, TX): 18.1% Spend 30% or More](homeowner-cost-burden-78726.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78726>
+- [Homeowner Cost Burden in ZIP Code 78727 (Austin, TX): 23.5% Spend 30% or More](homeowner-cost-burden-78727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78727>
+- [Homeowner Cost Burden in ZIP Code 78729 (Austin, TX): 20.9% Spend 30% or More](homeowner-cost-burden-78729.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78729>
+- [Homeowner Cost Burden in ZIP Code 78730 (Austin, TX): 37.9% Spend 30% or More](homeowner-cost-burden-78730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78730>
+- [Homeowner Cost Burden in ZIP Code 78732 (Austin, TX): 23.2% Spend 30% or More](homeowner-cost-burden-78732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78732>
+- [Homeowner Cost Burden in ZIP Code 78734 (Austin, TX): 25.7% Spend 30% or More](homeowner-cost-burden-78734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78734>
+- [Homeowner Cost Burden in ZIP Code 78737 (Austin, TX): 21.6% Spend 30% or More](homeowner-cost-burden-78737.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78737>
+- [Homeowner Cost Burden in ZIP Code 78738 (Austin, TX): 30.6% Spend 30% or More](homeowner-cost-burden-78738.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78738>
+- [Homeowner Cost Burden in ZIP Code 78739 (Austin, TX): 15.3% Spend 30% or More](homeowner-cost-burden-78739.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78739>
+- [Homeowner Cost Burden in ZIP Code 78744 (Austin, TX): 24.1% Spend 30% or More](homeowner-cost-burden-78744.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78744>
+- [Homeowner Cost Burden in ZIP Code 78745 (Austin, TX): 22.4% Spend 30% or More](homeowner-cost-burden-78745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78745>
+- [Homeowner Cost Burden in ZIP Code 78746 (Austin, TX): 23.7% Spend 30% or More](homeowner-cost-burden-78746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78746>
+- [Homeowner Cost Burden in ZIP Code 78748 (Austin, TX): 18.9% Spend 30% or More](homeowner-cost-burden-78748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78748>
+- [Homeowner Cost Burden in ZIP Code 78750 (Austin, TX): 18.5% Spend 30% or More](homeowner-cost-burden-78750.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78750>
+- [Homeowner Cost Burden in ZIP Code 78753 (Austin, TX): 28.7% Spend 30% or More](homeowner-cost-burden-78753.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78753>
+- [Homeowner Cost Burden in ZIP Code 78754 (Austin, TX): 23.0% Spend 30% or More](homeowner-cost-burden-78754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78754>
+- [Homeowner Cost Burden in ZIP Code 78756 (Austin, TX): 26.0% Spend 30% or More](homeowner-cost-burden-78756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78756>
+- [Homeowner Cost Burden in ZIP Code 78758 (Austin, TX): 22.6% Spend 30% or More](homeowner-cost-burden-78758.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78758>
+- [Homeowner Cost Burden in ZIP Code 78759 (Austin, TX): 17.9% Spend 30% or More](homeowner-cost-burden-78759.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78759>
+- [Homeowner Cost Burden in ZIP Code 78832 (Brackettville, TX)](homeowner-cost-burden-78832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78832>
+- [Homeowner Cost Burden in ZIP Code 78839 (Crystal City, TX)](homeowner-cost-burden-78839.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78839>
+- [Homeowner Cost Burden in ZIP Code 78861 (Hondo, TX): 26.6% Spend 30% or More](homeowner-cost-burden-78861.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78861>
+- [Homeowner Cost Burden in ZIP Code 78873 (Leakey, TX): 11.0% Spend 30% or More](homeowner-cost-burden-78873.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78873>
+- [Homeowner Cost Burden in ZIP Code 78934 (Columbus, TX)](homeowner-cost-burden-78934.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78934>
+- [Homeowner Cost Burden in ZIP Code 78941 (Flatonia, TX)](homeowner-cost-burden-78941.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78941>
+- [Homeowner Cost Burden in ZIP Code 78942 (Giddings, TX)](homeowner-cost-burden-78942.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78942>
+- [Homeowner Cost Burden in ZIP Code 78947 (Lexington, TX)](homeowner-cost-burden-78947.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78947>
+- [Homeowner Cost Burden in ZIP Code 78956 (Schulenburg, TX)](homeowner-cost-burden-78956.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/78956>
+- [Homeowner Cost Burden in ZIP Code 79007 (Borger, TX): 17.3% Spend 30% or More](homeowner-cost-burden-79007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79007>
+- [Homeowner Cost Burden in ZIP Code 79014 (Canadian, TX)](homeowner-cost-burden-79014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79014>
+- [Homeowner Cost Burden in ZIP Code 79015 (Canyon, TX): 16.1% Spend 30% or More](homeowner-cost-burden-79015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79015>
+- [Homeowner Cost Burden in ZIP Code 79022 (Dalhart, TX): 16.9% Spend 30% or More](homeowner-cost-burden-79022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79022>
+- [Homeowner Cost Burden in ZIP Code 79027 (Dimmitt, TX): 27.5% Spend 30% or More](homeowner-cost-burden-79027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79027>
+- [Homeowner Cost Burden in ZIP Code 79035 (Friona, TX): 30.1% Spend 30% or More](homeowner-cost-burden-79035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79035>
+- [Homeowner Cost Burden in ZIP Code 79040 (Gruver, TX): 14.8% Spend 30% or More](homeowner-cost-burden-79040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79040>
+- [Homeowner Cost Burden in ZIP Code 79065 (Pampa, TX): 18.6% Spend 30% or More](homeowner-cost-burden-79065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79065>
+- [Homeowner Cost Burden in ZIP Code 79068 (Panhandle, TX)](homeowner-cost-burden-79068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79068>
+- [Homeowner Cost Burden in ZIP Code 79070 (Perryton, TX)](homeowner-cost-burden-79070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79070>
+- [Homeowner Cost Burden in ZIP Code 79079 (Shamrock, TX)](homeowner-cost-burden-79079.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79079>
+- [Homeowner Cost Burden in ZIP Code 79081 (Spearman, TX)](homeowner-cost-burden-79081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79081>
+- [Homeowner Cost Burden in ZIP Code 79086 (Sunray, TX): 14.5% Spend 30% or More](homeowner-cost-burden-79086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79086>
+- [Homeowner Cost Burden in ZIP Code 79095 (Wellington, TX)](homeowner-cost-burden-79095.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79095>
+- [Homeowner Cost Burden in ZIP Code 79103 (Amarillo, TX)](homeowner-cost-burden-79103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79103>
+- [Homeowner Cost Burden in ZIP Code 79104 (Amarillo, TX)](homeowner-cost-burden-79104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79104>
+- [Homeowner Cost Burden in ZIP Code 79106 (Amarillo, TX)](homeowner-cost-burden-79106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79106>
+- [Homeowner Cost Burden in ZIP Code 79108 (Amarillo, TX)](homeowner-cost-burden-79108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79108>
+- [Homeowner Cost Burden in ZIP Code 79109 (Amarillo, TX)](homeowner-cost-burden-79109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79109>
+- [Homeowner Cost Burden in ZIP Code 79118 (Amarillo, TX)](homeowner-cost-burden-79118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79118>
+- [Homeowner Cost Burden in ZIP Code 79121 (Amarillo, TX)](homeowner-cost-burden-79121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79121>
+- [Homeowner Cost Burden in ZIP Code 79226 (Clarendon, TX)](homeowner-cost-burden-79226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79226>
+- [Homeowner Cost Burden in ZIP Code 79235 (Floydada, TX)](homeowner-cost-burden-79235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79235>
+- [Homeowner Cost Burden in ZIP Code 79241 (Lockney, TX): 13.5% Spend 30% or More](homeowner-cost-burden-79241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79241>
+- [Homeowner Cost Burden in ZIP Code 79252 (Quanah, TX): 14.0% Spend 30% or More](homeowner-cost-burden-79252.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79252>
+- [Homeowner Cost Burden in ZIP Code 79311 (Abernathy, TX)](homeowner-cost-burden-79311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79311>
+- [Homeowner Cost Burden in ZIP Code 79323 (Denver City, TX)](homeowner-cost-burden-79323.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79323>
+- [Homeowner Cost Burden in ZIP Code 79331 (Lamesa, TX): 18.9% Spend 30% or More](homeowner-cost-burden-79331.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79331>
+- [Homeowner Cost Burden in ZIP Code 79347 (Muleshoe, TX)](homeowner-cost-burden-79347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79347>
+- [Homeowner Cost Burden in ZIP Code 79356 (Post, TX): 9.8% Spend 30% or More](homeowner-cost-burden-79356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79356>
+- [Homeowner Cost Burden in ZIP Code 79359 (Seagraves, TX)](homeowner-cost-burden-79359.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79359>
+- [Homeowner Cost Burden in ZIP Code 79363 (Shallowater, TX)](homeowner-cost-burden-79363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79363>
+- [Homeowner Cost Burden in ZIP Code 79364 (Slaton, TX): 25.4% Spend 30% or More](homeowner-cost-burden-79364.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79364>
+- [Homeowner Cost Burden in ZIP Code 79382 (Wolfforth, TX)](homeowner-cost-burden-79382.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79382>
+- [Homeowner Cost Burden in ZIP Code 79404 (Lubbock, TX): 21.8% Spend 30% or More](homeowner-cost-burden-79404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79404>
+- [Homeowner Cost Burden in ZIP Code 79411 (Lubbock, TX): 25.0% Spend 30% or More](homeowner-cost-burden-79411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79411>
+- [Homeowner Cost Burden in ZIP Code 79412 (Lubbock, TX): 26.8% Spend 30% or More](homeowner-cost-burden-79412.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79412>
+- [Homeowner Cost Burden in ZIP Code 79413 (Lubbock, TX): 23.1% Spend 30% or More](homeowner-cost-burden-79413.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79413>
+- [Homeowner Cost Burden in ZIP Code 79415 (Lubbock, TX): 16.6% Spend 30% or More](homeowner-cost-burden-79415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79415>
+- [Homeowner Cost Burden in ZIP Code 79416 (Lubbock, TX): 21.6% Spend 30% or More](homeowner-cost-burden-79416.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79416>
+- [Homeowner Cost Burden in ZIP Code 79424 (Lubbock, TX): 20.5% Spend 30% or More](homeowner-cost-burden-79424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79424>
+- [Homeowner Cost Burden in ZIP Code 79504 (Baird, TX): 10.9% Spend 30% or More](homeowner-cost-burden-79504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79504>
+- [Homeowner Cost Burden in ZIP Code 79520 (Hamlin, TX): 18.1% Spend 30% or More](homeowner-cost-burden-79520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79520>
+- [Homeowner Cost Burden in ZIP Code 79521 (Haskell, TX): 9.7% Spend 30% or More](homeowner-cost-burden-79521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79521>
+- [Homeowner Cost Burden in ZIP Code 79525 (Hawley, TX): 20.2% Spend 30% or More](homeowner-cost-burden-79525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79525>
+- [Homeowner Cost Burden in ZIP Code 79541 (Ovalo, TX): 8.2% Spend 30% or More](homeowner-cost-burden-79541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79541>
+- [Homeowner Cost Burden in ZIP Code 79545 (Roscoe, TX): 23.7% Spend 30% or More](homeowner-cost-burden-79545.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79545>
+- [Homeowner Cost Burden in ZIP Code 79549 (Snyder, TX): 15.9% Spend 30% or More](homeowner-cost-burden-79549.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79549>
+- [Homeowner Cost Burden in ZIP Code 79556 (Sweetwater, TX)](homeowner-cost-burden-79556.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79556>
+- [Homeowner Cost Burden in ZIP Code 79601 (Abilene, TX): 22.5% Spend 30% or More](homeowner-cost-burden-79601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79601>
+- [Homeowner Cost Burden in ZIP Code 79602 (Abilene, TX): 20.7% Spend 30% or More](homeowner-cost-burden-79602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79602>
+- [Homeowner Cost Burden in ZIP Code 79603 (Abilene, TX): 23.8% Spend 30% or More](homeowner-cost-burden-79603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79603>
+- [Homeowner Cost Burden in ZIP Code 79606 (Abilene, TX): 17.6% Spend 30% or More](homeowner-cost-burden-79606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79606>
+- [Homeowner Cost Burden in ZIP Code 79701 (Midland, TX): 29.0% Spend 30% or More](homeowner-cost-burden-79701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79701>
+- [Homeowner Cost Burden in ZIP Code 79705 (Midland, TX): 22.7% Spend 30% or More](homeowner-cost-burden-79705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79705>
+- [Homeowner Cost Burden in ZIP Code 79707 (Midland, TX): 20.6% Spend 30% or More](homeowner-cost-burden-79707.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79707>
+- [Homeowner Cost Burden in ZIP Code 79731 (Crane, TX): 14.7% Spend 30% or More](homeowner-cost-burden-79731.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79731>
+- [Homeowner Cost Burden in ZIP Code 79734 (Fort Davis, TX)](homeowner-cost-burden-79734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79734>
+- [Homeowner Cost Burden in ZIP Code 79735 (Fort Stockton, TX)](homeowner-cost-burden-79735.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79735>
+- [Homeowner Cost Burden in ZIP Code 79752 (Mc Camey, TX)](homeowner-cost-burden-79752.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79752>
+- [Homeowner Cost Burden in ZIP Code 79756 (Monahans, TX)](homeowner-cost-burden-79756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79756>
+- [Homeowner Cost Burden in ZIP Code 79761 (Odessa, TX): 18.1% Spend 30% or More](homeowner-cost-burden-79761.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79761>
+- [Homeowner Cost Burden in ZIP Code 79763 (Odessa, TX): 25.2% Spend 30% or More](homeowner-cost-burden-79763.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79763>
+- [Homeowner Cost Burden in ZIP Code 79766 (Odessa, TX): 31.1% Spend 30% or More](homeowner-cost-burden-79766.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79766>
+- [Homeowner Cost Burden in ZIP Code 79772 (Pecos, TX): 20.0% Spend 30% or More](homeowner-cost-burden-79772.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79772>
+- [Homeowner Cost Burden in ZIP Code 79782 (Stanton, TX): 15.2% Spend 30% or More](homeowner-cost-burden-79782.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79782>
+- [Homeowner Cost Burden in ZIP Code 79830 (Alpine, TX): 23.9% Spend 30% or More](homeowner-cost-burden-79830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79830>
+- [Homeowner Cost Burden in ZIP Code 79835 (Canutillo, TX)](homeowner-cost-burden-79835.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79835>
+- [Homeowner Cost Burden in ZIP Code 79838 (Fabens, TX): 21.2% Spend 30% or More](homeowner-cost-burden-79838.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79838>
+- [Homeowner Cost Burden in ZIP Code 79845 (Presidio, TX)](homeowner-cost-burden-79845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79845>
+- [Homeowner Cost Burden in ZIP Code 79855 (Van Horn, TX)](homeowner-cost-burden-79855.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79855>
+- [Homeowner Cost Burden in ZIP Code 79902 (El Paso, TX): 20.5% Spend 30% or More](homeowner-cost-burden-79902.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79902>
+- [Homeowner Cost Burden in ZIP Code 79903 (El Paso, TX): 21.1% Spend 30% or More](homeowner-cost-burden-79903.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79903>
+- [Homeowner Cost Burden in ZIP Code 79905 (El Paso, TX): 25.0% Spend 30% or More](homeowner-cost-burden-79905.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79905>
+- [Homeowner Cost Burden in ZIP Code 79907 (El Paso, TX): 24.9% Spend 30% or More](homeowner-cost-burden-79907.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79907>
+- [Homeowner Cost Burden in ZIP Code 79912 (El Paso, TX): 20.6% Spend 30% or More](homeowner-cost-burden-79912.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79912>
+- [Homeowner Cost Burden in ZIP Code 79915 (El Paso, TX): 25.9% Spend 30% or More](homeowner-cost-burden-79915.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79915>
+- [Homeowner Cost Burden in ZIP Code 79925 (El Paso, TX): 26.5% Spend 30% or More](homeowner-cost-burden-79925.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79925>
+- [Homeowner Cost Burden in ZIP Code 79932 (El Paso, TX): 22.2% Spend 30% or More](homeowner-cost-burden-79932.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79932>
+- [Homeowner Cost Burden in ZIP Code 79934 (El Paso, TX): 26.6% Spend 30% or More](homeowner-cost-burden-79934.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79934>
+- [Homeowner Cost Burden in ZIP Code 79935 (El Paso, TX): 23.7% Spend 30% or More](homeowner-cost-burden-79935.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79935>
+- [Homeowner Cost Burden in ZIP Code 79938 (El Paso, TX): 31.8% Spend 30% or More](homeowner-cost-burden-79938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/79938>
+- [Homeowner Cost Burden in ZIP Code 80003 (Arvada, CO): 27.2% Spend 30% or More](homeowner-cost-burden-80003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80003>
+- [Homeowner Cost Burden in ZIP Code 80004 (Arvada, CO): 21.4% Spend 30% or More](homeowner-cost-burden-80004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80004>
+- [Homeowner Cost Burden in ZIP Code 80005 (Arvada, CO): 20.3% Spend 30% or More](homeowner-cost-burden-80005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80005>
+- [Homeowner Cost Burden in ZIP Code 80007 (Arvada, CO): 18.8% Spend 30% or More](homeowner-cost-burden-80007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80007>
+- [Homeowner Cost Burden in ZIP Code 80010 (Aurora, CO): 28.3% Spend 30% or More](homeowner-cost-burden-80010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80010>
+- [Homeowner Cost Burden in ZIP Code 80011 (Aurora, CO): 27.7% Spend 30% or More](homeowner-cost-burden-80011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80011>
+- [Homeowner Cost Burden in ZIP Code 80012 (Aurora, CO): 31.1% Spend 30% or More](homeowner-cost-burden-80012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80012>
+- [Homeowner Cost Burden in ZIP Code 80014 (Aurora, CO): 32.4% Spend 30% or More](homeowner-cost-burden-80014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80014>
+- [Homeowner Cost Burden in ZIP Code 80015 (Aurora, CO): 21.9% Spend 30% or More](homeowner-cost-burden-80015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80015>
+- [Homeowner Cost Burden in ZIP Code 80019 (Aurora, CO): 28.3% Spend 30% or More](homeowner-cost-burden-80019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80019>
+- [Homeowner Cost Burden in ZIP Code 80020 (Broomfield, CO)](homeowner-cost-burden-80020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80020>
+- [Homeowner Cost Burden in ZIP Code 80021 (Broomfield, CO)](homeowner-cost-burden-80021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80021>
+- [Homeowner Cost Burden in ZIP Code 80022 (Commerce City, CO)](homeowner-cost-burden-80022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80022>
+- [Homeowner Cost Burden in ZIP Code 80026 (Lafayette, CO)](homeowner-cost-burden-80026.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80026>
+- [Homeowner Cost Burden in ZIP Code 80027 (Louisville, CO)](homeowner-cost-burden-80027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80027>
+- [Homeowner Cost Burden in ZIP Code 80030 (Westminster, CO)](homeowner-cost-burden-80030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80030>
+- [Homeowner Cost Burden in ZIP Code 80031 (Westminster, CO)](homeowner-cost-burden-80031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80031>
+- [Homeowner Cost Burden in ZIP Code 80103 (Byers, CO): 28.7% Spend 30% or More](homeowner-cost-burden-80103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80103>
+- [Homeowner Cost Burden in ZIP Code 80105 (Deer Trail, CO)](homeowner-cost-burden-80105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80105>
+- [Homeowner Cost Burden in ZIP Code 80106 (Elbert, CO): 30.4% Spend 30% or More](homeowner-cost-burden-80106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80106>
+- [Homeowner Cost Burden in ZIP Code 80109 (Castle Rock, CO)](homeowner-cost-burden-80109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80109>
+- [Homeowner Cost Burden in ZIP Code 80110 (Englewood, CO)](homeowner-cost-burden-80110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80110>
+- [Homeowner Cost Burden in ZIP Code 80111 (Englewood, CO)](homeowner-cost-burden-80111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80111>
+- [Homeowner Cost Burden in ZIP Code 80112 (Englewood, CO)](homeowner-cost-burden-80112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80112>
+- [Homeowner Cost Burden in ZIP Code 80116 (Franktown, CO)](homeowner-cost-burden-80116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80116>
+- [Homeowner Cost Burden in ZIP Code 80118 (Larkspur, CO)](homeowner-cost-burden-80118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80118>
+- [Homeowner Cost Burden in ZIP Code 80124 (Lone Tree, CO)](homeowner-cost-burden-80124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80124>
+- [Homeowner Cost Burden in ZIP Code 80125 (Littleton, CO)](homeowner-cost-burden-80125.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80125>
+- [Homeowner Cost Burden in ZIP Code 80126 (Littleton, CO)](homeowner-cost-burden-80126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80126>
+- [Homeowner Cost Burden in ZIP Code 80127 (Littleton, CO)](homeowner-cost-burden-80127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80127>
+- [Homeowner Cost Burden in ZIP Code 80128 (Littleton, CO)](homeowner-cost-burden-80128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80128>
+- [Homeowner Cost Burden in ZIP Code 80129 (Littleton, CO)](homeowner-cost-burden-80129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80129>
+- [Homeowner Cost Burden in ZIP Code 80130 (Littleton, CO)](homeowner-cost-burden-80130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80130>
+- [Homeowner Cost Burden in ZIP Code 80132 (Monument, CO)](homeowner-cost-burden-80132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80132>
+- [Homeowner Cost Burden in ZIP Code 80134 (Parker, CO): 22.2% Spend 30% or More](homeowner-cost-burden-80134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80134>
+- [Homeowner Cost Burden in ZIP Code 80135 (Sedalia, CO): 29.8% Spend 30% or More](homeowner-cost-burden-80135.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80135>
+- [Homeowner Cost Burden in ZIP Code 80136 (Strasburg, CO)](homeowner-cost-burden-80136.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80136>
+- [Homeowner Cost Burden in ZIP Code 80138 (Parker, CO): 19.8% Spend 30% or More](homeowner-cost-burden-80138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80138>
+- [Homeowner Cost Burden in ZIP Code 80202 (Denver, CO): 19.7% Spend 30% or More](homeowner-cost-burden-80202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80202>
+- [Homeowner Cost Burden in ZIP Code 80205 (Denver, CO): 21.3% Spend 30% or More](homeowner-cost-burden-80205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80205>
+- [Homeowner Cost Burden in ZIP Code 80206 (Denver, CO): 24.3% Spend 30% or More](homeowner-cost-burden-80206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80206>
+- [Homeowner Cost Burden in ZIP Code 80210 (Denver, CO): 18.5% Spend 30% or More](homeowner-cost-burden-80210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80210>
+- [Homeowner Cost Burden in ZIP Code 80212 (Denver, CO): 20.4% Spend 30% or More](homeowner-cost-burden-80212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80212>
+- [Homeowner Cost Burden in ZIP Code 80214 (Denver, CO): 29.7% Spend 30% or More](homeowner-cost-burden-80214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80214>
+- [Homeowner Cost Burden in ZIP Code 80215 (Denver, CO): 22.3% Spend 30% or More](homeowner-cost-burden-80215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80215>
+- [Homeowner Cost Burden in ZIP Code 80218 (Denver, CO): 24.6% Spend 30% or More](homeowner-cost-burden-80218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80218>
+- [Homeowner Cost Burden in ZIP Code 80221 (Denver, CO): 32.6% Spend 30% or More](homeowner-cost-burden-80221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80221>
+- [Homeowner Cost Burden in ZIP Code 80222 (Denver, CO): 18.2% Spend 30% or More](homeowner-cost-burden-80222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80222>
+- [Homeowner Cost Burden in ZIP Code 80224 (Denver, CO): 22.3% Spend 30% or More](homeowner-cost-burden-80224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80224>
+- [Homeowner Cost Burden in ZIP Code 80226 (Denver, CO): 23.1% Spend 30% or More](homeowner-cost-burden-80226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80226>
+- [Homeowner Cost Burden in ZIP Code 80227 (Denver, CO): 26.0% Spend 30% or More](homeowner-cost-burden-80227.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80227>
+- [Homeowner Cost Burden in ZIP Code 80228 (Denver, CO): 20.3% Spend 30% or More](homeowner-cost-burden-80228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80228>
+- [Homeowner Cost Burden in ZIP Code 80229 (Denver, CO): 28.5% Spend 30% or More](homeowner-cost-burden-80229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80229>
+- [Homeowner Cost Burden in ZIP Code 80231 (Denver, CO): 25.2% Spend 30% or More](homeowner-cost-burden-80231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80231>
+- [Homeowner Cost Burden in ZIP Code 80232 (Denver, CO): 20.7% Spend 30% or More](homeowner-cost-burden-80232.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80232>
+- [Homeowner Cost Burden in ZIP Code 80236 (Denver, CO): 19.9% Spend 30% or More](homeowner-cost-burden-80236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80236>
+- [Homeowner Cost Burden in ZIP Code 80237 (Denver, CO): 28.2% Spend 30% or More](homeowner-cost-burden-80237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80237>
+- [Homeowner Cost Burden in ZIP Code 80238 (Denver, CO): 17.8% Spend 30% or More](homeowner-cost-burden-80238.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80238>
+- [Homeowner Cost Burden in ZIP Code 80239 (Denver, CO): 27.8% Spend 30% or More](homeowner-cost-burden-80239.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80239>
+- [Homeowner Cost Burden in ZIP Code 80246 (Denver, CO): 27.9% Spend 30% or More](homeowner-cost-burden-80246.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80246>
+- [Homeowner Cost Burden in ZIP Code 80260 (Denver, CO): 32.4% Spend 30% or More](homeowner-cost-burden-80260.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80260>
+- [Homeowner Cost Burden in ZIP Code 80301 (Boulder, CO): 32.6% Spend 30% or More](homeowner-cost-burden-80301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80301>
+- [Homeowner Cost Burden in ZIP Code 80302 (Boulder, CO): 29.9% Spend 30% or More](homeowner-cost-burden-80302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80302>
+- [Homeowner Cost Burden in ZIP Code 80304 (Boulder, CO): 25.5% Spend 30% or More](homeowner-cost-burden-80304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80304>
+- [Homeowner Cost Burden in ZIP Code 80401 (Golden, CO): 18.9% Spend 30% or More](homeowner-cost-burden-80401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80401>
+- [Homeowner Cost Burden in ZIP Code 80403 (Golden, CO): 19.8% Spend 30% or More](homeowner-cost-burden-80403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80403>
+- [Homeowner Cost Burden in ZIP Code 80424 (Breckenridge, CO)](homeowner-cost-burden-80424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80424>
+- [Homeowner Cost Burden in ZIP Code 80433 (Conifer, CO): 22.1% Spend 30% or More](homeowner-cost-burden-80433.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80433>
+- [Homeowner Cost Burden in ZIP Code 80435 (Dillon, CO): 19.3% Spend 30% or More](homeowner-cost-burden-80435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80435>
+- [Homeowner Cost Burden in ZIP Code 80440 (Fairplay, CO)](homeowner-cost-burden-80440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80440>
+- [Homeowner Cost Burden in ZIP Code 80442 (Fraser, CO): 18.8% Spend 30% or More](homeowner-cost-burden-80442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80442>
+- [Homeowner Cost Burden in ZIP Code 80446 (Granby, CO): 30.7% Spend 30% or More](homeowner-cost-burden-80446.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80446>
+- [Homeowner Cost Burden in ZIP Code 80449 (Hartsel, CO): 30.7% Spend 30% or More](homeowner-cost-burden-80449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80449>
+- [Homeowner Cost Burden in ZIP Code 80461 (Leadville, CO)](homeowner-cost-burden-80461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80461>
+- [Homeowner Cost Burden in ZIP Code 80465 (Morrison, CO)](homeowner-cost-burden-80465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80465>
+- [Homeowner Cost Burden in ZIP Code 80466 (Nederland, CO)](homeowner-cost-burden-80466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80466>
+- [Homeowner Cost Burden in ZIP Code 80470 (Pine, CO): 26.7% Spend 30% or More](homeowner-cost-burden-80470.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80470>
+- [Homeowner Cost Burden in ZIP Code 80478 (Tabernash, CO)](homeowner-cost-burden-80478.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80478>
+- [Homeowner Cost Burden in ZIP Code 80487 (Steamboat Springs, CO)](homeowner-cost-burden-80487.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80487>
+- [Homeowner Cost Burden in ZIP Code 80501 (Longmont, CO)](homeowner-cost-burden-80501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80501>
+- [Homeowner Cost Burden in ZIP Code 80503 (Longmont, CO)](homeowner-cost-burden-80503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80503>
+- [Homeowner Cost Burden in ZIP Code 80504 (Longmont, CO)](homeowner-cost-burden-80504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80504>
+- [Homeowner Cost Burden in ZIP Code 80512 (Bellvue, CO): 24.7% Spend 30% or More](homeowner-cost-burden-80512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80512>
+- [Homeowner Cost Burden in ZIP Code 80516 (Erie, CO): 21.1% Spend 30% or More](homeowner-cost-burden-80516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80516>
+- [Homeowner Cost Burden in ZIP Code 80517 (Estes Park, CO)](homeowner-cost-burden-80517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80517>
+- [Homeowner Cost Burden in ZIP Code 80520 (Firestone, CO)](homeowner-cost-burden-80520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80520>
+- [Homeowner Cost Burden in ZIP Code 80525 (Fort Collins, CO)](homeowner-cost-burden-80525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80525>
+- [Homeowner Cost Burden in ZIP Code 80526 (Fort Collins, CO)](homeowner-cost-burden-80526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80526>
+- [Homeowner Cost Burden in ZIP Code 80528 (Fort Collins, CO)](homeowner-cost-burden-80528.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80528>
+- [Homeowner Cost Burden in ZIP Code 80534 (Johnstown, CO)](homeowner-cost-burden-80534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80534>
+- [Homeowner Cost Burden in ZIP Code 80535 (Laporte, CO): 30.1% Spend 30% or More](homeowner-cost-burden-80535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80535>
+- [Homeowner Cost Burden in ZIP Code 80540 (Lyons, CO): 26.0% Spend 30% or More](homeowner-cost-burden-80540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80540>
+- [Homeowner Cost Burden in ZIP Code 80543 (Milliken, CO)](homeowner-cost-burden-80543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80543>
+- [Homeowner Cost Burden in ZIP Code 80550 (Windsor, CO): 23.2% Spend 30% or More](homeowner-cost-burden-80550.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80550>
+- [Homeowner Cost Burden in ZIP Code 80601 (Brighton, CO)](homeowner-cost-burden-80601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80601>
+- [Homeowner Cost Burden in ZIP Code 80602 (Brighton, CO)](homeowner-cost-burden-80602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80602>
+- [Homeowner Cost Burden in ZIP Code 80603 (Brighton, CO)](homeowner-cost-burden-80603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80603>
+- [Homeowner Cost Burden in ZIP Code 80610 (Ault, CO): 31.0% Spend 30% or More](homeowner-cost-burden-80610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80610>
+- [Homeowner Cost Burden in ZIP Code 80615 (Eaton, CO): 26.4% Spend 30% or More](homeowner-cost-burden-80615.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80615>
+- [Homeowner Cost Burden in ZIP Code 80621 (Fort Lupton, CO)](homeowner-cost-burden-80621.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80621>
+- [Homeowner Cost Burden in ZIP Code 80631 (Greeley, CO): 32.9% Spend 30% or More](homeowner-cost-burden-80631.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80631>
+- [Homeowner Cost Burden in ZIP Code 80634 (Greeley, CO): 26.0% Spend 30% or More](homeowner-cost-burden-80634.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80634>
+- [Homeowner Cost Burden in ZIP Code 80640 (Henderson, CO)](homeowner-cost-burden-80640.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80640>
+- [Homeowner Cost Burden in ZIP Code 80643 (Keenesburg, CO)](homeowner-cost-burden-80643.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80643>
+- [Homeowner Cost Burden in ZIP Code 80645 (La Salle, CO)](homeowner-cost-burden-80645.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80645>
+- [Homeowner Cost Burden in ZIP Code 80654 (Wiggins, CO): 28.9% Spend 30% or More](homeowner-cost-burden-80654.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80654>
+- [Homeowner Cost Burden in ZIP Code 80701 (Fort Morgan, CO)](homeowner-cost-burden-80701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80701>
+- [Homeowner Cost Burden in ZIP Code 80720 (Akron, CO): 24.0% Spend 30% or More](homeowner-cost-burden-80720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80720>
+- [Homeowner Cost Burden in ZIP Code 80731 (Haxtun, CO): 16.5% Spend 30% or More](homeowner-cost-burden-80731.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80731>
+- [Homeowner Cost Burden in ZIP Code 80734 (Holyoke, CO): 33.6% Spend 30% or More](homeowner-cost-burden-80734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80734>
+- [Homeowner Cost Burden in ZIP Code 80758 (Wray, CO): 16.4% Spend 30% or More](homeowner-cost-burden-80758.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80758>
+- [Homeowner Cost Burden in ZIP Code 80807 (Burlington, CO)](homeowner-cost-burden-80807.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80807>
+- [Homeowner Cost Burden in ZIP Code 80814 (Divide, CO): 40.6% Spend 30% or More](homeowner-cost-burden-80814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80814>
+- [Homeowner Cost Burden in ZIP Code 80816 (Florissant, CO)](homeowner-cost-burden-80816.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80816>
+- [Homeowner Cost Burden in ZIP Code 80817 (Fountain, CO)](homeowner-cost-burden-80817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80817>
+- [Homeowner Cost Burden in ZIP Code 80828 (Limon, CO): 19.5% Spend 30% or More](homeowner-cost-burden-80828.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80828>
+- [Homeowner Cost Burden in ZIP Code 80831 (Peyton, CO): 24.1% Spend 30% or More](homeowner-cost-burden-80831.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80831>
+- [Homeowner Cost Burden in ZIP Code 80863 (Woodland Park, CO)](homeowner-cost-burden-80863.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80863>
+- [Homeowner Cost Burden in ZIP Code 80864 (Yoder, CO): 39.8% Spend 30% or More](homeowner-cost-burden-80864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80864>
+- [Homeowner Cost Burden in ZIP Code 80904 (Colorado Springs, CO)](homeowner-cost-burden-80904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80904>
+- [Homeowner Cost Burden in ZIP Code 80907 (Colorado Springs, CO)](homeowner-cost-burden-80907.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80907>
+- [Homeowner Cost Burden in ZIP Code 80909 (Colorado Springs, CO)](homeowner-cost-burden-80909.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80909>
+- [Homeowner Cost Burden in ZIP Code 80910 (Colorado Springs, CO)](homeowner-cost-burden-80910.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80910>
+- [Homeowner Cost Burden in ZIP Code 80918 (Colorado Springs, CO)](homeowner-cost-burden-80918.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80918>
+- [Homeowner Cost Burden in ZIP Code 80919 (Colorado Springs, CO)](homeowner-cost-burden-80919.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80919>
+- [Homeowner Cost Burden in ZIP Code 80920 (Colorado Springs, CO)](homeowner-cost-burden-80920.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80920>
+- [Homeowner Cost Burden in ZIP Code 80921 (Colorado Springs, CO)](homeowner-cost-burden-80921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80921>
+- [Homeowner Cost Burden in ZIP Code 80922 (Colorado Springs, CO)](homeowner-cost-burden-80922.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80922>
+- [Homeowner Cost Burden in ZIP Code 80923 (Colorado Springs, CO)](homeowner-cost-burden-80923.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80923>
+- [Homeowner Cost Burden in ZIP Code 80924 (Colorado Springs, CO)](homeowner-cost-burden-80924.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80924>
+- [Homeowner Cost Burden in ZIP Code 80926 (Colorado Springs, CO)](homeowner-cost-burden-80926.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80926>
+- [Homeowner Cost Burden in ZIP Code 80927 (Colorado Springs, CO)](homeowner-cost-burden-80927.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/80927>
+- [Homeowner Cost Burden in ZIP Code 81001 (Pueblo, CO): 30.8% Spend 30% or More](homeowner-cost-burden-81001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81001>
+- [Homeowner Cost Burden in ZIP Code 81003 (Pueblo, CO): 33.0% Spend 30% or More](homeowner-cost-burden-81003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81003>
+- [Homeowner Cost Burden in ZIP Code 81005 (Pueblo, CO): 23.4% Spend 30% or More](homeowner-cost-burden-81005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81005>
+- [Homeowner Cost Burden in ZIP Code 81006 (Pueblo, CO): 24.8% Spend 30% or More](homeowner-cost-burden-81006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81006>
+- [Homeowner Cost Burden in ZIP Code 81039 (Fowler, CO): 20.4% Spend 30% or More](homeowner-cost-burden-81039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81039>
+- [Homeowner Cost Burden in ZIP Code 81050 (La Junta, CO)](homeowner-cost-burden-81050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81050>
+- [Homeowner Cost Burden in ZIP Code 81052 (Lamar, CO): 19.5% Spend 30% or More](homeowner-cost-burden-81052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81052>
+- [Homeowner Cost Burden in ZIP Code 81055 (La Veta, CO): 20.3% Spend 30% or More](homeowner-cost-burden-81055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81055>
+- [Homeowner Cost Burden in ZIP Code 81067 (Rocky Ford, CO)](homeowner-cost-burden-81067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81067>
+- [Homeowner Cost Burden in ZIP Code 81073 (Springfield, CO)](homeowner-cost-burden-81073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81073>
+- [Homeowner Cost Burden in ZIP Code 81089 (Walsenburg, CO)](homeowner-cost-burden-81089.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81089>
+- [Homeowner Cost Burden in ZIP Code 81122 (Bayfield, CO)](homeowner-cost-burden-81122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81122>
+- [Homeowner Cost Burden in ZIP Code 81125 (Center, CO): 20.5% Spend 30% or More](homeowner-cost-burden-81125.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81125>
+- [Homeowner Cost Burden in ZIP Code 81131 (Crestone, CO)](homeowner-cost-burden-81131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81131>
+- [Homeowner Cost Burden in ZIP Code 81137 (Ignacio, CO): 26.9% Spend 30% or More](homeowner-cost-burden-81137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81137>
+- [Homeowner Cost Burden in ZIP Code 81140 (La Jara, CO): 21.0% Spend 30% or More](homeowner-cost-burden-81140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81140>
+- [Homeowner Cost Burden in ZIP Code 81147 (Pagosa Springs, CO)](homeowner-cost-burden-81147.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81147>
+- [Homeowner Cost Burden in ZIP Code 81201 (Salida, CO): 24.4% Spend 30% or More](homeowner-cost-burden-81201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81201>
+- [Homeowner Cost Burden in ZIP Code 81212 (Canon City, CO)](homeowner-cost-burden-81212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81212>
+- [Homeowner Cost Burden in ZIP Code 81224 (Crested Butte, CO)](homeowner-cost-burden-81224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81224>
+- [Homeowner Cost Burden in ZIP Code 81226 (Florence, CO)](homeowner-cost-burden-81226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81226>
+- [Homeowner Cost Burden in ZIP Code 81230 (Gunnison, CO)](homeowner-cost-burden-81230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81230>
+- [Homeowner Cost Burden in ZIP Code 81240 (Penrose, CO): 27.9% Spend 30% or More](homeowner-cost-burden-81240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81240>
+- [Homeowner Cost Burden in ZIP Code 81252 (Westcliffe, CO)](homeowner-cost-burden-81252.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81252>
+- [Homeowner Cost Burden in ZIP Code 81303 (Durango, CO): 22.7% Spend 30% or More](homeowner-cost-burden-81303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81303>
+- [Homeowner Cost Burden in ZIP Code 81323 (Dolores, CO): 21.8% Spend 30% or More](homeowner-cost-burden-81323.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81323>
+- [Homeowner Cost Burden in ZIP Code 81328 (Mancos, CO): 20.5% Spend 30% or More](homeowner-cost-burden-81328.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81328>
+- [Homeowner Cost Burden in ZIP Code 81401 (Montrose, CO)](homeowner-cost-burden-81401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81401>
+- [Homeowner Cost Burden in ZIP Code 81403 (Montrose, CO)](homeowner-cost-burden-81403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81403>
+- [Homeowner Cost Burden in ZIP Code 81413 (Cedaredge, CO)](homeowner-cost-burden-81413.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81413>
+- [Homeowner Cost Burden in ZIP Code 81415 (Crawford, CO)](homeowner-cost-burden-81415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81415>
+- [Homeowner Cost Burden in ZIP Code 81418 (Eckert, CO): 33.8% Spend 30% or More](homeowner-cost-burden-81418.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81418>
+- [Homeowner Cost Burden in ZIP Code 81423 (Norwood, CO): 25.4% Spend 30% or More](homeowner-cost-burden-81423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81423>
+- [Homeowner Cost Burden in ZIP Code 81432 (Ridgway, CO): 28.0% Spend 30% or More](homeowner-cost-burden-81432.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81432>
+- [Homeowner Cost Burden in ZIP Code 81435 (Telluride, CO)](homeowner-cost-burden-81435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81435>
+- [Homeowner Cost Burden in ZIP Code 81501 (Grand Junction, CO)](homeowner-cost-burden-81501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81501>
+- [Homeowner Cost Burden in ZIP Code 81504 (Grand Junction, CO)](homeowner-cost-burden-81504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81504>
+- [Homeowner Cost Burden in ZIP Code 81505 (Grand Junction, CO)](homeowner-cost-burden-81505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81505>
+- [Homeowner Cost Burden in ZIP Code 81506 (Grand Junction, CO)](homeowner-cost-burden-81506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81506>
+- [Homeowner Cost Burden in ZIP Code 81520 (Clifton, CO): 31.0% Spend 30% or More](homeowner-cost-burden-81520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81520>
+- [Homeowner Cost Burden in ZIP Code 81524 (Loma, CO): 26.5% Spend 30% or More](homeowner-cost-burden-81524.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81524>
+- [Homeowner Cost Burden in ZIP Code 81611 (Aspen, CO): 34.4% Spend 30% or More](homeowner-cost-burden-81611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81611>
+- [Homeowner Cost Burden in ZIP Code 81615 (Snowmass Village, CO)](homeowner-cost-burden-81615.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81615>
+- [Homeowner Cost Burden in ZIP Code 81620 (Avon, CO): 28.9% Spend 30% or More](homeowner-cost-burden-81620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81620>
+- [Homeowner Cost Burden in ZIP Code 81623 (Carbondale, CO)](homeowner-cost-burden-81623.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81623>
+- [Homeowner Cost Burden in ZIP Code 81625 (Craig, CO): 26.7% Spend 30% or More](homeowner-cost-burden-81625.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81625>
+- [Homeowner Cost Burden in ZIP Code 81632 (Edwards, CO): 33.3% Spend 30% or More](homeowner-cost-burden-81632.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81632>
+- [Homeowner Cost Burden in ZIP Code 81637 (Gypsum, CO): 18.1% Spend 30% or More](homeowner-cost-burden-81637.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81637>
+- [Homeowner Cost Burden in ZIP Code 81647 (New Castle, CO)](homeowner-cost-burden-81647.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81647>
+- [Homeowner Cost Burden in ZIP Code 81648 (Rangely, CO): 20.9% Spend 30% or More](homeowner-cost-burden-81648.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81648>
+- [Homeowner Cost Burden in ZIP Code 81650 (Rifle, CO): 26.3% Spend 30% or More](homeowner-cost-burden-81650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81650>
+- [Homeowner Cost Burden in ZIP Code 81654 (Snowmass, CO)](homeowner-cost-burden-81654.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81654>
+- [Homeowner Cost Burden in ZIP Code 81657 (Vail, CO): 31.2% Spend 30% or More](homeowner-cost-burden-81657.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/81657>
+- [Homeowner Cost Burden in ZIP Code 82009 (Cheyenne, WY)](homeowner-cost-burden-82009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82009>
+- [Homeowner Cost Burden in ZIP Code 82053 (Burns, WY): 22.3% Spend 30% or More](homeowner-cost-burden-82053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82053>
+- [Homeowner Cost Burden in ZIP Code 82070 (Laramie, WY): 17.1% Spend 30% or More](homeowner-cost-burden-82070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82070>
+- [Homeowner Cost Burden in ZIP Code 82072 (Laramie, WY): 15.3% Spend 30% or More](homeowner-cost-burden-82072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82072>
+- [Homeowner Cost Burden in ZIP Code 82082 (Pine Bluffs, WY)](homeowner-cost-burden-82082.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82082>
+- [Homeowner Cost Burden in ZIP Code 82201 (Wheatland, WY)](homeowner-cost-burden-82201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82201>
+- [Homeowner Cost Burden in ZIP Code 82331 (Saratoga, WY)](homeowner-cost-burden-82331.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82331>
+- [Homeowner Cost Burden in ZIP Code 82401 (Worland, WY): 20.5% Spend 30% or More](homeowner-cost-burden-82401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82401>
+- [Homeowner Cost Burden in ZIP Code 82426 (Greybull, WY)](homeowner-cost-burden-82426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82426>
+- [Homeowner Cost Burden in ZIP Code 82431 (Lovell, WY): 19.0% Spend 30% or More](homeowner-cost-burden-82431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82431>
+- [Homeowner Cost Burden in ZIP Code 82435 (Powell, WY): 20.1% Spend 30% or More](homeowner-cost-burden-82435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82435>
+- [Homeowner Cost Burden in ZIP Code 82443 (Thermopolis, WY)](homeowner-cost-burden-82443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82443>
+- [Homeowner Cost Burden in ZIP Code 82501 (Riverton, WY)](homeowner-cost-burden-82501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82501>
+- [Homeowner Cost Burden in ZIP Code 82513 (Dubois, WY): 20.2% Spend 30% or More](homeowner-cost-burden-82513.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82513>
+- [Homeowner Cost Burden in ZIP Code 82520 (Lander, WY): 16.8% Spend 30% or More](homeowner-cost-burden-82520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82520>
+- [Homeowner Cost Burden in ZIP Code 82604 (Casper, WY): 19.1% Spend 30% or More](homeowner-cost-burden-82604.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82604>
+- [Homeowner Cost Burden in ZIP Code 82609 (Casper, WY): 15.0% Spend 30% or More](homeowner-cost-burden-82609.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82609>
+- [Homeowner Cost Burden in ZIP Code 82644 (Mills, WY): 19.7% Spend 30% or More](homeowner-cost-burden-82644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82644>
+- [Homeowner Cost Burden in ZIP Code 82701 (Newcastle, WY)](homeowner-cost-burden-82701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82701>
+- [Homeowner Cost Burden in ZIP Code 82716 (Gillette, WY)](homeowner-cost-burden-82716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82716>
+- [Homeowner Cost Burden in ZIP Code 82718 (Gillette, WY)](homeowner-cost-burden-82718.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82718>
+- [Homeowner Cost Burden in ZIP Code 82721 (Moorcroft, WY)](homeowner-cost-burden-82721.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82721>
+- [Homeowner Cost Burden in ZIP Code 82727 (Rozet, WY): 37.1% Spend 30% or More](homeowner-cost-burden-82727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82727>
+- [Homeowner Cost Burden in ZIP Code 82730 (Upton, WY): 15.2% Spend 30% or More](homeowner-cost-burden-82730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82730>
+- [Homeowner Cost Burden in ZIP Code 82732 (Wright, WY): 20.2% Spend 30% or More](homeowner-cost-burden-82732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82732>
+- [Homeowner Cost Burden in ZIP Code 82839 (Ranchester, WY)](homeowner-cost-burden-82839.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82839>
+- [Homeowner Cost Burden in ZIP Code 82901 (Rock Springs, WY)](homeowner-cost-burden-82901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82901>
+- [Homeowner Cost Burden in ZIP Code 82935 (Green River, WY)](homeowner-cost-burden-82935.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82935>
+- [Homeowner Cost Burden in ZIP Code 82937 (Lyman, WY): 13.3% Spend 30% or More](homeowner-cost-burden-82937.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82937>
+- [Homeowner Cost Burden in ZIP Code 82941 (Pinedale, WY)](homeowner-cost-burden-82941.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/82941>
+- [Homeowner Cost Burden in ZIP Code 83001 (Jackson, WY): 29.0% Spend 30% or More](homeowner-cost-burden-83001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83001>
+- [Homeowner Cost Burden in ZIP Code 83110 (Afton, WY): 22.5% Spend 30% or More](homeowner-cost-burden-83110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83110>
+- [Homeowner Cost Burden in ZIP Code 83113 (Big Piney, WY)](homeowner-cost-burden-83113.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83113>
+- [Homeowner Cost Burden in ZIP Code 83201 (Pocatello, ID)](homeowner-cost-burden-83201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83201>
+- [Homeowner Cost Burden in ZIP Code 83202 (Pocatello, ID)](homeowner-cost-burden-83202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83202>
+- [Homeowner Cost Burden in ZIP Code 83204 (Pocatello, ID)](homeowner-cost-burden-83204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83204>
+- [Homeowner Cost Burden in ZIP Code 83210 (Aberdeen, ID)](homeowner-cost-burden-83210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83210>
+- [Homeowner Cost Burden in ZIP Code 83211 (American Falls, ID)](homeowner-cost-burden-83211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83211>
+- [Homeowner Cost Burden in ZIP Code 83221 (Blackfoot, ID)](homeowner-cost-burden-83221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83221>
+- [Homeowner Cost Burden in ZIP Code 83236 (Firth, ID): 11.8% Spend 30% or More](homeowner-cost-burden-83236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83236>
+- [Homeowner Cost Burden in ZIP Code 83250 (McCammon, ID)](homeowner-cost-burden-83250.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83250>
+- [Homeowner Cost Burden in ZIP Code 83252 (Malad City, ID)](homeowner-cost-burden-83252.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83252>
+- [Homeowner Cost Burden in ZIP Code 83254 (Montpelier, ID)](homeowner-cost-burden-83254.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83254>
+- [Homeowner Cost Burden in ZIP Code 83263 (Preston, ID): 23.4% Spend 30% or More](homeowner-cost-burden-83263.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83263>
+- [Homeowner Cost Burden in ZIP Code 83276 (Soda Springs, ID)](homeowner-cost-burden-83276.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83276>
+- [Homeowner Cost Burden in ZIP Code 83301 (Twin Falls, ID)](homeowner-cost-burden-83301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83301>
+- [Homeowner Cost Burden in ZIP Code 83313 (Bellevue, ID)](homeowner-cost-burden-83313.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83313>
+- [Homeowner Cost Burden in ZIP Code 83330 (Gooding, ID): 14.4% Spend 30% or More](homeowner-cost-burden-83330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83330>
+- [Homeowner Cost Burden in ZIP Code 83333 (Hailey, ID): 18.4% Spend 30% or More](homeowner-cost-burden-83333.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83333>
+- [Homeowner Cost Burden in ZIP Code 83336 (Heyburn, ID): 12.6% Spend 30% or More](homeowner-cost-burden-83336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83336>
+- [Homeowner Cost Burden in ZIP Code 83338 (Jerome, ID): 22.6% Spend 30% or More](homeowner-cost-burden-83338.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83338>
+- [Homeowner Cost Burden in ZIP Code 83340 (Ketchum, ID): 30.3% Spend 30% or More](homeowner-cost-burden-83340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83340>
+- [Homeowner Cost Burden in ZIP Code 83341 (Kimberly, ID)](homeowner-cost-burden-83341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83341>
+- [Homeowner Cost Burden in ZIP Code 83347 (Paul, ID): 9.3% Spend 30% or More](homeowner-cost-burden-83347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83347>
+- [Homeowner Cost Burden in ZIP Code 83352 (Shoshone, ID)](homeowner-cost-burden-83352.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83352>
+- [Homeowner Cost Burden in ZIP Code 83355 (Wendell, ID): 22.9% Spend 30% or More](homeowner-cost-burden-83355.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83355>
+- [Homeowner Cost Burden in ZIP Code 83401 (Idaho Falls, ID)](homeowner-cost-burden-83401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83401>
+- [Homeowner Cost Burden in ZIP Code 83406 (Idaho Falls, ID)](homeowner-cost-burden-83406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83406>
+- [Homeowner Cost Burden in ZIP Code 83420 (Ashton, ID): 19.7% Spend 30% or More](homeowner-cost-burden-83420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83420>
+- [Homeowner Cost Burden in ZIP Code 83422 (Driggs, ID): 12.5% Spend 30% or More](homeowner-cost-burden-83422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83422>
+- [Homeowner Cost Burden in ZIP Code 83440 (Rexburg, ID): 17.1% Spend 30% or More](homeowner-cost-burden-83440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83440>
+- [Homeowner Cost Burden in ZIP Code 83442 (Rigby, ID): 23.8% Spend 30% or More](homeowner-cost-burden-83442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83442>
+- [Homeowner Cost Burden in ZIP Code 83445 (Saint Anthony, ID)](homeowner-cost-burden-83445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83445>
+- [Homeowner Cost Burden in ZIP Code 83448 (Sugar City, ID)](homeowner-cost-burden-83448.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83448>
+- [Homeowner Cost Burden in ZIP Code 83455 (Victor, ID): 24.0% Spend 30% or More](homeowner-cost-burden-83455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83455>
+- [Homeowner Cost Burden in ZIP Code 83530 (Grangeville, ID)](homeowner-cost-burden-83530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83530>
+- [Homeowner Cost Burden in ZIP Code 83536 (Kamiah, ID): 26.1% Spend 30% or More](homeowner-cost-burden-83536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83536>
+- [Homeowner Cost Burden in ZIP Code 83539 (Kooskia, ID): 25.0% Spend 30% or More](homeowner-cost-burden-83539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83539>
+- [Homeowner Cost Burden in ZIP Code 83540 (Lapwai, ID): 14.0% Spend 30% or More](homeowner-cost-burden-83540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83540>
+- [Homeowner Cost Burden in ZIP Code 83607 (Caldwell, ID)](homeowner-cost-burden-83607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83607>
+- [Homeowner Cost Burden in ZIP Code 83611 (Cascade, ID): 16.0% Spend 30% or More](homeowner-cost-burden-83611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83611>
+- [Homeowner Cost Burden in ZIP Code 83616 (Eagle, ID): 18.9% Spend 30% or More](homeowner-cost-burden-83616.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83616>
+- [Homeowner Cost Burden in ZIP Code 83617 (Emmett, ID): 20.2% Spend 30% or More](homeowner-cost-burden-83617.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83617>
+- [Homeowner Cost Burden in ZIP Code 83619 (Fruitland, ID)](homeowner-cost-burden-83619.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83619>
+- [Homeowner Cost Burden in ZIP Code 83622 (Garden Valley, ID)](homeowner-cost-burden-83622.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83622>
+- [Homeowner Cost Burden in ZIP Code 83628 (Homedale, ID)](homeowner-cost-burden-83628.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83628>
+- [Homeowner Cost Burden in ZIP Code 83629 (Horseshoe Bend, ID)](homeowner-cost-burden-83629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83629>
+- [Homeowner Cost Burden in ZIP Code 83634 (Kuna, ID): 19.6% Spend 30% or More](homeowner-cost-burden-83634.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83634>
+- [Homeowner Cost Burden in ZIP Code 83638 (McCall, ID): 31.1% Spend 30% or More](homeowner-cost-burden-83638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83638>
+- [Homeowner Cost Burden in ZIP Code 83639 (Marsing, ID): 28.0% Spend 30% or More](homeowner-cost-burden-83639.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83639>
+- [Homeowner Cost Burden in ZIP Code 83642 (Meridian, ID)](homeowner-cost-burden-83642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83642>
+- [Homeowner Cost Burden in ZIP Code 83644 (Middleton, ID)](homeowner-cost-burden-83644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83644>
+- [Homeowner Cost Burden in ZIP Code 83655 (New Plymouth, ID)](homeowner-cost-burden-83655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83655>
+- [Homeowner Cost Burden in ZIP Code 83660 (Parma, ID): 21.4% Spend 30% or More](homeowner-cost-burden-83660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83660>
+- [Homeowner Cost Burden in ZIP Code 83661 (Payette, ID): 23.0% Spend 30% or More](homeowner-cost-burden-83661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83661>
+- [Homeowner Cost Burden in ZIP Code 83669 (Star, ID): 25.7% Spend 30% or More](homeowner-cost-burden-83669.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83669>
+- [Homeowner Cost Burden in ZIP Code 83672 (Weiser, ID): 22.2% Spend 30% or More](homeowner-cost-burden-83672.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83672>
+- [Homeowner Cost Burden in ZIP Code 83676 (Wilder, ID): 18.2% Spend 30% or More](homeowner-cost-burden-83676.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83676>
+- [Homeowner Cost Burden in ZIP Code 83687 (Nampa, ID): 25.1% Spend 30% or More](homeowner-cost-burden-83687.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83687>
+- [Homeowner Cost Burden in ZIP Code 83702 (Boise, ID): 22.3% Spend 30% or More](homeowner-cost-burden-83702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83702>
+- [Homeowner Cost Burden in ZIP Code 83705 (Boise, ID): 20.5% Spend 30% or More](homeowner-cost-burden-83705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83705>
+- [Homeowner Cost Burden in ZIP Code 83706 (Boise, ID): 18.2% Spend 30% or More](homeowner-cost-burden-83706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83706>
+- [Homeowner Cost Burden in ZIP Code 83709 (Boise, ID): 17.3% Spend 30% or More](homeowner-cost-burden-83709.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83709>
+- [Homeowner Cost Burden in ZIP Code 83712 (Boise, ID): 19.4% Spend 30% or More](homeowner-cost-burden-83712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83712>
+- [Homeowner Cost Burden in ZIP Code 83713 (Boise, ID): 17.4% Spend 30% or More](homeowner-cost-burden-83713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83713>
+- [Homeowner Cost Burden in ZIP Code 83714 (Garden City, ID)](homeowner-cost-burden-83714.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83714>
+- [Homeowner Cost Burden in ZIP Code 83804 (Blanchard, ID)](homeowner-cost-burden-83804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83804>
+- [Homeowner Cost Burden in ZIP Code 83805 (Bonners Ferry, ID)](homeowner-cost-burden-83805.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83805>
+- [Homeowner Cost Burden in ZIP Code 83814 (Coeur d'Alene, ID)](homeowner-cost-burden-83814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83814>
+- [Homeowner Cost Burden in ZIP Code 83823 (Deary, ID): 18.8% Spend 30% or More](homeowner-cost-burden-83823.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83823>
+- [Homeowner Cost Burden in ZIP Code 83832 (Genesee, ID): 12.0% Spend 30% or More](homeowner-cost-burden-83832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83832>
+- [Homeowner Cost Burden in ZIP Code 83833 (Harrison, ID)](homeowner-cost-burden-83833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83833>
+- [Homeowner Cost Burden in ZIP Code 83839 (Kingston, ID)](homeowner-cost-burden-83839.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83839>
+- [Homeowner Cost Burden in ZIP Code 83843 (Moscow, ID): 17.4% Spend 30% or More](homeowner-cost-burden-83843.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83843>
+- [Homeowner Cost Burden in ZIP Code 83845 (Moyie Springs, ID)](homeowner-cost-burden-83845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83845>
+- [Homeowner Cost Burden in ZIP Code 83849 (Osburn, ID): 15.7% Spend 30% or More](homeowner-cost-burden-83849.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83849>
+- [Homeowner Cost Burden in ZIP Code 83854 (Post Falls, ID)](homeowner-cost-burden-83854.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83854>
+- [Homeowner Cost Burden in ZIP Code 83855 (Potlatch, ID)](homeowner-cost-burden-83855.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83855>
+- [Homeowner Cost Burden in ZIP Code 83856 (Priest River, ID)](homeowner-cost-burden-83856.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83856>
+- [Homeowner Cost Burden in ZIP Code 83858 (Rathdrum, ID)](homeowner-cost-burden-83858.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83858>
+- [Homeowner Cost Burden in ZIP Code 83860 (Sagle, ID): 29.9% Spend 30% or More](homeowner-cost-burden-83860.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83860>
+- [Homeowner Cost Burden in ZIP Code 83861 (Saint Maries, ID)](homeowner-cost-burden-83861.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83861>
+- [Homeowner Cost Burden in ZIP Code 83864 (Sandpoint, ID)](homeowner-cost-burden-83864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/83864>
+- [Homeowner Cost Burden in ZIP Code 84003 (American Fork, UT)](homeowner-cost-burden-84003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84003>
+- [Homeowner Cost Burden in ZIP Code 84004 (Alpine, UT): 19.4% Spend 30% or More](homeowner-cost-burden-84004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84004>
+- [Homeowner Cost Burden in ZIP Code 84005 (Eagle Mountain, UT)](homeowner-cost-burden-84005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84005>
+- [Homeowner Cost Burden in ZIP Code 84015 (Clearfield, UT)](homeowner-cost-burden-84015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84015>
+- [Homeowner Cost Burden in ZIP Code 84017 (Coalville, UT)](homeowner-cost-burden-84017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84017>
+- [Homeowner Cost Burden in ZIP Code 84020 (Draper, UT): 22.0% Spend 30% or More](homeowner-cost-burden-84020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84020>
+- [Homeowner Cost Burden in ZIP Code 84021 (Duchesne, UT)](homeowner-cost-burden-84021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84021>
+- [Homeowner Cost Burden in ZIP Code 84025 (Farmington, UT)](homeowner-cost-burden-84025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84025>
+- [Homeowner Cost Burden in ZIP Code 84032 (Heber City, UT)](homeowner-cost-burden-84032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84032>
+- [Homeowner Cost Burden in ZIP Code 84036 (Kamas, UT): 21.7% Spend 30% or More](homeowner-cost-burden-84036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84036>
+- [Homeowner Cost Burden in ZIP Code 84037 (Kaysville, UT)](homeowner-cost-burden-84037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84037>
+- [Homeowner Cost Burden in ZIP Code 84040 (Layton, UT): 15.1% Spend 30% or More](homeowner-cost-burden-84040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84040>
+- [Homeowner Cost Burden in ZIP Code 84042 (Lindon, UT): 25.1% Spend 30% or More](homeowner-cost-burden-84042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84042>
+- [Homeowner Cost Burden in ZIP Code 84043 (Lehi, UT): 18.3% Spend 30% or More](homeowner-cost-burden-84043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84043>
+- [Homeowner Cost Burden in ZIP Code 84044 (Magna, UT): 21.9% Spend 30% or More](homeowner-cost-burden-84044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84044>
+- [Homeowner Cost Burden in ZIP Code 84050 (Morgan, UT): 19.7% Spend 30% or More](homeowner-cost-burden-84050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84050>
+- [Homeowner Cost Burden in ZIP Code 84054 (North Salt Lake, UT)](homeowner-cost-burden-84054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84054>
+- [Homeowner Cost Burden in ZIP Code 84057 (Orem, UT): 20.1% Spend 30% or More](homeowner-cost-burden-84057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84057>
+- [Homeowner Cost Burden in ZIP Code 84058 (Orem, UT): 17.4% Spend 30% or More](homeowner-cost-burden-84058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84058>
+- [Homeowner Cost Burden in ZIP Code 84059 (Orem, UT): 16.5% Spend 30% or More](homeowner-cost-burden-84059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84059>
+- [Homeowner Cost Burden in ZIP Code 84062 (Pleasant Grove, UT)](homeowner-cost-burden-84062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84062>
+- [Homeowner Cost Burden in ZIP Code 84065 (Riverton, UT)](homeowner-cost-burden-84065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84065>
+- [Homeowner Cost Burden in ZIP Code 84066 (Roosevelt, UT)](homeowner-cost-burden-84066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84066>
+- [Homeowner Cost Burden in ZIP Code 84074 (Tooele, UT): 17.9% Spend 30% or More](homeowner-cost-burden-84074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84074>
+- [Homeowner Cost Burden in ZIP Code 84075 (Syracuse, UT)](homeowner-cost-burden-84075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84075>
+- [Homeowner Cost Burden in ZIP Code 84084 (West Jordan, UT)](homeowner-cost-burden-84084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84084>
+- [Homeowner Cost Burden in ZIP Code 84087 (Woods Cross, UT)](homeowner-cost-burden-84087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84087>
+- [Homeowner Cost Burden in ZIP Code 84088 (West Jordan, UT)](homeowner-cost-burden-84088.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84088>
+- [Homeowner Cost Burden in ZIP Code 84092 (Sandy, UT): 17.0% Spend 30% or More](homeowner-cost-burden-84092.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84092>
+- [Homeowner Cost Burden in ZIP Code 84093 (Sandy, UT): 17.9% Spend 30% or More](homeowner-cost-burden-84093.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84093>
+- [Homeowner Cost Burden in ZIP Code 84094 (Sandy, UT): 17.5% Spend 30% or More](homeowner-cost-burden-84094.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84094>
+- [Homeowner Cost Burden in ZIP Code 84095 (South Jordan, UT)](homeowner-cost-burden-84095.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84095>
+- [Homeowner Cost Burden in ZIP Code 84097 (Orem, UT): 19.7% Spend 30% or More](homeowner-cost-burden-84097.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84097>
+- [Homeowner Cost Burden in ZIP Code 84098 (Park City, UT)](homeowner-cost-burden-84098.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84098>
+- [Homeowner Cost Burden in ZIP Code 84105 (Salt Lake City, UT)](homeowner-cost-burden-84105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84105>
+- [Homeowner Cost Burden in ZIP Code 84106 (Salt Lake City, UT)](homeowner-cost-burden-84106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84106>
+- [Homeowner Cost Burden in ZIP Code 84107 (Salt Lake City, UT)](homeowner-cost-burden-84107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84107>
+- [Homeowner Cost Burden in ZIP Code 84108 (Salt Lake City, UT)](homeowner-cost-burden-84108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84108>
+- [Homeowner Cost Burden in ZIP Code 84109 (Salt Lake City, UT)](homeowner-cost-burden-84109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84109>
+- [Homeowner Cost Burden in ZIP Code 84111 (Salt Lake City, UT)](homeowner-cost-burden-84111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84111>
+- [Homeowner Cost Burden in ZIP Code 84115 (Salt Lake City, UT)](homeowner-cost-burden-84115.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84115>
+- [Homeowner Cost Burden in ZIP Code 84117 (Salt Lake City, UT)](homeowner-cost-burden-84117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84117>
+- [Homeowner Cost Burden in ZIP Code 84118 (Salt Lake City, UT)](homeowner-cost-burden-84118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84118>
+- [Homeowner Cost Burden in ZIP Code 84121 (Salt Lake City, UT)](homeowner-cost-burden-84121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84121>
+- [Homeowner Cost Burden in ZIP Code 84123 (Salt Lake City, UT)](homeowner-cost-burden-84123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84123>
+- [Homeowner Cost Burden in ZIP Code 84124 (Salt Lake City, UT)](homeowner-cost-burden-84124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84124>
+- [Homeowner Cost Burden in ZIP Code 84128 (West Valley City, UT)](homeowner-cost-burden-84128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84128>
+- [Homeowner Cost Burden in ZIP Code 84129 (Salt Lake City, UT)](homeowner-cost-burden-84129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84129>
+- [Homeowner Cost Burden in ZIP Code 84302 (Brigham City, UT)](homeowner-cost-burden-84302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84302>
+- [Homeowner Cost Burden in ZIP Code 84310 (Eden, UT): 22.8% Spend 30% or More](homeowner-cost-burden-84310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84310>
+- [Homeowner Cost Burden in ZIP Code 84312 (Garland, UT): 15.5% Spend 30% or More](homeowner-cost-burden-84312.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84312>
+- [Homeowner Cost Burden in ZIP Code 84317 (Huntsville, UT)](homeowner-cost-burden-84317.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84317>
+- [Homeowner Cost Burden in ZIP Code 84318 (Hyde Park, UT)](homeowner-cost-burden-84318.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84318>
+- [Homeowner Cost Burden in ZIP Code 84320 (Lewiston, UT)](homeowner-cost-burden-84320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84320>
+- [Homeowner Cost Burden in ZIP Code 84326 (Millville, UT)](homeowner-cost-burden-84326.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84326>
+- [Homeowner Cost Burden in ZIP Code 84337 (Tremonton, UT)](homeowner-cost-burden-84337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84337>
+- [Homeowner Cost Burden in ZIP Code 84339 (Wellsville, UT)](homeowner-cost-burden-84339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84339>
+- [Homeowner Cost Burden in ZIP Code 84340 (Willard, UT): 11.2% Spend 30% or More](homeowner-cost-burden-84340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84340>
+- [Homeowner Cost Burden in ZIP Code 84341 (Logan, UT): 15.2% Spend 30% or More](homeowner-cost-burden-84341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84341>
+- [Homeowner Cost Burden in ZIP Code 84404 (Ogden, UT): 22.6% Spend 30% or More](homeowner-cost-burden-84404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84404>
+- [Homeowner Cost Burden in ZIP Code 84405 (Ogden, UT): 22.7% Spend 30% or More](homeowner-cost-burden-84405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84405>
+- [Homeowner Cost Burden in ZIP Code 84414 (Ogden, UT): 18.5% Spend 30% or More](homeowner-cost-burden-84414.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84414>
+- [Homeowner Cost Burden in ZIP Code 84501 (Price, UT): 23.2% Spend 30% or More](homeowner-cost-burden-84501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84501>
+- [Homeowner Cost Burden in ZIP Code 84526 (Helper, UT): 27.8% Spend 30% or More](homeowner-cost-burden-84526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84526>
+- [Homeowner Cost Burden in ZIP Code 84528 (Huntington, UT)](homeowner-cost-burden-84528.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84528>
+- [Homeowner Cost Burden in ZIP Code 84534 (Montezuma Creek, UT)](homeowner-cost-burden-84534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84534>
+- [Homeowner Cost Burden in ZIP Code 84601 (Provo, UT): 24.8% Spend 30% or More](homeowner-cost-burden-84601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84601>
+- [Homeowner Cost Burden in ZIP Code 84604 (Provo, UT): 19.6% Spend 30% or More](homeowner-cost-burden-84604.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84604>
+- [Homeowner Cost Burden in ZIP Code 84606 (Provo, UT): 28.6% Spend 30% or More](homeowner-cost-burden-84606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84606>
+- [Homeowner Cost Burden in ZIP Code 84624 (Delta, UT): 22.1% Spend 30% or More](homeowner-cost-burden-84624.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84624>
+- [Homeowner Cost Burden in ZIP Code 84631 (Fillmore, UT)](homeowner-cost-burden-84631.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84631>
+- [Homeowner Cost Burden in ZIP Code 84642 (Manti, UT): 19.4% Spend 30% or More](homeowner-cost-burden-84642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84642>
+- [Homeowner Cost Burden in ZIP Code 84645 (Mona, UT): 12.8% Spend 30% or More](homeowner-cost-burden-84645.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84645>
+- [Homeowner Cost Burden in ZIP Code 84648 (Nephi, UT): 18.7% Spend 30% or More](homeowner-cost-burden-84648.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84648>
+- [Homeowner Cost Burden in ZIP Code 84651 (Payson, UT): 16.6% Spend 30% or More](homeowner-cost-burden-84651.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84651>
+- [Homeowner Cost Burden in ZIP Code 84653 (Salem, UT): 27.6% Spend 30% or More](homeowner-cost-burden-84653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84653>
+- [Homeowner Cost Burden in ZIP Code 84660 (Spanish Fork, UT)](homeowner-cost-burden-84660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84660>
+- [Homeowner Cost Burden in ZIP Code 84663 (Springville, UT)](homeowner-cost-burden-84663.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84663>
+- [Homeowner Cost Burden in ZIP Code 84664 (Mapleton, UT)](homeowner-cost-burden-84664.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84664>
+- [Homeowner Cost Burden in ZIP Code 84713 (Beaver, UT): 13.6% Spend 30% or More](homeowner-cost-burden-84713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84713>
+- [Homeowner Cost Burden in ZIP Code 84741 (Kanab, UT): 22.9% Spend 30% or More](homeowner-cost-burden-84741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84741>
+- [Homeowner Cost Burden in ZIP Code 84745 (La Verkin, UT)](homeowner-cost-burden-84745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84745>
+- [Homeowner Cost Burden in ZIP Code 84751 (Milford, UT): 13.3% Spend 30% or More](homeowner-cost-burden-84751.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84751>
+- [Homeowner Cost Burden in ZIP Code 84759 (Panguitch, UT)](homeowner-cost-burden-84759.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84759>
+- [Homeowner Cost Burden in ZIP Code 84761 (Parowan, UT): 11.1% Spend 30% or More](homeowner-cost-burden-84761.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84761>
+- [Homeowner Cost Burden in ZIP Code 84770 (Saint George, UT)](homeowner-cost-burden-84770.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84770>
+- [Homeowner Cost Burden in ZIP Code 84774 (Toquerville, UT)](homeowner-cost-burden-84774.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84774>
+- [Homeowner Cost Burden in ZIP Code 84780 (Washington, UT)](homeowner-cost-burden-84780.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84780>
+- [Homeowner Cost Burden in ZIP Code 84790 (Saint George, UT)](homeowner-cost-burden-84790.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/84790>
+- [Homeowner Cost Burden in ZIP Code 85004 (Phoenix, AZ): 25.2% Spend 30% or More](homeowner-cost-burden-85004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85004>
+- [Homeowner Cost Burden in ZIP Code 85008 (Phoenix, AZ): 19.1% Spend 30% or More](homeowner-cost-burden-85008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85008>
+- [Homeowner Cost Burden in ZIP Code 85009 (Phoenix, AZ): 22.0% Spend 30% or More](homeowner-cost-burden-85009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85009>
+- [Homeowner Cost Burden in ZIP Code 85012 (Phoenix, AZ): 21.4% Spend 30% or More](homeowner-cost-burden-85012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85012>
+- [Homeowner Cost Burden in ZIP Code 85013 (Phoenix, AZ): 18.9% Spend 30% or More](homeowner-cost-burden-85013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85013>
+- [Homeowner Cost Burden in ZIP Code 85014 (Phoenix, AZ): 20.8% Spend 30% or More](homeowner-cost-burden-85014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85014>
+- [Homeowner Cost Burden in ZIP Code 85015 (Phoenix, AZ): 22.0% Spend 30% or More](homeowner-cost-burden-85015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85015>
+- [Homeowner Cost Burden in ZIP Code 85018 (Phoenix, AZ): 22.8% Spend 30% or More](homeowner-cost-burden-85018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85018>
+- [Homeowner Cost Burden in ZIP Code 85019 (Phoenix, AZ): 23.1% Spend 30% or More](homeowner-cost-burden-85019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85019>
+- [Homeowner Cost Burden in ZIP Code 85021 (Phoenix, AZ): 23.5% Spend 30% or More](homeowner-cost-burden-85021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85021>
+- [Homeowner Cost Burden in ZIP Code 85022 (Phoenix, AZ): 20.0% Spend 30% or More](homeowner-cost-burden-85022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85022>
+- [Homeowner Cost Burden in ZIP Code 85023 (Phoenix, AZ): 21.9% Spend 30% or More](homeowner-cost-burden-85023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85023>
+- [Homeowner Cost Burden in ZIP Code 85028 (Phoenix, AZ): 18.2% Spend 30% or More](homeowner-cost-burden-85028.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85028>
+- [Homeowner Cost Burden in ZIP Code 85032 (Phoenix, AZ): 22.5% Spend 30% or More](homeowner-cost-burden-85032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85032>
+- [Homeowner Cost Burden in ZIP Code 85033 (Phoenix, AZ): 24.5% Spend 30% or More](homeowner-cost-burden-85033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85033>
+- [Homeowner Cost Burden in ZIP Code 85035 (Phoenix, AZ): 17.5% Spend 30% or More](homeowner-cost-burden-85035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85035>
+- [Homeowner Cost Burden in ZIP Code 85037 (Phoenix, AZ): 23.2% Spend 30% or More](homeowner-cost-burden-85037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85037>
+- [Homeowner Cost Burden in ZIP Code 85040 (Phoenix, AZ): 25.5% Spend 30% or More](homeowner-cost-burden-85040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85040>
+- [Homeowner Cost Burden in ZIP Code 85041 (Phoenix, AZ): 25.5% Spend 30% or More](homeowner-cost-burden-85041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85041>
+- [Homeowner Cost Burden in ZIP Code 85042 (Phoenix, AZ): 19.5% Spend 30% or More](homeowner-cost-burden-85042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85042>
+- [Homeowner Cost Burden in ZIP Code 85045 (Phoenix, AZ): 16.6% Spend 30% or More](homeowner-cost-burden-85045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85045>
+- [Homeowner Cost Burden in ZIP Code 85048 (Phoenix, AZ): 19.8% Spend 30% or More](homeowner-cost-burden-85048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85048>
+- [Homeowner Cost Burden in ZIP Code 85051 (Phoenix, AZ): 22.1% Spend 30% or More](homeowner-cost-burden-85051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85051>
+- [Homeowner Cost Burden in ZIP Code 85053 (Phoenix, AZ): 18.7% Spend 30% or More](homeowner-cost-burden-85053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85053>
+- [Homeowner Cost Burden in ZIP Code 85054 (Phoenix, AZ): 34.6% Spend 30% or More](homeowner-cost-burden-85054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85054>
+- [Homeowner Cost Burden in ZIP Code 85085 (Phoenix, AZ): 16.4% Spend 30% or More](homeowner-cost-burden-85085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85085>
+- [Homeowner Cost Burden in ZIP Code 85086 (Phoenix, AZ): 23.0% Spend 30% or More](homeowner-cost-burden-85086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85086>
+- [Homeowner Cost Burden in ZIP Code 85118 (Gold Canyon, AZ)](homeowner-cost-burden-85118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85118>
+- [Homeowner Cost Burden in ZIP Code 85123 (Arizona City, AZ)](homeowner-cost-burden-85123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85123>
+- [Homeowner Cost Burden in ZIP Code 85128 (Coolidge, AZ)](homeowner-cost-burden-85128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85128>
+- [Homeowner Cost Burden in ZIP Code 85131 (Eloy, AZ): 20.9% Spend 30% or More](homeowner-cost-burden-85131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85131>
+- [Homeowner Cost Burden in ZIP Code 85138 (Maricopa, AZ)](homeowner-cost-burden-85138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85138>
+- [Homeowner Cost Burden in ZIP Code 85139 (Maricopa, AZ)](homeowner-cost-burden-85139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85139>
+- [Homeowner Cost Burden in ZIP Code 85140 (San Tan Valley, AZ)](homeowner-cost-burden-85140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85140>
+- [Homeowner Cost Burden in ZIP Code 85142 (Queen Creek, AZ)](homeowner-cost-burden-85142.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85142>
+- [Homeowner Cost Burden in ZIP Code 85143 (San Tan Valley, AZ)](homeowner-cost-burden-85143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85143>
+- [Homeowner Cost Burden in ZIP Code 85145 (Red Rock, AZ)](homeowner-cost-burden-85145.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85145>
+- [Homeowner Cost Burden in ZIP Code 85173 (Superior, AZ)](homeowner-cost-burden-85173.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85173>
+- [Homeowner Cost Burden in ZIP Code 85193 (Casa Grande, AZ)](homeowner-cost-burden-85193.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85193>
+- [Homeowner Cost Burden in ZIP Code 85201 (Mesa, AZ): 27.9% Spend 30% or More](homeowner-cost-burden-85201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85201>
+- [Homeowner Cost Burden in ZIP Code 85202 (Mesa, AZ): 21.8% Spend 30% or More](homeowner-cost-burden-85202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85202>
+- [Homeowner Cost Burden in ZIP Code 85203 (Mesa, AZ): 19.3% Spend 30% or More](homeowner-cost-burden-85203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85203>
+- [Homeowner Cost Burden in ZIP Code 85205 (Mesa, AZ): 24.1% Spend 30% or More](homeowner-cost-burden-85205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85205>
+- [Homeowner Cost Burden in ZIP Code 85207 (Mesa, AZ): 22.3% Spend 30% or More](homeowner-cost-burden-85207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85207>
+- [Homeowner Cost Burden in ZIP Code 85208 (Mesa, AZ): 25.1% Spend 30% or More](homeowner-cost-burden-85208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85208>
+- [Homeowner Cost Burden in ZIP Code 85213 (Mesa, AZ): 17.6% Spend 30% or More](homeowner-cost-burden-85213.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85213>
+- [Homeowner Cost Burden in ZIP Code 85215 (Mesa, AZ): 17.2% Spend 30% or More](homeowner-cost-burden-85215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85215>
+- [Homeowner Cost Burden in ZIP Code 85224 (Chandler, AZ)](homeowner-cost-burden-85224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85224>
+- [Homeowner Cost Burden in ZIP Code 85225 (Chandler, AZ)](homeowner-cost-burden-85225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85225>
+- [Homeowner Cost Burden in ZIP Code 85226 (Chandler, AZ)](homeowner-cost-burden-85226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85226>
+- [Homeowner Cost Burden in ZIP Code 85233 (Gilbert, AZ): 19.7% Spend 30% or More](homeowner-cost-burden-85233.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85233>
+- [Homeowner Cost Burden in ZIP Code 85234 (Gilbert, AZ): 18.9% Spend 30% or More](homeowner-cost-burden-85234.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85234>
+- [Homeowner Cost Burden in ZIP Code 85249 (Chandler, AZ)](homeowner-cost-burden-85249.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85249>
+- [Homeowner Cost Burden in ZIP Code 85250 (Scottsdale, AZ)](homeowner-cost-burden-85250.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85250>
+- [Homeowner Cost Burden in ZIP Code 85253 (Paradise Valley, AZ)](homeowner-cost-burden-85253.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85253>
+- [Homeowner Cost Burden in ZIP Code 85254 (Scottsdale, AZ)](homeowner-cost-burden-85254.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85254>
+- [Homeowner Cost Burden in ZIP Code 85255 (Scottsdale, AZ)](homeowner-cost-burden-85255.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85255>
+- [Homeowner Cost Burden in ZIP Code 85257 (Scottsdale, AZ)](homeowner-cost-burden-85257.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85257>
+- [Homeowner Cost Burden in ZIP Code 85259 (Scottsdale, AZ)](homeowner-cost-burden-85259.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85259>
+- [Homeowner Cost Burden in ZIP Code 85266 (Scottsdale, AZ)](homeowner-cost-burden-85266.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85266>
+- [Homeowner Cost Burden in ZIP Code 85268 (Fountain Hills, AZ)](homeowner-cost-burden-85268.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85268>
+- [Homeowner Cost Burden in ZIP Code 85282 (Tempe, AZ): 17.9% Spend 30% or More](homeowner-cost-burden-85282.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85282>
+- [Homeowner Cost Burden in ZIP Code 85283 (Tempe, AZ): 19.5% Spend 30% or More](homeowner-cost-burden-85283.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85283>
+- [Homeowner Cost Burden in ZIP Code 85284 (Tempe, AZ): 13.9% Spend 30% or More](homeowner-cost-burden-85284.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85284>
+- [Homeowner Cost Burden in ZIP Code 85286 (Chandler, AZ)](homeowner-cost-burden-85286.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85286>
+- [Homeowner Cost Burden in ZIP Code 85295 (Gilbert, AZ): 18.0% Spend 30% or More](homeowner-cost-burden-85295.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85295>
+- [Homeowner Cost Burden in ZIP Code 85296 (Gilbert, AZ): 15.5% Spend 30% or More](homeowner-cost-burden-85296.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85296>
+- [Homeowner Cost Burden in ZIP Code 85297 (Gilbert, AZ): 18.0% Spend 30% or More](homeowner-cost-burden-85297.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85297>
+- [Homeowner Cost Burden in ZIP Code 85302 (Glendale, AZ)](homeowner-cost-burden-85302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85302>
+- [Homeowner Cost Burden in ZIP Code 85304 (Glendale, AZ)](homeowner-cost-burden-85304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85304>
+- [Homeowner Cost Burden in ZIP Code 85305 (Glendale, AZ)](homeowner-cost-burden-85305.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85305>
+- [Homeowner Cost Burden in ZIP Code 85307 (Glendale, AZ)](homeowner-cost-burden-85307.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85307>
+- [Homeowner Cost Burden in ZIP Code 85308 (Glendale, AZ)](homeowner-cost-burden-85308.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85308>
+- [Homeowner Cost Burden in ZIP Code 85321 (Ajo, AZ): 14.0% Spend 30% or More](homeowner-cost-burden-85321.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85321>
+- [Homeowner Cost Burden in ZIP Code 85331 (Cave Creek, AZ)](homeowner-cost-burden-85331.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85331>
+- [Homeowner Cost Burden in ZIP Code 85332 (Congress, AZ): 8.9% Spend 30% or More](homeowner-cost-burden-85332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85332>
+- [Homeowner Cost Burden in ZIP Code 85335 (El Mirage, AZ)](homeowner-cost-burden-85335.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85335>
+- [Homeowner Cost Burden in ZIP Code 85337 (Gila Bend, AZ)](homeowner-cost-burden-85337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85337>
+- [Homeowner Cost Burden in ZIP Code 85338 (Goodyear, AZ)](homeowner-cost-burden-85338.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85338>
+- [Homeowner Cost Burden in ZIP Code 85339 (Laveen, AZ): 22.5% Spend 30% or More](homeowner-cost-burden-85339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85339>
+- [Homeowner Cost Burden in ZIP Code 85340 (Litchfield Park, AZ)](homeowner-cost-burden-85340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85340>
+- [Homeowner Cost Burden in ZIP Code 85342 (Morristown, AZ)](homeowner-cost-burden-85342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85342>
+- [Homeowner Cost Burden in ZIP Code 85345 (Peoria, AZ): 25.2% Spend 30% or More](homeowner-cost-burden-85345.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85345>
+- [Homeowner Cost Burden in ZIP Code 85346 (Quartzsite, AZ)](homeowner-cost-burden-85346.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85346>
+- [Homeowner Cost Burden in ZIP Code 85349 (San Luis, AZ)](homeowner-cost-burden-85349.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85349>
+- [Homeowner Cost Burden in ZIP Code 85353 (Tolleson, AZ)](homeowner-cost-burden-85353.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85353>
+- [Homeowner Cost Burden in ZIP Code 85354 (Tonopah, AZ): 32.1% Spend 30% or More](homeowner-cost-burden-85354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85354>
+- [Homeowner Cost Burden in ZIP Code 85355 (Waddell, AZ): 23.4% Spend 30% or More](homeowner-cost-burden-85355.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85355>
+- [Homeowner Cost Burden in ZIP Code 85356 (Wellton, AZ): 13.4% Spend 30% or More](homeowner-cost-burden-85356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85356>
+- [Homeowner Cost Burden in ZIP Code 85363 (Youngtown, AZ)](homeowner-cost-burden-85363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85363>
+- [Homeowner Cost Burden in ZIP Code 85364 (Yuma, AZ): 19.0% Spend 30% or More](homeowner-cost-burden-85364.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85364>
+- [Homeowner Cost Burden in ZIP Code 85365 (Yuma, AZ): 21.7% Spend 30% or More](homeowner-cost-burden-85365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85365>
+- [Homeowner Cost Burden in ZIP Code 85367 (Yuma, AZ): 18.9% Spend 30% or More](homeowner-cost-burden-85367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85367>
+- [Homeowner Cost Burden in ZIP Code 85375 (Sun City West, AZ)](homeowner-cost-burden-85375.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85375>
+- [Homeowner Cost Burden in ZIP Code 85378 (Surprise, AZ)](homeowner-cost-burden-85378.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85378>
+- [Homeowner Cost Burden in ZIP Code 85379 (Surprise, AZ)](homeowner-cost-burden-85379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85379>
+- [Homeowner Cost Burden in ZIP Code 85382 (Peoria, AZ): 20.5% Spend 30% or More](homeowner-cost-burden-85382.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85382>
+- [Homeowner Cost Burden in ZIP Code 85388 (Surprise, AZ)](homeowner-cost-burden-85388.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85388>
+- [Homeowner Cost Burden in ZIP Code 85390 (Wickenburg, AZ)](homeowner-cost-burden-85390.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85390>
+- [Homeowner Cost Burden in ZIP Code 85396 (Buckeye, AZ): 23.1% Spend 30% or More](homeowner-cost-burden-85396.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85396>
+- [Homeowner Cost Burden in ZIP Code 85501 (Globe, AZ): 17.8% Spend 30% or More](homeowner-cost-burden-85501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85501>
+- [Homeowner Cost Burden in ZIP Code 85534 (Duncan, AZ): 7.5% Spend 30% or More](homeowner-cost-burden-85534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85534>
+- [Homeowner Cost Burden in ZIP Code 85539 (Miami, AZ): 21.6% Spend 30% or More](homeowner-cost-burden-85539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85539>
+- [Homeowner Cost Burden in ZIP Code 85543 (Pima, AZ): 5.9% Spend 30% or More](homeowner-cost-burden-85543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85543>
+- [Homeowner Cost Burden in ZIP Code 85546 (Safford, AZ): 23.3% Spend 30% or More](homeowner-cost-burden-85546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85546>
+- [Homeowner Cost Burden in ZIP Code 85553 (Tonto Basin, AZ)](homeowner-cost-burden-85553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85553>
+- [Homeowner Cost Burden in ZIP Code 85602 (Benson, AZ): 25.4% Spend 30% or More](homeowner-cost-burden-85602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85602>
+- [Homeowner Cost Burden in ZIP Code 85603 (Bisbee, AZ): 21.4% Spend 30% or More](homeowner-cost-burden-85603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85603>
+- [Homeowner Cost Burden in ZIP Code 85611 (Elgin, AZ): 25.2% Spend 30% or More](homeowner-cost-burden-85611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85611>
+- [Homeowner Cost Burden in ZIP Code 85614 (Green Valley, AZ)](homeowner-cost-burden-85614.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85614>
+- [Homeowner Cost Burden in ZIP Code 85616 (Huachuca City, AZ)](homeowner-cost-burden-85616.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85616>
+- [Homeowner Cost Burden in ZIP Code 85622 (Green Valley, AZ)](homeowner-cost-burden-85622.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85622>
+- [Homeowner Cost Burden in ZIP Code 85629 (Sahuarita, AZ)](homeowner-cost-burden-85629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85629>
+- [Homeowner Cost Burden in ZIP Code 85630 (Saint David, AZ)](homeowner-cost-burden-85630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85630>
+- [Homeowner Cost Burden in ZIP Code 85631 (San Manuel, AZ)](homeowner-cost-burden-85631.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85631>
+- [Homeowner Cost Burden in ZIP Code 85635 (Sierra Vista, AZ)](homeowner-cost-burden-85635.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85635>
+- [Homeowner Cost Burden in ZIP Code 85638 (Tombstone, AZ)](homeowner-cost-burden-85638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85638>
+- [Homeowner Cost Burden in ZIP Code 85643 (Willcox, AZ): 18.1% Spend 30% or More](homeowner-cost-burden-85643.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85643>
+- [Homeowner Cost Burden in ZIP Code 85646 (Tubac, AZ): 19.1% Spend 30% or More](homeowner-cost-burden-85646.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85646>
+- [Homeowner Cost Burden in ZIP Code 85653 (Marana, AZ): 22.3% Spend 30% or More](homeowner-cost-burden-85653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85653>
+- [Homeowner Cost Burden in ZIP Code 85658 (Marana, AZ): 20.0% Spend 30% or More](homeowner-cost-burden-85658.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85658>
+- [Homeowner Cost Burden in ZIP Code 85701 (Tucson, AZ): 16.1% Spend 30% or More](homeowner-cost-burden-85701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85701>
+- [Homeowner Cost Burden in ZIP Code 85705 (Tucson, AZ): 33.3% Spend 30% or More](homeowner-cost-burden-85705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85705>
+- [Homeowner Cost Burden in ZIP Code 85706 (Tucson, AZ): 27.8% Spend 30% or More](homeowner-cost-burden-85706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85706>
+- [Homeowner Cost Burden in ZIP Code 85710 (Tucson, AZ): 22.6% Spend 30% or More](homeowner-cost-burden-85710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85710>
+- [Homeowner Cost Burden in ZIP Code 85711 (Tucson, AZ): 21.7% Spend 30% or More](homeowner-cost-burden-85711.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85711>
+- [Homeowner Cost Burden in ZIP Code 85712 (Tucson, AZ): 23.5% Spend 30% or More](homeowner-cost-burden-85712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85712>
+- [Homeowner Cost Burden in ZIP Code 85713 (Tucson, AZ): 31.4% Spend 30% or More](homeowner-cost-burden-85713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85713>
+- [Homeowner Cost Burden in ZIP Code 85714 (Tucson, AZ): 21.3% Spend 30% or More](homeowner-cost-burden-85714.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85714>
+- [Homeowner Cost Burden in ZIP Code 85716 (Tucson, AZ): 22.0% Spend 30% or More](homeowner-cost-burden-85716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85716>
+- [Homeowner Cost Burden in ZIP Code 85730 (Tucson, AZ): 27.8% Spend 30% or More](homeowner-cost-burden-85730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85730>
+- [Homeowner Cost Burden in ZIP Code 85735 (Tucson, AZ): 17.5% Spend 30% or More](homeowner-cost-burden-85735.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85735>
+- [Homeowner Cost Burden in ZIP Code 85739 (Tucson, AZ): 24.6% Spend 30% or More](homeowner-cost-burden-85739.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85739>
+- [Homeowner Cost Burden in ZIP Code 85741 (Tucson, AZ): 22.7% Spend 30% or More](homeowner-cost-burden-85741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85741>
+- [Homeowner Cost Burden in ZIP Code 85742 (Tucson, AZ): 20.5% Spend 30% or More](homeowner-cost-burden-85742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85742>
+- [Homeowner Cost Burden in ZIP Code 85745 (Tucson, AZ): 22.3% Spend 30% or More](homeowner-cost-burden-85745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85745>
+- [Homeowner Cost Burden in ZIP Code 85746 (Tucson, AZ): 21.7% Spend 30% or More](homeowner-cost-burden-85746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85746>
+- [Homeowner Cost Burden in ZIP Code 85747 (Tucson, AZ): 16.9% Spend 30% or More](homeowner-cost-burden-85747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85747>
+- [Homeowner Cost Burden in ZIP Code 85749 (Tucson, AZ): 18.2% Spend 30% or More](homeowner-cost-burden-85749.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85749>
+- [Homeowner Cost Burden in ZIP Code 85755 (Tucson, AZ): 13.9% Spend 30% or More](homeowner-cost-burden-85755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85755>
+- [Homeowner Cost Burden in ZIP Code 85924 (Concho, AZ): 29.6% Spend 30% or More](homeowner-cost-burden-85924.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85924>
+- [Homeowner Cost Burden in ZIP Code 85925 (Eagar, AZ): 11.5% Spend 30% or More](homeowner-cost-burden-85925.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85925>
+- [Homeowner Cost Burden in ZIP Code 85929 (Lakeside, AZ)](homeowner-cost-burden-85929.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85929>
+- [Homeowner Cost Burden in ZIP Code 85935 (Pinetop, AZ): 19.1% Spend 30% or More](homeowner-cost-burden-85935.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85935>
+- [Homeowner Cost Burden in ZIP Code 85936 (Saint Johns, AZ)](homeowner-cost-burden-85936.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85936>
+- [Homeowner Cost Burden in ZIP Code 85938 (Springerville, AZ)](homeowner-cost-burden-85938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85938>
+- [Homeowner Cost Burden in ZIP Code 85941 (Whiteriver, AZ)](homeowner-cost-burden-85941.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/85941>
+- [Homeowner Cost Burden in ZIP Code 86005 (Flagstaff, AZ)](homeowner-cost-burden-86005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86005>
+- [Homeowner Cost Burden in ZIP Code 86015 (Bellemont, AZ)](homeowner-cost-burden-86015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86015>
+- [Homeowner Cost Burden in ZIP Code 86018 (Parks, AZ): 22.9% Spend 30% or More](homeowner-cost-burden-86018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86018>
+- [Homeowner Cost Burden in ZIP Code 86024 (Happy Jack, AZ)](homeowner-cost-burden-86024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86024>
+- [Homeowner Cost Burden in ZIP Code 86025 (Holbrook, AZ)](homeowner-cost-burden-86025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86025>
+- [Homeowner Cost Burden in ZIP Code 86040 (Page, AZ): 7.3% Spend 30% or More](homeowner-cost-burden-86040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86040>
+- [Homeowner Cost Burden in ZIP Code 86045 (Tuba City, AZ)](homeowner-cost-burden-86045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86045>
+- [Homeowner Cost Burden in ZIP Code 86053 (Kaibeto, AZ): 16.3% Spend 30% or More](homeowner-cost-burden-86053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86053>
+- [Homeowner Cost Burden in ZIP Code 86301 (Prescott, AZ)](homeowner-cost-burden-86301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86301>
+- [Homeowner Cost Burden in ZIP Code 86303 (Prescott, AZ)](homeowner-cost-burden-86303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86303>
+- [Homeowner Cost Burden in ZIP Code 86315 (Prescott Valley, AZ)](homeowner-cost-burden-86315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86315>
+- [Homeowner Cost Burden in ZIP Code 86320 (Ash Fork, AZ)](homeowner-cost-burden-86320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86320>
+- [Homeowner Cost Burden in ZIP Code 86323 (Chino Valley, AZ)](homeowner-cost-burden-86323.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86323>
+- [Homeowner Cost Burden in ZIP Code 86325 (Cornville, AZ)](homeowner-cost-burden-86325.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86325>
+- [Homeowner Cost Burden in ZIP Code 86332 (Kirkland, AZ)](homeowner-cost-burden-86332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86332>
+- [Homeowner Cost Burden in ZIP Code 86333 (Mayer, AZ): 30.4% Spend 30% or More](homeowner-cost-burden-86333.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86333>
+- [Homeowner Cost Burden in ZIP Code 86334 (Paulden, AZ): 29.3% Spend 30% or More](homeowner-cost-burden-86334.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86334>
+- [Homeowner Cost Burden in ZIP Code 86336 (Sedona, AZ): 35.2% Spend 30% or More](homeowner-cost-burden-86336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86336>
+- [Homeowner Cost Burden in ZIP Code 86337 (Seligman, AZ)](homeowner-cost-burden-86337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86337>
+- [Homeowner Cost Burden in ZIP Code 86401 (Kingman, AZ): 18.7% Spend 30% or More](homeowner-cost-burden-86401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86401>
+- [Homeowner Cost Burden in ZIP Code 86404 (Lake Havasu City, AZ)](homeowner-cost-burden-86404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86404>
+- [Homeowner Cost Burden in ZIP Code 86413 (Golden Valley, AZ)](homeowner-cost-burden-86413.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86413>
+- [Homeowner Cost Burden in ZIP Code 86426 (Fort Mohave, AZ)](homeowner-cost-burden-86426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86426>
+- [Homeowner Cost Burden in ZIP Code 86429 (Bullhead City, AZ)](homeowner-cost-burden-86429.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86429>
+- [Homeowner Cost Burden in ZIP Code 86436 (Topock, AZ): 16.1% Spend 30% or More](homeowner-cost-burden-86436.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86436>
+- [Homeowner Cost Burden in ZIP Code 86440 (Mohave Valley, AZ)](homeowner-cost-burden-86440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86440>
+- [Homeowner Cost Burden in ZIP Code 86442 (Bullhead City, AZ)](homeowner-cost-burden-86442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86442>
+- [Homeowner Cost Burden in ZIP Code 86503 (Chinle, AZ): 11.0% Spend 30% or More](homeowner-cost-burden-86503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86503>
+- [Homeowner Cost Burden in ZIP Code 86507 (Lukachukai, AZ)](homeowner-cost-burden-86507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86507>
+- [Homeowner Cost Burden in ZIP Code 86510 (Pinon, AZ): 13.2% Spend 30% or More](homeowner-cost-burden-86510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86510>
+- [Homeowner Cost Burden in ZIP Code 86511 (Saint Michaels, AZ)](homeowner-cost-burden-86511.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86511>
+- [Homeowner Cost Burden in ZIP Code 86514 (Teec Nos Pos, AZ)](homeowner-cost-burden-86514.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86514>
+- [Homeowner Cost Burden in ZIP Code 86515 (Window Rock, NM)](homeowner-cost-burden-86515.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/86515>
+- [Homeowner Cost Burden in ZIP Code 87001 (Algodones, NM)](homeowner-cost-burden-87001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87001>
+- [Homeowner Cost Burden in ZIP Code 87002 (Belen, NM): 23.3% Spend 30% or More](homeowner-cost-burden-87002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87002>
+- [Homeowner Cost Burden in ZIP Code 87004 (Bernalillo, NM)](homeowner-cost-burden-87004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87004>
+- [Homeowner Cost Burden in ZIP Code 87008 (Cedar Crest, NM)](homeowner-cost-burden-87008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87008>
+- [Homeowner Cost Burden in ZIP Code 87013 (Cuba, NM): 13.4% Spend 30% or More](homeowner-cost-burden-87013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87013>
+- [Homeowner Cost Burden in ZIP Code 87015 (Edgewood, NM)](homeowner-cost-burden-87015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87015>
+- [Homeowner Cost Burden in ZIP Code 87020 (Grants, NM): 22.1% Spend 30% or More](homeowner-cost-burden-87020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87020>
+- [Homeowner Cost Burden in ZIP Code 87024 (Jemez Pueblo, NM)](homeowner-cost-burden-87024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87024>
+- [Homeowner Cost Burden in ZIP Code 87025 (Jemez Springs, NM)](homeowner-cost-burden-87025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87025>
+- [Homeowner Cost Burden in ZIP Code 87031 (Los Lunas, NM)](homeowner-cost-burden-87031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87031>
+- [Homeowner Cost Burden in ZIP Code 87034 (Pueblo Of Acoma, NM)](homeowner-cost-burden-87034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87034>
+- [Homeowner Cost Burden in ZIP Code 87042 (Peralta, NM): 23.7% Spend 30% or More](homeowner-cost-burden-87042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87042>
+- [Homeowner Cost Burden in ZIP Code 87043 (Placitas, NM)](homeowner-cost-burden-87043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87043>
+- [Homeowner Cost Burden in ZIP Code 87048 (Corrales, NM)](homeowner-cost-burden-87048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87048>
+- [Homeowner Cost Burden in ZIP Code 87059 (Tijeras, NM): 29.4% Spend 30% or More](homeowner-cost-burden-87059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87059>
+- [Homeowner Cost Burden in ZIP Code 87062 (Veguita, NM): 19.6% Spend 30% or More](homeowner-cost-burden-87062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87062>
+- [Homeowner Cost Burden in ZIP Code 87104 (Albuquerque, NM)](homeowner-cost-burden-87104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87104>
+- [Homeowner Cost Burden in ZIP Code 87105 (Albuquerque, NM)](homeowner-cost-burden-87105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87105>
+- [Homeowner Cost Burden in ZIP Code 87106 (Albuquerque, NM)](homeowner-cost-burden-87106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87106>
+- [Homeowner Cost Burden in ZIP Code 87107 (Albuquerque, NM)](homeowner-cost-burden-87107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87107>
+- [Homeowner Cost Burden in ZIP Code 87108 (Albuquerque, NM)](homeowner-cost-burden-87108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87108>
+- [Homeowner Cost Burden in ZIP Code 87109 (Albuquerque, NM)](homeowner-cost-burden-87109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87109>
+- [Homeowner Cost Burden in ZIP Code 87110 (Albuquerque, NM)](homeowner-cost-burden-87110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87110>
+- [Homeowner Cost Burden in ZIP Code 87112 (Albuquerque, NM)](homeowner-cost-burden-87112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87112>
+- [Homeowner Cost Burden in ZIP Code 87113 (Albuquerque, NM)](homeowner-cost-burden-87113.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87113>
+- [Homeowner Cost Burden in ZIP Code 87122 (Albuquerque, NM)](homeowner-cost-burden-87122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87122>
+- [Homeowner Cost Burden in ZIP Code 87123 (Albuquerque, NM)](homeowner-cost-burden-87123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87123>
+- [Homeowner Cost Burden in ZIP Code 87124 (Rio Rancho, NM)](homeowner-cost-burden-87124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87124>
+- [Homeowner Cost Burden in ZIP Code 87144 (Rio Rancho, NM)](homeowner-cost-burden-87144.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87144>
+- [Homeowner Cost Burden in ZIP Code 87301 (Gallup, NM): 19.7% Spend 30% or More](homeowner-cost-burden-87301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87301>
+- [Homeowner Cost Burden in ZIP Code 87311 (Church Rock, NM)](homeowner-cost-burden-87311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87311>
+- [Homeowner Cost Burden in ZIP Code 87323 (Thoreau, NM): 5.9% Spend 30% or More](homeowner-cost-burden-87323.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87323>
+- [Homeowner Cost Burden in ZIP Code 87327 (Zuni, NM): 12.2% Spend 30% or More](homeowner-cost-burden-87327.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87327>
+- [Homeowner Cost Burden in ZIP Code 87375 (Yatahey, NM): 9.8% Spend 30% or More](homeowner-cost-burden-87375.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87375>
+- [Homeowner Cost Burden in ZIP Code 87410 (Aztec, NM): 23.4% Spend 30% or More](homeowner-cost-burden-87410.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87410>
+- [Homeowner Cost Burden in ZIP Code 87413 (Bloomfield, NM)](homeowner-cost-burden-87413.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87413>
+- [Homeowner Cost Burden in ZIP Code 87415 (Flora Vista, NM)](homeowner-cost-burden-87415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87415>
+- [Homeowner Cost Burden in ZIP Code 87416 (Fruitland, NM)](homeowner-cost-burden-87416.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87416>
+- [Homeowner Cost Burden in ZIP Code 87417 (Kirtland, NM)](homeowner-cost-burden-87417.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87417>
+- [Homeowner Cost Burden in ZIP Code 87420 (Shiprock, NM)](homeowner-cost-burden-87420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87420>
+- [Homeowner Cost Burden in ZIP Code 87501 (Santa Fe, NM)](homeowner-cost-burden-87501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87501>
+- [Homeowner Cost Burden in ZIP Code 87507 (Santa Fe, NM)](homeowner-cost-burden-87507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87507>
+- [Homeowner Cost Burden in ZIP Code 87508 (Santa Fe, NM)](homeowner-cost-burden-87508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87508>
+- [Homeowner Cost Burden in ZIP Code 87511 (Alcalde, NM): 12.0% Spend 30% or More](homeowner-cost-burden-87511.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87511>
+- [Homeowner Cost Burden in ZIP Code 87513 (Arroyo Hondo, NM)](homeowner-cost-burden-87513.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87513>
+- [Homeowner Cost Burden in ZIP Code 87520 (Chama, NM): 43.9% Spend 30% or More](homeowner-cost-burden-87520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87520>
+- [Homeowner Cost Burden in ZIP Code 87522 (Chimayo, NM): 13.1% Spend 30% or More](homeowner-cost-burden-87522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87522>
+- [Homeowner Cost Burden in ZIP Code 87535 (Glorieta, NM)](homeowner-cost-burden-87535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87535>
+- [Homeowner Cost Burden in ZIP Code 87544 (Los Alamos, NM)](homeowner-cost-burden-87544.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87544>
+- [Homeowner Cost Burden in ZIP Code 87547 (White Rock, NM)](homeowner-cost-burden-87547.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87547>
+- [Homeowner Cost Burden in ZIP Code 87552 (Pecos, NM): 18.8% Spend 30% or More](homeowner-cost-burden-87552.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87552>
+- [Homeowner Cost Burden in ZIP Code 87557 (Ranchos De Taos, NM)](homeowner-cost-burden-87557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87557>
+- [Homeowner Cost Burden in ZIP Code 87566 (Ohkay Owingeh, NM)](homeowner-cost-burden-87566.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87566>
+- [Homeowner Cost Burden in ZIP Code 87567 (Santa Cruz, NM)](homeowner-cost-burden-87567.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87567>
+- [Homeowner Cost Burden in ZIP Code 87571 (Taos, NM): 22.1% Spend 30% or More](homeowner-cost-burden-87571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87571>
+- [Homeowner Cost Burden in ZIP Code 87701 (Las Vegas, NM)](homeowner-cost-burden-87701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87701>
+- [Homeowner Cost Burden in ZIP Code 87710 (Angel Fire, NM)](homeowner-cost-burden-87710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87710>
+- [Homeowner Cost Burden in ZIP Code 87740 (Raton, NM): 24.4% Spend 30% or More](homeowner-cost-burden-87740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87740>
+- [Homeowner Cost Burden in ZIP Code 87745 (Sapello, NM): 30.8% Spend 30% or More](homeowner-cost-burden-87745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87745>
+- [Homeowner Cost Burden in ZIP Code 87801 (Socorro, NM): 15.0% Spend 30% or More](homeowner-cost-burden-87801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87801>
+- [Homeowner Cost Burden in ZIP Code 87825 (Magdalena, NM)](homeowner-cost-burden-87825.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87825>
+- [Homeowner Cost Burden in ZIP Code 87937 (Hatch, NM): 15.8% Spend 30% or More](homeowner-cost-burden-87937.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/87937>
+- [Homeowner Cost Burden in ZIP Code 88001 (Las Cruces, NM)](homeowner-cost-burden-88001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88001>
+- [Homeowner Cost Burden in ZIP Code 88005 (Las Cruces, NM)](homeowner-cost-burden-88005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88005>
+- [Homeowner Cost Burden in ZIP Code 88012 (Las Cruces, NM)](homeowner-cost-burden-88012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88012>
+- [Homeowner Cost Burden in ZIP Code 88021 (Anthony, NM): 18.3% Spend 30% or More](homeowner-cost-burden-88021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88021>
+- [Homeowner Cost Burden in ZIP Code 88030 (Deming, NM): 18.9% Spend 30% or More](homeowner-cost-burden-88030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88030>
+- [Homeowner Cost Burden in ZIP Code 88044 (La Mesa, NM): 24.5% Spend 30% or More](homeowner-cost-burden-88044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88044>
+- [Homeowner Cost Burden in ZIP Code 88061 (Silver City, NM)](homeowner-cost-burden-88061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88061>
+- [Homeowner Cost Burden in ZIP Code 88063 (Sunland Park, NM)](homeowner-cost-burden-88063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88063>
+- [Homeowner Cost Burden in ZIP Code 88072 (Vado, NM): 11.5% Spend 30% or More](homeowner-cost-burden-88072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88072>
+- [Homeowner Cost Burden in ZIP Code 88081 (Chaparral, NM)](homeowner-cost-burden-88081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88081>
+- [Homeowner Cost Burden in ZIP Code 88119 (Fort Sumner, NM)](homeowner-cost-burden-88119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88119>
+- [Homeowner Cost Burden in ZIP Code 88130 (Portales, NM)](homeowner-cost-burden-88130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88130>
+- [Homeowner Cost Burden in ZIP Code 88201 (Roswell, NM): 21.6% Spend 30% or More](homeowner-cost-burden-88201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88201>
+- [Homeowner Cost Burden in ZIP Code 88220 (Carlsbad, NM)](homeowner-cost-burden-88220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88220>
+- [Homeowner Cost Burden in ZIP Code 88230 (Dexter, NM): 27.5% Spend 30% or More](homeowner-cost-burden-88230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88230>
+- [Homeowner Cost Burden in ZIP Code 88231 (Eunice, NM): 9.4% Spend 30% or More](homeowner-cost-burden-88231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88231>
+- [Homeowner Cost Burden in ZIP Code 88240 (Hobbs, NM): 17.8% Spend 30% or More](homeowner-cost-burden-88240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88240>
+- [Homeowner Cost Burden in ZIP Code 88242 (Hobbs, NM): 17.5% Spend 30% or More](homeowner-cost-burden-88242.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88242>
+- [Homeowner Cost Burden in ZIP Code 88252 (Jal, NM): 14.5% Spend 30% or More](homeowner-cost-burden-88252.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88252>
+- [Homeowner Cost Burden in ZIP Code 88256 (Loving, NM): 16.3% Spend 30% or More](homeowner-cost-burden-88256.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88256>
+- [Homeowner Cost Burden in ZIP Code 88260 (Lovington, NM)](homeowner-cost-burden-88260.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88260>
+- [Homeowner Cost Burden in ZIP Code 88310 (Alamogordo, NM)](homeowner-cost-burden-88310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88310>
+- [Homeowner Cost Burden in ZIP Code 88312 (Alto, NM): 25.4% Spend 30% or More](homeowner-cost-burden-88312.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88312>
+- [Homeowner Cost Burden in ZIP Code 88317 (Cloudcroft, NM)](homeowner-cost-burden-88317.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88317>
+- [Homeowner Cost Burden in ZIP Code 88346 (Ruidoso Downs, NM)](homeowner-cost-burden-88346.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88346>
+- [Homeowner Cost Burden in ZIP Code 88352 (Tularosa, NM)](homeowner-cost-burden-88352.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88352>
+- [Homeowner Cost Burden in ZIP Code 88415 (Clayton, NM): 25.8% Spend 30% or More](homeowner-cost-burden-88415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/88415>
+- [Homeowner Cost Burden in ZIP Code 89002 (Henderson, NV)](homeowner-cost-burden-89002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89002>
+- [Homeowner Cost Burden in ZIP Code 89005 (Boulder City, NV)](homeowner-cost-burden-89005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89005>
+- [Homeowner Cost Burden in ZIP Code 89014 (Henderson, NV)](homeowner-cost-burden-89014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89014>
+- [Homeowner Cost Burden in ZIP Code 89015 (Henderson, NV)](homeowner-cost-burden-89015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89015>
+- [Homeowner Cost Burden in ZIP Code 89019 (Jean, NV): 17.2% Spend 30% or More](homeowner-cost-burden-89019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89019>
+- [Homeowner Cost Burden in ZIP Code 89021 (Logandale, NV)](homeowner-cost-burden-89021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89021>
+- [Homeowner Cost Burden in ZIP Code 89027 (Mesquite, NV)](homeowner-cost-burden-89027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89027>
+- [Homeowner Cost Burden in ZIP Code 89030 (North Las Vegas, NV)](homeowner-cost-burden-89030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89030>
+- [Homeowner Cost Burden in ZIP Code 89031 (North Las Vegas, NV)](homeowner-cost-burden-89031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89031>
+- [Homeowner Cost Burden in ZIP Code 89032 (North Las Vegas, NV)](homeowner-cost-burden-89032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89032>
+- [Homeowner Cost Burden in ZIP Code 89034 (Mesquite, NV)](homeowner-cost-burden-89034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89034>
+- [Homeowner Cost Burden in ZIP Code 89044 (Henderson, NV)](homeowner-cost-burden-89044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89044>
+- [Homeowner Cost Burden in ZIP Code 89045 (Round Mountain, NV)](homeowner-cost-burden-89045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89045>
+- [Homeowner Cost Burden in ZIP Code 89052 (Henderson, NV)](homeowner-cost-burden-89052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89052>
+- [Homeowner Cost Burden in ZIP Code 89060 (Pahrump, NV): 28.0% Spend 30% or More](homeowner-cost-burden-89060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89060>
+- [Homeowner Cost Burden in ZIP Code 89085 (North Las Vegas, NV)](homeowner-cost-burden-89085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89085>
+- [Homeowner Cost Burden in ZIP Code 89086 (North Las Vegas, NV)](homeowner-cost-burden-89086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89086>
+- [Homeowner Cost Burden in ZIP Code 89101 (Las Vegas, NV)](homeowner-cost-burden-89101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89101>
+- [Homeowner Cost Burden in ZIP Code 89102 (Las Vegas, NV)](homeowner-cost-burden-89102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89102>
+- [Homeowner Cost Burden in ZIP Code 89103 (Las Vegas, NV)](homeowner-cost-burden-89103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89103>
+- [Homeowner Cost Burden in ZIP Code 89104 (Las Vegas, NV)](homeowner-cost-burden-89104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89104>
+- [Homeowner Cost Burden in ZIP Code 89106 (Las Vegas, NV)](homeowner-cost-burden-89106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89106>
+- [Homeowner Cost Burden in ZIP Code 89107 (Las Vegas, NV)](homeowner-cost-burden-89107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89107>
+- [Homeowner Cost Burden in ZIP Code 89109 (Las Vegas, NV)](homeowner-cost-burden-89109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89109>
+- [Homeowner Cost Burden in ZIP Code 89110 (Las Vegas, NV)](homeowner-cost-burden-89110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89110>
+- [Homeowner Cost Burden in ZIP Code 89113 (Las Vegas, NV)](homeowner-cost-burden-89113.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89113>
+- [Homeowner Cost Burden in ZIP Code 89118 (Las Vegas, NV)](homeowner-cost-burden-89118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89118>
+- [Homeowner Cost Burden in ZIP Code 89119 (Las Vegas, NV)](homeowner-cost-burden-89119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89119>
+- [Homeowner Cost Burden in ZIP Code 89120 (Las Vegas, NV)](homeowner-cost-burden-89120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89120>
+- [Homeowner Cost Burden in ZIP Code 89121 (Las Vegas, NV)](homeowner-cost-burden-89121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89121>
+- [Homeowner Cost Burden in ZIP Code 89122 (Las Vegas, NV)](homeowner-cost-burden-89122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89122>
+- [Homeowner Cost Burden in ZIP Code 89123 (Las Vegas, NV)](homeowner-cost-burden-89123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89123>
+- [Homeowner Cost Burden in ZIP Code 89130 (Las Vegas, NV)](homeowner-cost-burden-89130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89130>
+- [Homeowner Cost Burden in ZIP Code 89131 (Las Vegas, NV)](homeowner-cost-burden-89131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89131>
+- [Homeowner Cost Burden in ZIP Code 89138 (Las Vegas, NV)](homeowner-cost-burden-89138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89138>
+- [Homeowner Cost Burden in ZIP Code 89139 (Las Vegas, NV)](homeowner-cost-burden-89139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89139>
+- [Homeowner Cost Burden in ZIP Code 89141 (Las Vegas, NV)](homeowner-cost-burden-89141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89141>
+- [Homeowner Cost Burden in ZIP Code 89142 (Las Vegas, NV)](homeowner-cost-burden-89142.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89142>
+- [Homeowner Cost Burden in ZIP Code 89143 (Las Vegas, NV)](homeowner-cost-burden-89143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89143>
+- [Homeowner Cost Burden in ZIP Code 89144 (Las Vegas, NV)](homeowner-cost-burden-89144.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89144>
+- [Homeowner Cost Burden in ZIP Code 89145 (Las Vegas, NV)](homeowner-cost-burden-89145.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89145>
+- [Homeowner Cost Burden in ZIP Code 89147 (Las Vegas, NV)](homeowner-cost-burden-89147.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89147>
+- [Homeowner Cost Burden in ZIP Code 89148 (Las Vegas, NV)](homeowner-cost-burden-89148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89148>
+- [Homeowner Cost Burden in ZIP Code 89169 (Las Vegas, NV)](homeowner-cost-burden-89169.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89169>
+- [Homeowner Cost Burden in ZIP Code 89178 (Las Vegas, NV)](homeowner-cost-burden-89178.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89178>
+- [Homeowner Cost Burden in ZIP Code 89179 (Las Vegas, NV)](homeowner-cost-burden-89179.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89179>
+- [Homeowner Cost Burden in ZIP Code 89183 (Las Vegas, NV)](homeowner-cost-burden-89183.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89183>
+- [Homeowner Cost Burden in ZIP Code 89403 (Dayton, NV): 25.2% Spend 30% or More](homeowner-cost-burden-89403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89403>
+- [Homeowner Cost Burden in ZIP Code 89406 (Fallon, NV): 20.5% Spend 30% or More](homeowner-cost-burden-89406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89406>
+- [Homeowner Cost Burden in ZIP Code 89410 (Gardnerville, NV)](homeowner-cost-burden-89410.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89410>
+- [Homeowner Cost Burden in ZIP Code 89415 (Hawthorne, NV)](homeowner-cost-burden-89415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89415>
+- [Homeowner Cost Burden in ZIP Code 89423 (Minden, NV): 22.1% Spend 30% or More](homeowner-cost-burden-89423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89423>
+- [Homeowner Cost Burden in ZIP Code 89431 (Sparks, NV): 21.3% Spend 30% or More](homeowner-cost-burden-89431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89431>
+- [Homeowner Cost Burden in ZIP Code 89433 (Sun Valley, NV)](homeowner-cost-burden-89433.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89433>
+- [Homeowner Cost Burden in ZIP Code 89439 (Verdi, NV): 32.2% Spend 30% or More](homeowner-cost-burden-89439.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89439>
+- [Homeowner Cost Burden in ZIP Code 89441 (Sparks, NV): 18.9% Spend 30% or More](homeowner-cost-burden-89441.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89441>
+- [Homeowner Cost Burden in ZIP Code 89445 (Winnemucca, NV)](homeowner-cost-burden-89445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89445>
+- [Homeowner Cost Burden in ZIP Code 89448 (Zephyr Cove, NV)](homeowner-cost-burden-89448.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89448>
+- [Homeowner Cost Burden in ZIP Code 89449 (Stateline, NV)](homeowner-cost-burden-89449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89449>
+- [Homeowner Cost Burden in ZIP Code 89451 (Incline Village, NV)](homeowner-cost-burden-89451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89451>
+- [Homeowner Cost Burden in ZIP Code 89460 (Gardnerville, NV)](homeowner-cost-burden-89460.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89460>
+- [Homeowner Cost Burden in ZIP Code 89502 (Reno, NV): 22.5% Spend 30% or More](homeowner-cost-burden-89502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89502>
+- [Homeowner Cost Burden in ZIP Code 89503 (Reno, NV): 22.3% Spend 30% or More](homeowner-cost-burden-89503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89503>
+- [Homeowner Cost Burden in ZIP Code 89506 (Reno, NV): 26.6% Spend 30% or More](homeowner-cost-burden-89506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89506>
+- [Homeowner Cost Burden in ZIP Code 89510 (Reno, NV): 15.7% Spend 30% or More](homeowner-cost-burden-89510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89510>
+- [Homeowner Cost Burden in ZIP Code 89511 (Reno, NV): 19.4% Spend 30% or More](homeowner-cost-burden-89511.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89511>
+- [Homeowner Cost Burden in ZIP Code 89512 (Reno, NV): 30.1% Spend 30% or More](homeowner-cost-burden-89512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89512>
+- [Homeowner Cost Burden in ZIP Code 89519 (Reno, NV): 15.3% Spend 30% or More](homeowner-cost-burden-89519.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89519>
+- [Homeowner Cost Burden in ZIP Code 89701 (Carson City, NV)](homeowner-cost-burden-89701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89701>
+- [Homeowner Cost Burden in ZIP Code 89704 (Washoe Valley, NV)](homeowner-cost-burden-89704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89704>
+- [Homeowner Cost Burden in ZIP Code 89706 (Carson City, NV)](homeowner-cost-burden-89706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89706>
+- [Homeowner Cost Burden in ZIP Code 89801 (Elko, NV): 23.0% Spend 30% or More](homeowner-cost-burden-89801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89801>
+- [Homeowner Cost Burden in ZIP Code 89815 (Spring Creek, NV)](homeowner-cost-burden-89815.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89815>
+- [Homeowner Cost Burden in ZIP Code 89820 (Battle Mountain, NV)](homeowner-cost-burden-89820.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/89820>
+- [Homeowner Cost Burden in ZIP Code 90001 (Los Angeles, CA)](homeowner-cost-burden-90001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90001>
+- [Homeowner Cost Burden in ZIP Code 90002 (Los Angeles, CA)](homeowner-cost-burden-90002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90002>
+- [Homeowner Cost Burden in ZIP Code 90003 (Los Angeles, CA)](homeowner-cost-burden-90003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90003>
+- [Homeowner Cost Burden in ZIP Code 90004 (Los Angeles, CA)](homeowner-cost-burden-90004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90004>
+- [Homeowner Cost Burden in ZIP Code 90006 (Los Angeles, CA)](homeowner-cost-burden-90006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90006>
+- [Homeowner Cost Burden in ZIP Code 90007 (Los Angeles, CA)](homeowner-cost-burden-90007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90007>
+- [Homeowner Cost Burden in ZIP Code 90010 (Los Angeles, CA)](homeowner-cost-burden-90010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90010>
+- [Homeowner Cost Burden in ZIP Code 90011 (Los Angeles, CA)](homeowner-cost-burden-90011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90011>
+- [Homeowner Cost Burden in ZIP Code 90013 (Los Angeles, CA)](homeowner-cost-burden-90013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90013>
+- [Homeowner Cost Burden in ZIP Code 90017 (Los Angeles, CA)](homeowner-cost-burden-90017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90017>
+- [Homeowner Cost Burden in ZIP Code 90018 (Los Angeles, CA)](homeowner-cost-burden-90018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90018>
+- [Homeowner Cost Burden in ZIP Code 90019 (Los Angeles, CA)](homeowner-cost-burden-90019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90019>
+- [Homeowner Cost Burden in ZIP Code 90022 (Los Angeles, CA)](homeowner-cost-burden-90022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90022>
+- [Homeowner Cost Burden in ZIP Code 90023 (Los Angeles, CA)](homeowner-cost-burden-90023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90023>
+- [Homeowner Cost Burden in ZIP Code 90025 (Los Angeles, CA)](homeowner-cost-burden-90025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90025>
+- [Homeowner Cost Burden in ZIP Code 90027 (Los Angeles, CA)](homeowner-cost-burden-90027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90027>
+- [Homeowner Cost Burden in ZIP Code 90031 (Los Angeles, CA)](homeowner-cost-burden-90031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90031>
+- [Homeowner Cost Burden in ZIP Code 90032 (Los Angeles, CA)](homeowner-cost-burden-90032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90032>
+- [Homeowner Cost Burden in ZIP Code 90033 (Los Angeles, CA)](homeowner-cost-burden-90033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90033>
+- [Homeowner Cost Burden in ZIP Code 90035 (Los Angeles, CA)](homeowner-cost-burden-90035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90035>
+- [Homeowner Cost Burden in ZIP Code 90036 (Los Angeles, CA)](homeowner-cost-burden-90036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90036>
+- [Homeowner Cost Burden in ZIP Code 90038 (Los Angeles, CA)](homeowner-cost-burden-90038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90038>
+- [Homeowner Cost Burden in ZIP Code 90040 (Los Angeles, CA)](homeowner-cost-burden-90040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90040>
+- [Homeowner Cost Burden in ZIP Code 90043 (Los Angeles, CA)](homeowner-cost-burden-90043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90043>
+- [Homeowner Cost Burden in ZIP Code 90044 (Los Angeles, CA)](homeowner-cost-burden-90044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90044>
+- [Homeowner Cost Burden in ZIP Code 90045 (Los Angeles, CA)](homeowner-cost-burden-90045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90045>
+- [Homeowner Cost Burden in ZIP Code 90046 (Los Angeles, CA)](homeowner-cost-burden-90046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90046>
+- [Homeowner Cost Burden in ZIP Code 90048 (Los Angeles, CA)](homeowner-cost-burden-90048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90048>
+- [Homeowner Cost Burden in ZIP Code 90049 (Los Angeles, CA)](homeowner-cost-burden-90049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90049>
+- [Homeowner Cost Burden in ZIP Code 90057 (Los Angeles, CA)](homeowner-cost-burden-90057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90057>
+- [Homeowner Cost Burden in ZIP Code 90061 (Los Angeles, CA)](homeowner-cost-burden-90061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90061>
+- [Homeowner Cost Burden in ZIP Code 90064 (Los Angeles, CA)](homeowner-cost-burden-90064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90064>
+- [Homeowner Cost Burden in ZIP Code 90065 (Los Angeles, CA)](homeowner-cost-burden-90065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90065>
+- [Homeowner Cost Burden in ZIP Code 90066 (Los Angeles, CA)](homeowner-cost-burden-90066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90066>
+- [Homeowner Cost Burden in ZIP Code 90068 (Los Angeles, CA)](homeowner-cost-burden-90068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90068>
+- [Homeowner Cost Burden in ZIP Code 90069 (West Hollywood, CA)](homeowner-cost-burden-90069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90069>
+- [Homeowner Cost Burden in ZIP Code 90094 (Playa Vista, CA)](homeowner-cost-burden-90094.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90094>
+- [Homeowner Cost Burden in ZIP Code 90211 (Beverly Hills, CA)](homeowner-cost-burden-90211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90211>
+- [Homeowner Cost Burden in ZIP Code 90221 (Compton, CA): 38.8% Spend 30% or More](homeowner-cost-burden-90221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90221>
+- [Homeowner Cost Burden in ZIP Code 90222 (Compton, CA): 40.3% Spend 30% or More](homeowner-cost-burden-90222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90222>
+- [Homeowner Cost Burden in ZIP Code 90230 (Culver City, CA)](homeowner-cost-burden-90230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90230>
+- [Homeowner Cost Burden in ZIP Code 90240 (Downey, CA): 36.2% Spend 30% or More](homeowner-cost-burden-90240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90240>
+- [Homeowner Cost Burden in ZIP Code 90241 (Downey, CA): 30.5% Spend 30% or More](homeowner-cost-burden-90241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90241>
+- [Homeowner Cost Burden in ZIP Code 90245 (El Segundo, CA)](homeowner-cost-burden-90245.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90245>
+- [Homeowner Cost Burden in ZIP Code 90248 (Gardena, CA): 36.2% Spend 30% or More](homeowner-cost-burden-90248.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90248>
+- [Homeowner Cost Burden in ZIP Code 90250 (Hawthorne, CA)](homeowner-cost-burden-90250.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90250>
+- [Homeowner Cost Burden in ZIP Code 90255 (Huntington Park, CA)](homeowner-cost-burden-90255.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90255>
+- [Homeowner Cost Burden in ZIP Code 90260 (Lawndale, CA)](homeowner-cost-burden-90260.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90260>
+- [Homeowner Cost Burden in ZIP Code 90262 (Lynwood, CA): 34.0% Spend 30% or More](homeowner-cost-burden-90262.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90262>
+- [Homeowner Cost Burden in ZIP Code 90265 (Malibu, CA): 43.2% Spend 30% or More](homeowner-cost-burden-90265.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90265>
+- [Homeowner Cost Burden in ZIP Code 90270 (Maywood, CA): 34.2% Spend 30% or More](homeowner-cost-burden-90270.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90270>
+- [Homeowner Cost Burden in ZIP Code 90272 (Pacific Palisades, CA)](homeowner-cost-burden-90272.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90272>
+- [Homeowner Cost Burden in ZIP Code 90275 (Rancho Palos Verdes, CA)](homeowner-cost-burden-90275.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90275>
+- [Homeowner Cost Burden in ZIP Code 90278 (Redondo Beach, CA)](homeowner-cost-burden-90278.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90278>
+- [Homeowner Cost Burden in ZIP Code 90292 (Marina Del Rey, CA)](homeowner-cost-burden-90292.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90292>
+- [Homeowner Cost Burden in ZIP Code 90293 (Playa Del Rey, CA)](homeowner-cost-burden-90293.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90293>
+- [Homeowner Cost Burden in ZIP Code 90301 (Inglewood, CA)](homeowner-cost-burden-90301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90301>

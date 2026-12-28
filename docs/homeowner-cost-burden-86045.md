@@ -1,0 +1,110 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 86045 (Tuba City, AZ)"
+description: "In ZIP Code 86045 (Tuba City, AZ), 14.4% of homeowners spend 30% or more of income on housing. That is 8.3 percentage points below the U.S. share (22."
+---
+
+# Homeowner Cost Burden in ZIP Code 86045 (Tuba City, AZ)
+
+In ZIP Code 86045 (Tuba City, AZ), 14.4% of homeowners spend 30% or more of income on housing. That is 8.3 percentage points below the U.S. share (22.7%).
+
+In ZIP Code 86045 (Tuba City, AZ), 14.4% of homeowners spend 30% or more of income on housing. That is 8.3 percentage points below the U.S. share (22.7%). It…
+
+In ZIP Code 86045 (Tuba City, AZ), 14.4% of homeowners spend 30% or more of income on housing. That is 8.3 percentage points below the U.S. share (22.7%).
+
+It also stands out on “20–29.9%”: 7.5%, against 19.2% nationwide.
+
+ZIP 86045 has the 37th lowest share of 294 Arizona ZIP codes.
+
+## How it compares
+
+ZIP 86045 14.4% Coconino County 20.3% Arizona 21.7% United States 22.7%
+
+## The full picture in ZIP 86045
+
+The dark line marks the U.S. share.
+
+Under 20% of income 78.1% 20–29.9% 7.5% 30–49.9% 6.1% 50% or more 8.3% Group Owner-occupied homes Share Arizona U.S.
+
+Under 20% of income 1,479 78.1% 60.1% 58.1%
+
+20–29.9% 142 7.5% 18.2% 19.2%
+
+30–49.9% 116 6.1% 12.2% 13.0%
+
+50% or more 157 8.3% 9.5% 9.7%
+
+## Where ZIP 86045 falls among Arizona ZIP codes
+
+Each bar counts Arizona ZIP codes. The purple bar is where ZIP 86045 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 329 Arizona ZIP codes with 1,000 or more residents, those with a higher share of workers in education and health care tend to have a lower share of homeowners spending 30% or more on housing (correlation -0.41). ZIP 86045's share of workers in education and health care is 51.8%. Going by that alone, you would expect its share of homeowners spending 30% or more on housing to be about 12.5%. It is 14.4%, close to what you would expect.
+
+↑ Share of homeowners spending 30% or more on housing (5.5% to 35.1%) Share of workers in education and health care (8.9% to 55.4%) → Each dot is one of the Arizona ZIP codes; 165 of 329 are drawn. The purple dot is ZIP 86045. Two things moving together does not mean one causes the other.
+
+## ZIP 86045's statistical twins
+
+We compared ZIP 86045 with 335 other Arizona ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 86510.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 86045 10,319 14.4%
+
+ZIP 86510 4,074 13.2%
+
+ZIP 86503 9,911 11.0%
+
+ZIP 85941 10,459 13.6%
+
+ZIP 86507 2,207 18.7%
+
+ZIP 86505 6,779 10.9%
+
+## What else is unusual about ZIP 86045
+
+Measure ZIP 86045 Against U.S. ZIP codes
+
+Share of households with only a smartphone 38.1% higher than about 99%
+
+Share of homeowners with no mortgage 95.2% higher than about 99%
+
+Share of workers in education and health care 51.8% higher than about 99%
+
+Income gap between owners and renters 0.67 times lower than about 99%
+
+Median home value $68,200 lower than about 99%
+
+Share of homes with nine or more rooms 0.9% lower than about 99%
+
+## Highest and lowest in Coconino County
+
+ZIP code Share of homeowners spending 30% or more on housing
+
+ZIP 86320 32.8%
+
+ZIP 86024 26.9%
+
+ZIP 86046 24.6%
+
+ZIP 86004 24.4%
+
+ZIP 86001 23.2%
+
+ZIP 86045 14.4%
+
+ZIP 86015 13.0%
+
+ZIP 86044 11.5%
+
+ZIP 86040 7.3%
+
+ZIP 86020 5.5%
+
+13 ZIP codes in Coconino County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/86045](https://www.aptologia.com/us/studies/homeowner-cost-burden/86045)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
