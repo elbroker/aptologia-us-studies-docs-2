@@ -22021,3 +22021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Homeowner Cost Burden in ZIP Code 25514 (Fort Gay, WV)](homeowner-cost-burden-25514.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25514>
 - [Homeowner Cost Burden in ZIP Code 25515 (Gallipolis Ferry, WV)](homeowner-cost-burden-25515.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25515>
 - [Homeowner Cost Burden in ZIP Code 25517 (Genoa, WV): 3.0% Spend 30% or More](homeowner-cost-burden-25517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25517>
+- [Homeowner Cost Burden in ZIP Code 25523 (Hamlin, WV): 4.6% Spend 30% or More](homeowner-cost-burden-25523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25523>
+- [Homeowner Cost Burden in ZIP Code 25524 (Harts, WV): 26.8% Spend 30% or More](homeowner-cost-burden-25524.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25524>
+- [Homeowner Cost Burden in ZIP Code 25530 (Kenova, WV): 8.3% Spend 30% or More](homeowner-cost-burden-25530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25530>
+- [Homeowner Cost Burden in ZIP Code 25535 (Lavalette, WV)](homeowner-cost-burden-25535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25535>
+- [Homeowner Cost Burden in ZIP Code 25537 (Lesage, WV): 17.6% Spend 30% or More](homeowner-cost-burden-25537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25537>
+- [Homeowner Cost Burden in ZIP Code 25541 (Milton, WV): 17.8% Spend 30% or More](homeowner-cost-burden-25541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25541>
+- [Homeowner Cost Burden in ZIP Code 25545 (Ona, WV): 3.0% Spend 30% or More](homeowner-cost-burden-25545.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25545>
+- [Homeowner Cost Burden in ZIP Code 25550 (Point Pleasant, WV)](homeowner-cost-burden-25550.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25550>
+- [Homeowner Cost Burden in ZIP Code 25557 (Ranger, WV): 13.1% Spend 30% or More](homeowner-cost-burden-25557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25557>
+- [Homeowner Cost Burden in ZIP Code 25559 (Salt Rock, WV)](homeowner-cost-burden-25559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25559>
+- [Homeowner Cost Burden in ZIP Code 25560 (Scott Depot, WV)](homeowner-cost-burden-25560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25560>
+- [Homeowner Cost Burden in ZIP Code 25570 (Wayne, WV): 7.8% Spend 30% or More](homeowner-cost-burden-25570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25570>
+- [Homeowner Cost Burden in ZIP Code 25601 (Logan, WV): 15.2% Spend 30% or More](homeowner-cost-burden-25601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25601>
+- [Homeowner Cost Burden in ZIP Code 25621 (Gilbert, WV): 6.6% Spend 30% or More](homeowner-cost-burden-25621.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25621>
+- [Homeowner Cost Burden in ZIP Code 25652 (Whitman, WV): 25.8% Spend 30% or More](homeowner-cost-burden-25652.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25652>
+- [Homeowner Cost Burden in ZIP Code 25661 (Williamson, WV)](homeowner-cost-burden-25661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25661>
+- [Homeowner Cost Burden in ZIP Code 25670 (Delbarton, WV)](homeowner-cost-burden-25670.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25670>
+- [Homeowner Cost Burden in ZIP Code 25674 (Kermit, WV): 30.2% Spend 30% or More](homeowner-cost-burden-25674.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25674>
+- [Homeowner Cost Burden in ZIP Code 25701 (Huntington, WV)](homeowner-cost-burden-25701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25701>
+- [Homeowner Cost Burden in ZIP Code 25704 (Huntington, WV)](homeowner-cost-burden-25704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25704>
+- [Homeowner Cost Burden in ZIP Code 25705 (Huntington, WV)](homeowner-cost-burden-25705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25705>
+- [Homeowner Cost Burden in ZIP Code 25825 (Cool Ridge, WV)](homeowner-cost-burden-25825.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25825>
+- [Homeowner Cost Burden in ZIP Code 25827 (Crab Orchard, WV)](homeowner-cost-burden-25827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25827>
+- [Homeowner Cost Burden in ZIP Code 25832 (Daniels, WV): 18.0% Spend 30% or More](homeowner-cost-burden-25832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25832>
+- [Homeowner Cost Burden in ZIP Code 25840 (Fayetteville, WV)](homeowner-cost-burden-25840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25840>
+- [Homeowner Cost Burden in ZIP Code 25865 (Lester, WV): 27.4% Spend 30% or More](homeowner-cost-burden-25865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25865>
+- [Homeowner Cost Burden in ZIP Code 25878 (Midway, WV): 35.7% Spend 30% or More](homeowner-cost-burden-25878.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25878>
+- [Homeowner Cost Burden in ZIP Code 25880 (Mount Hope, WV)](homeowner-cost-burden-25880.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25880>
+- [Homeowner Cost Burden in ZIP Code 25882 (Mullens, WV): 10.8% Spend 30% or More](homeowner-cost-burden-25882.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25882>
+- [Homeowner Cost Burden in ZIP Code 25901 (Oak Hill, WV)](homeowner-cost-burden-25901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25901>
+- [Homeowner Cost Burden in ZIP Code 25917 (Scarbro, WV): 12.0% Spend 30% or More](homeowner-cost-burden-25917.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25917>
+- [Homeowner Cost Burden in ZIP Code 25918 (Shady Spring, WV)](homeowner-cost-burden-25918.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25918>
+- [Homeowner Cost Burden in ZIP Code 25951 (Hinton, WV): 16.6% Spend 30% or More](homeowner-cost-burden-25951.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25951>
+- [Homeowner Cost Burden in ZIP Code 25962 (Rainelle, WV)](homeowner-cost-burden-25962.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25962>
+- [Homeowner Cost Burden in ZIP Code 25969 (Jumping Branch, WV)](homeowner-cost-burden-25969.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25969>
+- [Homeowner Cost Burden in ZIP Code 25971 (Lerona, WV): 17.7% Spend 30% or More](homeowner-cost-burden-25971.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25971>
+- [Homeowner Cost Burden in ZIP Code 25976 (Meadow Bridge, WV)](homeowner-cost-burden-25976.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25976>
+- [Homeowner Cost Burden in ZIP Code 25984 (Rupert, WV): 11.3% Spend 30% or More](homeowner-cost-burden-25984.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25984>
+- [Homeowner Cost Burden in ZIP Code 26003 (Wheeling, WV)](homeowner-cost-burden-26003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26003>
+- [Homeowner Cost Burden in ZIP Code 26033 (Cameron, WV): 13.0% Spend 30% or More](homeowner-cost-burden-26033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26033>
+- [Homeowner Cost Burden in ZIP Code 26034 (Chester, WV): 13.9% Spend 30% or More](homeowner-cost-burden-26034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26034>
+- [Homeowner Cost Burden in ZIP Code 26035 (Colliers, WV)](homeowner-cost-burden-26035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26035>
+- [Homeowner Cost Burden in ZIP Code 26037 (Follansbee, WV)](homeowner-cost-burden-26037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26037>
+- [Homeowner Cost Burden in ZIP Code 26038 (Glen Dale, WV)](homeowner-cost-burden-26038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26038>
+- [Homeowner Cost Burden in ZIP Code 26041 (Moundsville, WV)](homeowner-cost-burden-26041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26041>
+- [Homeowner Cost Burden in ZIP Code 26047 (New Cumberland, WV)](homeowner-cost-burden-26047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26047>
+- [Homeowner Cost Burden in ZIP Code 26059 (Triadelphia, WV)](homeowner-cost-burden-26059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26059>
+- [Homeowner Cost Burden in ZIP Code 26062 (Weirton, WV): 13.7% Spend 30% or More](homeowner-cost-burden-26062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26062>
+- [Homeowner Cost Burden in ZIP Code 26104 (Parkersburg, WV)](homeowner-cost-burden-26104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26104>
+- [Homeowner Cost Burden in ZIP Code 26105 (Vienna, WV): 16.2% Spend 30% or More](homeowner-cost-burden-26105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26105>
+- [Homeowner Cost Burden in ZIP Code 26142 (Davisville, WV)](homeowner-cost-burden-26142.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26142>
+- [Homeowner Cost Burden in ZIP Code 26143 (Elizabeth, WV)](homeowner-cost-burden-26143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26143>
+- [Homeowner Cost Burden in ZIP Code 26147 (Grantsville, WV)](homeowner-cost-burden-26147.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26147>
+- [Homeowner Cost Burden in ZIP Code 26149 (Middlebourne, WV)](homeowner-cost-burden-26149.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26149>
+- [Homeowner Cost Burden in ZIP Code 26150 (Mineral Wells, WV)](homeowner-cost-burden-26150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26150>
+- [Homeowner Cost Burden in ZIP Code 26159 (Paden City, WV)](homeowner-cost-burden-26159.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26159>
+- [Homeowner Cost Burden in ZIP Code 26170 (Saint Marys, WV)](homeowner-cost-burden-26170.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26170>
+- [Homeowner Cost Burden in ZIP Code 26175 (Sistersville, WV)](homeowner-cost-burden-26175.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26175>
+- [Homeowner Cost Burden in ZIP Code 26180 (Walker, WV): 10.5% Spend 30% or More](homeowner-cost-burden-26180.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26180>
+- [Homeowner Cost Burden in ZIP Code 26181 (Washington, WV)](homeowner-cost-burden-26181.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26181>
+- [Homeowner Cost Burden in ZIP Code 26184 (Waverly, WV): 24.1% Spend 30% or More](homeowner-cost-burden-26184.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26184>
+- [Homeowner Cost Burden in ZIP Code 26187 (Williamstown, WV)](homeowner-cost-burden-26187.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26187>
+- [Homeowner Cost Burden in ZIP Code 26201 (Buckhannon, WV)](homeowner-cost-burden-26201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26201>
+- [Homeowner Cost Burden in ZIP Code 26205 (Craigsville, WV)](homeowner-cost-burden-26205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26205>
+- [Homeowner Cost Burden in ZIP Code 26206 (Cowen, WV): 9.4% Spend 30% or More](homeowner-cost-burden-26206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26206>
+- [Homeowner Cost Burden in ZIP Code 26218 (French Creek, WV)](homeowner-cost-burden-26218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26218>
+- [Homeowner Cost Burden in ZIP Code 26238 (Volga, WV): 12.1% Spend 30% or More](homeowner-cost-burden-26238.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26238>
+- [Homeowner Cost Burden in ZIP Code 26241 (Elkins, WV): 8.0% Spend 30% or More](homeowner-cost-burden-26241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26241>
+- [Homeowner Cost Burden in ZIP Code 26250 (Belington, WV)](homeowner-cost-burden-26250.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26250>
+- [Homeowner Cost Burden in ZIP Code 26253 (Beverly, WV): 3.8% Spend 30% or More](homeowner-cost-burden-26253.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26253>
+- [Homeowner Cost Burden in ZIP Code 26261 (Richwood, WV)](homeowner-cost-burden-26261.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26261>
+- [Homeowner Cost Burden in ZIP Code 26283 (Montrose, WV): 8.3% Spend 30% or More](homeowner-cost-burden-26283.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26283>
+- [Homeowner Cost Burden in ZIP Code 26287 (Parsons, WV): 16.6% Spend 30% or More](homeowner-cost-burden-26287.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26287>
+- [Homeowner Cost Burden in ZIP Code 26288 (Webster Springs, WV)](homeowner-cost-burden-26288.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26288>
+- [Homeowner Cost Burden in ZIP Code 26301 (Clarksburg, WV)](homeowner-cost-burden-26301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26301>
+- [Homeowner Cost Burden in ZIP Code 26330 (Bridgeport, WV)](homeowner-cost-burden-26330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26330>
+- [Homeowner Cost Burden in ZIP Code 26347 (Flemington, WV)](homeowner-cost-burden-26347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26347>
+- [Homeowner Cost Burden in ZIP Code 26351 (Glenville, WV)](homeowner-cost-burden-26351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26351>
+- [Homeowner Cost Burden in ZIP Code 26354 (Grafton, WV): 14.2% Spend 30% or More](homeowner-cost-burden-26354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26354>
+- [Homeowner Cost Burden in ZIP Code 26362 (Harrisville, WV)](homeowner-cost-burden-26362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26362>
+- [Homeowner Cost Burden in ZIP Code 26374 (Independence, WV)](homeowner-cost-burden-26374.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26374>
+- [Homeowner Cost Burden in ZIP Code 26378 (Jane Lew, WV)](homeowner-cost-burden-26378.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26378>
+- [Homeowner Cost Burden in ZIP Code 26385 (Lost Creek, WV)](homeowner-cost-burden-26385.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26385>
+- [Homeowner Cost Burden in ZIP Code 26386 (Lumberport, WV)](homeowner-cost-burden-26386.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26386>
+- [Homeowner Cost Burden in ZIP Code 26408 (Mount Clare, WV)](homeowner-cost-burden-26408.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26408>
+- [Homeowner Cost Burden in ZIP Code 26415 (Pennsboro, WV)](homeowner-cost-burden-26415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26415>
+- [Homeowner Cost Burden in ZIP Code 26426 (Salem, WV): 11.2% Spend 30% or More](homeowner-cost-burden-26426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26426>
+- [Homeowner Cost Burden in ZIP Code 26431 (Shinnston, WV)](homeowner-cost-burden-26431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26431>
+- [Homeowner Cost Burden in ZIP Code 26444 (Tunnelton, WV)](homeowner-cost-burden-26444.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26444>
+- [Homeowner Cost Burden in ZIP Code 26456 (West Union, WV)](homeowner-cost-burden-26456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26456>
+- [Homeowner Cost Burden in ZIP Code 26508 (Morgantown, WV)](homeowner-cost-burden-26508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26508>
+- [Homeowner Cost Burden in ZIP Code 26519 (Albright, WV): 4.9% Spend 30% or More](homeowner-cost-burden-26519.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26519>
+- [Homeowner Cost Burden in ZIP Code 26525 (Bruceton Mills, WV)](homeowner-cost-burden-26525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26525>
+- [Homeowner Cost Burden in ZIP Code 26537 (Kingwood, WV)](homeowner-cost-burden-26537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26537>
+- [Homeowner Cost Burden in ZIP Code 26541 (Maidsville, WV)](homeowner-cost-burden-26541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26541>
+- [Homeowner Cost Burden in ZIP Code 26542 (Masontown, WV)](homeowner-cost-burden-26542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26542>
+- [Homeowner Cost Burden in ZIP Code 26547 (Reedsville, WV)](homeowner-cost-burden-26547.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26547>
+- [Homeowner Cost Burden in ZIP Code 26554 (Fairmont, WV)](homeowner-cost-burden-26554.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26554>
+- [Homeowner Cost Burden in ZIP Code 26559 (Barrackville, WV)](homeowner-cost-burden-26559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26559>
+- [Homeowner Cost Burden in ZIP Code 26570 (Fairview, WV): 7.8% Spend 30% or More](homeowner-cost-burden-26570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26570>
+- [Homeowner Cost Burden in ZIP Code 26571 (Farmington, WV)](homeowner-cost-burden-26571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26571>
+- [Homeowner Cost Burden in ZIP Code 26582 (Mannington, WV)](homeowner-cost-burden-26582.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26582>
+- [Homeowner Cost Burden in ZIP Code 26588 (Rivesville, WV)](homeowner-cost-burden-26588.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26588>
+- [Homeowner Cost Burden in ZIP Code 26601 (Sutton, WV): 18.2% Spend 30% or More](homeowner-cost-burden-26601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26601>
+- [Homeowner Cost Burden in ZIP Code 26624 (Gassaway, WV)](homeowner-cost-burden-26624.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26624>
+- [Homeowner Cost Burden in ZIP Code 26651 (Summersville, WV)](homeowner-cost-burden-26651.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26651>
+- [Homeowner Cost Burden in ZIP Code 26678 (Mount Lookout, WV)](homeowner-cost-burden-26678.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26678>
+- [Homeowner Cost Burden in ZIP Code 26704 (Augusta, WV): 10.8% Spend 30% or More](homeowner-cost-burden-26704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26704>
+- [Homeowner Cost Burden in ZIP Code 26710 (Burlington, WV)](homeowner-cost-burden-26710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26710>
+- [Homeowner Cost Burden in ZIP Code 26711 (Capon Bridge, WV)](homeowner-cost-burden-26711.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26711>
+- [Homeowner Cost Burden in ZIP Code 26719 (Fort Ashby, WV)](homeowner-cost-burden-26719.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26719>
+- [Homeowner Cost Burden in ZIP Code 26726 (Keyser, WV): 10.2% Spend 30% or More](homeowner-cost-burden-26726.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26726>
+- [Homeowner Cost Burden in ZIP Code 26743 (New Creek, WV)](homeowner-cost-burden-26743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26743>
+- [Homeowner Cost Burden in ZIP Code 26753 (Ridgeley, WV)](homeowner-cost-burden-26753.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26753>
+- [Homeowner Cost Burden in ZIP Code 26764 (Terra Alta, WV)](homeowner-cost-burden-26764.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26764>
+- [Homeowner Cost Burden in ZIP Code 26807 (Franklin, WV)](homeowner-cost-burden-26807.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26807>
+- [Homeowner Cost Burden in ZIP Code 26812 (Mathias, WV): 25.7% Spend 30% or More](homeowner-cost-burden-26812.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26812>
+- [Homeowner Cost Burden in ZIP Code 26833 (Maysville, WV)](homeowner-cost-burden-26833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26833>
+- [Homeowner Cost Burden in ZIP Code 26836 (Moorefield, WV)](homeowner-cost-burden-26836.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26836>
+- [Homeowner Cost Burden in ZIP Code 26847 (Petersburg, WV)](homeowner-cost-burden-26847.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26847>
+- [Homeowner Cost Burden in ZIP Code 26851 (Wardensville, WV)](homeowner-cost-burden-26851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26851>
+- [Homeowner Cost Burden in ZIP Code 27006 (Advance, NC): 17.2% Spend 30% or More](homeowner-cost-burden-27006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27006>
+- [Homeowner Cost Burden in ZIP Code 27007 (Ararat, NC): 6.5% Spend 30% or More](homeowner-cost-burden-27007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27007>
+- [Homeowner Cost Burden in ZIP Code 27009 (Belews Creek, NC)](homeowner-cost-burden-27009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27009>
+- [Homeowner Cost Burden in ZIP Code 27011 (Boonville, NC)](homeowner-cost-burden-27011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27011>
+- [Homeowner Cost Burden in ZIP Code 27012 (Clemmons, NC)](homeowner-cost-burden-27012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27012>
+- [Homeowner Cost Burden in ZIP Code 27013 (Cleveland, NC)](homeowner-cost-burden-27013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27013>
+- [Homeowner Cost Burden in ZIP Code 27016 (Danbury, NC): 15.2% Spend 30% or More](homeowner-cost-burden-27016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27016>
+- [Homeowner Cost Burden in ZIP Code 27017 (Dobson, NC): 12.7% Spend 30% or More](homeowner-cost-burden-27017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27017>
+- [Homeowner Cost Burden in ZIP Code 27018 (East Bend, NC)](homeowner-cost-burden-27018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27018>
+- [Homeowner Cost Burden in ZIP Code 27019 (Germanton, NC)](homeowner-cost-burden-27019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27019>
+- [Homeowner Cost Burden in ZIP Code 27020 (Hamptonville, NC)](homeowner-cost-burden-27020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27020>
+- [Homeowner Cost Burden in ZIP Code 27021 (King, NC): 13.8% Spend 30% or More](homeowner-cost-burden-27021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27021>
+- [Homeowner Cost Burden in ZIP Code 27023 (Lewisville, NC)](homeowner-cost-burden-27023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27023>
+- [Homeowner Cost Burden in ZIP Code 27024 (Lowgap, NC): 23.4% Spend 30% or More](homeowner-cost-burden-27024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27024>
+- [Homeowner Cost Burden in ZIP Code 27025 (Madison, NC): 19.4% Spend 30% or More](homeowner-cost-burden-27025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27025>
+- [Homeowner Cost Burden in ZIP Code 27027 (Mayodan, NC): 20.0% Spend 30% or More](homeowner-cost-burden-27027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27027>
+- [Homeowner Cost Burden in ZIP Code 27028 (Mocksville, NC)](homeowner-cost-burden-27028.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27028>
+- [Homeowner Cost Burden in ZIP Code 27030 (Mount Airy, NC)](homeowner-cost-burden-27030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27030>
+- [Homeowner Cost Burden in ZIP Code 27040 (Pfafftown, NC)](homeowner-cost-burden-27040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27040>
+- [Homeowner Cost Burden in ZIP Code 27041 (Pilot Mountain, NC)](homeowner-cost-burden-27041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27041>
+- [Homeowner Cost Burden in ZIP Code 27043 (Pinnacle, NC)](homeowner-cost-burden-27043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27043>
+- [Homeowner Cost Burden in ZIP Code 27045 (Rural Hall, NC)](homeowner-cost-burden-27045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27045>
+- [Homeowner Cost Burden in ZIP Code 27046 (Sandy Ridge, NC)](homeowner-cost-burden-27046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27046>
+- [Homeowner Cost Burden in ZIP Code 27048 (Stoneville, NC)](homeowner-cost-burden-27048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27048>
+- [Homeowner Cost Burden in ZIP Code 27050 (Tobaccoville, NC)](homeowner-cost-burden-27050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27050>
+- [Homeowner Cost Burden in ZIP Code 27051 (Walkertown, NC)](homeowner-cost-burden-27051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27051>
+- [Homeowner Cost Burden in ZIP Code 27052 (Walnut Cove, NC)](homeowner-cost-burden-27052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27052>
+- [Homeowner Cost Burden in ZIP Code 27053 (Westfield, NC)](homeowner-cost-burden-27053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27053>
+- [Homeowner Cost Burden in ZIP Code 27054 (Woodleaf, NC)](homeowner-cost-burden-27054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27054>
+- [Homeowner Cost Burden in ZIP Code 27055 (Yadkinville, NC)](homeowner-cost-burden-27055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27055>
+- [Homeowner Cost Burden in ZIP Code 27101 (Winston-Salem, NC)](homeowner-cost-burden-27101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27101>
+- [Homeowner Cost Burden in ZIP Code 27103 (Winston-Salem, NC)](homeowner-cost-burden-27103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27103>
+- [Homeowner Cost Burden in ZIP Code 27104 (Winston-Salem, NC)](homeowner-cost-burden-27104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27104>
+- [Homeowner Cost Burden in ZIP Code 27105 (Winston-Salem, NC)](homeowner-cost-burden-27105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27105>
+- [Homeowner Cost Burden in ZIP Code 27106 (Winston-Salem, NC)](homeowner-cost-burden-27106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27106>
+- [Homeowner Cost Burden in ZIP Code 27203 (Asheboro, NC)](homeowner-cost-burden-27203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27203>
+- [Homeowner Cost Burden in ZIP Code 27205 (Asheboro, NC)](homeowner-cost-burden-27205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27205>
+- [Homeowner Cost Burden in ZIP Code 27207 (Bear Creek, NC)](homeowner-cost-burden-27207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27207>
+- [Homeowner Cost Burden in ZIP Code 27208 (Bennett, NC): 22.1% Spend 30% or More](homeowner-cost-burden-27208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27208>
+- [Homeowner Cost Burden in ZIP Code 27209 (Biscoe, NC): 36.4% Spend 30% or More](homeowner-cost-burden-27209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27209>
+- [Homeowner Cost Burden in ZIP Code 27214 (Browns Summit, NC)](homeowner-cost-burden-27214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27214>
+- [Homeowner Cost Burden in ZIP Code 27215 (Burlington, NC)](homeowner-cost-burden-27215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27215>
+- [Homeowner Cost Burden in ZIP Code 27217 (Burlington, NC)](homeowner-cost-burden-27217.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27217>
+- [Homeowner Cost Burden in ZIP Code 27229 (Candor, NC): 19.8% Spend 30% or More](homeowner-cost-burden-27229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27229>
+- [Homeowner Cost Burden in ZIP Code 27231 (Cedar Grove, NC)](homeowner-cost-burden-27231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27231>
+- [Homeowner Cost Burden in ZIP Code 27233 (Climax, NC): 8.6% Spend 30% or More](homeowner-cost-burden-27233.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27233>
+- [Homeowner Cost Burden in ZIP Code 27235 (Colfax, NC): 11.7% Spend 30% or More](homeowner-cost-burden-27235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27235>
+- [Homeowner Cost Burden in ZIP Code 27239 (Denton, NC): 20.0% Spend 30% or More](homeowner-cost-burden-27239.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27239>
+- [Homeowner Cost Burden in ZIP Code 27243 (Efland, NC): 16.6% Spend 30% or More](homeowner-cost-burden-27243.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27243>
+- [Homeowner Cost Burden in ZIP Code 27244 (Elon, NC): 18.1% Spend 30% or More](homeowner-cost-burden-27244.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27244>
+- [Homeowner Cost Burden in ZIP Code 27248 (Franklinville, NC)](homeowner-cost-burden-27248.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27248>
+- [Homeowner Cost Burden in ZIP Code 27249 (Gibsonville, NC)](homeowner-cost-burden-27249.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27249>
+- [Homeowner Cost Burden in ZIP Code 27252 (Goldston, NC)](homeowner-cost-burden-27252.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27252>
+- [Homeowner Cost Burden in ZIP Code 27253 (Graham, NC): 13.7% Spend 30% or More](homeowner-cost-burden-27253.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27253>
+- [Homeowner Cost Burden in ZIP Code 27258 (Haw River, NC)](homeowner-cost-burden-27258.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27258>
+- [Homeowner Cost Burden in ZIP Code 27260 (High Point, NC)](homeowner-cost-burden-27260.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27260>
+- [Homeowner Cost Burden in ZIP Code 27262 (High Point, NC)](homeowner-cost-burden-27262.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27262>
+- [Homeowner Cost Burden in ZIP Code 27263 (High Point, NC)](homeowner-cost-burden-27263.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27263>
+- [Homeowner Cost Burden in ZIP Code 27265 (High Point, NC)](homeowner-cost-burden-27265.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27265>
+- [Homeowner Cost Burden in ZIP Code 27278 (Hillsborough, NC)](homeowner-cost-burden-27278.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27278>
+- [Homeowner Cost Burden in ZIP Code 27281 (Jackson Springs, NC)](homeowner-cost-burden-27281.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27281>
+- [Homeowner Cost Burden in ZIP Code 27282 (Jamestown, NC)](homeowner-cost-burden-27282.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27282>
+- [Homeowner Cost Burden in ZIP Code 27283 (Julian, NC): 16.5% Spend 30% or More](homeowner-cost-burden-27283.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27283>
+- [Homeowner Cost Burden in ZIP Code 27284 (Kernersville, NC)](homeowner-cost-burden-27284.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27284>
+- [Homeowner Cost Burden in ZIP Code 27288 (Eden, NC): 16.3% Spend 30% or More](homeowner-cost-burden-27288.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27288>
+- [Homeowner Cost Burden in ZIP Code 27291 (Leasburg, NC)](homeowner-cost-burden-27291.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27291>
+- [Homeowner Cost Burden in ZIP Code 27292 (Lexington, NC)](homeowner-cost-burden-27292.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27292>
+- [Homeowner Cost Burden in ZIP Code 27295 (Lexington, NC)](homeowner-cost-burden-27295.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27295>
+- [Homeowner Cost Burden in ZIP Code 27298 (Liberty, NC): 10.6% Spend 30% or More](homeowner-cost-burden-27298.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27298>
+- [Homeowner Cost Burden in ZIP Code 27299 (Linwood, NC): 14.2% Spend 30% or More](homeowner-cost-burden-27299.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27299>
+- [Homeowner Cost Burden in ZIP Code 27301 (McLeansville, NC)](homeowner-cost-burden-27301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27301>
+- [Homeowner Cost Burden in ZIP Code 27302 (Mebane, NC): 17.5% Spend 30% or More](homeowner-cost-burden-27302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27302>
+- [Homeowner Cost Burden in ZIP Code 27306 (Mount Gilead, NC)](homeowner-cost-burden-27306.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27306>
+- [Homeowner Cost Burden in ZIP Code 27310 (Oak Ridge, NC)](homeowner-cost-burden-27310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27310>
+- [Homeowner Cost Burden in ZIP Code 27311 (Pelham, NC): 17.6% Spend 30% or More](homeowner-cost-burden-27311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27311>
+- [Homeowner Cost Burden in ZIP Code 27312 (Pittsboro, NC)](homeowner-cost-burden-27312.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27312>
+- [Homeowner Cost Burden in ZIP Code 27313 (Pleasant Garden, NC)](homeowner-cost-burden-27313.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27313>
+- [Homeowner Cost Burden in ZIP Code 27315 (Providence, NC)](homeowner-cost-burden-27315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27315>
+- [Homeowner Cost Burden in ZIP Code 27316 (Ramseur, NC): 16.1% Spend 30% or More](homeowner-cost-burden-27316.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27316>
+- [Homeowner Cost Burden in ZIP Code 27317 (Randleman, NC)](homeowner-cost-burden-27317.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27317>
+- [Homeowner Cost Burden in ZIP Code 27320 (Reidsville, NC)](homeowner-cost-burden-27320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27320>
+- [Homeowner Cost Burden in ZIP Code 27325 (Robbins, NC): 9.2% Spend 30% or More](homeowner-cost-burden-27325.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27325>
+- [Homeowner Cost Burden in ZIP Code 27326 (Ruffin, NC): 6.1% Spend 30% or More](homeowner-cost-burden-27326.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27326>
+- [Homeowner Cost Burden in ZIP Code 27332 (Sanford, NC): 18.8% Spend 30% or More](homeowner-cost-burden-27332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27332>
+- [Homeowner Cost Burden in ZIP Code 27341 (Seagrove, NC)](homeowner-cost-burden-27341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27341>
+- [Homeowner Cost Burden in ZIP Code 27343 (Semora, NC): 16.6% Spend 30% or More](homeowner-cost-burden-27343.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27343>
+- [Homeowner Cost Burden in ZIP Code 27344 (Siler City, NC)](homeowner-cost-burden-27344.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27344>
+- [Homeowner Cost Burden in ZIP Code 27349 (Snow Camp, NC)](homeowner-cost-burden-27349.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27349>
+- [Homeowner Cost Burden in ZIP Code 27350 (Sophia, NC): 12.4% Spend 30% or More](homeowner-cost-burden-27350.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27350>
+- [Homeowner Cost Burden in ZIP Code 27355 (Staley, NC): 12.7% Spend 30% or More](homeowner-cost-burden-27355.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27355>
+- [Homeowner Cost Burden in ZIP Code 27356 (Star, NC): 19.4% Spend 30% or More](homeowner-cost-burden-27356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27356>
+- [Homeowner Cost Burden in ZIP Code 27357 (Stokesdale, NC)](homeowner-cost-burden-27357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27357>
+- [Homeowner Cost Burden in ZIP Code 27358 (Summerfield, NC)](homeowner-cost-burden-27358.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27358>
+- [Homeowner Cost Burden in ZIP Code 27370 (Trinity, NC): 13.2% Spend 30% or More](homeowner-cost-burden-27370.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27370>
+- [Homeowner Cost Burden in ZIP Code 27371 (Troy, NC): 17.6% Spend 30% or More](homeowner-cost-burden-27371.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27371>
+- [Homeowner Cost Burden in ZIP Code 27376 (West End, NC)](homeowner-cost-burden-27376.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27376>
+- [Homeowner Cost Burden in ZIP Code 27377 (Whitsett, NC)](homeowner-cost-burden-27377.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27377>
+- [Homeowner Cost Burden in ZIP Code 27379 (Yanceyville, NC)](homeowner-cost-burden-27379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27379>
+- [Homeowner Cost Burden in ZIP Code 27401 (Greensboro, NC)](homeowner-cost-burden-27401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27401>
+- [Homeowner Cost Burden in ZIP Code 27403 (Greensboro, NC)](homeowner-cost-burden-27403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27403>
+- [Homeowner Cost Burden in ZIP Code 27405 (Greensboro, NC)](homeowner-cost-burden-27405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27405>
+- [Homeowner Cost Burden in ZIP Code 27406 (Greensboro, NC)](homeowner-cost-burden-27406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27406>
+- [Homeowner Cost Burden in ZIP Code 27408 (Greensboro, NC)](homeowner-cost-burden-27408.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27408>
+- [Homeowner Cost Burden in ZIP Code 27409 (Greensboro, NC)](homeowner-cost-burden-27409.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27409>
+- [Homeowner Cost Burden in ZIP Code 27455 (Greensboro, NC)](homeowner-cost-burden-27455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27455>
+- [Homeowner Cost Burden in ZIP Code 27501 (Angier, NC): 26.5% Spend 30% or More](homeowner-cost-burden-27501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27501>
+- [Homeowner Cost Burden in ZIP Code 27502 (Apex, NC): 13.4% Spend 30% or More](homeowner-cost-burden-27502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27502>
+- [Homeowner Cost Burden in ZIP Code 27503 (Bahama, NC): 14.7% Spend 30% or More](homeowner-cost-burden-27503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27503>
+- [Homeowner Cost Burden in ZIP Code 27504 (Benson, NC): 17.2% Spend 30% or More](homeowner-cost-burden-27504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27504>
+- [Homeowner Cost Burden in ZIP Code 27505 (Broadway, NC)](homeowner-cost-burden-27505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27505>
+- [Homeowner Cost Burden in ZIP Code 27507 (Bullock, NC): 12.3% Spend 30% or More](homeowner-cost-burden-27507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27507>
+- [Homeowner Cost Burden in ZIP Code 27508 (Bunn, NC): 9.7% Spend 30% or More](homeowner-cost-burden-27508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27508>
+- [Homeowner Cost Burden in ZIP Code 27509 (Butner, NC): 10.2% Spend 30% or More](homeowner-cost-burden-27509.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27509>
+- [Homeowner Cost Burden in ZIP Code 27510 (Carrboro, NC)](homeowner-cost-burden-27510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27510>
+- [Homeowner Cost Burden in ZIP Code 27511 (Cary, NC): 16.6% Spend 30% or More](homeowner-cost-burden-27511.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27511>
+- [Homeowner Cost Burden in ZIP Code 27513 (Cary, NC): 15.6% Spend 30% or More](homeowner-cost-burden-27513.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27513>
+- [Homeowner Cost Burden in ZIP Code 27514 (Chapel Hill, NC)](homeowner-cost-burden-27514.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27514>
+- [Homeowner Cost Burden in ZIP Code 27516 (Chapel Hill, NC)](homeowner-cost-burden-27516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27516>
+- [Homeowner Cost Burden in ZIP Code 27517 (Chapel Hill, NC)](homeowner-cost-burden-27517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27517>
+- [Homeowner Cost Burden in ZIP Code 27518 (Cary, NC): 13.5% Spend 30% or More](homeowner-cost-burden-27518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27518>
+- [Homeowner Cost Burden in ZIP Code 27519 (Cary, NC): 16.0% Spend 30% or More](homeowner-cost-burden-27519.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27519>
+- [Homeowner Cost Burden in ZIP Code 27520 (Clayton, NC): 22.8% Spend 30% or More](homeowner-cost-burden-27520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27520>
+- [Homeowner Cost Burden in ZIP Code 27521 (Coats, NC): 14.5% Spend 30% or More](homeowner-cost-burden-27521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27521>
+- [Homeowner Cost Burden in ZIP Code 27522 (Creedmoor, NC)](homeowner-cost-burden-27522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27522>
+- [Homeowner Cost Burden in ZIP Code 27523 (Apex, NC): 12.1% Spend 30% or More](homeowner-cost-burden-27523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27523>
+- [Homeowner Cost Burden in ZIP Code 27524 (Four Oaks, NC)](homeowner-cost-burden-27524.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27524>
+- [Homeowner Cost Burden in ZIP Code 27525 (Franklinton, NC)](homeowner-cost-burden-27525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27525>
+- [Homeowner Cost Burden in ZIP Code 27526 (Fuquay Varina, NC)](homeowner-cost-burden-27526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27526>
+- [Homeowner Cost Burden in ZIP Code 27527 (Clayton, NC): 15.9% Spend 30% or More](homeowner-cost-burden-27527.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27527>
+- [Homeowner Cost Burden in ZIP Code 27529 (Garner, NC): 18.3% Spend 30% or More](homeowner-cost-burden-27529.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27529>
+- [Homeowner Cost Burden in ZIP Code 27530 (Goldsboro, NC)](homeowner-cost-burden-27530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27530>
+- [Homeowner Cost Burden in ZIP Code 27534 (Goldsboro, NC)](homeowner-cost-burden-27534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27534>
+- [Homeowner Cost Burden in ZIP Code 27536 (Henderson, NC)](homeowner-cost-burden-27536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27536>
+- [Homeowner Cost Burden in ZIP Code 27537 (Henderson, NC)](homeowner-cost-burden-27537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27537>
+- [Homeowner Cost Burden in ZIP Code 27539 (Apex, NC): 12.3% Spend 30% or More](homeowner-cost-burden-27539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27539>
+- [Homeowner Cost Burden in ZIP Code 27541 (Hurdle Mills, NC)](homeowner-cost-burden-27541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27541>
+- [Homeowner Cost Burden in ZIP Code 27542 (Kenly, NC): 17.8% Spend 30% or More](homeowner-cost-burden-27542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27542>
+- [Homeowner Cost Burden in ZIP Code 27544 (Kittrell, NC)](homeowner-cost-burden-27544.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27544>
+- [Homeowner Cost Burden in ZIP Code 27545 (Knightdale, NC)](homeowner-cost-burden-27545.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27545>
+- [Homeowner Cost Burden in ZIP Code 27546 (Lillington, NC)](homeowner-cost-burden-27546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27546>
+- [Homeowner Cost Burden in ZIP Code 27549 (Louisburg, NC)](homeowner-cost-burden-27549.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27549>
+- [Homeowner Cost Burden in ZIP Code 27551 (Macon, NC): 16.8% Spend 30% or More](homeowner-cost-burden-27551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27551>
+- [Homeowner Cost Burden in ZIP Code 27557 (Middlesex, NC)](homeowner-cost-burden-27557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27557>
+- [Homeowner Cost Burden in ZIP Code 27559 (Moncure, NC): 18.9% Spend 30% or More](homeowner-cost-burden-27559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27559>
+- [Homeowner Cost Burden in ZIP Code 27560 (Morrisville, NC)](homeowner-cost-burden-27560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27560>
+- [Homeowner Cost Burden in ZIP Code 27562 (New Hill, NC)](homeowner-cost-burden-27562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27562>
+- [Homeowner Cost Burden in ZIP Code 27563 (Norlina, NC): 22.7% Spend 30% or More](homeowner-cost-burden-27563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27563>
+- [Homeowner Cost Burden in ZIP Code 27565 (Oxford, NC): 19.9% Spend 30% or More](homeowner-cost-burden-27565.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27565>
+- [Homeowner Cost Burden in ZIP Code 27569 (Princeton, NC)](homeowner-cost-burden-27569.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27569>
+- [Homeowner Cost Burden in ZIP Code 27571 (Rolesville, NC)](homeowner-cost-burden-27571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27571>
+- [Homeowner Cost Burden in ZIP Code 27572 (Rougemont, NC)](homeowner-cost-burden-27572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27572>
+- [Homeowner Cost Burden in ZIP Code 27573 (Roxboro, NC): 15.4% Spend 30% or More](homeowner-cost-burden-27573.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27573>
+- [Homeowner Cost Burden in ZIP Code 27574 (Roxboro, NC): 21.0% Spend 30% or More](homeowner-cost-burden-27574.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27574>
+- [Homeowner Cost Burden in ZIP Code 27576 (Selma, NC): 19.4% Spend 30% or More](homeowner-cost-burden-27576.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27576>
+- [Homeowner Cost Burden in ZIP Code 27577 (Smithfield, NC)](homeowner-cost-burden-27577.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27577>
+- [Homeowner Cost Burden in ZIP Code 27581 (Stem, NC): 9.5% Spend 30% or More](homeowner-cost-burden-27581.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27581>
+- [Homeowner Cost Burden in ZIP Code 27583 (Timberlake, NC)](homeowner-cost-burden-27583.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27583>
+- [Homeowner Cost Burden in ZIP Code 27587 (Wake Forest, NC)](homeowner-cost-burden-27587.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27587>
+- [Homeowner Cost Burden in ZIP Code 27589 (Warrenton, NC)](homeowner-cost-burden-27589.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27589>
+- [Homeowner Cost Burden in ZIP Code 27591 (Wendell, NC): 20.9% Spend 30% or More](homeowner-cost-burden-27591.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27591>
+- [Homeowner Cost Burden in ZIP Code 27592 (Willow Spring, NC)](homeowner-cost-burden-27592.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27592>
+- [Homeowner Cost Burden in ZIP Code 27596 (Youngsville, NC)](homeowner-cost-burden-27596.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27596>
+- [Homeowner Cost Burden in ZIP Code 27597 (Zebulon, NC): 20.9% Spend 30% or More](homeowner-cost-burden-27597.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27597>
+- [Homeowner Cost Burden in ZIP Code 27601 (Raleigh, NC): 14.2% Spend 30% or More](homeowner-cost-burden-27601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27601>
+- [Homeowner Cost Burden in ZIP Code 27605 (Raleigh, NC): 27.6% Spend 30% or More](homeowner-cost-burden-27605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27605>
+- [Homeowner Cost Burden in ZIP Code 27607 (Raleigh, NC): 17.3% Spend 30% or More](homeowner-cost-burden-27607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27607>
+- [Homeowner Cost Burden in ZIP Code 27608 (Raleigh, NC): 17.4% Spend 30% or More](homeowner-cost-burden-27608.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27608>
+- [Homeowner Cost Burden in ZIP Code 27609 (Raleigh, NC): 17.5% Spend 30% or More](homeowner-cost-burden-27609.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27609>
+- [Homeowner Cost Burden in ZIP Code 27610 (Raleigh, NC): 27.7% Spend 30% or More](homeowner-cost-burden-27610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27610>
+- [Homeowner Cost Burden in ZIP Code 27612 (Raleigh, NC): 17.9% Spend 30% or More](homeowner-cost-burden-27612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27612>
+- [Homeowner Cost Burden in ZIP Code 27613 (Raleigh, NC): 14.8% Spend 30% or More](homeowner-cost-burden-27613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27613>
+- [Homeowner Cost Burden in ZIP Code 27614 (Raleigh, NC): 16.8% Spend 30% or More](homeowner-cost-burden-27614.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27614>
+- [Homeowner Cost Burden in ZIP Code 27615 (Raleigh, NC): 18.1% Spend 30% or More](homeowner-cost-burden-27615.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27615>
+- [Homeowner Cost Burden in ZIP Code 27616 (Raleigh, NC): 16.9% Spend 30% or More](homeowner-cost-burden-27616.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27616>
+- [Homeowner Cost Burden in ZIP Code 27617 (Raleigh, NC): 15.1% Spend 30% or More](homeowner-cost-burden-27617.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27617>
+- [Homeowner Cost Burden in ZIP Code 27701 (Durham, NC): 16.7% Spend 30% or More](homeowner-cost-burden-27701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27701>
+- [Homeowner Cost Burden in ZIP Code 27703 (Durham, NC): 16.7% Spend 30% or More](homeowner-cost-burden-27703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27703>
+- [Homeowner Cost Burden in ZIP Code 27705 (Durham, NC): 17.4% Spend 30% or More](homeowner-cost-burden-27705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27705>
+- [Homeowner Cost Burden in ZIP Code 27707 (Durham, NC): 19.5% Spend 30% or More](homeowner-cost-burden-27707.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27707>
+- [Homeowner Cost Burden in ZIP Code 27712 (Durham, NC): 19.4% Spend 30% or More](homeowner-cost-burden-27712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27712>
+- [Homeowner Cost Burden in ZIP Code 27801 (Rocky Mount, NC)](homeowner-cost-burden-27801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27801>
+- [Homeowner Cost Burden in ZIP Code 27803 (Rocky Mount, NC)](homeowner-cost-burden-27803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27803>
+- [Homeowner Cost Burden in ZIP Code 27804 (Rocky Mount, NC)](homeowner-cost-burden-27804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27804>
+- [Homeowner Cost Burden in ZIP Code 27805 (Aulander, NC)](homeowner-cost-burden-27805.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27805>
+- [Homeowner Cost Burden in ZIP Code 27806 (Aurora, NC): 33.3% Spend 30% or More](homeowner-cost-burden-27806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27806>
+- [Homeowner Cost Burden in ZIP Code 27807 (Bailey, NC): 10.2% Spend 30% or More](homeowner-cost-burden-27807.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27807>
+- [Homeowner Cost Burden in ZIP Code 27808 (Bath, NC): 27.6% Spend 30% or More](homeowner-cost-burden-27808.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27808>
+- [Homeowner Cost Burden in ZIP Code 27809 (Battleboro, NC)](homeowner-cost-burden-27809.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27809>
+- [Homeowner Cost Burden in ZIP Code 27810 (Belhaven, NC)](homeowner-cost-burden-27810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27810>
+- [Homeowner Cost Burden in ZIP Code 27812 (Bethel, NC): 18.1% Spend 30% or More](homeowner-cost-burden-27812.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27812>
+- [Homeowner Cost Burden in ZIP Code 27814 (Blounts Creek, NC)](homeowner-cost-burden-27814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27814>
+- [Homeowner Cost Burden in ZIP Code 27816 (Castalia, NC)](homeowner-cost-burden-27816.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27816>
+- [Homeowner Cost Burden in ZIP Code 27817 (Chocowinity, NC)](homeowner-cost-burden-27817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27817>
+- [Homeowner Cost Burden in ZIP Code 27820 (Conway, NC): 22.0% Spend 30% or More](homeowner-cost-burden-27820.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27820>
+- [Homeowner Cost Burden in ZIP Code 27822 (Elm City, NC)](homeowner-cost-burden-27822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27822>
+- [Homeowner Cost Burden in ZIP Code 27823 (Enfield, NC): 35.9% Spend 30% or More](homeowner-cost-burden-27823.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27823>
+- [Homeowner Cost Burden in ZIP Code 27828 (Farmville, NC)](homeowner-cost-burden-27828.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27828>
+- [Homeowner Cost Burden in ZIP Code 27829 (Fountain, NC)](homeowner-cost-burden-27829.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27829>
+- [Homeowner Cost Burden in ZIP Code 27830 (Fremont, NC): 23.6% Spend 30% or More](homeowner-cost-burden-27830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27830>
+- [Homeowner Cost Burden in ZIP Code 27831 (Garysburg, NC)](homeowner-cost-burden-27831.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27831>
+- [Homeowner Cost Burden in ZIP Code 27832 (Gaston, NC): 16.8% Spend 30% or More](homeowner-cost-burden-27832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27832>
+- [Homeowner Cost Burden in ZIP Code 27837 (Grimesland, NC)](homeowner-cost-burden-27837.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27837>
+- [Homeowner Cost Burden in ZIP Code 27839 (Halifax, NC): 20.0% Spend 30% or More](homeowner-cost-burden-27839.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27839>
+- [Homeowner Cost Burden in ZIP Code 27842 (Henrico, NC): 31.1% Spend 30% or More](homeowner-cost-burden-27842.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27842>
+- [Homeowner Cost Burden in ZIP Code 27844 (Hollister, NC)](homeowner-cost-burden-27844.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27844>
+- [Homeowner Cost Burden in ZIP Code 27845 (Jackson, NC): 25.6% Spend 30% or More](homeowner-cost-burden-27845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27845>
+- [Homeowner Cost Burden in ZIP Code 27846 (Jamesville, NC)](homeowner-cost-burden-27846.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27846>
+- [Homeowner Cost Burden in ZIP Code 27850 (Littleton, NC)](homeowner-cost-burden-27850.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27850>
+- [Homeowner Cost Burden in ZIP Code 27851 (Lucama, NC): 18.0% Spend 30% or More](homeowner-cost-burden-27851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27851>
+- [Homeowner Cost Burden in ZIP Code 27852 (Macclesfield, NC)](homeowner-cost-burden-27852.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27852>
+- [Homeowner Cost Burden in ZIP Code 27855 (Murfreesboro, NC)](homeowner-cost-burden-27855.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27855>
+- [Homeowner Cost Burden in ZIP Code 27856 (Nashville, NC)](homeowner-cost-burden-27856.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27856>
+- [Homeowner Cost Burden in ZIP Code 27858 (Greenville, NC)](homeowner-cost-burden-27858.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27858>
+- [Homeowner Cost Burden in ZIP Code 27863 (Pikeville, NC)](homeowner-cost-burden-27863.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27863>
+- [Homeowner Cost Burden in ZIP Code 27864 (Pinetops, NC)](homeowner-cost-burden-27864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27864>
+- [Homeowner Cost Burden in ZIP Code 27865 (Pinetown, NC)](homeowner-cost-burden-27865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27865>
+- [Homeowner Cost Burden in ZIP Code 27869 (Rich Square, NC)](homeowner-cost-burden-27869.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27869>
+- [Homeowner Cost Burden in ZIP Code 27870 (Roanoke Rapids, NC)](homeowner-cost-burden-27870.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27870>
+- [Homeowner Cost Burden in ZIP Code 27871 (Robersonville, NC)](homeowner-cost-burden-27871.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27871>
+- [Homeowner Cost Burden in ZIP Code 27874 (Scotland Neck, NC)](homeowner-cost-burden-27874.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27874>
+- [Homeowner Cost Burden in ZIP Code 27880 (Sims, NC): 16.8% Spend 30% or More](homeowner-cost-burden-27880.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27880>
+- [Homeowner Cost Burden in ZIP Code 27882 (Spring Hope, NC)](homeowner-cost-burden-27882.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27882>
+- [Homeowner Cost Burden in ZIP Code 27883 (Stantonsburg, NC)](homeowner-cost-burden-27883.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27883>
+- [Homeowner Cost Burden in ZIP Code 27886 (Tarboro, NC): 24.9% Spend 30% or More](homeowner-cost-burden-27886.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27886>
+- [Homeowner Cost Burden in ZIP Code 27888 (Walstonburg, NC)](homeowner-cost-burden-27888.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27888>
+- [Homeowner Cost Burden in ZIP Code 27889 (Washington, NC)](homeowner-cost-burden-27889.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27889>
+- [Homeowner Cost Burden in ZIP Code 27891 (Whitakers, NC)](homeowner-cost-burden-27891.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27891>
+- [Homeowner Cost Burden in ZIP Code 27892 (Williamston, NC)](homeowner-cost-burden-27892.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27892>
+- [Homeowner Cost Burden in ZIP Code 27893 (Wilson, NC): 22.9% Spend 30% or More](homeowner-cost-burden-27893.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27893>
+- [Homeowner Cost Burden in ZIP Code 27896 (Wilson, NC): 21.9% Spend 30% or More](homeowner-cost-burden-27896.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27896>
+- [Homeowner Cost Burden in ZIP Code 27909 (Elizabeth City, NC)](homeowner-cost-burden-27909.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27909>
+- [Homeowner Cost Burden in ZIP Code 27910 (Ahoskie, NC): 35.6% Spend 30% or More](homeowner-cost-burden-27910.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27910>
+- [Homeowner Cost Burden in ZIP Code 27921 (Camden, NC): 24.8% Spend 30% or More](homeowner-cost-burden-27921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27921>
+- [Homeowner Cost Burden in ZIP Code 27924 (Colerain, NC)](homeowner-cost-burden-27924.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27924>
+- [Homeowner Cost Burden in ZIP Code 27925 (Columbia, NC)](homeowner-cost-burden-27925.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27925>
+- [Homeowner Cost Burden in ZIP Code 27926 (Corapeake, NC)](homeowner-cost-burden-27926.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27926>
+- [Homeowner Cost Burden in ZIP Code 27927 (Corolla, NC): 30.5% Spend 30% or More](homeowner-cost-burden-27927.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27927>
+- [Homeowner Cost Burden in ZIP Code 27929 (Currituck, NC)](homeowner-cost-burden-27929.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27929>
+- [Homeowner Cost Burden in ZIP Code 27932 (Edenton, NC): 26.0% Spend 30% or More](homeowner-cost-burden-27932.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27932>
+- [Homeowner Cost Burden in ZIP Code 27937 (Gates, NC): 21.9% Spend 30% or More](homeowner-cost-burden-27937.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27937>
+- [Homeowner Cost Burden in ZIP Code 27938 (Gatesville, NC)](homeowner-cost-burden-27938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27938>
+- [Homeowner Cost Burden in ZIP Code 27939 (Grandy, NC): 39.0% Spend 30% or More](homeowner-cost-burden-27939.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27939>
+- [Homeowner Cost Burden in ZIP Code 27944 (Hertford, NC)](homeowner-cost-burden-27944.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27944>
+- [Homeowner Cost Burden in ZIP Code 27948 (Kill Devil Hills, NC)](homeowner-cost-burden-27948.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27948>
+- [Homeowner Cost Burden in ZIP Code 27949 (Kitty Hawk, NC)](homeowner-cost-burden-27949.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27949>
+- [Homeowner Cost Burden in ZIP Code 27950 (Knotts Island, NC)](homeowner-cost-burden-27950.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27950>
+- [Homeowner Cost Burden in ZIP Code 27954 (Manteo, NC): 19.9% Spend 30% or More](homeowner-cost-burden-27954.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27954>
+- [Homeowner Cost Burden in ZIP Code 27958 (Moyock, NC): 17.8% Spend 30% or More](homeowner-cost-burden-27958.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27958>
+- [Homeowner Cost Burden in ZIP Code 27959 (Nags Head, NC)](homeowner-cost-burden-27959.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27959>
+- [Homeowner Cost Burden in ZIP Code 27962 (Plymouth, NC)](homeowner-cost-burden-27962.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27962>
+- [Homeowner Cost Burden in ZIP Code 27970 (Roper, NC): 21.3% Spend 30% or More](homeowner-cost-burden-27970.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27970>
+- [Homeowner Cost Burden in ZIP Code 27976 (South Mills, NC)](homeowner-cost-burden-27976.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27976>
+- [Homeowner Cost Burden in ZIP Code 27980 (Tyner, NC): 27.4% Spend 30% or More](homeowner-cost-burden-27980.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27980>
+- [Homeowner Cost Burden in ZIP Code 27981 (Wanchese, NC)](homeowner-cost-burden-27981.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27981>
+- [Homeowner Cost Burden in ZIP Code 27983 (Windsor, NC): 30.0% Spend 30% or More](homeowner-cost-burden-27983.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27983>
+- [Homeowner Cost Burden in ZIP Code 28001 (Albemarle, NC)](homeowner-cost-burden-28001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28001>
+- [Homeowner Cost Burden in ZIP Code 28006 (Alexis, NC): 19.4% Spend 30% or More](homeowner-cost-burden-28006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28006>
+- [Homeowner Cost Burden in ZIP Code 28012 (Belmont, NC): 22.7% Spend 30% or More](homeowner-cost-burden-28012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28012>
+- [Homeowner Cost Burden in ZIP Code 28016 (Bessemer City, NC)](homeowner-cost-burden-28016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28016>
+- [Homeowner Cost Burden in ZIP Code 28018 (Bostic, NC): 13.7% Spend 30% or More](homeowner-cost-burden-28018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28018>
+- [Homeowner Cost Burden in ZIP Code 28020 (Casar, NC): 7.3% Spend 30% or More](homeowner-cost-burden-28020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28020>
+- [Homeowner Cost Burden in ZIP Code 28021 (Cherryville, NC)](homeowner-cost-burden-28021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28021>
+- [Homeowner Cost Burden in ZIP Code 28023 (China Grove, NC)](homeowner-cost-burden-28023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28023>
+- [Homeowner Cost Burden in ZIP Code 28025 (Concord, NC): 20.3% Spend 30% or More](homeowner-cost-burden-28025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28025>
+- [Homeowner Cost Burden in ZIP Code 28027 (Concord, NC): 19.4% Spend 30% or More](homeowner-cost-burden-28027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28027>
+- [Homeowner Cost Burden in ZIP Code 28031 (Cornelius, NC)](homeowner-cost-burden-28031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28031>
+- [Homeowner Cost Burden in ZIP Code 28032 (Cramerton, NC)](homeowner-cost-burden-28032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28032>
+- [Homeowner Cost Burden in ZIP Code 28033 (Crouse, NC): 18.2% Spend 30% or More](homeowner-cost-burden-28033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28033>
+- [Homeowner Cost Burden in ZIP Code 28034 (Dallas, NC): 21.7% Spend 30% or More](homeowner-cost-burden-28034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28034>
+- [Homeowner Cost Burden in ZIP Code 28036 (Davidson, NC)](homeowner-cost-burden-28036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28036>
+- [Homeowner Cost Burden in ZIP Code 28037 (Denver, NC): 16.5% Spend 30% or More](homeowner-cost-burden-28037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28037>
+- [Homeowner Cost Burden in ZIP Code 28040 (Ellenboro, NC)](homeowner-cost-burden-28040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28040>
+- [Homeowner Cost Burden in ZIP Code 28043 (Forest City, NC)](homeowner-cost-burden-28043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28043>
+- [Homeowner Cost Burden in ZIP Code 28052 (Gastonia, NC)](homeowner-cost-burden-28052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28052>
+- [Homeowner Cost Burden in ZIP Code 28054 (Gastonia, NC)](homeowner-cost-burden-28054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28054>
+- [Homeowner Cost Burden in ZIP Code 28056 (Gastonia, NC)](homeowner-cost-burden-28056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28056>
+- [Homeowner Cost Burden in ZIP Code 28071 (Gold Hill, NC)](homeowner-cost-burden-28071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28071>
+- [Homeowner Cost Burden in ZIP Code 28073 (Grover, NC): 15.8% Spend 30% or More](homeowner-cost-burden-28073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28073>
+- [Homeowner Cost Burden in ZIP Code 28075 (Harrisburg, NC)](homeowner-cost-burden-28075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28075>
+- [Homeowner Cost Burden in ZIP Code 28078 (Huntersville, NC)](homeowner-cost-burden-28078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28078>
+- [Homeowner Cost Burden in ZIP Code 28080 (Iron Station, NC)](homeowner-cost-burden-28080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28080>
+- [Homeowner Cost Burden in ZIP Code 28081 (Kannapolis, NC)](homeowner-cost-burden-28081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28081>
+- [Homeowner Cost Burden in ZIP Code 28083 (Kannapolis, NC)](homeowner-cost-burden-28083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28083>
+- [Homeowner Cost Burden in ZIP Code 28086 (Kings Mountain, NC)](homeowner-cost-burden-28086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28086>
+- [Homeowner Cost Burden in ZIP Code 28088 (Landis, NC): 31.4% Spend 30% or More](homeowner-cost-burden-28088.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28088>
+- [Homeowner Cost Burden in ZIP Code 28090 (Lawndale, NC)](homeowner-cost-burden-28090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28090>
+- [Homeowner Cost Burden in ZIP Code 28091 (Lilesville, NC)](homeowner-cost-burden-28091.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28091>
+- [Homeowner Cost Burden in ZIP Code 28097 (Locust, NC): 17.8% Spend 30% or More](homeowner-cost-burden-28097.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28097>
+- [Homeowner Cost Burden in ZIP Code 28098 (Lowell, NC): 35.6% Spend 30% or More](homeowner-cost-burden-28098.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28098>
+- [Homeowner Cost Burden in ZIP Code 28103 (Marshville, NC)](homeowner-cost-burden-28103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28103>
+- [Homeowner Cost Burden in ZIP Code 28104 (Matthews, NC)](homeowner-cost-burden-28104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28104>
+- [Homeowner Cost Burden in ZIP Code 28105 (Matthews, NC)](homeowner-cost-burden-28105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28105>
+- [Homeowner Cost Burden in ZIP Code 28107 (Midland, NC): 24.7% Spend 30% or More](homeowner-cost-burden-28107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28107>
+- [Homeowner Cost Burden in ZIP Code 28110 (Monroe, NC): 22.3% Spend 30% or More](homeowner-cost-burden-28110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28110>
+- [Homeowner Cost Burden in ZIP Code 28112 (Monroe, NC): 20.3% Spend 30% or More](homeowner-cost-burden-28112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28112>
+- [Homeowner Cost Burden in ZIP Code 28114 (Mooresboro, NC)](homeowner-cost-burden-28114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28114>
+- [Homeowner Cost Burden in ZIP Code 28119 (Morven, NC): 25.8% Spend 30% or More](homeowner-cost-burden-28119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28119>
+- [Homeowner Cost Burden in ZIP Code 28120 (Mount Holly, NC)](homeowner-cost-burden-28120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28120>
+- [Homeowner Cost Burden in ZIP Code 28124 (Mount Pleasant, NC)](homeowner-cost-burden-28124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28124>
+- [Homeowner Cost Burden in ZIP Code 28125 (Mount Ulla, NC)](homeowner-cost-burden-28125.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28125>
+- [Homeowner Cost Burden in ZIP Code 28127 (New London, NC)](homeowner-cost-burden-28127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28127>
+- [Homeowner Cost Burden in ZIP Code 28128 (Norwood, NC): 23.3% Spend 30% or More](homeowner-cost-burden-28128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28128>
+- [Homeowner Cost Burden in ZIP Code 28129 (Oakboro, NC): 12.8% Spend 30% or More](homeowner-cost-burden-28129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28129>
+- [Homeowner Cost Burden in ZIP Code 28133 (Peachland, NC)](homeowner-cost-burden-28133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28133>
+- [Homeowner Cost Burden in ZIP Code 28134 (Pineville, NC)](homeowner-cost-burden-28134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28134>
+- [Homeowner Cost Burden in ZIP Code 28135 (Polkton, NC): 17.9% Spend 30% or More](homeowner-cost-burden-28135.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28135>
+- [Homeowner Cost Burden in ZIP Code 28137 (Richfield, NC)](homeowner-cost-burden-28137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28137>
+- [Homeowner Cost Burden in ZIP Code 28138 (Rockwell, NC)](homeowner-cost-burden-28138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28138>
+- [Homeowner Cost Burden in ZIP Code 28139 (Rutherfordton, NC)](homeowner-cost-burden-28139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28139>
+- [Homeowner Cost Burden in ZIP Code 28144 (Salisbury, NC)](homeowner-cost-burden-28144.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28144>
+- [Homeowner Cost Burden in ZIP Code 28146 (Salisbury, NC)](homeowner-cost-burden-28146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28146>
+- [Homeowner Cost Burden in ZIP Code 28147 (Salisbury, NC)](homeowner-cost-burden-28147.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28147>
+- [Homeowner Cost Burden in ZIP Code 28150 (Shelby, NC): 20.6% Spend 30% or More](homeowner-cost-burden-28150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28150>
+- [Homeowner Cost Burden in ZIP Code 28152 (Shelby, NC): 20.4% Spend 30% or More](homeowner-cost-burden-28152.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28152>
+- [Homeowner Cost Burden in ZIP Code 28159 (Spencer, NC): 10.4% Spend 30% or More](homeowner-cost-burden-28159.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28159>
+- [Homeowner Cost Burden in ZIP Code 28160 (Spindale, NC)](homeowner-cost-burden-28160.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28160>
+- [Homeowner Cost Burden in ZIP Code 28163 (Stanfield, NC)](homeowner-cost-burden-28163.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28163>
+- [Homeowner Cost Burden in ZIP Code 28164 (Stanley, NC): 13.2% Spend 30% or More](homeowner-cost-burden-28164.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28164>
+- [Homeowner Cost Burden in ZIP Code 28166 (Troutman, NC)](homeowner-cost-burden-28166.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28166>
+- [Homeowner Cost Burden in ZIP Code 28167 (Union Mills, NC)](homeowner-cost-burden-28167.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28167>
+- [Homeowner Cost Burden in ZIP Code 28168 (Vale, NC): 16.7% Spend 30% or More](homeowner-cost-burden-28168.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28168>
+- [Homeowner Cost Burden in ZIP Code 28170 (Wadesboro, NC)](homeowner-cost-burden-28170.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28170>
+- [Homeowner Cost Burden in ZIP Code 28173 (Waxhaw, NC): 15.3% Spend 30% or More](homeowner-cost-burden-28173.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28173>
+- [Homeowner Cost Burden in ZIP Code 28174 (Wingate, NC): 21.7% Spend 30% or More](homeowner-cost-burden-28174.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28174>
+- [Homeowner Cost Burden in ZIP Code 28202 (Charlotte, NC)](homeowner-cost-burden-28202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28202>
+- [Homeowner Cost Burden in ZIP Code 28203 (Charlotte, NC)](homeowner-cost-burden-28203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28203>
+- [Homeowner Cost Burden in ZIP Code 28204 (Charlotte, NC)](homeowner-cost-burden-28204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28204>
+- [Homeowner Cost Burden in ZIP Code 28205 (Charlotte, NC)](homeowner-cost-burden-28205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28205>
+- [Homeowner Cost Burden in ZIP Code 28206 (Charlotte, NC)](homeowner-cost-burden-28206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28206>
+- [Homeowner Cost Burden in ZIP Code 28207 (Charlotte, NC)](homeowner-cost-burden-28207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28207>
+- [Homeowner Cost Burden in ZIP Code 28208 (Charlotte, NC)](homeowner-cost-burden-28208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28208>
+- [Homeowner Cost Burden in ZIP Code 28209 (Charlotte, NC)](homeowner-cost-burden-28209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28209>
+- [Homeowner Cost Burden in ZIP Code 28210 (Charlotte, NC)](homeowner-cost-burden-28210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28210>
+- [Homeowner Cost Burden in ZIP Code 28211 (Charlotte, NC)](homeowner-cost-burden-28211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28211>
+- [Homeowner Cost Burden in ZIP Code 28212 (Charlotte, NC)](homeowner-cost-burden-28212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28212>
+- [Homeowner Cost Burden in ZIP Code 28213 (Charlotte, NC)](homeowner-cost-burden-28213.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28213>
+- [Homeowner Cost Burden in ZIP Code 28214 (Charlotte, NC)](homeowner-cost-burden-28214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28214>
+- [Homeowner Cost Burden in ZIP Code 28216 (Charlotte, NC)](homeowner-cost-burden-28216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28216>
+- [Homeowner Cost Burden in ZIP Code 28217 (Charlotte, NC)](homeowner-cost-burden-28217.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28217>
+- [Homeowner Cost Burden in ZIP Code 28226 (Charlotte, NC)](homeowner-cost-burden-28226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28226>
+- [Homeowner Cost Burden in ZIP Code 28270 (Charlotte, NC)](homeowner-cost-burden-28270.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28270>
+- [Homeowner Cost Burden in ZIP Code 28273 (Charlotte, NC)](homeowner-cost-burden-28273.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28273>
+- [Homeowner Cost Burden in ZIP Code 28277 (Charlotte, NC)](homeowner-cost-burden-28277.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28277>
+- [Homeowner Cost Burden in ZIP Code 28278 (Charlotte, NC)](homeowner-cost-burden-28278.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28278>
+- [Homeowner Cost Burden in ZIP Code 28301 (Fayetteville, NC)](homeowner-cost-burden-28301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28301>
+- [Homeowner Cost Burden in ZIP Code 28303 (Fayetteville, NC)](homeowner-cost-burden-28303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28303>
+- [Homeowner Cost Burden in ZIP Code 28304 (Fayetteville, NC)](homeowner-cost-burden-28304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28304>
+- [Homeowner Cost Burden in ZIP Code 28305 (Fayetteville, NC)](homeowner-cost-burden-28305.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28305>
+- [Homeowner Cost Burden in ZIP Code 28306 (Fayetteville, NC)](homeowner-cost-burden-28306.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28306>
+- [Homeowner Cost Burden in ZIP Code 28311 (Fayetteville, NC)](homeowner-cost-burden-28311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28311>
+- [Homeowner Cost Burden in ZIP Code 28312 (Fayetteville, NC)](homeowner-cost-burden-28312.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28312>
+- [Homeowner Cost Burden in ZIP Code 28314 (Fayetteville, NC)](homeowner-cost-burden-28314.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28314>
+- [Homeowner Cost Burden in ZIP Code 28315 (Aberdeen, NC)](homeowner-cost-burden-28315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28315>
+- [Homeowner Cost Burden in ZIP Code 28318 (Autryville, NC)](homeowner-cost-burden-28318.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28318>
+- [Homeowner Cost Burden in ZIP Code 28320 (Bladenboro, NC)](homeowner-cost-burden-28320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28320>
+- [Homeowner Cost Burden in ZIP Code 28323 (Bunnlevel, NC)](homeowner-cost-burden-28323.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28323>
+- [Homeowner Cost Burden in ZIP Code 28326 (Cameron, NC): 22.6% Spend 30% or More](homeowner-cost-burden-28326.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28326>
+- [Homeowner Cost Burden in ZIP Code 28327 (Carthage, NC)](homeowner-cost-burden-28327.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28327>
+- [Homeowner Cost Burden in ZIP Code 28328 (Clinton, NC): 22.5% Spend 30% or More](homeowner-cost-burden-28328.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28328>
+- [Homeowner Cost Burden in ZIP Code 28333 (Dudley, NC): 13.1% Spend 30% or More](homeowner-cost-burden-28333.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28333>
+- [Homeowner Cost Burden in ZIP Code 28334 (Dunn, NC): 18.9% Spend 30% or More](homeowner-cost-burden-28334.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28334>
+- [Homeowner Cost Burden in ZIP Code 28337 (Elizabethtown, NC)](homeowner-cost-burden-28337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28337>
+- [Homeowner Cost Burden in ZIP Code 28338 (Ellerbe, NC): 20.6% Spend 30% or More](homeowner-cost-burden-28338.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28338>
+- [Homeowner Cost Burden in ZIP Code 28339 (Erwin, NC): 31.3% Spend 30% or More](homeowner-cost-burden-28339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28339>
+- [Homeowner Cost Burden in ZIP Code 28340 (Fairmont, NC)](homeowner-cost-burden-28340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28340>
+- [Homeowner Cost Burden in ZIP Code 28341 (Faison, NC): 28.4% Spend 30% or More](homeowner-cost-burden-28341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28341>
+- [Homeowner Cost Burden in ZIP Code 28344 (Godwin, NC): 9.9% Spend 30% or More](homeowner-cost-burden-28344.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28344>
+- [Homeowner Cost Burden in ZIP Code 28345 (Hamlet, NC): 22.1% Spend 30% or More](homeowner-cost-burden-28345.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28345>
+- [Homeowner Cost Burden in ZIP Code 28348 (Hope Mills, NC)](homeowner-cost-burden-28348.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28348>
+- [Homeowner Cost Burden in ZIP Code 28349 (Kenansville, NC)](homeowner-cost-burden-28349.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28349>
+- [Homeowner Cost Burden in ZIP Code 28351 (Laurel Hill, NC)](homeowner-cost-burden-28351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28351>
+- [Homeowner Cost Burden in ZIP Code 28352 (Laurinburg, NC)](homeowner-cost-burden-28352.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28352>
+- [Homeowner Cost Burden in ZIP Code 28356 (Linden, NC): 19.7% Spend 30% or More](homeowner-cost-burden-28356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28356>
+- [Homeowner Cost Burden in ZIP Code 28357 (Lumber Bridge, NC)](homeowner-cost-burden-28357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28357>
+- [Homeowner Cost Burden in ZIP Code 28358 (Lumberton, NC)](homeowner-cost-burden-28358.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28358>
+- [Homeowner Cost Burden in ZIP Code 28360 (Lumberton, NC)](homeowner-cost-burden-28360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28360>
+- [Homeowner Cost Burden in ZIP Code 28364 (Maxton, NC): 18.2% Spend 30% or More](homeowner-cost-burden-28364.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28364>
+- [Homeowner Cost Burden in ZIP Code 28365 (Mount Olive, NC)](homeowner-cost-burden-28365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28365>
+- [Homeowner Cost Burden in ZIP Code 28366 (Newton Grove, NC)](homeowner-cost-burden-28366.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28366>
+- [Homeowner Cost Burden in ZIP Code 28369 (Orrum, NC): 37.6% Spend 30% or More](homeowner-cost-burden-28369.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28369>
+- [Homeowner Cost Burden in ZIP Code 28371 (Parkton, NC): 20.6% Spend 30% or More](homeowner-cost-burden-28371.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28371>
+- [Homeowner Cost Burden in ZIP Code 28372 (Pembroke, NC)](homeowner-cost-burden-28372.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28372>
+- [Homeowner Cost Burden in ZIP Code 28373 (Pinebluff, NC)](homeowner-cost-burden-28373.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28373>
+- [Homeowner Cost Burden in ZIP Code 28374 (Pinehurst, NC)](homeowner-cost-burden-28374.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28374>
+- [Homeowner Cost Burden in ZIP Code 28376 (Raeford, NC): 23.3% Spend 30% or More](homeowner-cost-burden-28376.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28376>
+- [Homeowner Cost Burden in ZIP Code 28377 (Red Springs, NC)](homeowner-cost-burden-28377.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28377>
+- [Homeowner Cost Burden in ZIP Code 28379 (Rockingham, NC)](homeowner-cost-burden-28379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28379>
+- [Homeowner Cost Burden in ZIP Code 28382 (Roseboro, NC)](homeowner-cost-burden-28382.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28382>
+- [Homeowner Cost Burden in ZIP Code 28383 (Rowland, NC): 22.2% Spend 30% or More](homeowner-cost-burden-28383.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28383>
+- [Homeowner Cost Burden in ZIP Code 28384 (Saint Pauls, NC)](homeowner-cost-burden-28384.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28384>
+- [Homeowner Cost Burden in ZIP Code 28385 (Salemburg, NC)](homeowner-cost-burden-28385.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28385>
+- [Homeowner Cost Burden in ZIP Code 28386 (Shannon, NC): 18.6% Spend 30% or More](homeowner-cost-burden-28386.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28386>
+- [Homeowner Cost Burden in ZIP Code 28387 (Southern Pines, NC)](homeowner-cost-burden-28387.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28387>
+- [Homeowner Cost Burden in ZIP Code 28390 (Spring Lake, NC)](homeowner-cost-burden-28390.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28390>
+- [Homeowner Cost Burden in ZIP Code 28391 (Stedman, NC): 19.4% Spend 30% or More](homeowner-cost-burden-28391.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28391>
+- [Homeowner Cost Burden in ZIP Code 28393 (Turkey, NC): 16.1% Spend 30% or More](homeowner-cost-burden-28393.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28393>
+- [Homeowner Cost Burden in ZIP Code 28394 (Vass, NC): 29.4% Spend 30% or More](homeowner-cost-burden-28394.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28394>
+- [Homeowner Cost Burden in ZIP Code 28395 (Wade, NC): 22.5% Spend 30% or More](homeowner-cost-burden-28395.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28395>
+- [Homeowner Cost Burden in ZIP Code 28396 (Wagram, NC): 15.5% Spend 30% or More](homeowner-cost-burden-28396.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28396>
+- [Homeowner Cost Burden in ZIP Code 28398 (Warsaw, NC): 14.8% Spend 30% or More](homeowner-cost-burden-28398.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28398>
+- [Homeowner Cost Burden in ZIP Code 28401 (Wilmington, NC)](homeowner-cost-burden-28401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28401>
+- [Homeowner Cost Burden in ZIP Code 28403 (Wilmington, NC)](homeowner-cost-burden-28403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28403>
+- [Homeowner Cost Burden in ZIP Code 28405 (Wilmington, NC)](homeowner-cost-burden-28405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28405>
+- [Homeowner Cost Burden in ZIP Code 28409 (Wilmington, NC)](homeowner-cost-burden-28409.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28409>
+- [Homeowner Cost Burden in ZIP Code 28411 (Wilmington, NC)](homeowner-cost-burden-28411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28411>
+- [Homeowner Cost Burden in ZIP Code 28420 (Ash, NC): 15.8% Spend 30% or More](homeowner-cost-burden-28420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28420>
+- [Homeowner Cost Burden in ZIP Code 28421 (Atkinson, NC)](homeowner-cost-burden-28421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28421>
+- [Homeowner Cost Burden in ZIP Code 28422 (Bolivia, NC): 18.2% Spend 30% or More](homeowner-cost-burden-28422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28422>
+- [Homeowner Cost Burden in ZIP Code 28423 (Bolton, NC): 14.0% Spend 30% or More](homeowner-cost-burden-28423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28423>
+- [Homeowner Cost Burden in ZIP Code 28425 (Burgaw, NC): 23.2% Spend 30% or More](homeowner-cost-burden-28425.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28425>
+- [Homeowner Cost Burden in ZIP Code 28428 (Carolina Beach, NC)](homeowner-cost-burden-28428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28428>
+- [Homeowner Cost Burden in ZIP Code 28429 (Castle Hayne, NC)](homeowner-cost-burden-28429.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28429>
+- [Homeowner Cost Burden in ZIP Code 28431 (Chadbourn, NC)](homeowner-cost-burden-28431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28431>
+- [Homeowner Cost Burden in ZIP Code 28433 (Clarkton, NC)](homeowner-cost-burden-28433.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28433>
+- [Homeowner Cost Burden in ZIP Code 28435 (Currie, NC): 25.4% Spend 30% or More](homeowner-cost-burden-28435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28435>
+- [Homeowner Cost Burden in ZIP Code 28441 (Garland, NC): 19.0% Spend 30% or More](homeowner-cost-burden-28441.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28441>
+- [Homeowner Cost Burden in ZIP Code 28442 (Hallsboro, NC)](homeowner-cost-burden-28442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28442>
+- [Homeowner Cost Burden in ZIP Code 28443 (Hampstead, NC)](homeowner-cost-burden-28443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28443>
+- [Homeowner Cost Burden in ZIP Code 28444 (Harrells, NC)](homeowner-cost-burden-28444.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28444>
+- [Homeowner Cost Burden in ZIP Code 28445 (Holly Ridge, NC)](homeowner-cost-burden-28445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28445>
+- [Homeowner Cost Burden in ZIP Code 28449 (Kure Beach, NC)](homeowner-cost-burden-28449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28449>
+- [Homeowner Cost Burden in ZIP Code 28450 (Lake Waccamaw, NC)](homeowner-cost-burden-28450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28450>
+- [Homeowner Cost Burden in ZIP Code 28451 (Leland, NC): 21.9% Spend 30% or More](homeowner-cost-burden-28451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28451>
+- [Homeowner Cost Burden in ZIP Code 28453 (Magnolia, NC)](homeowner-cost-burden-28453.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28453>
+- [Homeowner Cost Burden in ZIP Code 28454 (Maple Hill, NC)](homeowner-cost-burden-28454.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28454>
+- [Homeowner Cost Burden in ZIP Code 28456 (Riegelwood, NC)](homeowner-cost-burden-28456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28456>
+- [Homeowner Cost Burden in ZIP Code 28457 (Rocky Point, NC)](homeowner-cost-burden-28457.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28457>
+- [Homeowner Cost Burden in ZIP Code 28458 (Rose Hill, NC)](homeowner-cost-burden-28458.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28458>
+- [Homeowner Cost Burden in ZIP Code 28460 (Sneads Ferry, NC)](homeowner-cost-burden-28460.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28460>
+- [Homeowner Cost Burden in ZIP Code 28461 (Southport, NC)](homeowner-cost-burden-28461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28461>
+- [Homeowner Cost Burden in ZIP Code 28462 (Supply, NC): 21.0% Spend 30% or More](homeowner-cost-burden-28462.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28462>
+- [Homeowner Cost Burden in ZIP Code 28463 (Tabor City, NC)](homeowner-cost-burden-28463.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28463>
+- [Homeowner Cost Burden in ZIP Code 28464 (Teachey, NC): 20.1% Spend 30% or More](homeowner-cost-burden-28464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28464>
+- [Homeowner Cost Burden in ZIP Code 28465 (Oak Island, NC)](homeowner-cost-burden-28465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28465>
+- [Homeowner Cost Burden in ZIP Code 28466 (Wallace, NC): 22.0% Spend 30% or More](homeowner-cost-burden-28466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28466>
+- [Homeowner Cost Burden in ZIP Code 28467 (Calabash, NC)](homeowner-cost-burden-28467.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28467>
+- [Homeowner Cost Burden in ZIP Code 28468 (Sunset Beach, NC)](homeowner-cost-burden-28468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28468>
+- [Homeowner Cost Burden in ZIP Code 28469 (Ocean Isle Beach, NC)](homeowner-cost-burden-28469.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28469>
+- [Homeowner Cost Burden in ZIP Code 28470 (Shallotte, NC)](homeowner-cost-burden-28470.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28470>
+- [Homeowner Cost Burden in ZIP Code 28472 (Whiteville, NC)](homeowner-cost-burden-28472.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28472>
+- [Homeowner Cost Burden in ZIP Code 28478 (Willard, NC): 16.7% Spend 30% or More](homeowner-cost-burden-28478.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28478>
+- [Homeowner Cost Burden in ZIP Code 28479 (Winnabow, NC)](homeowner-cost-burden-28479.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28479>
+- [Homeowner Cost Burden in ZIP Code 28480 (Wrightsville Beach, NC)](homeowner-cost-burden-28480.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28480>
+- [Homeowner Cost Burden in ZIP Code 28501 (Kinston, NC): 24.8% Spend 30% or More](homeowner-cost-burden-28501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28501>
+- [Homeowner Cost Burden in ZIP Code 28504 (Kinston, NC): 22.4% Spend 30% or More](homeowner-cost-burden-28504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28504>
+- [Homeowner Cost Burden in ZIP Code 28508 (Albertson, NC)](homeowner-cost-burden-28508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28508>
+- [Homeowner Cost Burden in ZIP Code 28510 (Arapahoe, NC)](homeowner-cost-burden-28510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28510>
+- [Homeowner Cost Burden in ZIP Code 28512 (Atlantic Beach, NC)](homeowner-cost-burden-28512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28512>
+- [Homeowner Cost Burden in ZIP Code 28513 (Ayden, NC): 25.3% Spend 30% or More](homeowner-cost-burden-28513.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28513>
+- [Homeowner Cost Burden in ZIP Code 28515 (Bayboro, NC): 30.3% Spend 30% or More](homeowner-cost-burden-28515.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28515>
+- [Homeowner Cost Burden in ZIP Code 28516 (Beaufort, NC)](homeowner-cost-burden-28516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28516>
+- [Homeowner Cost Burden in ZIP Code 28518 (Beulaville, NC)](homeowner-cost-burden-28518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28518>
+- [Homeowner Cost Burden in ZIP Code 28521 (Chinquapin, NC)](homeowner-cost-burden-28521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28521>
+- [Homeowner Cost Burden in ZIP Code 28523 (Cove City, NC)](homeowner-cost-burden-28523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28523>
+- [Homeowner Cost Burden in ZIP Code 28525 (Deep Run, NC)](homeowner-cost-burden-28525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28525>
+- [Homeowner Cost Burden in ZIP Code 28526 (Dover, NC): 20.6% Spend 30% or More](homeowner-cost-burden-28526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28526>
+- [Homeowner Cost Burden in ZIP Code 28527 (Ernul, NC): 13.2% Spend 30% or More](homeowner-cost-burden-28527.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28527>
+- [Homeowner Cost Burden in ZIP Code 28529 (Grantsboro, NC)](homeowner-cost-burden-28529.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28529>
+- [Homeowner Cost Burden in ZIP Code 28530 (Grifton, NC): 25.2% Spend 30% or More](homeowner-cost-burden-28530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28530>
+- [Homeowner Cost Burden in ZIP Code 28532 (Havelock, NC)](homeowner-cost-burden-28532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28532>
+- [Homeowner Cost Burden in ZIP Code 28539 (Hubert, NC): 25.1% Spend 30% or More](homeowner-cost-burden-28539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28539>
+- [Homeowner Cost Burden in ZIP Code 28540 (Jacksonville, NC)](homeowner-cost-burden-28540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28540>
+- [Homeowner Cost Burden in ZIP Code 28544 (Midway Park, NC)](homeowner-cost-burden-28544.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28544>
+- [Homeowner Cost Burden in ZIP Code 28551 (La Grange, NC)](homeowner-cost-burden-28551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28551>
+- [Homeowner Cost Burden in ZIP Code 28555 (Maysville, NC)](homeowner-cost-burden-28555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28555>
+- [Homeowner Cost Burden in ZIP Code 28557 (Morehead City, NC)](homeowner-cost-burden-28557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28557>
+- [Homeowner Cost Burden in ZIP Code 28560 (New Bern, NC)](homeowner-cost-burden-28560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28560>
+- [Homeowner Cost Burden in ZIP Code 28562 (New Bern, NC)](homeowner-cost-burden-28562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28562>
+- [Homeowner Cost Burden in ZIP Code 28570 (Newport, NC): 20.3% Spend 30% or More](homeowner-cost-burden-28570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28570>
+- [Homeowner Cost Burden in ZIP Code 28571 (Oriental, NC)](homeowner-cost-burden-28571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28571>
+- [Homeowner Cost Burden in ZIP Code 28572 (Pink Hill, NC)](homeowner-cost-burden-28572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28572>
+- [Homeowner Cost Burden in ZIP Code 28573 (Pollocksville, NC)](homeowner-cost-burden-28573.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28573>
+- [Homeowner Cost Burden in ZIP Code 28574 (Richlands, NC)](homeowner-cost-burden-28574.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28574>
+- [Homeowner Cost Burden in ZIP Code 28578 (Seven Springs, NC)](homeowner-cost-burden-28578.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28578>
+- [Homeowner Cost Burden in ZIP Code 28580 (Snow Hill, NC)](homeowner-cost-burden-28580.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28580>
+- [Homeowner Cost Burden in ZIP Code 28582 (Stella, NC): 15.5% Spend 30% or More](homeowner-cost-burden-28582.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28582>
+- [Homeowner Cost Burden in ZIP Code 28584 (Swansboro, NC)](homeowner-cost-burden-28584.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28584>
+- [Homeowner Cost Burden in ZIP Code 28585 (Trenton, NC): 25.7% Spend 30% or More](homeowner-cost-burden-28585.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28585>
+- [Homeowner Cost Burden in ZIP Code 28586 (Vanceboro, NC)](homeowner-cost-burden-28586.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28586>
+- [Homeowner Cost Burden in ZIP Code 28590 (Winterville, NC)](homeowner-cost-burden-28590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28590>
+- [Homeowner Cost Burden in ZIP Code 28594 (Emerald Isle, NC)](homeowner-cost-burden-28594.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28594>
+- [Homeowner Cost Burden in ZIP Code 28602 (Hickory, NC): 15.4% Spend 30% or More](homeowner-cost-burden-28602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28602>
+- [Homeowner Cost Burden in ZIP Code 28604 (Banner Elk, NC)](homeowner-cost-burden-28604.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28604>
+- [Homeowner Cost Burden in ZIP Code 28605 (Blowing Rock, NC)](homeowner-cost-burden-28605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28605>
+- [Homeowner Cost Burden in ZIP Code 28606 (Boomer, NC): 8.5% Spend 30% or More](homeowner-cost-burden-28606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28606>
+- [Homeowner Cost Burden in ZIP Code 28607 (Boone, NC): 21.7% Spend 30% or More](homeowner-cost-burden-28607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28607>
+- [Homeowner Cost Burden in ZIP Code 28609 (Catawba, NC): 14.6% Spend 30% or More](homeowner-cost-burden-28609.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28609>
+- [Homeowner Cost Burden in ZIP Code 28610 (Claremont, NC)](homeowner-cost-burden-28610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28610>
+- [Homeowner Cost Burden in ZIP Code 28612 (Connelly Springs, NC)](homeowner-cost-burden-28612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28612>
+- [Homeowner Cost Burden in ZIP Code 28613 (Conover, NC): 18.4% Spend 30% or More](homeowner-cost-burden-28613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28613>
+- [Homeowner Cost Burden in ZIP Code 28615 (Creston, NC): 13.0% Spend 30% or More](homeowner-cost-burden-28615.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28615>
+- [Homeowner Cost Burden in ZIP Code 28617 (Crumpler, NC)](homeowner-cost-burden-28617.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28617>
+- [Homeowner Cost Burden in ZIP Code 28618 (Deep Gap, NC)](homeowner-cost-burden-28618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28618>
+- [Homeowner Cost Burden in ZIP Code 28621 (Elkin, NC): 16.5% Spend 30% or More](homeowner-cost-burden-28621.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28621>
+- [Homeowner Cost Burden in ZIP Code 28622 (Elk Park, NC)](homeowner-cost-burden-28622.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28622>
+- [Homeowner Cost Burden in ZIP Code 28623 (Ennice, NC): 29.6% Spend 30% or More](homeowner-cost-burden-28623.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28623>
+- [Homeowner Cost Burden in ZIP Code 28625 (Statesville, NC)](homeowner-cost-burden-28625.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28625>
+- [Homeowner Cost Burden in ZIP Code 28626 (Fleetwood, NC)](homeowner-cost-burden-28626.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28626>
+- [Homeowner Cost Burden in ZIP Code 28630 (Granite Falls, NC)](homeowner-cost-burden-28630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28630>
+- [Homeowner Cost Burden in ZIP Code 28634 (Harmony, NC): 21.5% Spend 30% or More](homeowner-cost-burden-28634.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28634>
+- [Homeowner Cost Burden in ZIP Code 28635 (Hays, NC): 11.5% Spend 30% or More](homeowner-cost-burden-28635.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28635>
+- [Homeowner Cost Burden in ZIP Code 28636 (Hiddenite, NC)](homeowner-cost-burden-28636.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28636>
+- [Homeowner Cost Burden in ZIP Code 28637 (Hildebran, NC)](homeowner-cost-burden-28637.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28637>
+- [Homeowner Cost Burden in ZIP Code 28638 (Hudson, NC): 12.9% Spend 30% or More](homeowner-cost-burden-28638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28638>
+- [Homeowner Cost Burden in ZIP Code 28640 (Jefferson, NC)](homeowner-cost-burden-28640.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28640>
+- [Homeowner Cost Burden in ZIP Code 28642 (Jonesville, NC)](homeowner-cost-burden-28642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28642>
+- [Homeowner Cost Burden in ZIP Code 28643 (Lansing, NC): 13.5% Spend 30% or More](homeowner-cost-burden-28643.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28643>
+- [Homeowner Cost Burden in ZIP Code 28645 (Lenoir, NC): 16.3% Spend 30% or More](homeowner-cost-burden-28645.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28645>
+- [Homeowner Cost Burden in ZIP Code 28650 (Maiden, NC): 14.4% Spend 30% or More](homeowner-cost-burden-28650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28650>
+- [Homeowner Cost Burden in ZIP Code 28651 (Millers Creek, NC)](homeowner-cost-burden-28651.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28651>
+- [Homeowner Cost Burden in ZIP Code 28654 (Moravian Falls, NC)](homeowner-cost-burden-28654.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28654>
+- [Homeowner Cost Burden in ZIP Code 28655 (Morganton, NC)](homeowner-cost-burden-28655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28655>
+- [Homeowner Cost Burden in ZIP Code 28657 (Newland, NC): 18.3% Spend 30% or More](homeowner-cost-burden-28657.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28657>
+- [Homeowner Cost Burden in ZIP Code 28658 (Newton, NC): 16.4% Spend 30% or More](homeowner-cost-burden-28658.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28658>
+- [Homeowner Cost Burden in ZIP Code 28659 (North Wilkesboro, NC)](homeowner-cost-burden-28659.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28659>
+- [Homeowner Cost Burden in ZIP Code 28660 (Olin, NC): 12.9% Spend 30% or More](homeowner-cost-burden-28660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28660>
+- [Homeowner Cost Burden in ZIP Code 28665 (Purlear, NC): 23.4% Spend 30% or More](homeowner-cost-burden-28665.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28665>
+- [Homeowner Cost Burden in ZIP Code 28669 (Roaring River, NC)](homeowner-cost-burden-28669.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28669>
+- [Homeowner Cost Burden in ZIP Code 28670 (Ronda, NC): 16.5% Spend 30% or More](homeowner-cost-burden-28670.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28670>
+- [Homeowner Cost Burden in ZIP Code 28673 (Sherrills Ford, NC)](homeowner-cost-burden-28673.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28673>
+- [Homeowner Cost Burden in ZIP Code 28675 (Sparta, NC): 18.8% Spend 30% or More](homeowner-cost-burden-28675.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28675>
+- [Homeowner Cost Burden in ZIP Code 28676 (State Road, NC)](homeowner-cost-burden-28676.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28676>
+- [Homeowner Cost Burden in ZIP Code 28677 (Statesville, NC)](homeowner-cost-burden-28677.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28677>
+- [Homeowner Cost Burden in ZIP Code 28678 (Stony Point, NC)](homeowner-cost-burden-28678.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28678>
+- [Homeowner Cost Burden in ZIP Code 28679 (Sugar Grove, NC)](homeowner-cost-burden-28679.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28679>
+- [Homeowner Cost Burden in ZIP Code 28681 (Taylorsville, NC)](homeowner-cost-burden-28681.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28681>
+- [Homeowner Cost Burden in ZIP Code 28682 (Terrell, NC): 9.7% Spend 30% or More](homeowner-cost-burden-28682.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28682>
+- [Homeowner Cost Burden in ZIP Code 28683 (Thurmond, NC)](homeowner-cost-burden-28683.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28683>
+- [Homeowner Cost Burden in ZIP Code 28684 (Todd, NC): 13.2% Spend 30% or More](homeowner-cost-burden-28684.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28684>
+- [Homeowner Cost Burden in ZIP Code 28685 (Traphill, NC)](homeowner-cost-burden-28685.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28685>
+- [Homeowner Cost Burden in ZIP Code 28689 (Union Grove, NC)](homeowner-cost-burden-28689.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28689>
+- [Homeowner Cost Burden in ZIP Code 28690 (Valdese, NC): 11.1% Spend 30% or More](homeowner-cost-burden-28690.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28690>
+- [Homeowner Cost Burden in ZIP Code 28692 (Vilas, NC): 27.7% Spend 30% or More](homeowner-cost-burden-28692.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28692>
+- [Homeowner Cost Burden in ZIP Code 28694 (West Jefferson, NC)](homeowner-cost-burden-28694.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28694>
+- [Homeowner Cost Burden in ZIP Code 28697 (Wilkesboro, NC)](homeowner-cost-burden-28697.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28697>
+- [Homeowner Cost Burden in ZIP Code 28698 (Zionville, NC)](homeowner-cost-burden-28698.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28698>
+- [Homeowner Cost Burden in ZIP Code 28701 (Alexander, NC)](homeowner-cost-burden-28701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28701>
+- [Homeowner Cost Burden in ZIP Code 28704 (Arden, NC): 15.7% Spend 30% or More](homeowner-cost-burden-28704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28704>
+- [Homeowner Cost Burden in ZIP Code 28705 (Bakersville, NC)](homeowner-cost-burden-28705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28705>
+- [Homeowner Cost Burden in ZIP Code 28709 (Barnardsville, NC)](homeowner-cost-burden-28709.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28709>
+- [Homeowner Cost Burden in ZIP Code 28711 (Black Mountain, NC)](homeowner-cost-burden-28711.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28711>
+- [Homeowner Cost Burden in ZIP Code 28712 (Brevard, NC): 21.8% Spend 30% or More](homeowner-cost-burden-28712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28712>
+- [Homeowner Cost Burden in ZIP Code 28713 (Bryson City, NC)](homeowner-cost-burden-28713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28713>
+- [Homeowner Cost Burden in ZIP Code 28714 (Burnsville, NC)](homeowner-cost-burden-28714.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28714>
+- [Homeowner Cost Burden in ZIP Code 28715 (Candler, NC): 19.1% Spend 30% or More](homeowner-cost-burden-28715.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28715>
+- [Homeowner Cost Burden in ZIP Code 28716 (Canton, NC): 16.6% Spend 30% or More](homeowner-cost-burden-28716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28716>
+- [Homeowner Cost Burden in ZIP Code 28719 (Cherokee, NC): 9.8% Spend 30% or More](homeowner-cost-burden-28719.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28719>
+- [Homeowner Cost Burden in ZIP Code 28721 (Clyde, NC): 18.9% Spend 30% or More](homeowner-cost-burden-28721.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28721>
+- [Homeowner Cost Burden in ZIP Code 28722 (Columbus, NC)](homeowner-cost-burden-28722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28722>
+- [Homeowner Cost Burden in ZIP Code 28723 (Cullowhee, NC)](homeowner-cost-burden-28723.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28723>
+- [Homeowner Cost Burden in ZIP Code 28726 (East Flat Rock, NC)](homeowner-cost-burden-28726.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28726>
+- [Homeowner Cost Burden in ZIP Code 28729 (Etowah, NC): 12.0% Spend 30% or More](homeowner-cost-burden-28729.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28729>
+- [Homeowner Cost Burden in ZIP Code 28730 (Fairview, NC)](homeowner-cost-burden-28730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28730>
+- [Homeowner Cost Burden in ZIP Code 28731 (Flat Rock, NC)](homeowner-cost-burden-28731.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28731>
+- [Homeowner Cost Burden in ZIP Code 28732 (Fletcher, NC)](homeowner-cost-burden-28732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28732>
+- [Homeowner Cost Burden in ZIP Code 28734 (Franklin, NC)](homeowner-cost-burden-28734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28734>
+- [Homeowner Cost Burden in ZIP Code 28739 (Hendersonville, NC)](homeowner-cost-burden-28739.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28739>
+- [Homeowner Cost Burden in ZIP Code 28740 (Green Mountain, NC)](homeowner-cost-burden-28740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28740>
+- [Homeowner Cost Burden in ZIP Code 28741 (Highlands, NC)](homeowner-cost-burden-28741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28741>
+- [Homeowner Cost Burden in ZIP Code 28742 (Horse Shoe, NC)](homeowner-cost-burden-28742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28742>
+- [Homeowner Cost Burden in ZIP Code 28743 (Hot Springs, NC)](homeowner-cost-burden-28743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28743>
+- [Homeowner Cost Burden in ZIP Code 28746 (Lake Lure, NC)](homeowner-cost-burden-28746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28746>
+- [Homeowner Cost Burden in ZIP Code 28747 (Lake Toxaway, NC)](homeowner-cost-burden-28747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28747>
+- [Homeowner Cost Burden in ZIP Code 28748 (Leicester, NC)](homeowner-cost-burden-28748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28748>
+- [Homeowner Cost Burden in ZIP Code 28751 (Maggie Valley, NC)](homeowner-cost-burden-28751.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28751>
+- [Homeowner Cost Burden in ZIP Code 28752 (Marion, NC): 12.4% Spend 30% or More](homeowner-cost-burden-28752.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28752>
+- [Homeowner Cost Burden in ZIP Code 28753 (Marshall, NC)](homeowner-cost-burden-28753.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28753>
+- [Homeowner Cost Burden in ZIP Code 28754 (Mars Hill, NC)](homeowner-cost-burden-28754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28754>
+- [Homeowner Cost Burden in ZIP Code 28756 (Mill Spring, NC)](homeowner-cost-burden-28756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28756>
+- [Homeowner Cost Burden in ZIP Code 28759 (Mills River, NC)](homeowner-cost-burden-28759.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28759>
+- [Homeowner Cost Burden in ZIP Code 28761 (Nebo, NC): 16.2% Spend 30% or More](homeowner-cost-burden-28761.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28761>
+- [Homeowner Cost Burden in ZIP Code 28762 (Old Fort, NC): 9.7% Spend 30% or More](homeowner-cost-burden-28762.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28762>
+- [Homeowner Cost Burden in ZIP Code 28763 (Otto, NC): 12.0% Spend 30% or More](homeowner-cost-burden-28763.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28763>
+- [Homeowner Cost Burden in ZIP Code 28768 (Pisgah Forest, NC)](homeowner-cost-burden-28768.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28768>
+- [Homeowner Cost Burden in ZIP Code 28771 (Robbinsville, NC)](homeowner-cost-burden-28771.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28771>
+- [Homeowner Cost Burden in ZIP Code 28773 (Saluda, NC): 12.4% Spend 30% or More](homeowner-cost-burden-28773.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28773>
+- [Homeowner Cost Burden in ZIP Code 28774 (Sapphire, NC)](homeowner-cost-burden-28774.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28774>
+- [Homeowner Cost Burden in ZIP Code 28777 (Spruce Pine, NC)](homeowner-cost-burden-28777.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28777>
+- [Homeowner Cost Burden in ZIP Code 28778 (Swannanoa, NC)](homeowner-cost-burden-28778.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28778>
+- [Homeowner Cost Burden in ZIP Code 28779 (Sylva, NC): 11.9% Spend 30% or More](homeowner-cost-burden-28779.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28779>
+- [Homeowner Cost Burden in ZIP Code 28782 (Tryon, NC): 19.9% Spend 30% or More](homeowner-cost-burden-28782.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28782>
+- [Homeowner Cost Burden in ZIP Code 28785 (Waynesville, NC)](homeowner-cost-burden-28785.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28785>
+- [Homeowner Cost Burden in ZIP Code 28786 (Waynesville, NC)](homeowner-cost-burden-28786.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28786>
+- [Homeowner Cost Burden in ZIP Code 28787 (Weaverville, NC)](homeowner-cost-burden-28787.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28787>
+- [Homeowner Cost Burden in ZIP Code 28789 (Whittier, NC)](homeowner-cost-burden-28789.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28789>
+- [Homeowner Cost Burden in ZIP Code 28790 (Zirconia, NC)](homeowner-cost-burden-28790.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28790>
+- [Homeowner Cost Burden in ZIP Code 28791 (Hendersonville, NC)](homeowner-cost-burden-28791.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28791>
+- [Homeowner Cost Burden in ZIP Code 28792 (Hendersonville, NC)](homeowner-cost-burden-28792.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28792>
+- [Homeowner Cost Burden in ZIP Code 28801 (Asheville, NC)](homeowner-cost-burden-28801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28801>
+- [Homeowner Cost Burden in ZIP Code 28803 (Asheville, NC)](homeowner-cost-burden-28803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28803>
+- [Homeowner Cost Burden in ZIP Code 28804 (Asheville, NC)](homeowner-cost-burden-28804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28804>
+- [Homeowner Cost Burden in ZIP Code 28805 (Asheville, NC)](homeowner-cost-burden-28805.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28805>
+- [Homeowner Cost Burden in ZIP Code 28806 (Asheville, NC)](homeowner-cost-burden-28806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28806>
+- [Homeowner Cost Burden in ZIP Code 28901 (Andrews, NC): 15.0% Spend 30% or More](homeowner-cost-burden-28901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28901>
+- [Homeowner Cost Burden in ZIP Code 28904 (Hayesville, NC)](homeowner-cost-burden-28904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28904>
+- [Homeowner Cost Burden in ZIP Code 28905 (Marble, NC): 16.6% Spend 30% or More](homeowner-cost-burden-28905.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28905>
+- [Homeowner Cost Burden in ZIP Code 28906 (Murphy, NC): 17.2% Spend 30% or More](homeowner-cost-burden-28906.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28906>
+- [Homeowner Cost Burden in ZIP Code 29001 (Alcolu, SC): 8.4% Spend 30% or More](homeowner-cost-burden-29001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29001>
+- [Homeowner Cost Burden in ZIP Code 29003 (Bamberg, SC): 23.8% Spend 30% or More](homeowner-cost-burden-29003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29003>
+- [Homeowner Cost Burden in ZIP Code 29006 (Batesburg, SC)](homeowner-cost-burden-29006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29006>
+- [Homeowner Cost Burden in ZIP Code 29009 (Bethune, SC): 10.8% Spend 30% or More](homeowner-cost-burden-29009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29009>
+- [Homeowner Cost Burden in ZIP Code 29010 (Bishopville, SC)](homeowner-cost-burden-29010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29010>
+- [Homeowner Cost Burden in ZIP Code 29014 (Blackstock, SC)](homeowner-cost-burden-29014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29014>
+- [Homeowner Cost Burden in ZIP Code 29016 (Blythewood, SC)](homeowner-cost-burden-29016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29016>
+- [Homeowner Cost Burden in ZIP Code 29018 (Bowman, SC): 13.1% Spend 30% or More](homeowner-cost-burden-29018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29018>
+- [Homeowner Cost Burden in ZIP Code 29020 (Camden, SC): 17.3% Spend 30% or More](homeowner-cost-burden-29020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29020>
+- [Homeowner Cost Burden in ZIP Code 29030 (Cameron, SC): 24.4% Spend 30% or More](homeowner-cost-burden-29030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29030>
+- [Homeowner Cost Burden in ZIP Code 29032 (Cassatt, SC): 11.6% Spend 30% or More](homeowner-cost-burden-29032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29032>
+- [Homeowner Cost Burden in ZIP Code 29033 (Cayce, SC): 14.2% Spend 30% or More](homeowner-cost-burden-29033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29033>
+- [Homeowner Cost Burden in ZIP Code 29036 (Chapin, SC): 19.5% Spend 30% or More](homeowner-cost-burden-29036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29036>
+- [Homeowner Cost Burden in ZIP Code 29038 (Cope, SC): 33.5% Spend 30% or More](homeowner-cost-burden-29038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29038>
+- [Homeowner Cost Burden in ZIP Code 29039 (Cordova, SC): 18.2% Spend 30% or More](homeowner-cost-burden-29039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29039>
+- [Homeowner Cost Burden in ZIP Code 29040 (Dalzell, SC): 15.9% Spend 30% or More](homeowner-cost-burden-29040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29040>
+- [Homeowner Cost Burden in ZIP Code 29042 (Denmark, SC): 26.2% Spend 30% or More](homeowner-cost-burden-29042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29042>
+- [Homeowner Cost Burden in ZIP Code 29044 (Eastover, SC)](homeowner-cost-burden-29044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29044>
+- [Homeowner Cost Burden in ZIP Code 29047 (Elloree, SC): 23.9% Spend 30% or More](homeowner-cost-burden-29047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29047>
+- [Homeowner Cost Burden in ZIP Code 29048 (Eutawville, SC)](homeowner-cost-burden-29048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29048>
+- [Homeowner Cost Burden in ZIP Code 29052 (Gadsden, SC): 22.6% Spend 30% or More](homeowner-cost-burden-29052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29052>
+- [Homeowner Cost Burden in ZIP Code 29053 (Gaston, SC): 14.5% Spend 30% or More](homeowner-cost-burden-29053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29053>
+- [Homeowner Cost Burden in ZIP Code 29054 (Gilbert, SC): 14.1% Spend 30% or More](homeowner-cost-burden-29054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29054>
+- [Homeowner Cost Burden in ZIP Code 29055 (Great Falls, SC)](homeowner-cost-burden-29055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29055>
+- [Homeowner Cost Burden in ZIP Code 29056 (Greeleyville, SC)](homeowner-cost-burden-29056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29056>
+- [Homeowner Cost Burden in ZIP Code 29058 (Heath Springs, SC)](homeowner-cost-burden-29058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29058>
+- [Homeowner Cost Burden in ZIP Code 29059 (Holly Hill, SC)](homeowner-cost-burden-29059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29059>
+- [Homeowner Cost Burden in ZIP Code 29061 (Hopkins, SC): 25.8% Spend 30% or More](homeowner-cost-burden-29061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29061>
+- [Homeowner Cost Burden in ZIP Code 29067 (Kershaw, SC): 12.3% Spend 30% or More](homeowner-cost-burden-29067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29067>
+- [Homeowner Cost Burden in ZIP Code 29069 (Lamar, SC): 20.8% Spend 30% or More](homeowner-cost-burden-29069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29069>
+- [Homeowner Cost Burden in ZIP Code 29070 (Leesville, SC)](homeowner-cost-burden-29070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29070>
+- [Homeowner Cost Burden in ZIP Code 29072 (Lexington, SC)](homeowner-cost-burden-29072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29072>
+- [Homeowner Cost Burden in ZIP Code 29073 (Lexington, SC)](homeowner-cost-burden-29073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29073>
+- [Homeowner Cost Burden in ZIP Code 29075 (Little Mountain, SC)](homeowner-cost-burden-29075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29075>
+- [Homeowner Cost Burden in ZIP Code 29078 (Lugoff, SC): 18.3% Spend 30% or More](homeowner-cost-burden-29078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29078>
+- [Homeowner Cost Burden in ZIP Code 29080 (Lynchburg, SC)](homeowner-cost-burden-29080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29080>
+- [Homeowner Cost Burden in ZIP Code 29101 (Mc Bee, SC): 10.0% Spend 30% or More](homeowner-cost-burden-29101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29101>
+- [Homeowner Cost Burden in ZIP Code 29102 (Manning, SC): 19.0% Spend 30% or More](homeowner-cost-burden-29102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29102>
+- [Homeowner Cost Burden in ZIP Code 29107 (Neeses, SC): 22.7% Spend 30% or More](homeowner-cost-burden-29107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29107>
+- [Homeowner Cost Burden in ZIP Code 29108 (Newberry, SC)](homeowner-cost-burden-29108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29108>
+- [Homeowner Cost Burden in ZIP Code 29112 (North, SC): 17.6% Spend 30% or More](homeowner-cost-burden-29112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29112>
+- [Homeowner Cost Burden in ZIP Code 29113 (Norway, SC): 20.7% Spend 30% or More](homeowner-cost-burden-29113.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29113>
+- [Homeowner Cost Burden in ZIP Code 29118 (Orangeburg, SC)](homeowner-cost-burden-29118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29118>
+- [Homeowner Cost Burden in ZIP Code 29123 (Pelion, SC): 14.0% Spend 30% or More](homeowner-cost-burden-29123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29123>
+- [Homeowner Cost Burden in ZIP Code 29125 (Pinewood, SC)](homeowner-cost-burden-29125.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29125>
+- [Homeowner Cost Burden in ZIP Code 29126 (Pomaria, SC): 10.1% Spend 30% or More](homeowner-cost-burden-29126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29126>
+- [Homeowner Cost Burden in ZIP Code 29127 (Prosperity, SC)](homeowner-cost-burden-29127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29127>
+- [Homeowner Cost Burden in ZIP Code 29128 (Rembert, SC): 25.0% Spend 30% or More](homeowner-cost-burden-29128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29128>
+- [Homeowner Cost Burden in ZIP Code 29129 (Ridge Spring, SC)](homeowner-cost-burden-29129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29129>
+- [Homeowner Cost Burden in ZIP Code 29130 (Ridgeway, SC)](homeowner-cost-burden-29130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29130>
+- [Homeowner Cost Burden in ZIP Code 29135 (Saint Matthews, SC)](homeowner-cost-burden-29135.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29135>
+- [Homeowner Cost Burden in ZIP Code 29137 (Salley, SC): 18.5% Spend 30% or More](homeowner-cost-burden-29137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29137>
+- [Homeowner Cost Burden in ZIP Code 29138 (Saluda, SC): 12.9% Spend 30% or More](homeowner-cost-burden-29138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29138>
+- [Homeowner Cost Burden in ZIP Code 29142 (Santee, SC): 21.1% Spend 30% or More](homeowner-cost-burden-29142.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29142>
+- [Homeowner Cost Burden in ZIP Code 29148 (Summerton, SC)](homeowner-cost-burden-29148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29148>
+- [Homeowner Cost Burden in ZIP Code 29153 (Sumter, SC): 19.1% Spend 30% or More](homeowner-cost-burden-29153.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29153>
+- [Homeowner Cost Burden in ZIP Code 29154 (Sumter, SC): 21.4% Spend 30% or More](homeowner-cost-burden-29154.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29154>
+- [Homeowner Cost Burden in ZIP Code 29160 (Swansea, SC): 11.7% Spend 30% or More](homeowner-cost-burden-29160.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29160>
+- [Homeowner Cost Burden in ZIP Code 29161 (Timmonsville, SC)](homeowner-cost-burden-29161.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29161>
+- [Homeowner Cost Burden in ZIP Code 29162 (Turbeville, SC)](homeowner-cost-burden-29162.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29162>
+- [Homeowner Cost Burden in ZIP Code 29164 (Wagener, SC): 22.1% Spend 30% or More](homeowner-cost-burden-29164.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29164>
+- [Homeowner Cost Burden in ZIP Code 29168 (Wedgefield, SC)](homeowner-cost-burden-29168.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29168>
+- [Homeowner Cost Burden in ZIP Code 29169 (West Columbia, SC)](homeowner-cost-burden-29169.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29169>
+- [Homeowner Cost Burden in ZIP Code 29170 (West Columbia, SC)](homeowner-cost-burden-29170.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29170>
+- [Homeowner Cost Burden in ZIP Code 29172 (West Columbia, SC)](homeowner-cost-burden-29172.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29172>
+- [Homeowner Cost Burden in ZIP Code 29178 (Whitmire, SC)](homeowner-cost-burden-29178.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29178>
+- [Homeowner Cost Burden in ZIP Code 29180 (Winnsboro, SC)](homeowner-cost-burden-29180.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29180>
+- [Homeowner Cost Burden in ZIP Code 29201 (Columbia, SC)](homeowner-cost-burden-29201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29201>
+- [Homeowner Cost Burden in ZIP Code 29203 (Columbia, SC)](homeowner-cost-burden-29203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29203>
+- [Homeowner Cost Burden in ZIP Code 29204 (Columbia, SC)](homeowner-cost-burden-29204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29204>
+- [Homeowner Cost Burden in ZIP Code 29205 (Columbia, SC)](homeowner-cost-burden-29205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29205>
+- [Homeowner Cost Burden in ZIP Code 29206 (Columbia, SC)](homeowner-cost-burden-29206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29206>
+- [Homeowner Cost Burden in ZIP Code 29209 (Columbia, SC)](homeowner-cost-burden-29209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29209>
+- [Homeowner Cost Burden in ZIP Code 29210 (Columbia, SC)](homeowner-cost-burden-29210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29210>
+- [Homeowner Cost Burden in ZIP Code 29212 (Columbia, SC)](homeowner-cost-burden-29212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29212>
+- [Homeowner Cost Burden in ZIP Code 29223 (Columbia, SC)](homeowner-cost-burden-29223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29223>
+- [Homeowner Cost Burden in ZIP Code 29301 (Spartanburg, SC)](homeowner-cost-burden-29301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29301>
+- [Homeowner Cost Burden in ZIP Code 29302 (Spartanburg, SC)](homeowner-cost-burden-29302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29302>
+- [Homeowner Cost Burden in ZIP Code 29303 (Spartanburg, SC)](homeowner-cost-burden-29303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29303>
+- [Homeowner Cost Burden in ZIP Code 29306 (Spartanburg, SC)](homeowner-cost-burden-29306.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29306>
+- [Homeowner Cost Burden in ZIP Code 29307 (Spartanburg, SC)](homeowner-cost-burden-29307.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29307>
+- [Homeowner Cost Burden in ZIP Code 29321 (Buffalo, SC): 9.7% Spend 30% or More](homeowner-cost-burden-29321.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29321>
+- [Homeowner Cost Burden in ZIP Code 29322 (Campobello, SC)](homeowner-cost-burden-29322.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29322>
+- [Homeowner Cost Burden in ZIP Code 29323 (Chesnee, SC): 16.9% Spend 30% or More](homeowner-cost-burden-29323.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29323>
+- [Homeowner Cost Burden in ZIP Code 29325 (Clinton, SC): 15.4% Spend 30% or More](homeowner-cost-burden-29325.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29325>
+- [Homeowner Cost Burden in ZIP Code 29330 (Cowpens, SC): 26.5% Spend 30% or More](homeowner-cost-burden-29330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29330>
+- [Homeowner Cost Burden in ZIP Code 29332 (Cross Hill, SC)](homeowner-cost-burden-29332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29332>
+- [Homeowner Cost Burden in ZIP Code 29334 (Duncan, SC): 22.2% Spend 30% or More](homeowner-cost-burden-29334.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29334>
+- [Homeowner Cost Burden in ZIP Code 29335 (Enoree, SC): 16.1% Spend 30% or More](homeowner-cost-burden-29335.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29335>
+- [Homeowner Cost Burden in ZIP Code 29340 (Gaffney, SC): 15.1% Spend 30% or More](homeowner-cost-burden-29340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29340>
+- [Homeowner Cost Burden in ZIP Code 29341 (Gaffney, SC): 17.3% Spend 30% or More](homeowner-cost-burden-29341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29341>
+- [Homeowner Cost Burden in ZIP Code 29353 (Jonesville, SC)](homeowner-cost-burden-29353.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29353>
+- [Homeowner Cost Burden in ZIP Code 29356 (Landrum, SC): 21.7% Spend 30% or More](homeowner-cost-burden-29356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29356>
+- [Homeowner Cost Burden in ZIP Code 29360 (Laurens, SC): 20.4% Spend 30% or More](homeowner-cost-burden-29360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29360>
+- [Homeowner Cost Burden in ZIP Code 29365 (Lyman, SC): 15.6% Spend 30% or More](homeowner-cost-burden-29365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29365>
+- [Homeowner Cost Burden in ZIP Code 29369 (Moore, SC): 16.9% Spend 30% or More](homeowner-cost-burden-29369.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29369>
+- [Homeowner Cost Burden in ZIP Code 29372 (Pacolet, SC): 17.5% Spend 30% or More](homeowner-cost-burden-29372.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29372>
+- [Homeowner Cost Burden in ZIP Code 29374 (Pauline, SC): 14.4% Spend 30% or More](homeowner-cost-burden-29374.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29374>
+- [Homeowner Cost Burden in ZIP Code 29376 (Roebuck, SC): 15.3% Spend 30% or More](homeowner-cost-burden-29376.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29376>
+- [Homeowner Cost Burden in ZIP Code 29379 (Union, SC): 13.3% Spend 30% or More](homeowner-cost-burden-29379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29379>
+- [Homeowner Cost Burden in ZIP Code 29384 (Waterloo, SC)](homeowner-cost-burden-29384.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29384>
+- [Homeowner Cost Burden in ZIP Code 29385 (Wellford, SC)](homeowner-cost-burden-29385.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29385>
+- [Homeowner Cost Burden in ZIP Code 29388 (Woodruff, SC)](homeowner-cost-burden-29388.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29388>
+- [Homeowner Cost Burden in ZIP Code 29401 (Charleston, SC)](homeowner-cost-burden-29401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29401>
+- [Homeowner Cost Burden in ZIP Code 29403 (Charleston, SC)](homeowner-cost-burden-29403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29403>
+- [Homeowner Cost Burden in ZIP Code 29406 (Charleston, SC)](homeowner-cost-burden-29406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29406>
+- [Homeowner Cost Burden in ZIP Code 29407 (Charleston, SC)](homeowner-cost-burden-29407.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29407>
+- [Homeowner Cost Burden in ZIP Code 29410 (Hanahan, SC): 22.7% Spend 30% or More](homeowner-cost-burden-29410.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29410>
+- [Homeowner Cost Burden in ZIP Code 29412 (Charleston, SC)](homeowner-cost-burden-29412.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29412>
+- [Homeowner Cost Burden in ZIP Code 29414 (Charleston, SC)](homeowner-cost-burden-29414.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29414>
+- [Homeowner Cost Burden in ZIP Code 29418 (North Charleston, SC)](homeowner-cost-burden-29418.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29418>
+- [Homeowner Cost Burden in ZIP Code 29420 (North Charleston, SC)](homeowner-cost-burden-29420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29420>
+- [Homeowner Cost Burden in ZIP Code 29426 (Adams Run, SC)](homeowner-cost-burden-29426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29426>
+- [Homeowner Cost Burden in ZIP Code 29429 (Awendaw, SC): 27.6% Spend 30% or More](homeowner-cost-burden-29429.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29429>
+- [Homeowner Cost Burden in ZIP Code 29431 (Bonneau, SC): 14.6% Spend 30% or More](homeowner-cost-burden-29431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29431>
+- [Homeowner Cost Burden in ZIP Code 29432 (Branchville, SC)](homeowner-cost-burden-29432.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29432>
+- [Homeowner Cost Burden in ZIP Code 29435 (Cottageville, SC)](homeowner-cost-burden-29435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29435>
+- [Homeowner Cost Burden in ZIP Code 29436 (Cross, SC): 13.8% Spend 30% or More](homeowner-cost-burden-29436.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29436>
+- [Homeowner Cost Burden in ZIP Code 29437 (Dorchester, SC)](homeowner-cost-burden-29437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29437>
+- [Homeowner Cost Burden in ZIP Code 29438 (Edisto Island, SC)](homeowner-cost-burden-29438.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29438>
+- [Homeowner Cost Burden in ZIP Code 29445 (Goose Creek, SC)](homeowner-cost-burden-29445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29445>
+- [Homeowner Cost Burden in ZIP Code 29448 (Harleyville, SC)](homeowner-cost-burden-29448.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29448>
+- [Homeowner Cost Burden in ZIP Code 29449 (Hollywood, SC)](homeowner-cost-burden-29449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29449>
+- [Homeowner Cost Burden in ZIP Code 29450 (Huger, SC): 17.8% Spend 30% or More](homeowner-cost-burden-29450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29450>
+- [Homeowner Cost Burden in ZIP Code 29451 (Isle Of Palms, SC)](homeowner-cost-burden-29451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29451>
+- [Homeowner Cost Burden in ZIP Code 29455 (Johns Island, SC)](homeowner-cost-burden-29455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29455>
+- [Homeowner Cost Burden in ZIP Code 29458 (Mc Clellanville, SC)](homeowner-cost-burden-29458.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29458>
+- [Homeowner Cost Burden in ZIP Code 29464 (Mount Pleasant, SC)](homeowner-cost-burden-29464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29464>
+- [Homeowner Cost Burden in ZIP Code 29466 (Mount Pleasant, SC)](homeowner-cost-burden-29466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29466>
+- [Homeowner Cost Burden in ZIP Code 29468 (Pineville, SC)](homeowner-cost-burden-29468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29468>
+- [Homeowner Cost Burden in ZIP Code 29470 (Ravenel, SC): 17.6% Spend 30% or More](homeowner-cost-burden-29470.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29470>
+- [Homeowner Cost Burden in ZIP Code 29472 (Ridgeville, SC)](homeowner-cost-burden-29472.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29472>
+- [Homeowner Cost Burden in ZIP Code 29474 (Round O, SC): 28.4% Spend 30% or More](homeowner-cost-burden-29474.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29474>
+- [Homeowner Cost Burden in ZIP Code 29475 (Ruffin, SC): 28.0% Spend 30% or More](homeowner-cost-burden-29475.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29475>
+- [Homeowner Cost Burden in ZIP Code 29477 (Saint George, SC)](homeowner-cost-burden-29477.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29477>
+- [Homeowner Cost Burden in ZIP Code 29479 (Saint Stephen, SC)](homeowner-cost-burden-29479.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29479>
+- [Homeowner Cost Burden in ZIP Code 29481 (Smoaks, SC): 17.3% Spend 30% or More](homeowner-cost-burden-29481.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29481>
+- [Homeowner Cost Burden in ZIP Code 29482 (Sullivans Island, SC)](homeowner-cost-burden-29482.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29482>
+- [Homeowner Cost Burden in ZIP Code 29483 (Summerville, SC)](homeowner-cost-burden-29483.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29483>
+- [Homeowner Cost Burden in ZIP Code 29485 (Summerville, SC)](homeowner-cost-burden-29485.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29485>
+- [Homeowner Cost Burden in ZIP Code 29486 (Summerville, SC)](homeowner-cost-burden-29486.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29486>
+- [Homeowner Cost Burden in ZIP Code 29487 (Wadmalaw Island, SC)](homeowner-cost-burden-29487.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29487>
+- [Homeowner Cost Burden in ZIP Code 29488 (Walterboro, SC)](homeowner-cost-burden-29488.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29488>
+- [Homeowner Cost Burden in ZIP Code 29492 (Charleston, SC)](homeowner-cost-burden-29492.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29492>
+- [Homeowner Cost Burden in ZIP Code 29501 (Florence, SC)](homeowner-cost-burden-29501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29501>
+- [Homeowner Cost Burden in ZIP Code 29506 (Florence, SC)](homeowner-cost-burden-29506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29506>
+- [Homeowner Cost Burden in ZIP Code 29510 (Andrews, SC): 20.6% Spend 30% or More](homeowner-cost-burden-29510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29510>
+- [Homeowner Cost Burden in ZIP Code 29511 (Aynor, SC): 12.6% Spend 30% or More](homeowner-cost-burden-29511.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29511>
+- [Homeowner Cost Burden in ZIP Code 29512 (Bennettsville, SC)](homeowner-cost-burden-29512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29512>
+- [Homeowner Cost Burden in ZIP Code 29520 (Cheraw, SC): 18.3% Spend 30% or More](homeowner-cost-burden-29520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29520>
+- [Homeowner Cost Burden in ZIP Code 29525 (Clio, SC): 16.5% Spend 30% or More](homeowner-cost-burden-29525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29525>
+- [Homeowner Cost Burden in ZIP Code 29527 (Conway, SC): 27.2% Spend 30% or More](homeowner-cost-burden-29527.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29527>
+- [Homeowner Cost Burden in ZIP Code 29530 (Coward, SC): 27.7% Spend 30% or More](homeowner-cost-burden-29530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29530>
+- [Homeowner Cost Burden in ZIP Code 29532 (Darlington, SC)](homeowner-cost-burden-29532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29532>
+- [Homeowner Cost Burden in ZIP Code 29536 (Dillon, SC): 11.3% Spend 30% or More](homeowner-cost-burden-29536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29536>
+- [Homeowner Cost Burden in ZIP Code 29540 (Darlington, SC)](homeowner-cost-burden-29540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29540>
+- [Homeowner Cost Burden in ZIP Code 29541 (Effingham, SC)](homeowner-cost-burden-29541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29541>
+- [Homeowner Cost Burden in ZIP Code 29544 (Galivants Ferry, SC)](homeowner-cost-burden-29544.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29544>
+- [Homeowner Cost Burden in ZIP Code 29546 (Gresham, SC): 28.9% Spend 30% or More](homeowner-cost-burden-29546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29546>
+- [Homeowner Cost Burden in ZIP Code 29547 (Hamer, SC): 22.7% Spend 30% or More](homeowner-cost-burden-29547.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29547>
+- [Homeowner Cost Burden in ZIP Code 29550 (Hartsville, SC)](homeowner-cost-burden-29550.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29550>
+- [Homeowner Cost Burden in ZIP Code 29554 (Hemingway, SC)](homeowner-cost-burden-29554.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29554>
+- [Homeowner Cost Burden in ZIP Code 29555 (Johnsonville, SC)](homeowner-cost-burden-29555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29555>
+- [Homeowner Cost Burden in ZIP Code 29556 (Kingstree, SC)](homeowner-cost-burden-29556.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29556>
+- [Homeowner Cost Burden in ZIP Code 29560 (Lake City, SC)](homeowner-cost-burden-29560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29560>
+- [Homeowner Cost Burden in ZIP Code 29563 (Lake View, SC)](homeowner-cost-burden-29563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29563>
+- [Homeowner Cost Burden in ZIP Code 29565 (Latta, SC): 18.3% Spend 30% or More](homeowner-cost-burden-29565.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29565>
+- [Homeowner Cost Burden in ZIP Code 29566 (Little River, SC)](homeowner-cost-burden-29566.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29566>
+- [Homeowner Cost Burden in ZIP Code 29568 (Longs, SC): 24.3% Spend 30% or More](homeowner-cost-burden-29568.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29568>
+- [Homeowner Cost Burden in ZIP Code 29569 (Loris, SC): 22.2% Spend 30% or More](homeowner-cost-burden-29569.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29569>
+- [Homeowner Cost Burden in ZIP Code 29570 (Mc Coll, SC): 11.7% Spend 30% or More](homeowner-cost-burden-29570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29570>
+- [Homeowner Cost Burden in ZIP Code 29571 (Marion, SC): 22.7% Spend 30% or More](homeowner-cost-burden-29571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29571>
+- [Homeowner Cost Burden in ZIP Code 29572 (Myrtle Beach, SC)](homeowner-cost-burden-29572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29572>
+- [Homeowner Cost Burden in ZIP Code 29574 (Mullins, SC): 17.5% Spend 30% or More](homeowner-cost-burden-29574.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29574>
+- [Homeowner Cost Burden in ZIP Code 29575 (Myrtle Beach, SC)](homeowner-cost-burden-29575.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29575>
+- [Homeowner Cost Burden in ZIP Code 29579 (Myrtle Beach, SC)](homeowner-cost-burden-29579.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29579>
+- [Homeowner Cost Burden in ZIP Code 29581 (Nichols, SC): 10.5% Spend 30% or More](homeowner-cost-burden-29581.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29581>
+- [Homeowner Cost Burden in ZIP Code 29582 (North Myrtle Beach, SC)](homeowner-cost-burden-29582.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29582>
+- [Homeowner Cost Burden in ZIP Code 29583 (Pamplico, SC)](homeowner-cost-burden-29583.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29583>
+- [Homeowner Cost Burden in ZIP Code 29584 (Patrick, SC): 7.3% Spend 30% or More](homeowner-cost-burden-29584.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29584>
+- [Homeowner Cost Burden in ZIP Code 29585 (Pawleys Island, SC)](homeowner-cost-burden-29585.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29585>
+- [Homeowner Cost Burden in ZIP Code 29588 (Myrtle Beach, SC)](homeowner-cost-burden-29588.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29588>
+- [Homeowner Cost Burden in ZIP Code 29590 (Salters, SC): 34.5% Spend 30% or More](homeowner-cost-burden-29590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29590>
+- [Homeowner Cost Burden in ZIP Code 29591 (Scranton, SC)](homeowner-cost-burden-29591.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29591>
+- [Homeowner Cost Burden in ZIP Code 29593 (Society Hill, SC)](homeowner-cost-burden-29593.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29593>
+- [Homeowner Cost Burden in ZIP Code 29596 (Wallace, SC): 35.7% Spend 30% or More](homeowner-cost-burden-29596.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29596>
+- [Homeowner Cost Burden in ZIP Code 29601 (Greenville, SC)](homeowner-cost-burden-29601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29601>
+- [Homeowner Cost Burden in ZIP Code 29605 (Greenville, SC)](homeowner-cost-burden-29605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29605>
+- [Homeowner Cost Burden in ZIP Code 29607 (Greenville, SC)](homeowner-cost-burden-29607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29607>
+- [Homeowner Cost Burden in ZIP Code 29609 (Greenville, SC)](homeowner-cost-burden-29609.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29609>
+- [Homeowner Cost Burden in ZIP Code 29611 (Greenville, SC)](homeowner-cost-burden-29611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29611>
+- [Homeowner Cost Burden in ZIP Code 29615 (Greenville, SC)](homeowner-cost-burden-29615.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29615>
+- [Homeowner Cost Burden in ZIP Code 29620 (Abbeville, SC)](homeowner-cost-burden-29620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29620>
+- [Homeowner Cost Burden in ZIP Code 29621 (Anderson, SC)](homeowner-cost-burden-29621.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29621>
+- [Homeowner Cost Burden in ZIP Code 29624 (Anderson, SC)](homeowner-cost-burden-29624.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29624>
+- [Homeowner Cost Burden in ZIP Code 29625 (Anderson, SC)](homeowner-cost-burden-29625.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29625>
+- [Homeowner Cost Burden in ZIP Code 29626 (Anderson, SC)](homeowner-cost-burden-29626.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29626>
+- [Homeowner Cost Burden in ZIP Code 29627 (Belton, SC): 17.0% Spend 30% or More](homeowner-cost-burden-29627.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29627>
+- [Homeowner Cost Burden in ZIP Code 29628 (Calhoun Falls, SC)](homeowner-cost-burden-29628.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29628>
+- [Homeowner Cost Burden in ZIP Code 29630 (Central, SC): 14.8% Spend 30% or More](homeowner-cost-burden-29630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29630>
+- [Homeowner Cost Burden in ZIP Code 29631 (Clemson, SC): 16.6% Spend 30% or More](homeowner-cost-burden-29631.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29631>
+- [Homeowner Cost Burden in ZIP Code 29638 (Donalds, SC): 14.4% Spend 30% or More](homeowner-cost-burden-29638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29638>
+- [Homeowner Cost Burden in ZIP Code 29643 (Fair Play, SC)](homeowner-cost-burden-29643.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29643>
+- [Homeowner Cost Burden in ZIP Code 29644 (Fountain Inn, SC)](homeowner-cost-burden-29644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29644>
+- [Homeowner Cost Burden in ZIP Code 29645 (Gray Court, SC)](homeowner-cost-burden-29645.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29645>
+- [Homeowner Cost Burden in ZIP Code 29649 (Greenwood, SC)](homeowner-cost-burden-29649.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29649>
+- [Homeowner Cost Burden in ZIP Code 29650 (Greer, SC): 18.7% Spend 30% or More](homeowner-cost-burden-29650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29650>
+- [Homeowner Cost Burden in ZIP Code 29651 (Greer, SC): 17.3% Spend 30% or More](homeowner-cost-burden-29651.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29651>
+- [Homeowner Cost Burden in ZIP Code 29653 (Hodges, SC): 13.4% Spend 30% or More](homeowner-cost-burden-29653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29653>
+- [Homeowner Cost Burden in ZIP Code 29654 (Honea Path, SC)](homeowner-cost-burden-29654.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29654>
+- [Homeowner Cost Burden in ZIP Code 29655 (Iva, SC): 19.7% Spend 30% or More](homeowner-cost-burden-29655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29655>
+- [Homeowner Cost Burden in ZIP Code 29657 (Liberty, SC): 16.2% Spend 30% or More](homeowner-cost-burden-29657.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29657>
+- [Homeowner Cost Burden in ZIP Code 29661 (Marietta, SC)](homeowner-cost-burden-29661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29661>
+- [Homeowner Cost Burden in ZIP Code 29662 (Mauldin, SC): 15.8% Spend 30% or More](homeowner-cost-burden-29662.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29662>
+- [Homeowner Cost Burden in ZIP Code 29664 (Mountain Rest, SC)](homeowner-cost-burden-29664.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29664>
+- [Homeowner Cost Burden in ZIP Code 29666 (Ninety Six, SC)](homeowner-cost-burden-29666.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29666>
+- [Homeowner Cost Burden in ZIP Code 29669 (Pelzer, SC): 17.2% Spend 30% or More](homeowner-cost-burden-29669.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29669>
+- [Homeowner Cost Burden in ZIP Code 29670 (Pendleton, SC)](homeowner-cost-burden-29670.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29670>
+- [Homeowner Cost Burden in ZIP Code 29671 (Pickens, SC): 14.5% Spend 30% or More](homeowner-cost-burden-29671.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29671>
+- [Homeowner Cost Burden in ZIP Code 29672 (Seneca, SC): 20.8% Spend 30% or More](homeowner-cost-burden-29672.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29672>
+- [Homeowner Cost Burden in ZIP Code 29673 (Piedmont, SC)](homeowner-cost-burden-29673.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29673>
+- [Homeowner Cost Burden in ZIP Code 29676 (Salem, SC): 16.8% Spend 30% or More](homeowner-cost-burden-29676.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29676>
+- [Homeowner Cost Burden in ZIP Code 29678 (Seneca, SC): 20.1% Spend 30% or More](homeowner-cost-burden-29678.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29678>
+- [Homeowner Cost Burden in ZIP Code 29680 (Simpsonville, SC)](homeowner-cost-burden-29680.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29680>
+- [Homeowner Cost Burden in ZIP Code 29681 (Simpsonville, SC)](homeowner-cost-burden-29681.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29681>
+- [Homeowner Cost Burden in ZIP Code 29682 (Six Mile, SC)](homeowner-cost-burden-29682.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29682>
+- [Homeowner Cost Burden in ZIP Code 29684 (Starr, SC): 14.3% Spend 30% or More](homeowner-cost-burden-29684.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29684>
+- [Homeowner Cost Burden in ZIP Code 29685 (Sunset, SC): 27.1% Spend 30% or More](homeowner-cost-burden-29685.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29685>
+- [Homeowner Cost Burden in ZIP Code 29689 (Townville, SC)](homeowner-cost-burden-29689.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29689>
+- [Homeowner Cost Burden in ZIP Code 29690 (Travelers Rest, SC)](homeowner-cost-burden-29690.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29690>
+- [Homeowner Cost Burden in ZIP Code 29691 (Walhalla, SC)](homeowner-cost-burden-29691.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29691>
+- [Homeowner Cost Burden in ZIP Code 29692 (Ware Shoals, SC)](homeowner-cost-burden-29692.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29692>
+- [Homeowner Cost Burden in ZIP Code 29693 (Westminster, SC)](homeowner-cost-burden-29693.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29693>
+- [Homeowner Cost Burden in ZIP Code 29696 (West Union, SC)](homeowner-cost-burden-29696.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29696>
+- [Homeowner Cost Burden in ZIP Code 29697 (Williamston, SC)](homeowner-cost-burden-29697.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29697>
+- [Homeowner Cost Burden in ZIP Code 29702 (Blacksburg, SC)](homeowner-cost-burden-29702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29702>
+- [Homeowner Cost Burden in ZIP Code 29704 (Catawba, SC): 17.5% Spend 30% or More](homeowner-cost-burden-29704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29704>
+- [Homeowner Cost Burden in ZIP Code 29706 (Chester, SC): 17.0% Spend 30% or More](homeowner-cost-burden-29706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29706>
+- [Homeowner Cost Burden in ZIP Code 29707 (Fort Mill, SC)](homeowner-cost-burden-29707.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29707>
+- [Homeowner Cost Burden in ZIP Code 29709 (Chesterfield, SC)](homeowner-cost-burden-29709.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29709>
+- [Homeowner Cost Burden in ZIP Code 29712 (Edgemoor, SC)](homeowner-cost-burden-29712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29712>
+- [Homeowner Cost Burden in ZIP Code 29714 (Fort Lawn, SC)](homeowner-cost-burden-29714.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29714>
+- [Homeowner Cost Burden in ZIP Code 29715 (Fort Mill, SC)](homeowner-cost-burden-29715.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29715>
+- [Homeowner Cost Burden in ZIP Code 29718 (Jefferson, SC)](homeowner-cost-burden-29718.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29718>
+- [Homeowner Cost Burden in ZIP Code 29720 (Lancaster, SC)](homeowner-cost-burden-29720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29720>
+- [Homeowner Cost Burden in ZIP Code 29726 (Mc Connells, SC)](homeowner-cost-burden-29726.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29726>
+- [Homeowner Cost Burden in ZIP Code 29727 (Mount Croghan, SC)](homeowner-cost-burden-29727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29727>
+- [Homeowner Cost Burden in ZIP Code 29728 (Pageland, SC)](homeowner-cost-burden-29728.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29728>
+- [Homeowner Cost Burden in ZIP Code 29729 (Richburg, SC)](homeowner-cost-burden-29729.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29729>
+- [Homeowner Cost Burden in ZIP Code 29730 (Rock Hill, SC)](homeowner-cost-burden-29730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29730>
+- [Homeowner Cost Burden in ZIP Code 29732 (Rock Hill, SC)](homeowner-cost-burden-29732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29732>
+- [Homeowner Cost Burden in ZIP Code 29741 (Ruby, SC): 27.3% Spend 30% or More](homeowner-cost-burden-29741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29741>
+- [Homeowner Cost Burden in ZIP Code 29742 (Sharon, SC): 12.6% Spend 30% or More](homeowner-cost-burden-29742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29742>
+- [Homeowner Cost Burden in ZIP Code 29743 (Smyrna, SC): 0.9% Spend 30% or More](homeowner-cost-burden-29743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29743>
+- [Homeowner Cost Burden in ZIP Code 29745 (York, SC): 17.2% Spend 30% or More](homeowner-cost-burden-29745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29745>
+- [Homeowner Cost Burden in ZIP Code 29801 (Aiken, SC): 17.7% Spend 30% or More](homeowner-cost-burden-29801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29801>
+- [Homeowner Cost Burden in ZIP Code 29805 (Aiken, SC): 19.6% Spend 30% or More](homeowner-cost-burden-29805.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29805>
+- [Homeowner Cost Burden in ZIP Code 29809 (New Ellenton, SC)](homeowner-cost-burden-29809.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29809>
+- [Homeowner Cost Burden in ZIP Code 29810 (Allendale, SC)](homeowner-cost-burden-29810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29810>
+- [Homeowner Cost Burden in ZIP Code 29812 (Barnwell, SC)](homeowner-cost-burden-29812.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29812>
+- [Homeowner Cost Burden in ZIP Code 29817 (Blackville, SC)](homeowner-cost-burden-29817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29817>
+- [Homeowner Cost Burden in ZIP Code 29824 (Edgefield, SC)](homeowner-cost-burden-29824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29824>
+- [Homeowner Cost Burden in ZIP Code 29827 (Fairfax, SC): 12.3% Spend 30% or More](homeowner-cost-burden-29827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29827>
+- [Homeowner Cost Burden in ZIP Code 29829 (Graniteville, SC)](homeowner-cost-burden-29829.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29829>
+- [Homeowner Cost Burden in ZIP Code 29831 (Jackson, SC): 29.5% Spend 30% or More](homeowner-cost-burden-29831.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29831>
+- [Homeowner Cost Burden in ZIP Code 29832 (Johnston, SC)](homeowner-cost-burden-29832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29832>
+- [Homeowner Cost Burden in ZIP Code 29835 (Mc Cormick, SC)](homeowner-cost-burden-29835.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29835>
+- [Homeowner Cost Burden in ZIP Code 29842 (Beech Island, SC)](homeowner-cost-burden-29842.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29842>
+- [Homeowner Cost Burden in ZIP Code 29847 (Trenton, SC): 27.8% Spend 30% or More](homeowner-cost-burden-29847.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29847>
+- [Homeowner Cost Burden in ZIP Code 29851 (Warrenville, SC)](homeowner-cost-burden-29851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29851>
+- [Homeowner Cost Burden in ZIP Code 29853 (Williston, SC)](homeowner-cost-burden-29853.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29853>
+- [Homeowner Cost Burden in ZIP Code 29856 (Windsor, SC): 17.0% Spend 30% or More](homeowner-cost-burden-29856.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29856>
+- [Homeowner Cost Burden in ZIP Code 29860 (North Augusta, SC)](homeowner-cost-burden-29860.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29860>
+- [Homeowner Cost Burden in ZIP Code 29902 (Beaufort, SC)](homeowner-cost-burden-29902.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29902>
+- [Homeowner Cost Burden in ZIP Code 29906 (Beaufort, SC)](homeowner-cost-burden-29906.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29906>
+- [Homeowner Cost Burden in ZIP Code 29907 (Beaufort, SC)](homeowner-cost-burden-29907.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29907>
+- [Homeowner Cost Burden in ZIP Code 29909 (Okatie, SC): 24.9% Spend 30% or More](homeowner-cost-burden-29909.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29909>
+- [Homeowner Cost Burden in ZIP Code 29918 (Estill, SC): 31.9% Spend 30% or More](homeowner-cost-burden-29918.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29918>
+- [Homeowner Cost Burden in ZIP Code 29920 (Saint Helena Island, SC)](homeowner-cost-burden-29920.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29920>
+- [Homeowner Cost Burden in ZIP Code 29924 (Hampton, SC): 24.7% Spend 30% or More](homeowner-cost-burden-29924.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29924>
+- [Homeowner Cost Burden in ZIP Code 29927 (Hardeeville, SC)](homeowner-cost-burden-29927.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29927>
+- [Homeowner Cost Burden in ZIP Code 29928 (Hilton Head Island, SC)](homeowner-cost-burden-29928.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29928>
