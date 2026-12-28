@@ -25021,3 +25021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Homeowner Cost Burden in ZIP Code 37748 (Harriman, TN)](homeowner-cost-burden-37748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37748>
 - [Homeowner Cost Burden in ZIP Code 37752 (Harrogate, TN)](homeowner-cost-burden-37752.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37752>
 - [Homeowner Cost Burden in ZIP Code 37754 (Heiskell, TN)](homeowner-cost-burden-37754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37754>
+- [Homeowner Cost Burden in ZIP Code 37755 (Helenwood, TN)](homeowner-cost-burden-37755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37755>
+- [Homeowner Cost Burden in ZIP Code 37756 (Huntsville, TN)](homeowner-cost-burden-37756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37756>
+- [Homeowner Cost Burden in ZIP Code 37757 (Jacksboro, TN)](homeowner-cost-burden-37757.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37757>
+- [Homeowner Cost Burden in ZIP Code 37760 (Jefferson City, TN)](homeowner-cost-burden-37760.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37760>
+- [Homeowner Cost Burden in ZIP Code 37762 (Jellico, TN): 19.6% Spend 30% or More](homeowner-cost-burden-37762.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37762>
+- [Homeowner Cost Burden in ZIP Code 37763 (Kingston, TN)](homeowner-cost-burden-37763.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37763>
+- [Homeowner Cost Burden in ZIP Code 37764 (Kodak, TN): 15.9% Spend 30% or More](homeowner-cost-burden-37764.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37764>
+- [Homeowner Cost Burden in ZIP Code 37766 (La Follette, TN)](homeowner-cost-burden-37766.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37766>
+- [Homeowner Cost Burden in ZIP Code 37769 (Lake City, TN)](homeowner-cost-burden-37769.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37769>
+- [Homeowner Cost Burden in ZIP Code 37770 (Lancing, TN): 8.4% Spend 30% or More](homeowner-cost-burden-37770.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37770>
+- [Homeowner Cost Burden in ZIP Code 37771 (Lenoir City, TN)](homeowner-cost-burden-37771.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37771>
+- [Homeowner Cost Burden in ZIP Code 37772 (Lenoir City, TN)](homeowner-cost-burden-37772.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37772>
+- [Homeowner Cost Burden in ZIP Code 37774 (Loudon, TN): 14.2% Spend 30% or More](homeowner-cost-burden-37774.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37774>
+- [Homeowner Cost Burden in ZIP Code 37777 (Louisville, TN)](homeowner-cost-burden-37777.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37777>
+- [Homeowner Cost Burden in ZIP Code 37779 (Luttrell, TN)](homeowner-cost-burden-37779.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37779>
+- [Homeowner Cost Burden in ZIP Code 37803 (Maryville, TN)](homeowner-cost-burden-37803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37803>
+- [Homeowner Cost Burden in ZIP Code 37804 (Maryville, TN)](homeowner-cost-burden-37804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37804>
+- [Homeowner Cost Burden in ZIP Code 37806 (Mascot, TN): 12.5% Spend 30% or More](homeowner-cost-burden-37806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37806>
+- [Homeowner Cost Burden in ZIP Code 37807 (Maynardville, TN)](homeowner-cost-burden-37807.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37807>
+- [Homeowner Cost Burden in ZIP Code 37810 (Mohawk, TN): 31.6% Spend 30% or More](homeowner-cost-burden-37810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37810>
+- [Homeowner Cost Burden in ZIP Code 37811 (Mooresburg, TN)](homeowner-cost-burden-37811.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37811>
+- [Homeowner Cost Burden in ZIP Code 37813 (Morristown, TN)](homeowner-cost-burden-37813.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37813>
+- [Homeowner Cost Burden in ZIP Code 37814 (Morristown, TN)](homeowner-cost-burden-37814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37814>
+- [Homeowner Cost Burden in ZIP Code 37818 (Mosheim, TN): 19.3% Spend 30% or More](homeowner-cost-burden-37818.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37818>
+- [Homeowner Cost Burden in ZIP Code 37820 (New Market, TN)](homeowner-cost-burden-37820.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37820>
+- [Homeowner Cost Burden in ZIP Code 37821 (Newport, TN): 20.2% Spend 30% or More](homeowner-cost-burden-37821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37821>
+- [Homeowner Cost Burden in ZIP Code 37825 (New Tazewell, TN)](homeowner-cost-burden-37825.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37825>
+- [Homeowner Cost Burden in ZIP Code 37826 (Niota, TN): 15.1% Spend 30% or More](homeowner-cost-burden-37826.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37826>
+- [Homeowner Cost Burden in ZIP Code 37828 (Norris, TN): 21.8% Spend 30% or More](homeowner-cost-burden-37828.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37828>
+- [Homeowner Cost Burden in ZIP Code 37829 (Oakdale, TN): 10.0% Spend 30% or More](homeowner-cost-burden-37829.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37829>
+- [Homeowner Cost Burden in ZIP Code 37830 (Oak Ridge, TN)](homeowner-cost-burden-37830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37830>
+- [Homeowner Cost Burden in ZIP Code 37840 (Oliver Springs, TN)](homeowner-cost-burden-37840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37840>
+- [Homeowner Cost Burden in ZIP Code 37841 (Oneida, TN): 19.7% Spend 30% or More](homeowner-cost-burden-37841.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37841>
+- [Homeowner Cost Burden in ZIP Code 37843 (Parrottsville, TN)](homeowner-cost-burden-37843.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37843>
+- [Homeowner Cost Burden in ZIP Code 37846 (Philadelphia, TN)](homeowner-cost-burden-37846.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37846>
+- [Homeowner Cost Burden in ZIP Code 37847 (Pioneer, TN): 22.0% Spend 30% or More](homeowner-cost-burden-37847.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37847>
+- [Homeowner Cost Burden in ZIP Code 37849 (Powell, TN): 11.6% Spend 30% or More](homeowner-cost-burden-37849.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37849>
+- [Homeowner Cost Burden in ZIP Code 37852 (Robbins, TN): 20.5% Spend 30% or More](homeowner-cost-burden-37852.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37852>
+- [Homeowner Cost Burden in ZIP Code 37854 (Rockwood, TN)](homeowner-cost-burden-37854.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37854>
+- [Homeowner Cost Burden in ZIP Code 37857 (Rogersville, TN)](homeowner-cost-burden-37857.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37857>
+- [Homeowner Cost Burden in ZIP Code 37860 (Russellville, TN)](homeowner-cost-burden-37860.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37860>
+- [Homeowner Cost Burden in ZIP Code 37861 (Rutledge, TN)](homeowner-cost-burden-37861.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37861>
+- [Homeowner Cost Burden in ZIP Code 37862 (Sevierville, TN)](homeowner-cost-burden-37862.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37862>
+- [Homeowner Cost Burden in ZIP Code 37863 (Pigeon Forge, TN)](homeowner-cost-burden-37863.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37863>
+- [Homeowner Cost Burden in ZIP Code 37865 (Seymour, TN): 16.7% Spend 30% or More](homeowner-cost-burden-37865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37865>
+- [Homeowner Cost Burden in ZIP Code 37866 (Sharps Chapel, TN)](homeowner-cost-burden-37866.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37866>
+- [Homeowner Cost Burden in ZIP Code 37869 (Sneedville, TN)](homeowner-cost-burden-37869.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37869>
+- [Homeowner Cost Burden in ZIP Code 37870 (Speedwell, TN)](homeowner-cost-burden-37870.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37870>
+- [Homeowner Cost Burden in ZIP Code 37871 (Strawberry Plains, TN)](homeowner-cost-burden-37871.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37871>
+- [Homeowner Cost Burden in ZIP Code 37872 (Sunbright, TN)](homeowner-cost-burden-37872.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37872>
+- [Homeowner Cost Burden in ZIP Code 37873 (Surgoinsville, TN)](homeowner-cost-burden-37873.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37873>
+- [Homeowner Cost Burden in ZIP Code 37874 (Sweetwater, TN)](homeowner-cost-burden-37874.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37874>
+- [Homeowner Cost Burden in ZIP Code 37876 (Sevierville, TN)](homeowner-cost-burden-37876.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37876>
+- [Homeowner Cost Burden in ZIP Code 37877 (Talbott, TN): 7.6% Spend 30% or More](homeowner-cost-burden-37877.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37877>
+- [Homeowner Cost Burden in ZIP Code 37879 (Tazewell, TN)](homeowner-cost-burden-37879.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37879>
+- [Homeowner Cost Burden in ZIP Code 37880 (Ten Mile, TN)](homeowner-cost-burden-37880.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37880>
+- [Homeowner Cost Burden in ZIP Code 37881 (Thorn Hill, TN)](homeowner-cost-burden-37881.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37881>
+- [Homeowner Cost Burden in ZIP Code 37882 (Townsend, TN)](homeowner-cost-burden-37882.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37882>
+- [Homeowner Cost Burden in ZIP Code 37886 (Walland, TN): 16.2% Spend 30% or More](homeowner-cost-burden-37886.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37886>
+- [Homeowner Cost Burden in ZIP Code 37887 (Wartburg, TN)](homeowner-cost-burden-37887.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37887>
+- [Homeowner Cost Burden in ZIP Code 37888 (Washburn, TN): 8.6% Spend 30% or More](homeowner-cost-burden-37888.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37888>
+- [Homeowner Cost Burden in ZIP Code 37890 (White Pine, TN)](homeowner-cost-burden-37890.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37890>
+- [Homeowner Cost Burden in ZIP Code 37891 (Whitesburg, TN)](homeowner-cost-burden-37891.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37891>
+- [Homeowner Cost Burden in ZIP Code 37892 (Winfield, TN)](homeowner-cost-burden-37892.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37892>
+- [Homeowner Cost Burden in ZIP Code 37909 (Knoxville, TN)](homeowner-cost-burden-37909.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37909>
+- [Homeowner Cost Burden in ZIP Code 37912 (Knoxville, TN)](homeowner-cost-burden-37912.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37912>
+- [Homeowner Cost Burden in ZIP Code 37914 (Knoxville, TN)](homeowner-cost-burden-37914.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37914>
+- [Homeowner Cost Burden in ZIP Code 37915 (Knoxville, TN)](homeowner-cost-burden-37915.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37915>
+- [Homeowner Cost Burden in ZIP Code 37917 (Knoxville, TN)](homeowner-cost-burden-37917.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37917>
+- [Homeowner Cost Burden in ZIP Code 37918 (Knoxville, TN)](homeowner-cost-burden-37918.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37918>
+- [Homeowner Cost Burden in ZIP Code 37919 (Knoxville, TN)](homeowner-cost-burden-37919.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37919>
+- [Homeowner Cost Burden in ZIP Code 37921 (Knoxville, TN)](homeowner-cost-burden-37921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37921>
+- [Homeowner Cost Burden in ZIP Code 37922 (Knoxville, TN)](homeowner-cost-burden-37922.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37922>
+- [Homeowner Cost Burden in ZIP Code 37924 (Knoxville, TN)](homeowner-cost-burden-37924.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37924>
+- [Homeowner Cost Burden in ZIP Code 37932 (Knoxville, TN)](homeowner-cost-burden-37932.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37932>
+- [Homeowner Cost Burden in ZIP Code 37938 (Knoxville, TN)](homeowner-cost-burden-37938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37938>
+- [Homeowner Cost Burden in ZIP Code 38001 (Alamo, TN): 16.8% Spend 30% or More](homeowner-cost-burden-38001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38001>
+- [Homeowner Cost Burden in ZIP Code 38002 (Arlington, TN)](homeowner-cost-burden-38002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38002>
+- [Homeowner Cost Burden in ZIP Code 38004 (Atoka, TN): 21.4% Spend 30% or More](homeowner-cost-burden-38004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38004>
+- [Homeowner Cost Burden in ZIP Code 38006 (Bells, TN): 10.4% Spend 30% or More](homeowner-cost-burden-38006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38006>
+- [Homeowner Cost Burden in ZIP Code 38008 (Bolivar, TN): 28.9% Spend 30% or More](homeowner-cost-burden-38008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38008>
+- [Homeowner Cost Burden in ZIP Code 38011 (Brighton, TN)](homeowner-cost-burden-38011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38011>
+- [Homeowner Cost Burden in ZIP Code 38012 (Brownsville, TN)](homeowner-cost-burden-38012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38012>
+- [Homeowner Cost Burden in ZIP Code 38015 (Burlison, TN): 9.0% Spend 30% or More](homeowner-cost-burden-38015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38015>
+- [Homeowner Cost Burden in ZIP Code 38016 (Cordova, TN): 26.3% Spend 30% or More](homeowner-cost-burden-38016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38016>
+- [Homeowner Cost Burden in ZIP Code 38017 (Collierville, TN)](homeowner-cost-burden-38017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38017>
+- [Homeowner Cost Burden in ZIP Code 38018 (Cordova, TN): 20.6% Spend 30% or More](homeowner-cost-burden-38018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38018>
+- [Homeowner Cost Burden in ZIP Code 38019 (Covington, TN)](homeowner-cost-burden-38019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38019>
+- [Homeowner Cost Burden in ZIP Code 38023 (Drummonds, TN)](homeowner-cost-burden-38023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38023>
+- [Homeowner Cost Burden in ZIP Code 38024 (Dyersburg, TN)](homeowner-cost-burden-38024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38024>
+- [Homeowner Cost Burden in ZIP Code 38028 (Eads, TN): 12.9% Spend 30% or More](homeowner-cost-burden-38028.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38028>
+- [Homeowner Cost Burden in ZIP Code 38034 (Friendship, TN)](homeowner-cost-burden-38034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38034>
+- [Homeowner Cost Burden in ZIP Code 38040 (Halls, TN): 22.5% Spend 30% or More](homeowner-cost-burden-38040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38040>
+- [Homeowner Cost Burden in ZIP Code 38049 (Mason, TN): 19.6% Spend 30% or More](homeowner-cost-burden-38049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38049>
+- [Homeowner Cost Burden in ZIP Code 38052 (Middleton, TN)](homeowner-cost-burden-38052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38052>
+- [Homeowner Cost Burden in ZIP Code 38053 (Millington, TN)](homeowner-cost-burden-38053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38053>
+- [Homeowner Cost Burden in ZIP Code 38057 (Moscow, TN): 15.7% Spend 30% or More](homeowner-cost-burden-38057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38057>
+- [Homeowner Cost Burden in ZIP Code 38058 (Munford, TN): 20.1% Spend 30% or More](homeowner-cost-burden-38058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38058>
+- [Homeowner Cost Burden in ZIP Code 38059 (Newbern, TN): 17.3% Spend 30% or More](homeowner-cost-burden-38059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38059>
+- [Homeowner Cost Burden in ZIP Code 38060 (Oakland, TN): 18.2% Spend 30% or More](homeowner-cost-burden-38060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38060>
+- [Homeowner Cost Burden in ZIP Code 38063 (Ripley, TN): 20.8% Spend 30% or More](homeowner-cost-burden-38063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38063>
+- [Homeowner Cost Burden in ZIP Code 38066 (Rossville, TN)](homeowner-cost-burden-38066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38066>
+- [Homeowner Cost Burden in ZIP Code 38067 (Saulsbury, TN)](homeowner-cost-burden-38067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38067>
+- [Homeowner Cost Burden in ZIP Code 38068 (Somerville, TN)](homeowner-cost-burden-38068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38068>
+- [Homeowner Cost Burden in ZIP Code 38069 (Stanton, TN): 16.6% Spend 30% or More](homeowner-cost-burden-38069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38069>
+- [Homeowner Cost Burden in ZIP Code 38075 (Whiteville, TN)](homeowner-cost-burden-38075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38075>
+- [Homeowner Cost Burden in ZIP Code 38079 (Tiptonville, TN)](homeowner-cost-burden-38079.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38079>
+- [Homeowner Cost Burden in ZIP Code 38103 (Memphis, TN): 21.6% Spend 30% or More](homeowner-cost-burden-38103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38103>
+- [Homeowner Cost Burden in ZIP Code 38104 (Memphis, TN): 24.0% Spend 30% or More](homeowner-cost-burden-38104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38104>
+- [Homeowner Cost Burden in ZIP Code 38106 (Memphis, TN): 28.5% Spend 30% or More](homeowner-cost-burden-38106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38106>
+- [Homeowner Cost Burden in ZIP Code 38107 (Memphis, TN): 30.3% Spend 30% or More](homeowner-cost-burden-38107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38107>
+- [Homeowner Cost Burden in ZIP Code 38108 (Memphis, TN): 29.9% Spend 30% or More](homeowner-cost-burden-38108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38108>
+- [Homeowner Cost Burden in ZIP Code 38109 (Memphis, TN): 25.6% Spend 30% or More](homeowner-cost-burden-38109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38109>
+- [Homeowner Cost Burden in ZIP Code 38111 (Memphis, TN): 22.2% Spend 30% or More](homeowner-cost-burden-38111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38111>
+- [Homeowner Cost Burden in ZIP Code 38112 (Memphis, TN): 22.9% Spend 30% or More](homeowner-cost-burden-38112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38112>
+- [Homeowner Cost Burden in ZIP Code 38114 (Memphis, TN): 20.6% Spend 30% or More](homeowner-cost-burden-38114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38114>
+- [Homeowner Cost Burden in ZIP Code 38116 (Memphis, TN): 27.9% Spend 30% or More](homeowner-cost-burden-38116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38116>
+- [Homeowner Cost Burden in ZIP Code 38117 (Memphis, TN): 21.5% Spend 30% or More](homeowner-cost-burden-38117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38117>
+- [Homeowner Cost Burden in ZIP Code 38118 (Memphis, TN): 31.2% Spend 30% or More](homeowner-cost-burden-38118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38118>
+- [Homeowner Cost Burden in ZIP Code 38119 (Memphis, TN): 17.5% Spend 30% or More](homeowner-cost-burden-38119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38119>
+- [Homeowner Cost Burden in ZIP Code 38120 (Memphis, TN): 16.7% Spend 30% or More](homeowner-cost-burden-38120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38120>
+- [Homeowner Cost Burden in ZIP Code 38122 (Memphis, TN): 31.1% Spend 30% or More](homeowner-cost-burden-38122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38122>
+- [Homeowner Cost Burden in ZIP Code 38128 (Memphis, TN): 31.3% Spend 30% or More](homeowner-cost-burden-38128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38128>
+- [Homeowner Cost Burden in ZIP Code 38133 (Memphis, TN): 20.8% Spend 30% or More](homeowner-cost-burden-38133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38133>
+- [Homeowner Cost Burden in ZIP Code 38134 (Memphis, TN): 21.4% Spend 30% or More](homeowner-cost-burden-38134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38134>
+- [Homeowner Cost Burden in ZIP Code 38135 (Memphis, TN): 20.2% Spend 30% or More](homeowner-cost-burden-38135.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38135>
+- [Homeowner Cost Burden in ZIP Code 38138 (Germantown, TN)](homeowner-cost-burden-38138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38138>
+- [Homeowner Cost Burden in ZIP Code 38139 (Germantown, TN)](homeowner-cost-burden-38139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38139>
+- [Homeowner Cost Burden in ZIP Code 38141 (Memphis, TN): 35.5% Spend 30% or More](homeowner-cost-burden-38141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38141>
+- [Homeowner Cost Burden in ZIP Code 38201 (Mc Kenzie, TN)](homeowner-cost-burden-38201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38201>
+- [Homeowner Cost Burden in ZIP Code 38220 (Atwood, TN): 20.0% Spend 30% or More](homeowner-cost-burden-38220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38220>
+- [Homeowner Cost Burden in ZIP Code 38221 (Big Sandy, TN)](homeowner-cost-burden-38221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38221>
+- [Homeowner Cost Burden in ZIP Code 38222 (Buchanan, TN)](homeowner-cost-burden-38222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38222>
+- [Homeowner Cost Burden in ZIP Code 38225 (Dresden, TN): 3.7% Spend 30% or More](homeowner-cost-burden-38225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38225>
+- [Homeowner Cost Burden in ZIP Code 38229 (Gleason, TN): 10.3% Spend 30% or More](homeowner-cost-burden-38229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38229>
+- [Homeowner Cost Burden in ZIP Code 38231 (Henry, TN): 9.2% Spend 30% or More](homeowner-cost-burden-38231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38231>
+- [Homeowner Cost Burden in ZIP Code 38232 (Hornbeak, TN)](homeowner-cost-burden-38232.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38232>
+- [Homeowner Cost Burden in ZIP Code 38233 (Kenton, TN): 10.4% Spend 30% or More](homeowner-cost-burden-38233.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38233>
+- [Homeowner Cost Burden in ZIP Code 38237 (Martin, TN): 11.8% Spend 30% or More](homeowner-cost-burden-38237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38237>
+- [Homeowner Cost Burden in ZIP Code 38240 (Obion, TN): 19.0% Spend 30% or More](homeowner-cost-burden-38240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38240>
+- [Homeowner Cost Burden in ZIP Code 38242 (Paris, TN): 18.8% Spend 30% or More](homeowner-cost-burden-38242.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38242>
+- [Homeowner Cost Burden in ZIP Code 38251 (Puryear, TN): 19.1% Spend 30% or More](homeowner-cost-burden-38251.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38251>
+- [Homeowner Cost Burden in ZIP Code 38256 (Springville, TN)](homeowner-cost-burden-38256.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38256>
+- [Homeowner Cost Burden in ZIP Code 38257 (South Fulton, TN)](homeowner-cost-burden-38257.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38257>
+- [Homeowner Cost Burden in ZIP Code 38260 (Troy, TN): 17.2% Spend 30% or More](homeowner-cost-burden-38260.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38260>
+- [Homeowner Cost Burden in ZIP Code 38261 (Union City, TN)](homeowner-cost-burden-38261.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38261>
+- [Homeowner Cost Burden in ZIP Code 38301 (Jackson, TN): 25.7% Spend 30% or More](homeowner-cost-burden-38301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38301>
+- [Homeowner Cost Burden in ZIP Code 38305 (Jackson, TN): 19.4% Spend 30% or More](homeowner-cost-burden-38305.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38305>
+- [Homeowner Cost Burden in ZIP Code 38310 (Adamsville, TN)](homeowner-cost-burden-38310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38310>
+- [Homeowner Cost Burden in ZIP Code 38313 (Beech Bluff, TN)](homeowner-cost-burden-38313.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38313>
+- [Homeowner Cost Burden in ZIP Code 38315 (Bethel Springs, TN)](homeowner-cost-burden-38315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38315>
+- [Homeowner Cost Burden in ZIP Code 38316 (Bradford, TN)](homeowner-cost-burden-38316.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38316>
+- [Homeowner Cost Burden in ZIP Code 38317 (Bruceton, TN)](homeowner-cost-burden-38317.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38317>
+- [Homeowner Cost Burden in ZIP Code 38320 (Camden, TN): 14.9% Spend 30% or More](homeowner-cost-burden-38320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38320>
+- [Homeowner Cost Burden in ZIP Code 38321 (Cedar Grove, TN)](homeowner-cost-burden-38321.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38321>
+- [Homeowner Cost Burden in ZIP Code 38326 (Counce, TN): 23.4% Spend 30% or More](homeowner-cost-burden-38326.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38326>
+- [Homeowner Cost Burden in ZIP Code 38329 (Decaturville, TN)](homeowner-cost-burden-38329.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38329>
+- [Homeowner Cost Burden in ZIP Code 38330 (Dyer, TN): 17.1% Spend 30% or More](homeowner-cost-burden-38330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38330>
+- [Homeowner Cost Burden in ZIP Code 38334 (Finger, TN): 5.4% Spend 30% or More](homeowner-cost-burden-38334.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38334>
+- [Homeowner Cost Burden in ZIP Code 38340 (Henderson, TN)](homeowner-cost-burden-38340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38340>
+- [Homeowner Cost Burden in ZIP Code 38341 (Holladay, TN)](homeowner-cost-burden-38341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38341>
+- [Homeowner Cost Burden in ZIP Code 38343 (Humboldt, TN)](homeowner-cost-burden-38343.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38343>
+- [Homeowner Cost Burden in ZIP Code 38344 (Huntingdon, TN)](homeowner-cost-burden-38344.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38344>
+- [Homeowner Cost Burden in ZIP Code 38351 (Lexington, TN)](homeowner-cost-burden-38351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38351>
+- [Homeowner Cost Burden in ZIP Code 38355 (Medina, TN): 9.4% Spend 30% or More](homeowner-cost-burden-38355.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38355>
+- [Homeowner Cost Burden in ZIP Code 38356 (Medon, TN): 6.0% Spend 30% or More](homeowner-cost-burden-38356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38356>
+- [Homeowner Cost Burden in ZIP Code 38357 (Michie, TN): 20.8% Spend 30% or More](homeowner-cost-burden-38357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38357>
+- [Homeowner Cost Burden in ZIP Code 38358 (Milan, TN): 18.2% Spend 30% or More](homeowner-cost-burden-38358.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38358>
+- [Homeowner Cost Burden in ZIP Code 38363 (Parsons, TN): 23.3% Spend 30% or More](homeowner-cost-burden-38363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38363>
+- [Homeowner Cost Burden in ZIP Code 38366 (Pinson, TN): 20.1% Spend 30% or More](homeowner-cost-burden-38366.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38366>
+- [Homeowner Cost Burden in ZIP Code 38367 (Ramer, TN): 13.0% Spend 30% or More](homeowner-cost-burden-38367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38367>
+- [Homeowner Cost Burden in ZIP Code 38368 (Reagan, TN): 14.2% Spend 30% or More](homeowner-cost-burden-38368.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38368>
+- [Homeowner Cost Burden in ZIP Code 38369 (Rutherford, TN)](homeowner-cost-burden-38369.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38369>
+- [Homeowner Cost Burden in ZIP Code 38372 (Savannah, TN)](homeowner-cost-burden-38372.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38372>
+- [Homeowner Cost Burden in ZIP Code 38374 (Scotts Hill, TN)](homeowner-cost-burden-38374.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38374>
+- [Homeowner Cost Burden in ZIP Code 38375 (Selmer, TN): 12.8% Spend 30% or More](homeowner-cost-burden-38375.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38375>
+- [Homeowner Cost Burden in ZIP Code 38379 (Stantonville, TN)](homeowner-cost-burden-38379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38379>
+- [Homeowner Cost Burden in ZIP Code 38382 (Trenton, TN): 16.2% Spend 30% or More](homeowner-cost-burden-38382.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38382>
+- [Homeowner Cost Burden in ZIP Code 38388 (Wildersville, TN)](homeowner-cost-burden-38388.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38388>
+- [Homeowner Cost Burden in ZIP Code 38401 (Columbia, TN)](homeowner-cost-burden-38401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38401>
+- [Homeowner Cost Burden in ZIP Code 38449 (Ardmore, TN): 16.0% Spend 30% or More](homeowner-cost-burden-38449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38449>
+- [Homeowner Cost Burden in ZIP Code 38450 (Collinwood, TN)](homeowner-cost-burden-38450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38450>
+- [Homeowner Cost Burden in ZIP Code 38451 (Culleoka, TN)](homeowner-cost-burden-38451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38451>
+- [Homeowner Cost Burden in ZIP Code 38456 (Ethridge, TN)](homeowner-cost-burden-38456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38456>
+- [Homeowner Cost Burden in ZIP Code 38460 (Goodspring, TN)](homeowner-cost-burden-38460.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38460>
+- [Homeowner Cost Burden in ZIP Code 38461 (Hampshire, TN)](homeowner-cost-burden-38461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38461>
+- [Homeowner Cost Burden in ZIP Code 38462 (Hohenwald, TN)](homeowner-cost-burden-38462.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38462>
+- [Homeowner Cost Burden in ZIP Code 38463 (Iron City, TN)](homeowner-cost-burden-38463.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38463>
+- [Homeowner Cost Burden in ZIP Code 38464 (Lawrenceburg, TN)](homeowner-cost-burden-38464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38464>
+- [Homeowner Cost Burden in ZIP Code 38468 (Leoma, TN): 17.1% Spend 30% or More](homeowner-cost-burden-38468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38468>
+- [Homeowner Cost Burden in ZIP Code 38469 (Loretto, TN): 13.2% Spend 30% or More](homeowner-cost-burden-38469.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38469>
+- [Homeowner Cost Burden in ZIP Code 38472 (Lynnville, TN)](homeowner-cost-burden-38472.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38472>
+- [Homeowner Cost Burden in ZIP Code 38474 (Mount Pleasant, TN)](homeowner-cost-burden-38474.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38474>
+- [Homeowner Cost Burden in ZIP Code 38477 (Prospect, TN)](homeowner-cost-burden-38477.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38477>
+- [Homeowner Cost Burden in ZIP Code 38478 (Pulaski, TN): 11.4% Spend 30% or More](homeowner-cost-burden-38478.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38478>
+- [Homeowner Cost Burden in ZIP Code 38482 (Santa Fe, TN)](homeowner-cost-burden-38482.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38482>
+- [Homeowner Cost Burden in ZIP Code 38483 (Summertown, TN)](homeowner-cost-burden-38483.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38483>
+- [Homeowner Cost Burden in ZIP Code 38485 (Waynesboro, TN)](homeowner-cost-burden-38485.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38485>
+- [Homeowner Cost Burden in ZIP Code 38488 (Taft, TN): 15.5% Spend 30% or More](homeowner-cost-burden-38488.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38488>
+- [Homeowner Cost Burden in ZIP Code 38541 (Allons, TN): 27.7% Spend 30% or More](homeowner-cost-burden-38541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38541>
+- [Homeowner Cost Burden in ZIP Code 38544 (Baxter, TN): 14.7% Spend 30% or More](homeowner-cost-burden-38544.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38544>
+- [Homeowner Cost Burden in ZIP Code 38547 (Brush Creek, TN)](homeowner-cost-burden-38547.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38547>
+- [Homeowner Cost Burden in ZIP Code 38549 (Byrdstown, TN)](homeowner-cost-burden-38549.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38549>
+- [Homeowner Cost Burden in ZIP Code 38551 (Celina, TN): 17.6% Spend 30% or More](homeowner-cost-burden-38551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38551>
+- [Homeowner Cost Burden in ZIP Code 38553 (Clarkrange, TN)](homeowner-cost-burden-38553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38553>
+- [Homeowner Cost Burden in ZIP Code 38555 (Crossville, TN)](homeowner-cost-burden-38555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38555>
+- [Homeowner Cost Burden in ZIP Code 38556 (Jamestown, TN)](homeowner-cost-burden-38556.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38556>
+- [Homeowner Cost Burden in ZIP Code 38558 (Crossville, TN)](homeowner-cost-burden-38558.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38558>
+- [Homeowner Cost Burden in ZIP Code 38562 (Gainesboro, TN)](homeowner-cost-burden-38562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38562>
+- [Homeowner Cost Burden in ZIP Code 38563 (Gordonsville, TN)](homeowner-cost-burden-38563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38563>
+- [Homeowner Cost Burden in ZIP Code 38568 (Hilham, TN): 15.4% Spend 30% or More](homeowner-cost-burden-38568.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38568>
+- [Homeowner Cost Burden in ZIP Code 38570 (Livingston, TN)](homeowner-cost-burden-38570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38570>
+- [Homeowner Cost Burden in ZIP Code 38571 (Crossville, TN)](homeowner-cost-burden-38571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38571>
+- [Homeowner Cost Burden in ZIP Code 38572 (Crossville, TN)](homeowner-cost-burden-38572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38572>
+- [Homeowner Cost Burden in ZIP Code 38573 (Monroe, TN): 19.9% Spend 30% or More](homeowner-cost-burden-38573.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38573>
+- [Homeowner Cost Burden in ZIP Code 38574 (Monterey, TN)](homeowner-cost-burden-38574.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38574>
+- [Homeowner Cost Burden in ZIP Code 38581 (Rock Island, TN)](homeowner-cost-burden-38581.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38581>
+- [Homeowner Cost Burden in ZIP Code 38582 (Silver Point, TN)](homeowner-cost-burden-38582.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38582>
+- [Homeowner Cost Burden in ZIP Code 38583 (Sparta, TN): 18.7% Spend 30% or More](homeowner-cost-burden-38583.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38583>
+- [Homeowner Cost Burden in ZIP Code 38585 (Spencer, TN): 12.5% Spend 30% or More](homeowner-cost-burden-38585.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38585>
+- [Homeowner Cost Burden in ZIP Code 38587 (Walling, TN): 23.4% Spend 30% or More](homeowner-cost-burden-38587.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38587>
+- [Homeowner Cost Burden in ZIP Code 38601 (Abbeville, MS)](homeowner-cost-burden-38601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38601>
+- [Homeowner Cost Burden in ZIP Code 38603 (Ashland, MS): 28.6% Spend 30% or More](homeowner-cost-burden-38603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38603>
+- [Homeowner Cost Burden in ZIP Code 38606 (Batesville, MS)](homeowner-cost-burden-38606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38606>
+- [Homeowner Cost Burden in ZIP Code 38610 (Blue Mountain, MS)](homeowner-cost-burden-38610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38610>
+- [Homeowner Cost Burden in ZIP Code 38611 (Byhalia, MS): 27.0% Spend 30% or More](homeowner-cost-burden-38611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38611>
+- [Homeowner Cost Burden in ZIP Code 38618 (Coldwater, MS)](homeowner-cost-burden-38618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38618>
+- [Homeowner Cost Burden in ZIP Code 38620 (Courtland, MS)](homeowner-cost-burden-38620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38620>
+- [Homeowner Cost Burden in ZIP Code 38627 (Etta, MS): 25.3% Spend 30% or More](homeowner-cost-burden-38627.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38627>
+- [Homeowner Cost Burden in ZIP Code 38633 (Hickory Flat, MS)](homeowner-cost-burden-38633.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38633>
+- [Homeowner Cost Burden in ZIP Code 38635 (Holly Springs, MS)](homeowner-cost-burden-38635.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38635>
+- [Homeowner Cost Burden in ZIP Code 38637 (Horn Lake, MS)](homeowner-cost-burden-38637.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38637>
+- [Homeowner Cost Burden in ZIP Code 38641 (Lake Cormorant, MS)](homeowner-cost-burden-38641.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38641>
+- [Homeowner Cost Burden in ZIP Code 38642 (Lamar, MS): 22.1% Spend 30% or More](homeowner-cost-burden-38642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38642>
+- [Homeowner Cost Burden in ZIP Code 38646 (Marks, MS): 25.6% Spend 30% or More](homeowner-cost-burden-38646.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38646>
+- [Homeowner Cost Burden in ZIP Code 38650 (Myrtle, MS): 9.3% Spend 30% or More](homeowner-cost-burden-38650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38650>
+- [Homeowner Cost Burden in ZIP Code 38651 (Nesbit, MS): 17.9% Spend 30% or More](homeowner-cost-burden-38651.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38651>
+- [Homeowner Cost Burden in ZIP Code 38652 (New Albany, MS)](homeowner-cost-burden-38652.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38652>
+- [Homeowner Cost Burden in ZIP Code 38654 (Olive Branch, MS)](homeowner-cost-burden-38654.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38654>
+- [Homeowner Cost Burden in ZIP Code 38655 (Oxford, MS): 20.3% Spend 30% or More](homeowner-cost-burden-38655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38655>
+- [Homeowner Cost Burden in ZIP Code 38658 (Pope, MS): 7.4% Spend 30% or More](homeowner-cost-burden-38658.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38658>
+- [Homeowner Cost Burden in ZIP Code 38659 (Potts Camp, MS)](homeowner-cost-burden-38659.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38659>
+- [Homeowner Cost Burden in ZIP Code 38661 (Red Banks, MS)](homeowner-cost-burden-38661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38661>
+- [Homeowner Cost Burden in ZIP Code 38663 (Ripley, MS): 22.3% Spend 30% or More](homeowner-cost-burden-38663.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38663>
+- [Homeowner Cost Burden in ZIP Code 38665 (Sarah, MS): 4.1% Spend 30% or More](homeowner-cost-burden-38665.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38665>
+- [Homeowner Cost Burden in ZIP Code 38666 (Sardis, MS): 32.2% Spend 30% or More](homeowner-cost-burden-38666.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38666>
+- [Homeowner Cost Burden in ZIP Code 38668 (Senatobia, MS)](homeowner-cost-burden-38668.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38668>
+- [Homeowner Cost Burden in ZIP Code 38671 (Southaven, MS)](homeowner-cost-burden-38671.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38671>
+- [Homeowner Cost Burden in ZIP Code 38676 (Tunica, MS): 18.6% Spend 30% or More](homeowner-cost-burden-38676.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38676>
+- [Homeowner Cost Burden in ZIP Code 38683 (Walnut, MS): 20.3% Spend 30% or More](homeowner-cost-burden-38683.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38683>
+- [Homeowner Cost Burden in ZIP Code 38685 (Waterford, MS)](homeowner-cost-burden-38685.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38685>
+- [Homeowner Cost Burden in ZIP Code 38701 (Greenville, MS)](homeowner-cost-burden-38701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38701>
+- [Homeowner Cost Burden in ZIP Code 38703 (Greenville, MS)](homeowner-cost-burden-38703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38703>
+- [Homeowner Cost Burden in ZIP Code 38732 (Cleveland, MS)](homeowner-cost-burden-38732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38732>
+- [Homeowner Cost Burden in ZIP Code 38748 (Hollandale, MS)](homeowner-cost-burden-38748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38748>
+- [Homeowner Cost Burden in ZIP Code 38751 (Indianola, MS)](homeowner-cost-burden-38751.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38751>
+- [Homeowner Cost Burden in ZIP Code 38756 (Leland, MS): 22.7% Spend 30% or More](homeowner-cost-burden-38756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38756>
+- [Homeowner Cost Burden in ZIP Code 38821 (Amory, MS): 13.7% Spend 30% or More](homeowner-cost-burden-38821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38821>
+- [Homeowner Cost Burden in ZIP Code 38824 (Baldwyn, MS): 17.3% Spend 30% or More](homeowner-cost-burden-38824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38824>
+- [Homeowner Cost Burden in ZIP Code 38826 (Belden, MS): 21.8% Spend 30% or More](homeowner-cost-burden-38826.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38826>
+- [Homeowner Cost Burden in ZIP Code 38827 (Belmont, MS): 14.6% Spend 30% or More](homeowner-cost-burden-38827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38827>
+- [Homeowner Cost Burden in ZIP Code 38828 (Blue Springs, MS)](homeowner-cost-burden-38828.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38828>
+- [Homeowner Cost Burden in ZIP Code 38833 (Burnsville, MS)](homeowner-cost-burden-38833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38833>
+- [Homeowner Cost Burden in ZIP Code 38834 (Corinth, MS): 17.6% Spend 30% or More](homeowner-cost-burden-38834.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38834>
+- [Homeowner Cost Burden in ZIP Code 38841 (Ecru, MS): 17.5% Spend 30% or More](homeowner-cost-burden-38841.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38841>
+- [Homeowner Cost Burden in ZIP Code 38846 (Glen, MS): 14.7% Spend 30% or More](homeowner-cost-burden-38846.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38846>
+- [Homeowner Cost Burden in ZIP Code 38847 (Golden, MS): 15.3% Spend 30% or More](homeowner-cost-burden-38847.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38847>
+- [Homeowner Cost Burden in ZIP Code 38849 (Guntown, MS): 12.6% Spend 30% or More](homeowner-cost-burden-38849.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38849>
+- [Homeowner Cost Burden in ZIP Code 38850 (Houlka, MS): 21.1% Spend 30% or More](homeowner-cost-burden-38850.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38850>
+- [Homeowner Cost Burden in ZIP Code 38851 (Houston, MS): 28.7% Spend 30% or More](homeowner-cost-burden-38851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38851>
+- [Homeowner Cost Burden in ZIP Code 38852 (Iuka, MS): 19.1% Spend 30% or More](homeowner-cost-burden-38852.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38852>
+- [Homeowner Cost Burden in ZIP Code 38857 (Mooreville, MS)](homeowner-cost-burden-38857.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38857>
+- [Homeowner Cost Burden in ZIP Code 38858 (Nettleton, MS)](homeowner-cost-burden-38858.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38858>
+- [Homeowner Cost Burden in ZIP Code 38860 (Okolona, MS): 27.0% Spend 30% or More](homeowner-cost-burden-38860.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38860>
+- [Homeowner Cost Burden in ZIP Code 38862 (Plantersville, MS)](homeowner-cost-burden-38862.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38862>
+- [Homeowner Cost Burden in ZIP Code 38863 (Pontotoc, MS)](homeowner-cost-burden-38863.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38863>
+- [Homeowner Cost Burden in ZIP Code 38864 (Randolph, MS): 2.3% Spend 30% or More](homeowner-cost-burden-38864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38864>
+- [Homeowner Cost Burden in ZIP Code 38865 (Rienzi, MS): 18.9% Spend 30% or More](homeowner-cost-burden-38865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38865>
+- [Homeowner Cost Burden in ZIP Code 38866 (Saltillo, MS)](homeowner-cost-burden-38866.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38866>
+- [Homeowner Cost Burden in ZIP Code 38868 (Shannon, MS): 16.0% Spend 30% or More](homeowner-cost-burden-38868.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38868>
+- [Homeowner Cost Burden in ZIP Code 38870 (Smithville, MS)](homeowner-cost-burden-38870.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38870>
+- [Homeowner Cost Burden in ZIP Code 38871 (Thaxton, MS): 2.7% Spend 30% or More](homeowner-cost-burden-38871.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38871>
+- [Homeowner Cost Burden in ZIP Code 38873 (Tishomingo, MS)](homeowner-cost-burden-38873.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38873>
+- [Homeowner Cost Burden in ZIP Code 38876 (Tremont, MS): 3.3% Spend 30% or More](homeowner-cost-burden-38876.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38876>
+- [Homeowner Cost Burden in ZIP Code 38878 (Vardaman, MS)](homeowner-cost-burden-38878.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38878>
+- [Homeowner Cost Burden in ZIP Code 38901 (Grenada, MS): 21.5% Spend 30% or More](homeowner-cost-burden-38901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38901>
+- [Homeowner Cost Burden in ZIP Code 38915 (Bruce, MS): 24.4% Spend 30% or More](homeowner-cost-burden-38915.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38915>
+- [Homeowner Cost Burden in ZIP Code 38916 (Calhoun City, MS)](homeowner-cost-burden-38916.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38916>
+- [Homeowner Cost Burden in ZIP Code 38917 (Carrollton, MS)](homeowner-cost-burden-38917.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38917>
+- [Homeowner Cost Burden in ZIP Code 38921 (Charleston, MS)](homeowner-cost-burden-38921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38921>
+- [Homeowner Cost Burden in ZIP Code 38922 (Coffeeville, MS)](homeowner-cost-burden-38922.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38922>
+- [Homeowner Cost Burden in ZIP Code 38925 (Duck Hill, MS)](homeowner-cost-burden-38925.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38925>
+- [Homeowner Cost Burden in ZIP Code 38929 (Gore Springs, MS)](homeowner-cost-burden-38929.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38929>
+- [Homeowner Cost Burden in ZIP Code 38930 (Greenwood, MS)](homeowner-cost-burden-38930.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38930>
+- [Homeowner Cost Burden in ZIP Code 38940 (Holcomb, MS): 24.2% Spend 30% or More](homeowner-cost-burden-38940.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38940>
+- [Homeowner Cost Burden in ZIP Code 38948 (Oakland, MS): 16.5% Spend 30% or More](homeowner-cost-burden-38948.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38948>
+- [Homeowner Cost Burden in ZIP Code 38965 (Water Valley, MS)](homeowner-cost-burden-38965.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38965>
+- [Homeowner Cost Burden in ZIP Code 38967 (Winona, MS): 23.2% Spend 30% or More](homeowner-cost-burden-38967.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38967>
+- [Homeowner Cost Burden in ZIP Code 39038 (Belzoni, MS): 22.9% Spend 30% or More](homeowner-cost-burden-39038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39038>
+- [Homeowner Cost Burden in ZIP Code 39040 (Bentonia, MS)](homeowner-cost-burden-39040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39040>
+- [Homeowner Cost Burden in ZIP Code 39041 (Bolton, MS): 32.4% Spend 30% or More](homeowner-cost-burden-39041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39041>
+- [Homeowner Cost Burden in ZIP Code 39042 (Brandon, MS): 16.6% Spend 30% or More](homeowner-cost-burden-39042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39042>
+- [Homeowner Cost Burden in ZIP Code 39044 (Braxton, MS): 17.3% Spend 30% or More](homeowner-cost-burden-39044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39044>
+- [Homeowner Cost Burden in ZIP Code 39046 (Canton, MS): 22.3% Spend 30% or More](homeowner-cost-burden-39046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39046>
+- [Homeowner Cost Burden in ZIP Code 39051 (Carthage, MS)](homeowner-cost-burden-39051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39051>
+- [Homeowner Cost Burden in ZIP Code 39056 (Clinton, MS): 18.5% Spend 30% or More](homeowner-cost-burden-39056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39056>
+- [Homeowner Cost Burden in ZIP Code 39057 (Conehatta, MS)](homeowner-cost-burden-39057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39057>
+- [Homeowner Cost Burden in ZIP Code 39059 (Crystal Springs, MS)](homeowner-cost-burden-39059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39059>
+- [Homeowner Cost Burden in ZIP Code 39063 (Durant, MS): 33.4% Spend 30% or More](homeowner-cost-burden-39063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39063>
+- [Homeowner Cost Burden in ZIP Code 39066 (Edwards, MS): 19.5% Spend 30% or More](homeowner-cost-burden-39066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39066>
+- [Homeowner Cost Burden in ZIP Code 39069 (Fayette, MS): 30.4% Spend 30% or More](homeowner-cost-burden-39069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39069>
+- [Homeowner Cost Burden in ZIP Code 39071 (Flora, MS): 15.2% Spend 30% or More](homeowner-cost-burden-39071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39071>
+- [Homeowner Cost Burden in ZIP Code 39083 (Hazlehurst, MS)](homeowner-cost-burden-39083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39083>
+- [Homeowner Cost Burden in ZIP Code 39090 (Kosciusko, MS)](homeowner-cost-burden-39090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39090>
+- [Homeowner Cost Burden in ZIP Code 39092 (Lake, MS): 18.7% Spend 30% or More](homeowner-cost-burden-39092.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39092>
+- [Homeowner Cost Burden in ZIP Code 39094 (Lena, MS): 13.5% Spend 30% or More](homeowner-cost-burden-39094.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39094>
+- [Homeowner Cost Burden in ZIP Code 39095 (Lexington, MS)](homeowner-cost-burden-39095.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39095>
+- [Homeowner Cost Burden in ZIP Code 39108 (Mc Cool, MS): 15.8% Spend 30% or More](homeowner-cost-burden-39108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39108>
+- [Homeowner Cost Burden in ZIP Code 39110 (Madison, MS): 18.9% Spend 30% or More](homeowner-cost-burden-39110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39110>
+- [Homeowner Cost Burden in ZIP Code 39111 (Magee, MS): 15.5% Spend 30% or More](homeowner-cost-burden-39111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39111>
+- [Homeowner Cost Burden in ZIP Code 39114 (Mendenhall, MS)](homeowner-cost-burden-39114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39114>
+- [Homeowner Cost Burden in ZIP Code 39116 (Mize, MS): 9.9% Spend 30% or More](homeowner-cost-burden-39116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39116>
+- [Homeowner Cost Burden in ZIP Code 39117 (Morton, MS): 17.1% Spend 30% or More](homeowner-cost-burden-39117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39117>
+- [Homeowner Cost Burden in ZIP Code 39119 (Mount Olive, MS)](homeowner-cost-burden-39119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39119>
+- [Homeowner Cost Burden in ZIP Code 39120 (Natchez, MS): 19.0% Spend 30% or More](homeowner-cost-burden-39120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39120>
+- [Homeowner Cost Burden in ZIP Code 39140 (Newhebron, MS)](homeowner-cost-burden-39140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39140>
+- [Homeowner Cost Burden in ZIP Code 39145 (Pelahatchie, MS)](homeowner-cost-burden-39145.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39145>
+- [Homeowner Cost Burden in ZIP Code 39146 (Pickens, MS): 38.2% Spend 30% or More](homeowner-cost-burden-39146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39146>
+- [Homeowner Cost Burden in ZIP Code 39150 (Port Gibson, MS)](homeowner-cost-burden-39150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39150>
+- [Homeowner Cost Burden in ZIP Code 39153 (Raleigh, MS): 18.7% Spend 30% or More](homeowner-cost-burden-39153.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39153>
+- [Homeowner Cost Burden in ZIP Code 39154 (Raymond, MS): 18.7% Spend 30% or More](homeowner-cost-burden-39154.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39154>
+- [Homeowner Cost Burden in ZIP Code 39157 (Ridgeland, MS)](homeowner-cost-burden-39157.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39157>
+- [Homeowner Cost Burden in ZIP Code 39159 (Rolling Fork, MS)](homeowner-cost-burden-39159.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39159>
+- [Homeowner Cost Burden in ZIP Code 39160 (Sallis, MS): 21.1% Spend 30% or More](homeowner-cost-burden-39160.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39160>
+- [Homeowner Cost Burden in ZIP Code 39168 (Taylorsville, MS)](homeowner-cost-burden-39168.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39168>
+- [Homeowner Cost Burden in ZIP Code 39170 (Terry, MS): 27.7% Spend 30% or More](homeowner-cost-burden-39170.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39170>
+- [Homeowner Cost Burden in ZIP Code 39175 (Utica, MS): 23.0% Spend 30% or More](homeowner-cost-burden-39175.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39175>
+- [Homeowner Cost Burden in ZIP Code 39176 (Vaiden, MS): 25.3% Spend 30% or More](homeowner-cost-burden-39176.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39176>
+- [Homeowner Cost Burden in ZIP Code 39180 (Vicksburg, MS)](homeowner-cost-burden-39180.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39180>
+- [Homeowner Cost Burden in ZIP Code 39183 (Vicksburg, MS)](homeowner-cost-burden-39183.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39183>
+- [Homeowner Cost Burden in ZIP Code 39189 (Walnut Grove, MS)](homeowner-cost-burden-39189.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39189>
+- [Homeowner Cost Burden in ZIP Code 39191 (Wesson, MS): 10.3% Spend 30% or More](homeowner-cost-burden-39191.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39191>
+- [Homeowner Cost Burden in ZIP Code 39194 (Yazoo City, MS)](homeowner-cost-burden-39194.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39194>
+- [Homeowner Cost Burden in ZIP Code 39202 (Jackson, MS): 28.9% Spend 30% or More](homeowner-cost-burden-39202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39202>
+- [Homeowner Cost Burden in ZIP Code 39203 (Jackson, MS): 21.7% Spend 30% or More](homeowner-cost-burden-39203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39203>
+- [Homeowner Cost Burden in ZIP Code 39208 (Pearl, MS): 14.5% Spend 30% or More](homeowner-cost-burden-39208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39208>
+- [Homeowner Cost Burden in ZIP Code 39209 (Jackson, MS): 20.9% Spend 30% or More](homeowner-cost-burden-39209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39209>
+- [Homeowner Cost Burden in ZIP Code 39213 (Jackson, MS): 22.8% Spend 30% or More](homeowner-cost-burden-39213.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39213>
+- [Homeowner Cost Burden in ZIP Code 39216 (Jackson, MS): 29.0% Spend 30% or More](homeowner-cost-burden-39216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39216>
+- [Homeowner Cost Burden in ZIP Code 39218 (Richland, MS)](homeowner-cost-burden-39218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39218>
+- [Homeowner Cost Burden in ZIP Code 39232 (Flowood, MS): 30.7% Spend 30% or More](homeowner-cost-burden-39232.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39232>
+- [Homeowner Cost Burden in ZIP Code 39272 (Byram, MS): 22.9% Spend 30% or More](homeowner-cost-burden-39272.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39272>
+- [Homeowner Cost Burden in ZIP Code 39301 (Meridian, MS)](homeowner-cost-burden-39301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39301>
+- [Homeowner Cost Burden in ZIP Code 39305 (Meridian, MS)](homeowner-cost-burden-39305.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39305>
+- [Homeowner Cost Burden in ZIP Code 39307 (Meridian, MS)](homeowner-cost-burden-39307.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39307>
+- [Homeowner Cost Burden in ZIP Code 39320 (Bailey, MS): 12.2% Spend 30% or More](homeowner-cost-burden-39320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39320>
+- [Homeowner Cost Burden in ZIP Code 39322 (Buckatunna, MS)](homeowner-cost-burden-39322.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39322>
+- [Homeowner Cost Burden in ZIP Code 39325 (Collinsville, MS)](homeowner-cost-burden-39325.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39325>
+- [Homeowner Cost Burden in ZIP Code 39327 (Decatur, MS): 21.9% Spend 30% or More](homeowner-cost-burden-39327.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39327>
+- [Homeowner Cost Burden in ZIP Code 39328 (De Kalb, MS): 25.5% Spend 30% or More](homeowner-cost-burden-39328.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39328>
+- [Homeowner Cost Burden in ZIP Code 39330 (Enterprise, MS)](homeowner-cost-burden-39330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39330>
+- [Homeowner Cost Burden in ZIP Code 39335 (Lauderdale, MS)](homeowner-cost-burden-39335.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39335>
+- [Homeowner Cost Burden in ZIP Code 39337 (Little Rock, MS)](homeowner-cost-burden-39337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39337>
+- [Homeowner Cost Burden in ZIP Code 39339 (Louisville, MS)](homeowner-cost-burden-39339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39339>
+- [Homeowner Cost Burden in ZIP Code 39341 (Macon, MS): 30.1% Spend 30% or More](homeowner-cost-burden-39341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39341>
+- [Homeowner Cost Burden in ZIP Code 39345 (Newton, MS): 11.8% Spend 30% or More](homeowner-cost-burden-39345.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39345>
+- [Homeowner Cost Burden in ZIP Code 39346 (Noxapater, MS)](homeowner-cost-burden-39346.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39346>
+- [Homeowner Cost Burden in ZIP Code 39350 (Philadelphia, MS)](homeowner-cost-burden-39350.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39350>
+- [Homeowner Cost Burden in ZIP Code 39354 (Preston, MS): 13.5% Spend 30% or More](homeowner-cost-burden-39354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39354>
+- [Homeowner Cost Burden in ZIP Code 39355 (Quitman, MS): 23.6% Spend 30% or More](homeowner-cost-burden-39355.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39355>
+- [Homeowner Cost Burden in ZIP Code 39360 (Shubuta, MS): 18.7% Spend 30% or More](homeowner-cost-burden-39360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39360>
+- [Homeowner Cost Burden in ZIP Code 39362 (State Line, MS)](homeowner-cost-burden-39362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39362>
+- [Homeowner Cost Burden in ZIP Code 39364 (Toomsuba, MS)](homeowner-cost-burden-39364.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39364>
+- [Homeowner Cost Burden in ZIP Code 39365 (Union, MS): 12.7% Spend 30% or More](homeowner-cost-burden-39365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39365>
+- [Homeowner Cost Burden in ZIP Code 39401 (Hattiesburg, MS)](homeowner-cost-burden-39401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39401>
+- [Homeowner Cost Burden in ZIP Code 39402 (Hattiesburg, MS)](homeowner-cost-burden-39402.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39402>
+- [Homeowner Cost Burden in ZIP Code 39421 (Bassfield, MS)](homeowner-cost-burden-39421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39421>
+- [Homeowner Cost Burden in ZIP Code 39422 (Bay Springs, MS)](homeowner-cost-burden-39422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39422>
+- [Homeowner Cost Burden in ZIP Code 39423 (Beaumont, MS)](homeowner-cost-burden-39423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39423>
+- [Homeowner Cost Burden in ZIP Code 39425 (Brooklyn, MS)](homeowner-cost-burden-39425.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39425>
+- [Homeowner Cost Burden in ZIP Code 39428 (Collins, MS): 27.3% Spend 30% or More](homeowner-cost-burden-39428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39428>
+- [Homeowner Cost Burden in ZIP Code 39437 (Ellisville, MS)](homeowner-cost-burden-39437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39437>
+- [Homeowner Cost Burden in ZIP Code 39439 (Heidelberg, MS)](homeowner-cost-burden-39439.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39439>
+- [Homeowner Cost Burden in ZIP Code 39443 (Laurel, MS): 16.0% Spend 30% or More](homeowner-cost-burden-39443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39443>
+- [Homeowner Cost Burden in ZIP Code 39451 (Leakesville, MS)](homeowner-cost-burden-39451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39451>
+- [Homeowner Cost Burden in ZIP Code 39452 (Lucedale, MS)](homeowner-cost-burden-39452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39452>
+- [Homeowner Cost Burden in ZIP Code 39455 (Lumberton, MS)](homeowner-cost-burden-39455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39455>
+- [Homeowner Cost Burden in ZIP Code 39459 (Moselle, MS): 7.9% Spend 30% or More](homeowner-cost-burden-39459.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39459>
+- [Homeowner Cost Burden in ZIP Code 39462 (New Augusta, MS)](homeowner-cost-burden-39462.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39462>
+- [Homeowner Cost Burden in ZIP Code 39464 (Ovett, MS): 2.8% Spend 30% or More](homeowner-cost-burden-39464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39464>
+- [Homeowner Cost Burden in ZIP Code 39465 (Petal, MS): 12.0% Spend 30% or More](homeowner-cost-burden-39465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39465>
+- [Homeowner Cost Burden in ZIP Code 39466 (Picayune, MS)](homeowner-cost-burden-39466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39466>
+- [Homeowner Cost Burden in ZIP Code 39470 (Poplarville, MS)](homeowner-cost-burden-39470.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39470>
+- [Homeowner Cost Burden in ZIP Code 39474 (Prentiss, MS)](homeowner-cost-burden-39474.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39474>
+- [Homeowner Cost Burden in ZIP Code 39475 (Purvis, MS): 18.9% Spend 30% or More](homeowner-cost-burden-39475.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39475>
+- [Homeowner Cost Burden in ZIP Code 39476 (Richton, MS): 19.0% Spend 30% or More](homeowner-cost-burden-39476.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39476>
+- [Homeowner Cost Burden in ZIP Code 39478 (Sandy Hook, MS)](homeowner-cost-burden-39478.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39478>
+- [Homeowner Cost Burden in ZIP Code 39479 (Seminary, MS)](homeowner-cost-burden-39479.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39479>
+- [Homeowner Cost Burden in ZIP Code 39480 (Soso, MS): 15.4% Spend 30% or More](homeowner-cost-burden-39480.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39480>
+- [Homeowner Cost Burden in ZIP Code 39483 (Foxworth, MS)](homeowner-cost-burden-39483.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39483>
+- [Homeowner Cost Burden in ZIP Code 39501 (Gulfport, MS)](homeowner-cost-burden-39501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39501>
+- [Homeowner Cost Burden in ZIP Code 39503 (Gulfport, MS)](homeowner-cost-burden-39503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39503>
+- [Homeowner Cost Burden in ZIP Code 39525 (Diamondhead, MS)](homeowner-cost-burden-39525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39525>
+- [Homeowner Cost Burden in ZIP Code 39530 (Biloxi, MS): 29.9% Spend 30% or More](homeowner-cost-burden-39530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39530>
+- [Homeowner Cost Burden in ZIP Code 39531 (Biloxi, MS): 21.7% Spend 30% or More](homeowner-cost-burden-39531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39531>
+- [Homeowner Cost Burden in ZIP Code 39532 (Biloxi, MS): 18.3% Spend 30% or More](homeowner-cost-burden-39532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39532>
+- [Homeowner Cost Burden in ZIP Code 39540 (Diberville, MS)](homeowner-cost-burden-39540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39540>
+- [Homeowner Cost Burden in ZIP Code 39553 (Gautier, MS): 23.2% Spend 30% or More](homeowner-cost-burden-39553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39553>
+- [Homeowner Cost Burden in ZIP Code 39556 (Kiln, MS): 18.9% Spend 30% or More](homeowner-cost-burden-39556.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39556>
+- [Homeowner Cost Burden in ZIP Code 39560 (Long Beach, MS)](homeowner-cost-burden-39560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39560>
+- [Homeowner Cost Burden in ZIP Code 39561 (Mc Henry, MS)](homeowner-cost-burden-39561.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39561>
+- [Homeowner Cost Burden in ZIP Code 39562 (Moss Point, MS)](homeowner-cost-burden-39562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39562>
+- [Homeowner Cost Burden in ZIP Code 39563 (Moss Point, MS)](homeowner-cost-burden-39563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39563>
+- [Homeowner Cost Burden in ZIP Code 39567 (Pascagoula, MS)](homeowner-cost-burden-39567.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39567>
+- [Homeowner Cost Burden in ZIP Code 39571 (Pass Christian, MS)](homeowner-cost-burden-39571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39571>
+- [Homeowner Cost Burden in ZIP Code 39572 (Pearlington, MS)](homeowner-cost-burden-39572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39572>
+- [Homeowner Cost Burden in ZIP Code 39573 (Perkinston, MS)](homeowner-cost-burden-39573.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39573>
+- [Homeowner Cost Burden in ZIP Code 39574 (Saucier, MS): 15.0% Spend 30% or More](homeowner-cost-burden-39574.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39574>
+- [Homeowner Cost Burden in ZIP Code 39576 (Waveland, MS)](homeowner-cost-burden-39576.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39576>
+- [Homeowner Cost Burden in ZIP Code 39577 (Wiggins, MS): 20.6% Spend 30% or More](homeowner-cost-burden-39577.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39577>
+- [Homeowner Cost Burden in ZIP Code 39581 (Pascagoula, MS)](homeowner-cost-burden-39581.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39581>
+- [Homeowner Cost Burden in ZIP Code 39629 (Bogue Chitto, MS)](homeowner-cost-burden-39629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39629>
+- [Homeowner Cost Burden in ZIP Code 39631 (Centreville, MS)](homeowner-cost-burden-39631.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39631>
+- [Homeowner Cost Burden in ZIP Code 39638 (Gloster, MS): 22.6% Spend 30% or More](homeowner-cost-burden-39638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39638>
+- [Homeowner Cost Burden in ZIP Code 39641 (Jayess, MS): 14.8% Spend 30% or More](homeowner-cost-burden-39641.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39641>
+- [Homeowner Cost Burden in ZIP Code 39645 (Liberty, MS): 14.2% Spend 30% or More](homeowner-cost-burden-39645.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39645>
+- [Homeowner Cost Burden in ZIP Code 39652 (Magnolia, MS)](homeowner-cost-burden-39652.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39652>
+- [Homeowner Cost Burden in ZIP Code 39653 (Meadville, MS)](homeowner-cost-burden-39653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39653>
+- [Homeowner Cost Burden in ZIP Code 39654 (Monticello, MS)](homeowner-cost-burden-39654.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39654>
+- [Homeowner Cost Burden in ZIP Code 39657 (Osyka, MS): 34.8% Spend 30% or More](homeowner-cost-burden-39657.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39657>
+- [Homeowner Cost Burden in ZIP Code 39661 (Roxie, MS): 26.5% Spend 30% or More](homeowner-cost-burden-39661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39661>
+- [Homeowner Cost Burden in ZIP Code 39663 (Silver Creek, MS)](homeowner-cost-burden-39663.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39663>
+- [Homeowner Cost Burden in ZIP Code 39664 (Smithdale, MS)](homeowner-cost-burden-39664.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39664>
+- [Homeowner Cost Burden in ZIP Code 39666 (Summit, MS): 22.0% Spend 30% or More](homeowner-cost-burden-39666.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39666>
+- [Homeowner Cost Burden in ZIP Code 39667 (Tylertown, MS)](homeowner-cost-burden-39667.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39667>
+- [Homeowner Cost Burden in ZIP Code 39669 (Woodville, MS)](homeowner-cost-burden-39669.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39669>
+- [Homeowner Cost Burden in ZIP Code 39701 (Columbus, MS)](homeowner-cost-burden-39701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39701>
+- [Homeowner Cost Burden in ZIP Code 39702 (Columbus, MS)](homeowner-cost-burden-39702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39702>
+- [Homeowner Cost Burden in ZIP Code 39705 (Columbus, MS)](homeowner-cost-burden-39705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39705>
+- [Homeowner Cost Burden in ZIP Code 39730 (Aberdeen, MS)](homeowner-cost-burden-39730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39730>
+- [Homeowner Cost Burden in ZIP Code 39739 (Brooksville, MS)](homeowner-cost-burden-39739.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39739>
+- [Homeowner Cost Burden in ZIP Code 39743 (Crawford, MS)](homeowner-cost-burden-39743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39743>
+- [Homeowner Cost Burden in ZIP Code 39744 (Eupora, MS): 16.4% Spend 30% or More](homeowner-cost-burden-39744.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39744>
+- [Homeowner Cost Burden in ZIP Code 39746 (Hamilton, MS)](homeowner-cost-burden-39746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39746>
+- [Homeowner Cost Burden in ZIP Code 39747 (Kilmichael, MS)](homeowner-cost-burden-39747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39747>
+- [Homeowner Cost Burden in ZIP Code 39750 (Maben, MS): 8.9% Spend 30% or More](homeowner-cost-burden-39750.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39750>
+- [Homeowner Cost Burden in ZIP Code 39752 (Mathiston, MS)](homeowner-cost-burden-39752.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39752>
+- [Homeowner Cost Burden in ZIP Code 39756 (Prairie, MS): 21.0% Spend 30% or More](homeowner-cost-burden-39756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39756>
+- [Homeowner Cost Burden in ZIP Code 39759 (Starkville, MS)](homeowner-cost-burden-39759.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39759>
+- [Homeowner Cost Burden in ZIP Code 39766 (Steens, MS): 18.9% Spend 30% or More](homeowner-cost-burden-39766.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39766>
+- [Homeowner Cost Burden in ZIP Code 39772 (Weir, MS): 14.6% Spend 30% or More](homeowner-cost-burden-39772.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39772>
+- [Homeowner Cost Burden in ZIP Code 39773 (West Point, MS)](homeowner-cost-burden-39773.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39773>
+- [Homeowner Cost Burden in ZIP Code 39817 (Bainbridge, GA)](homeowner-cost-burden-39817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39817>
+- [Homeowner Cost Burden in ZIP Code 39819 (Bainbridge, GA)](homeowner-cost-burden-39819.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39819>
+- [Homeowner Cost Burden in ZIP Code 39823 (Blakely, GA): 19.1% Spend 30% or More](homeowner-cost-burden-39823.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39823>
+- [Homeowner Cost Burden in ZIP Code 39827 (Cairo, GA): 14.0% Spend 30% or More](homeowner-cost-burden-39827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39827>
+- [Homeowner Cost Burden in ZIP Code 39828 (Cairo, GA): 20.5% Spend 30% or More](homeowner-cost-burden-39828.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39828>
+- [Homeowner Cost Burden in ZIP Code 39837 (Colquitt, GA)](homeowner-cost-burden-39837.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39837>
+- [Homeowner Cost Burden in ZIP Code 39840 (Cuthbert, GA)](homeowner-cost-burden-39840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39840>
+- [Homeowner Cost Burden in ZIP Code 39842 (Dawson, GA): 16.0% Spend 30% or More](homeowner-cost-burden-39842.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39842>
+- [Homeowner Cost Burden in ZIP Code 39845 (Donalsonville, GA)](homeowner-cost-burden-39845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39845>
+- [Homeowner Cost Burden in ZIP Code 39851 (Fort Gaines, GA)](homeowner-cost-burden-39851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39851>
+- [Homeowner Cost Burden in ZIP Code 39854 (Georgetown, GA)](homeowner-cost-burden-39854.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39854>
+- [Homeowner Cost Burden in ZIP Code 39897 (Whigham, GA): 23.7% Spend 30% or More](homeowner-cost-burden-39897.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39897>
+- [Homeowner Cost Burden in ZIP Code 40003 (Bagdad, KY): 21.1% Spend 30% or More](homeowner-cost-burden-40003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40003>
+- [Homeowner Cost Burden in ZIP Code 40004 (Bardstown, KY)](homeowner-cost-burden-40004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40004>
+- [Homeowner Cost Burden in ZIP Code 40006 (Bedford, KY): 21.0% Spend 30% or More](homeowner-cost-burden-40006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40006>
+- [Homeowner Cost Burden in ZIP Code 40008 (Bloomfield, KY)](homeowner-cost-burden-40008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40008>
+- [Homeowner Cost Burden in ZIP Code 40009 (Bradfordsville, KY)](homeowner-cost-burden-40009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40009>
+- [Homeowner Cost Burden in ZIP Code 40011 (Campbellsburg, KY)](homeowner-cost-burden-40011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40011>
+- [Homeowner Cost Burden in ZIP Code 40013 (Coxs Creek, KY)](homeowner-cost-burden-40013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40013>
+- [Homeowner Cost Burden in ZIP Code 40014 (Crestwood, KY)](homeowner-cost-burden-40014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40014>
+- [Homeowner Cost Burden in ZIP Code 40019 (Eminence, KY)](homeowner-cost-burden-40019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40019>
+- [Homeowner Cost Burden in ZIP Code 40023 (Fisherville, KY)](homeowner-cost-burden-40023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40023>
+- [Homeowner Cost Burden in ZIP Code 40026 (Goshen, KY): 21.3% Spend 30% or More](homeowner-cost-burden-40026.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40026>
+- [Homeowner Cost Burden in ZIP Code 40031 (La Grange, KY)](homeowner-cost-burden-40031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40031>
+- [Homeowner Cost Burden in ZIP Code 40033 (Lebanon, KY): 20.8% Spend 30% or More](homeowner-cost-burden-40033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40033>
+- [Homeowner Cost Burden in ZIP Code 40037 (Loretto, KY): 14.7% Spend 30% or More](homeowner-cost-burden-40037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40037>
+- [Homeowner Cost Burden in ZIP Code 40045 (Milton, KY): 8.2% Spend 30% or More](homeowner-cost-burden-40045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40045>
+- [Homeowner Cost Burden in ZIP Code 40050 (New Castle, KY)](homeowner-cost-burden-40050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40050>
+- [Homeowner Cost Burden in ZIP Code 40051 (New Haven, KY)](homeowner-cost-burden-40051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40051>
+- [Homeowner Cost Burden in ZIP Code 40055 (Pendleton, KY)](homeowner-cost-burden-40055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40055>
+- [Homeowner Cost Burden in ZIP Code 40056 (Pewee Valley, KY)](homeowner-cost-burden-40056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40056>
+- [Homeowner Cost Burden in ZIP Code 40057 (Pleasureville, KY)](homeowner-cost-burden-40057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40057>
+- [Homeowner Cost Burden in ZIP Code 40059 (Prospect, KY)](homeowner-cost-burden-40059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40059>
+- [Homeowner Cost Burden in ZIP Code 40065 (Shelbyville, KY)](homeowner-cost-burden-40065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40065>
+- [Homeowner Cost Burden in ZIP Code 40067 (Simpsonville, KY)](homeowner-cost-burden-40067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40067>
+- [Homeowner Cost Burden in ZIP Code 40068 (Smithfield, KY)](homeowner-cost-burden-40068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40068>
+- [Homeowner Cost Burden in ZIP Code 40069 (Springfield, KY)](homeowner-cost-burden-40069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40069>
+- [Homeowner Cost Burden in ZIP Code 40071 (Taylorsville, KY)](homeowner-cost-burden-40071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40071>
+- [Homeowner Cost Burden in ZIP Code 40076 (Waddy, KY): 19.5% Spend 30% or More](homeowner-cost-burden-40076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40076>
+- [Homeowner Cost Burden in ZIP Code 40078 (Willisburg, KY)](homeowner-cost-burden-40078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40078>
+- [Homeowner Cost Burden in ZIP Code 40107 (Boston, KY): 8.4% Spend 30% or More](homeowner-cost-burden-40107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40107>
+- [Homeowner Cost Burden in ZIP Code 40108 (Brandenburg, KY)](homeowner-cost-burden-40108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40108>
+- [Homeowner Cost Burden in ZIP Code 40109 (Brooks, KY): 12.4% Spend 30% or More](homeowner-cost-burden-40109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40109>
+- [Homeowner Cost Burden in ZIP Code 40118 (Fairdale, KY)](homeowner-cost-burden-40118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40118>
+- [Homeowner Cost Burden in ZIP Code 40119 (Falls Of Rough, KY)](homeowner-cost-burden-40119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40119>
+- [Homeowner Cost Burden in ZIP Code 40142 (Guston, KY): 8.4% Spend 30% or More](homeowner-cost-burden-40142.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40142>
+- [Homeowner Cost Burden in ZIP Code 40143 (Hardinsburg, KY)](homeowner-cost-burden-40143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40143>
+- [Homeowner Cost Burden in ZIP Code 40144 (Harned, KY): 28.1% Spend 30% or More](homeowner-cost-burden-40144.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40144>
+- [Homeowner Cost Burden in ZIP Code 40146 (Irvington, KY)](homeowner-cost-burden-40146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40146>
+- [Homeowner Cost Burden in ZIP Code 40150 (Lebanon Junction, KY)](homeowner-cost-burden-40150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40150>
+- [Homeowner Cost Burden in ZIP Code 40162 (Rineyville, KY)](homeowner-cost-burden-40162.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40162>
+- [Homeowner Cost Burden in ZIP Code 40175 (Vine Grove, KY)](homeowner-cost-burden-40175.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40175>
+- [Homeowner Cost Burden in ZIP Code 40203 (Louisville, KY)](homeowner-cost-burden-40203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40203>
+- [Homeowner Cost Burden in ZIP Code 40204 (Louisville, KY)](homeowner-cost-burden-40204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40204>
+- [Homeowner Cost Burden in ZIP Code 40206 (Louisville, KY)](homeowner-cost-burden-40206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40206>
+- [Homeowner Cost Burden in ZIP Code 40207 (Louisville, KY)](homeowner-cost-burden-40207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40207>
+- [Homeowner Cost Burden in ZIP Code 40208 (Louisville, KY)](homeowner-cost-burden-40208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40208>
+- [Homeowner Cost Burden in ZIP Code 40210 (Louisville, KY)](homeowner-cost-burden-40210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40210>
+- [Homeowner Cost Burden in ZIP Code 40211 (Louisville, KY)](homeowner-cost-burden-40211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40211>
+- [Homeowner Cost Burden in ZIP Code 40213 (Louisville, KY)](homeowner-cost-burden-40213.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40213>
+- [Homeowner Cost Burden in ZIP Code 40214 (Louisville, KY)](homeowner-cost-burden-40214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40214>
+- [Homeowner Cost Burden in ZIP Code 40215 (Louisville, KY)](homeowner-cost-burden-40215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40215>
+- [Homeowner Cost Burden in ZIP Code 40216 (Louisville, KY)](homeowner-cost-burden-40216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40216>
+- [Homeowner Cost Burden in ZIP Code 40217 (Louisville, KY)](homeowner-cost-burden-40217.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40217>
+- [Homeowner Cost Burden in ZIP Code 40219 (Louisville, KY)](homeowner-cost-burden-40219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40219>
+- [Homeowner Cost Burden in ZIP Code 40220 (Louisville, KY)](homeowner-cost-burden-40220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40220>
+- [Homeowner Cost Burden in ZIP Code 40228 (Louisville, KY)](homeowner-cost-burden-40228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40228>
+- [Homeowner Cost Burden in ZIP Code 40229 (Louisville, KY)](homeowner-cost-burden-40229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40229>
+- [Homeowner Cost Burden in ZIP Code 40241 (Louisville, KY)](homeowner-cost-burden-40241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40241>
+- [Homeowner Cost Burden in ZIP Code 40242 (Louisville, KY)](homeowner-cost-burden-40242.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40242>
+- [Homeowner Cost Burden in ZIP Code 40243 (Louisville, KY)](homeowner-cost-burden-40243.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40243>
+- [Homeowner Cost Burden in ZIP Code 40245 (Louisville, KY)](homeowner-cost-burden-40245.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40245>
+- [Homeowner Cost Burden in ZIP Code 40258 (Louisville, KY)](homeowner-cost-burden-40258.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40258>
+- [Homeowner Cost Burden in ZIP Code 40272 (Louisville, KY)](homeowner-cost-burden-40272.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40272>
+- [Homeowner Cost Burden in ZIP Code 40291 (Louisville, KY)](homeowner-cost-burden-40291.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40291>
+- [Homeowner Cost Burden in ZIP Code 40311 (Carlisle, KY)](homeowner-cost-burden-40311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40311>
+- [Homeowner Cost Burden in ZIP Code 40312 (Clay City, KY)](homeowner-cost-burden-40312.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40312>
+- [Homeowner Cost Burden in ZIP Code 40322 (Frenchburg, KY)](homeowner-cost-burden-40322.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40322>
+- [Homeowner Cost Burden in ZIP Code 40330 (Harrodsburg, KY)](homeowner-cost-burden-40330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40330>
+- [Homeowner Cost Burden in ZIP Code 40336 (Irvine, KY): 20.7% Spend 30% or More](homeowner-cost-burden-40336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40336>
+- [Homeowner Cost Burden in ZIP Code 40337 (Jeffersonville, KY)](homeowner-cost-burden-40337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40337>
+- [Homeowner Cost Burden in ZIP Code 40342 (Lawrenceburg, KY)](homeowner-cost-burden-40342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40342>
+- [Homeowner Cost Burden in ZIP Code 40347 (Midway, KY): 17.1% Spend 30% or More](homeowner-cost-burden-40347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40347>
+- [Homeowner Cost Burden in ZIP Code 40356 (Nicholasville, KY)](homeowner-cost-burden-40356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40356>
+- [Homeowner Cost Burden in ZIP Code 40359 (Owenton, KY): 21.9% Spend 30% or More](homeowner-cost-burden-40359.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40359>
+- [Homeowner Cost Burden in ZIP Code 40360 (Owingsville, KY)](homeowner-cost-burden-40360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40360>
+- [Homeowner Cost Burden in ZIP Code 40361 (Paris, KY): 24.0% Spend 30% or More](homeowner-cost-burden-40361.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40361>
+- [Homeowner Cost Burden in ZIP Code 40370 (Sadieville, KY)](homeowner-cost-burden-40370.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40370>
+- [Homeowner Cost Burden in ZIP Code 40371 (Salt Lick, KY)](homeowner-cost-burden-40371.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40371>
+- [Homeowner Cost Burden in ZIP Code 40372 (Salvisa, KY): 28.9% Spend 30% or More](homeowner-cost-burden-40372.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40372>
+- [Homeowner Cost Burden in ZIP Code 40374 (Sharpsburg, KY)](homeowner-cost-burden-40374.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40374>
+- [Homeowner Cost Burden in ZIP Code 40379 (Stamping Ground, KY)](homeowner-cost-burden-40379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40379>
+- [Homeowner Cost Burden in ZIP Code 40380 (Stanton, KY): 16.9% Spend 30% or More](homeowner-cost-burden-40380.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40380>
+- [Homeowner Cost Burden in ZIP Code 40383 (Versailles, KY)](homeowner-cost-burden-40383.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40383>
+- [Homeowner Cost Burden in ZIP Code 40385 (Waco, KY): 11.2% Spend 30% or More](homeowner-cost-burden-40385.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40385>
+- [Homeowner Cost Burden in ZIP Code 40387 (Wellington, KY)](homeowner-cost-burden-40387.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40387>
+- [Homeowner Cost Burden in ZIP Code 40390 (Wilmore, KY): 18.7% Spend 30% or More](homeowner-cost-burden-40390.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40390>
+- [Homeowner Cost Burden in ZIP Code 40391 (Winchester, KY)](homeowner-cost-burden-40391.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40391>
+- [Homeowner Cost Burden in ZIP Code 40402 (Annville, KY)](homeowner-cost-burden-40402.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40402>
+- [Homeowner Cost Burden in ZIP Code 40403 (Berea, KY): 15.6% Spend 30% or More](homeowner-cost-burden-40403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40403>
+- [Homeowner Cost Burden in ZIP Code 40409 (Brodhead, KY)](homeowner-cost-burden-40409.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40409>
+- [Homeowner Cost Burden in ZIP Code 40419 (Crab Orchard, KY)](homeowner-cost-burden-40419.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40419>
+- [Homeowner Cost Burden in ZIP Code 40422 (Danville, KY)](homeowner-cost-burden-40422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40422>
+- [Homeowner Cost Burden in ZIP Code 40437 (Hustonville, KY)](homeowner-cost-burden-40437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40437>
+- [Homeowner Cost Burden in ZIP Code 40440 (Junction City, KY)](homeowner-cost-burden-40440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40440>
+- [Homeowner Cost Burden in ZIP Code 40444 (Lancaster, KY)](homeowner-cost-burden-40444.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40444>
+- [Homeowner Cost Burden in ZIP Code 40447 (Mc Kee, KY): 23.3% Spend 30% or More](homeowner-cost-burden-40447.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40447>
+- [Homeowner Cost Burden in ZIP Code 40456 (Mount Vernon, KY)](homeowner-cost-burden-40456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40456>
+- [Homeowner Cost Burden in ZIP Code 40461 (Paint Lick, KY)](homeowner-cost-burden-40461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40461>
+- [Homeowner Cost Burden in ZIP Code 40468 (Perryville, KY)](homeowner-cost-burden-40468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40468>
+- [Homeowner Cost Burden in ZIP Code 40475 (Richmond, KY)](homeowner-cost-burden-40475.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40475>
+- [Homeowner Cost Burden in ZIP Code 40484 (Stanford, KY)](homeowner-cost-burden-40484.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40484>
+- [Homeowner Cost Burden in ZIP Code 40486 (Tyner, KY): 13.8% Spend 30% or More](homeowner-cost-burden-40486.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40486>
+- [Homeowner Cost Burden in ZIP Code 40489 (Waynesburg, KY)](homeowner-cost-burden-40489.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40489>
+- [Homeowner Cost Burden in ZIP Code 40502 (Lexington, KY)](homeowner-cost-burden-40502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40502>
+- [Homeowner Cost Burden in ZIP Code 40504 (Lexington, KY)](homeowner-cost-burden-40504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40504>
+- [Homeowner Cost Burden in ZIP Code 40505 (Lexington, KY)](homeowner-cost-burden-40505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40505>
+- [Homeowner Cost Burden in ZIP Code 40513 (Lexington, KY)](homeowner-cost-burden-40513.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40513>
+- [Homeowner Cost Burden in ZIP Code 40514 (Lexington, KY)](homeowner-cost-burden-40514.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40514>
+- [Homeowner Cost Burden in ZIP Code 40515 (Lexington, KY)](homeowner-cost-burden-40515.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40515>
+- [Homeowner Cost Burden in ZIP Code 40516 (Lexington, KY)](homeowner-cost-burden-40516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40516>
+- [Homeowner Cost Burden in ZIP Code 40517 (Lexington, KY)](homeowner-cost-burden-40517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40517>
+- [Homeowner Cost Burden in ZIP Code 40601 (Frankfort, KY)](homeowner-cost-burden-40601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40601>
+- [Homeowner Cost Burden in ZIP Code 40701 (Corbin, KY): 18.2% Spend 30% or More](homeowner-cost-burden-40701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40701>
+- [Homeowner Cost Burden in ZIP Code 40729 (East Bernstadt, KY)](homeowner-cost-burden-40729.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40729>
+- [Homeowner Cost Burden in ZIP Code 40734 (Gray, KY): 12.0% Spend 30% or More](homeowner-cost-burden-40734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40734>
+- [Homeowner Cost Burden in ZIP Code 40740 (Lily, KY): 13.3% Spend 30% or More](homeowner-cost-burden-40740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40740>
+- [Homeowner Cost Burden in ZIP Code 40741 (London, KY): 14.2% Spend 30% or More](homeowner-cost-burden-40741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40741>
+- [Homeowner Cost Burden in ZIP Code 40744 (London, KY): 21.4% Spend 30% or More](homeowner-cost-burden-40744.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40744>
+- [Homeowner Cost Burden in ZIP Code 40759 (Rockholds, KY)](homeowner-cost-burden-40759.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40759>
+- [Homeowner Cost Burden in ZIP Code 40769 (Williamsburg, KY)](homeowner-cost-burden-40769.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40769>
+- [Homeowner Cost Burden in ZIP Code 40806 (Baxter, KY): 14.3% Spend 30% or More](homeowner-cost-burden-40806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40806>
+- [Homeowner Cost Burden in ZIP Code 40823 (Cumberland, KY)](homeowner-cost-burden-40823.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40823>
+- [Homeowner Cost Burden in ZIP Code 40831 (Harlan, KY): 14.3% Spend 30% or More](homeowner-cost-burden-40831.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40831>
+- [Homeowner Cost Burden in ZIP Code 40873 (Wallins Creek, KY)](homeowner-cost-burden-40873.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40873>
+- [Homeowner Cost Burden in ZIP Code 40906 (Barbourville, KY)](homeowner-cost-burden-40906.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40906>
+- [Homeowner Cost Burden in ZIP Code 40935 (Flat Lick, KY)](homeowner-cost-burden-40935.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40935>
+- [Homeowner Cost Burden in ZIP Code 40962 (Manchester, KY)](homeowner-cost-burden-40962.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40962>
+- [Homeowner Cost Burden in ZIP Code 40965 (Middlesboro, KY)](homeowner-cost-burden-40965.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40965>
+- [Homeowner Cost Burden in ZIP Code 40977 (Pineville, KY)](homeowner-cost-burden-40977.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40977>
+- [Homeowner Cost Burden in ZIP Code 41001 (Alexandria, KY)](homeowner-cost-burden-41001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41001>
+- [Homeowner Cost Burden in ZIP Code 41002 (Augusta, KY): 15.5% Spend 30% or More](homeowner-cost-burden-41002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41002>
+- [Homeowner Cost Burden in ZIP Code 41003 (Berry, KY): 17.1% Spend 30% or More](homeowner-cost-burden-41003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41003>
+- [Homeowner Cost Burden in ZIP Code 41004 (Brooksville, KY)](homeowner-cost-burden-41004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41004>
+- [Homeowner Cost Burden in ZIP Code 41006 (Butler, KY): 10.3% Spend 30% or More](homeowner-cost-burden-41006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41006>
+- [Homeowner Cost Burden in ZIP Code 41007 (California, KY)](homeowner-cost-burden-41007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41007>
+- [Homeowner Cost Burden in ZIP Code 41008 (Carrollton, KY)](homeowner-cost-burden-41008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41008>
+- [Homeowner Cost Burden in ZIP Code 41010 (Corinth, KY): 14.4% Spend 30% or More](homeowner-cost-burden-41010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41010>
+- [Homeowner Cost Burden in ZIP Code 41011 (Covington, KY)](homeowner-cost-burden-41011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41011>
+- [Homeowner Cost Burden in ZIP Code 41014 (Covington, KY)](homeowner-cost-burden-41014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41014>
+- [Homeowner Cost Burden in ZIP Code 41015 (Latonia, KY): 21.0% Spend 30% or More](homeowner-cost-burden-41015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41015>
+- [Homeowner Cost Burden in ZIP Code 41016 (Covington, KY)](homeowner-cost-burden-41016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41016>
+- [Homeowner Cost Burden in ZIP Code 41030 (Crittenden, KY)](homeowner-cost-burden-41030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41030>
+- [Homeowner Cost Burden in ZIP Code 41031 (Cynthiana, KY)](homeowner-cost-burden-41031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41031>
+- [Homeowner Cost Burden in ZIP Code 41033 (De Mossville, KY)](homeowner-cost-burden-41033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41033>
+- [Homeowner Cost Burden in ZIP Code 41035 (Dry Ridge, KY)](homeowner-cost-burden-41035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41035>
+- [Homeowner Cost Burden in ZIP Code 41039 (Ewing, KY): 12.7% Spend 30% or More](homeowner-cost-burden-41039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41039>
+- [Homeowner Cost Burden in ZIP Code 41040 (Falmouth, KY)](homeowner-cost-burden-41040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41040>
+- [Homeowner Cost Burden in ZIP Code 41041 (Flemingsburg, KY)](homeowner-cost-burden-41041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41041>
+- [Homeowner Cost Burden in ZIP Code 41042 (Florence, KY)](homeowner-cost-burden-41042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41042>
+- [Homeowner Cost Burden in ZIP Code 41043 (Foster, KY): 16.8% Spend 30% or More](homeowner-cost-burden-41043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41043>
+- [Homeowner Cost Burden in ZIP Code 41048 (Hebron, KY): 10.7% Spend 30% or More](homeowner-cost-burden-41048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41048>
+- [Homeowner Cost Burden in ZIP Code 41049 (Hillsboro, KY)](homeowner-cost-burden-41049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41049>
+- [Homeowner Cost Burden in ZIP Code 41051 (Independence, KY)](homeowner-cost-burden-41051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41051>
+- [Homeowner Cost Burden in ZIP Code 41055 (Mayslick, KY)](homeowner-cost-burden-41055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41055>
+- [Homeowner Cost Burden in ZIP Code 41056 (Maysville, KY)](homeowner-cost-burden-41056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41056>
+- [Homeowner Cost Burden in ZIP Code 41059 (Melbourne, KY)](homeowner-cost-burden-41059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41059>
+- [Homeowner Cost Burden in ZIP Code 41063 (Morning View, KY)](homeowner-cost-burden-41063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41063>
+- [Homeowner Cost Burden in ZIP Code 41064 (Mount Olivet, KY)](homeowner-cost-burden-41064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41064>
+- [Homeowner Cost Burden in ZIP Code 41071 (Newport, KY): 20.0% Spend 30% or More](homeowner-cost-burden-41071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41071>
+- [Homeowner Cost Burden in ZIP Code 41073 (Bellevue, KY)](homeowner-cost-burden-41073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41073>
+- [Homeowner Cost Burden in ZIP Code 41074 (Dayton, KY): 22.0% Spend 30% or More](homeowner-cost-burden-41074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41074>
+- [Homeowner Cost Burden in ZIP Code 41075 (Fort Thomas, KY)](homeowner-cost-burden-41075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41075>
+- [Homeowner Cost Burden in ZIP Code 41076 (Newport, KY): 20.1% Spend 30% or More](homeowner-cost-burden-41076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41076>
+- [Homeowner Cost Burden in ZIP Code 41083 (Sanders, KY): 32.0% Spend 30% or More](homeowner-cost-burden-41083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41083>
+- [Homeowner Cost Burden in ZIP Code 41086 (Sparta, KY): 16.8% Spend 30% or More](homeowner-cost-burden-41086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41086>
+- [Homeowner Cost Burden in ZIP Code 41091 (Union, KY): 15.6% Spend 30% or More](homeowner-cost-burden-41091.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41091>
+- [Homeowner Cost Burden in ZIP Code 41092 (Verona, KY): 16.5% Spend 30% or More](homeowner-cost-burden-41092.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41092>
+- [Homeowner Cost Burden in ZIP Code 41093 (Wallingford, KY)](homeowner-cost-burden-41093.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41093>
+- [Homeowner Cost Burden in ZIP Code 41094 (Walton, KY): 17.1% Spend 30% or More](homeowner-cost-burden-41094.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41094>
+- [Homeowner Cost Burden in ZIP Code 41095 (Warsaw, KY): 8.7% Spend 30% or More](homeowner-cost-burden-41095.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41095>
+- [Homeowner Cost Burden in ZIP Code 41097 (Williamstown, KY)](homeowner-cost-burden-41097.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41097>
+- [Homeowner Cost Burden in ZIP Code 41101 (Ashland, KY): 17.3% Spend 30% or More](homeowner-cost-burden-41101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41101>
+- [Homeowner Cost Burden in ZIP Code 41102 (Ashland, KY): 15.5% Spend 30% or More](homeowner-cost-burden-41102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41102>
+- [Homeowner Cost Burden in ZIP Code 41129 (Catlettsburg, KY)](homeowner-cost-burden-41129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41129>
+- [Homeowner Cost Burden in ZIP Code 41139 (Flatwoods, KY)](homeowner-cost-burden-41139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41139>
+- [Homeowner Cost Burden in ZIP Code 41143 (Grayson, KY): 16.9% Spend 30% or More](homeowner-cost-burden-41143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41143>
+- [Homeowner Cost Burden in ZIP Code 41144 (Greenup, KY): 17.5% Spend 30% or More](homeowner-cost-burden-41144.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41144>
+- [Homeowner Cost Burden in ZIP Code 41164 (Olive Hill, KY)](homeowner-cost-burden-41164.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41164>
+- [Homeowner Cost Burden in ZIP Code 41168 (Rush, KY): 17.6% Spend 30% or More](homeowner-cost-burden-41168.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41168>
+- [Homeowner Cost Burden in ZIP Code 41169 (Russell, KY): 13.7% Spend 30% or More](homeowner-cost-burden-41169.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41169>
+- [Homeowner Cost Burden in ZIP Code 41171 (Sandy Hook, KY)](homeowner-cost-burden-41171.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41171>
+- [Homeowner Cost Burden in ZIP Code 41175 (South Shore, KY)](homeowner-cost-burden-41175.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41175>
+- [Homeowner Cost Burden in ZIP Code 41179 (Vanceburg, KY)](homeowner-cost-burden-41179.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41179>
+- [Homeowner Cost Burden in ZIP Code 41183 (Worthington, KY)](homeowner-cost-burden-41183.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41183>
+- [Homeowner Cost Burden in ZIP Code 41189 (Tollesboro, KY)](homeowner-cost-burden-41189.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41189>
+- [Homeowner Cost Burden in ZIP Code 41219 (Flatgap, KY): 24.6% Spend 30% or More](homeowner-cost-burden-41219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41219>
+- [Homeowner Cost Burden in ZIP Code 41222 (Hagerhill, KY)](homeowner-cost-burden-41222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41222>
+- [Homeowner Cost Burden in ZIP Code 41224 (Inez, KY): 23.7% Spend 30% or More](homeowner-cost-burden-41224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41224>
+- [Homeowner Cost Burden in ZIP Code 41230 (Louisa, KY): 16.4% Spend 30% or More](homeowner-cost-burden-41230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41230>
+- [Homeowner Cost Burden in ZIP Code 41240 (Paintsville, KY)](homeowner-cost-burden-41240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41240>
+- [Homeowner Cost Burden in ZIP Code 41256 (Staffordsville, KY)](homeowner-cost-burden-41256.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41256>
+- [Homeowner Cost Burden in ZIP Code 41301 (Campton, KY): 20.0% Spend 30% or More](homeowner-cost-burden-41301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41301>
+- [Homeowner Cost Burden in ZIP Code 41311 (Beattyville, KY)](homeowner-cost-burden-41311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41311>
+- [Homeowner Cost Burden in ZIP Code 41314 (Booneville, KY)](homeowner-cost-burden-41314.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41314>
+- [Homeowner Cost Burden in ZIP Code 41339 (Jackson, KY): 14.2% Spend 30% or More](homeowner-cost-burden-41339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41339>
+- [Homeowner Cost Burden in ZIP Code 41465 (Salyersville, KY)](homeowner-cost-burden-41465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41465>
+- [Homeowner Cost Burden in ZIP Code 41472 (West Liberty, KY)](homeowner-cost-burden-41472.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41472>
+- [Homeowner Cost Burden in ZIP Code 41501 (Pikeville, KY)](homeowner-cost-burden-41501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41501>
+- [Homeowner Cost Burden in ZIP Code 41522 (Elkhorn City, KY)](homeowner-cost-burden-41522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41522>
+- [Homeowner Cost Burden in ZIP Code 41537 (Jenkins, KY): 15.9% Spend 30% or More](homeowner-cost-burden-41537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41537>
+- [Homeowner Cost Burden in ZIP Code 41539 (Kimper, KY): 15.4% Spend 30% or More](homeowner-cost-burden-41539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41539>
+- [Homeowner Cost Burden in ZIP Code 41553 (Phelps, KY): 6.3% Spend 30% or More](homeowner-cost-burden-41553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41553>
+- [Homeowner Cost Burden in ZIP Code 41557 (Raccoon, KY): 41.6% Spend 30% or More](homeowner-cost-burden-41557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41557>
+- [Homeowner Cost Burden in ZIP Code 41562 (Shelbiana, KY)](homeowner-cost-burden-41562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41562>
+- [Homeowner Cost Burden in ZIP Code 41572 (Virgie, KY): 15.1% Spend 30% or More](homeowner-cost-burden-41572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41572>
+- [Homeowner Cost Burden in ZIP Code 41635 (Harold, KY): 23.1% Spend 30% or More](homeowner-cost-burden-41635.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41635>
+- [Homeowner Cost Burden in ZIP Code 41649 (Martin, KY): 11.7% Spend 30% or More](homeowner-cost-burden-41649.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41649>
+- [Homeowner Cost Burden in ZIP Code 41653 (Prestonsburg, KY)](homeowner-cost-burden-41653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41653>
+- [Homeowner Cost Burden in ZIP Code 41701 (Hazard, KY): 15.9% Spend 30% or More](homeowner-cost-burden-41701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41701>
+- [Homeowner Cost Burden in ZIP Code 41727 (Chavies, KY): 11.8% Spend 30% or More](homeowner-cost-burden-41727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41727>
+- [Homeowner Cost Burden in ZIP Code 41749 (Hyden, KY): 14.7% Spend 30% or More](homeowner-cost-burden-41749.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41749>
+- [Homeowner Cost Burden in ZIP Code 41774 (Viper, KY): 14.0% Spend 30% or More](homeowner-cost-burden-41774.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41774>
+- [Homeowner Cost Burden in ZIP Code 41822 (Hindman, KY): 18.2% Spend 30% or More](homeowner-cost-burden-41822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41822>
+- [Homeowner Cost Burden in ZIP Code 41858 (Whitesburg, KY)](homeowner-cost-burden-41858.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/41858>
+- [Homeowner Cost Burden in ZIP Code 42020 (Almo, KY): 25.7% Spend 30% or More](homeowner-cost-burden-42020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42020>
+- [Homeowner Cost Burden in ZIP Code 42023 (Bardwell, KY)](homeowner-cost-burden-42023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42023>
+- [Homeowner Cost Burden in ZIP Code 42025 (Benton, KY): 13.1% Spend 30% or More](homeowner-cost-burden-42025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42025>
+- [Homeowner Cost Burden in ZIP Code 42027 (Boaz, KY): 20.8% Spend 30% or More](homeowner-cost-burden-42027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42027>
+- [Homeowner Cost Burden in ZIP Code 42029 (Calvert City, KY)](homeowner-cost-burden-42029.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42029>
+- [Homeowner Cost Burden in ZIP Code 42031 (Clinton, KY): 16.1% Spend 30% or More](homeowner-cost-burden-42031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42031>
+- [Homeowner Cost Burden in ZIP Code 42038 (Eddyville, KY)](homeowner-cost-burden-42038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42038>
+- [Homeowner Cost Burden in ZIP Code 42039 (Fancy Farm, KY)](homeowner-cost-burden-42039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42039>
+- [Homeowner Cost Burden in ZIP Code 42041 (Fulton, KY): 17.1% Spend 30% or More](homeowner-cost-burden-42041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42041>
+- [Homeowner Cost Burden in ZIP Code 42044 (Gilbertsville, KY)](homeowner-cost-burden-42044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42044>
+- [Homeowner Cost Burden in ZIP Code 42045 (Grand Rivers, KY)](homeowner-cost-burden-42045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42045>
+- [Homeowner Cost Burden in ZIP Code 42048 (Hardin, KY): 26.0% Spend 30% or More](homeowner-cost-burden-42048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42048>
+- [Homeowner Cost Burden in ZIP Code 42050 (Hickman, KY): 11.6% Spend 30% or More](homeowner-cost-burden-42050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42050>
+- [Homeowner Cost Burden in ZIP Code 42051 (Hickory, KY): 9.6% Spend 30% or More](homeowner-cost-burden-42051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42051>
+- [Homeowner Cost Burden in ZIP Code 42053 (Kevil, KY): 7.4% Spend 30% or More](homeowner-cost-burden-42053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42053>
+- [Homeowner Cost Burden in ZIP Code 42055 (Kuttawa, KY): 16.0% Spend 30% or More](homeowner-cost-burden-42055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42055>
+- [Homeowner Cost Burden in ZIP Code 42056 (La Center, KY)](homeowner-cost-burden-42056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42056>
+- [Homeowner Cost Burden in ZIP Code 42058 (Ledbetter, KY)](homeowner-cost-burden-42058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42058>
+- [Homeowner Cost Burden in ZIP Code 42064 (Marion, KY): 15.8% Spend 30% or More](homeowner-cost-burden-42064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42064>
+- [Homeowner Cost Burden in ZIP Code 42066 (Mayfield, KY)](homeowner-cost-burden-42066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42066>
+- [Homeowner Cost Burden in ZIP Code 42078 (Salem, KY): 16.2% Spend 30% or More](homeowner-cost-burden-42078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42078>
+- [Homeowner Cost Burden in ZIP Code 42081 (Smithland, KY)](homeowner-cost-burden-42081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42081>
+- [Homeowner Cost Burden in ZIP Code 42082 (Symsonia, KY)](homeowner-cost-burden-42082.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42082>
+- [Homeowner Cost Burden in ZIP Code 42086 (West Paducah, KY)](homeowner-cost-burden-42086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42086>
+- [Homeowner Cost Burden in ZIP Code 42087 (Wickliffe, KY)](homeowner-cost-burden-42087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42087>
+- [Homeowner Cost Burden in ZIP Code 42088 (Wingo, KY): 21.4% Spend 30% or More](homeowner-cost-burden-42088.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42088>
+- [Homeowner Cost Burden in ZIP Code 42103 (Bowling Green, KY)](homeowner-cost-burden-42103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42103>
+- [Homeowner Cost Burden in ZIP Code 42104 (Bowling Green, KY)](homeowner-cost-burden-42104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42104>
+- [Homeowner Cost Burden in ZIP Code 42120 (Adolphus, KY)](homeowner-cost-burden-42120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42120>
+- [Homeowner Cost Burden in ZIP Code 42122 (Alvaton, KY): 13.2% Spend 30% or More](homeowner-cost-burden-42122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42122>
+- [Homeowner Cost Burden in ZIP Code 42127 (Cave City, KY)](homeowner-cost-burden-42127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42127>
+- [Homeowner Cost Burden in ZIP Code 42129 (Edmonton, KY)](homeowner-cost-burden-42129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42129>
+- [Homeowner Cost Burden in ZIP Code 42134 (Franklin, KY)](homeowner-cost-burden-42134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42134>
+- [Homeowner Cost Burden in ZIP Code 42141 (Glasgow, KY): 14.4% Spend 30% or More](homeowner-cost-burden-42141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42141>
+- [Homeowner Cost Burden in ZIP Code 42159 (Oakland, KY): 30.3% Spend 30% or More](homeowner-cost-burden-42159.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42159>
+- [Homeowner Cost Burden in ZIP Code 42160 (Park City, KY)](homeowner-cost-burden-42160.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42160>
+- [Homeowner Cost Burden in ZIP Code 42164 (Scottsville, KY)](homeowner-cost-burden-42164.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42164>
+- [Homeowner Cost Burden in ZIP Code 42166 (Summer Shade, KY)](homeowner-cost-burden-42166.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42166>
+- [Homeowner Cost Burden in ZIP Code 42167 (Tompkinsville, KY)](homeowner-cost-burden-42167.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42167>
+- [Homeowner Cost Burden in ZIP Code 42171 (Smiths Grove, KY)](homeowner-cost-burden-42171.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42171>
+- [Homeowner Cost Burden in ZIP Code 42202 (Adairville, KY)](homeowner-cost-burden-42202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42202>
+- [Homeowner Cost Burden in ZIP Code 42206 (Auburn, KY): 22.1% Spend 30% or More](homeowner-cost-burden-42206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42206>
+- [Homeowner Cost Burden in ZIP Code 42210 (Brownsville, KY)](homeowner-cost-burden-42210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42210>
+- [Homeowner Cost Burden in ZIP Code 42211 (Cadiz, KY): 17.2% Spend 30% or More](homeowner-cost-burden-42211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42211>
+- [Homeowner Cost Burden in ZIP Code 42217 (Crofton, KY): 16.2% Spend 30% or More](homeowner-cost-burden-42217.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42217>
+- [Homeowner Cost Burden in ZIP Code 42220 (Elkton, KY): 9.4% Spend 30% or More](homeowner-cost-burden-42220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42220>
+- [Homeowner Cost Burden in ZIP Code 42234 (Guthrie, KY): 12.0% Spend 30% or More](homeowner-cost-burden-42234.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42234>
+- [Homeowner Cost Burden in ZIP Code 42240 (Hopkinsville, KY)](homeowner-cost-burden-42240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42240>
+- [Homeowner Cost Burden in ZIP Code 42256 (Lewisburg, KY)](homeowner-cost-burden-42256.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42256>
+- [Homeowner Cost Burden in ZIP Code 42261 (Morgantown, KY)](homeowner-cost-burden-42261.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42261>
+- [Homeowner Cost Burden in ZIP Code 42262 (Oak Grove, KY)](homeowner-cost-burden-42262.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42262>
+- [Homeowner Cost Burden in ZIP Code 42266 (Pembroke, KY)](homeowner-cost-burden-42266.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42266>
+- [Homeowner Cost Burden in ZIP Code 42274 (Rockfield, KY)](homeowner-cost-burden-42274.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42274>
+- [Homeowner Cost Burden in ZIP Code 42276 (Russellville, KY)](homeowner-cost-burden-42276.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42276>
+- [Homeowner Cost Burden in ZIP Code 42301 (Owensboro, KY)](homeowner-cost-burden-42301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42301>
+- [Homeowner Cost Burden in ZIP Code 42303 (Owensboro, KY)](homeowner-cost-burden-42303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42303>
+- [Homeowner Cost Burden in ZIP Code 42320 (Beaver Dam, KY)](homeowner-cost-burden-42320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42320>
+- [Homeowner Cost Burden in ZIP Code 42325 (Bremen, KY): 19.9% Spend 30% or More](homeowner-cost-burden-42325.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42325>
+- [Homeowner Cost Burden in ZIP Code 42327 (Calhoun, KY): 14.8% Spend 30% or More](homeowner-cost-burden-42327.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42327>
+- [Homeowner Cost Burden in ZIP Code 42330 (Central City, KY)](homeowner-cost-burden-42330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42330>
+- [Homeowner Cost Burden in ZIP Code 42337 (Drakesboro, KY)](homeowner-cost-burden-42337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42337>
+- [Homeowner Cost Burden in ZIP Code 42347 (Hartford, KY)](homeowner-cost-burden-42347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42347>
+- [Homeowner Cost Burden in ZIP Code 42348 (Hawesville, KY)](homeowner-cost-burden-42348.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42348>
+- [Homeowner Cost Burden in ZIP Code 42349 (Horse Branch, KY)](homeowner-cost-burden-42349.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42349>
+- [Homeowner Cost Burden in ZIP Code 42351 (Lewisport, KY)](homeowner-cost-burden-42351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42351>
+- [Homeowner Cost Burden in ZIP Code 42352 (Livermore, KY)](homeowner-cost-burden-42352.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42352>
+- [Homeowner Cost Burden in ZIP Code 42366 (Philpot, KY): 10.3% Spend 30% or More](homeowner-cost-burden-42366.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42366>
+- [Homeowner Cost Burden in ZIP Code 42376 (Utica, KY): 14.5% Spend 30% or More](homeowner-cost-burden-42376.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42376>
+- [Homeowner Cost Burden in ZIP Code 42378 (Whitesville, KY)](homeowner-cost-burden-42378.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42378>
+- [Homeowner Cost Burden in ZIP Code 42404 (Clay, KY): 14.9% Spend 30% or More](homeowner-cost-burden-42404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42404>
+- [Homeowner Cost Burden in ZIP Code 42406 (Corydon, KY): 24.5% Spend 30% or More](homeowner-cost-burden-42406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42406>
+- [Homeowner Cost Burden in ZIP Code 42408 (Dawson Springs, KY)](homeowner-cost-burden-42408.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42408>
+- [Homeowner Cost Burden in ZIP Code 42409 (Dixon, KY): 20.8% Spend 30% or More](homeowner-cost-burden-42409.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42409>
+- [Homeowner Cost Burden in ZIP Code 42411 (Fredonia, KY)](homeowner-cost-burden-42411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42411>
+- [Homeowner Cost Burden in ZIP Code 42431 (Madisonville, KY)](homeowner-cost-burden-42431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42431>
+- [Homeowner Cost Burden in ZIP Code 42437 (Morganfield, KY)](homeowner-cost-burden-42437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42437>
+- [Homeowner Cost Burden in ZIP Code 42441 (Nebo, KY): 33.0% Spend 30% or More](homeowner-cost-burden-42441.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42441>
+- [Homeowner Cost Burden in ZIP Code 42442 (Nortonville, KY)](homeowner-cost-burden-42442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42442>
+- [Homeowner Cost Burden in ZIP Code 42445 (Princeton, KY)](homeowner-cost-burden-42445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42445>
+- [Homeowner Cost Burden in ZIP Code 42450 (Providence, KY)](homeowner-cost-burden-42450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42450>
+- [Homeowner Cost Burden in ZIP Code 42452 (Robards, KY): 14.1% Spend 30% or More](homeowner-cost-burden-42452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42452>
+- [Homeowner Cost Burden in ZIP Code 42455 (Sebree, KY): 20.7% Spend 30% or More](homeowner-cost-burden-42455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42455>
+- [Homeowner Cost Burden in ZIP Code 42456 (Slaughters, KY)](homeowner-cost-burden-42456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42456>
+- [Homeowner Cost Burden in ZIP Code 42459 (Sturgis, KY): 15.4% Spend 30% or More](homeowner-cost-burden-42459.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42459>
+- [Homeowner Cost Burden in ZIP Code 42464 (White Plains, KY)](homeowner-cost-burden-42464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42464>
+- [Homeowner Cost Burden in ZIP Code 42501 (Somerset, KY)](homeowner-cost-burden-42501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42501>
+- [Homeowner Cost Burden in ZIP Code 42503 (Somerset, KY)](homeowner-cost-burden-42503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42503>
+- [Homeowner Cost Burden in ZIP Code 42518 (Bronston, KY)](homeowner-cost-burden-42518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42518>
+- [Homeowner Cost Burden in ZIP Code 42519 (Burnside, KY)](homeowner-cost-burden-42519.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42519>
+- [Homeowner Cost Burden in ZIP Code 42528 (Dunnville, KY)](homeowner-cost-burden-42528.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42528>
+- [Homeowner Cost Burden in ZIP Code 42539 (Liberty, KY): 14.1% Spend 30% or More](homeowner-cost-burden-42539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42539>
+- [Homeowner Cost Burden in ZIP Code 42544 (Nancy, KY): 16.7% Spend 30% or More](homeowner-cost-burden-42544.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42544>
+- [Homeowner Cost Burden in ZIP Code 42553 (Science Hill, KY)](homeowner-cost-burden-42553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42553>
+- [Homeowner Cost Burden in ZIP Code 42567 (Eubank, KY): 9.6% Spend 30% or More](homeowner-cost-burden-42567.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42567>
+- [Homeowner Cost Burden in ZIP Code 42602 (Albany, KY): 15.6% Spend 30% or More](homeowner-cost-burden-42602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42602>
+- [Homeowner Cost Burden in ZIP Code 42629 (Jamestown, KY)](homeowner-cost-burden-42629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42629>
+- [Homeowner Cost Burden in ZIP Code 42633 (Monticello, KY)](homeowner-cost-burden-42633.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42633>
+- [Homeowner Cost Burden in ZIP Code 42635 (Pine Knot, KY)](homeowner-cost-burden-42635.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42635>
+- [Homeowner Cost Burden in ZIP Code 42642 (Russell Springs, KY)](homeowner-cost-burden-42642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42642>
+- [Homeowner Cost Burden in ZIP Code 42647 (Stearns, KY): 24.9% Spend 30% or More](homeowner-cost-burden-42647.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42647>
+- [Homeowner Cost Burden in ZIP Code 42649 (Strunk, KY): 19.5% Spend 30% or More](homeowner-cost-burden-42649.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42649>
+- [Homeowner Cost Burden in ZIP Code 42653 (Whitley City, KY)](homeowner-cost-burden-42653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42653>
+- [Homeowner Cost Burden in ZIP Code 42712 (Big Clifty, KY)](homeowner-cost-burden-42712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42712>
+- [Homeowner Cost Burden in ZIP Code 42713 (Bonnieville, KY)](homeowner-cost-burden-42713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42713>
+- [Homeowner Cost Burden in ZIP Code 42716 (Buffalo, KY): 17.5% Spend 30% or More](homeowner-cost-burden-42716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42716>
+- [Homeowner Cost Burden in ZIP Code 42717 (Burkesville, KY)](homeowner-cost-burden-42717.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42717>
+- [Homeowner Cost Burden in ZIP Code 42721 (Caneyville, KY)](homeowner-cost-burden-42721.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42721>
+- [Homeowner Cost Burden in ZIP Code 42726 (Clarkson, KY)](homeowner-cost-burden-42726.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42726>
+- [Homeowner Cost Burden in ZIP Code 42728 (Columbia, KY)](homeowner-cost-burden-42728.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42728>
+- [Homeowner Cost Burden in ZIP Code 42729 (Cub Run, KY): 19.0% Spend 30% or More](homeowner-cost-burden-42729.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42729>
+- [Homeowner Cost Burden in ZIP Code 42732 (Eastview, KY)](homeowner-cost-burden-42732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42732>
+- [Homeowner Cost Burden in ZIP Code 42740 (Glendale, KY): 5.1% Spend 30% or More](homeowner-cost-burden-42740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42740>
+- [Homeowner Cost Burden in ZIP Code 42743 (Greensburg, KY)](homeowner-cost-burden-42743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42743>
+- [Homeowner Cost Burden in ZIP Code 42746 (Hardyville, KY)](homeowner-cost-burden-42746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42746>
+- [Homeowner Cost Burden in ZIP Code 42748 (Hodgenville, KY)](homeowner-cost-burden-42748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42748>
+- [Homeowner Cost Burden in ZIP Code 42754 (Leitchfield, KY)](homeowner-cost-burden-42754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42754>
+- [Homeowner Cost Burden in ZIP Code 42757 (Magnolia, KY)](homeowner-cost-burden-42757.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42757>
+- [Homeowner Cost Burden in ZIP Code 42765 (Munfordville, KY)](homeowner-cost-burden-42765.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42765>
+- [Homeowner Cost Burden in ZIP Code 42776 (Sonora, KY): 17.2% Spend 30% or More](homeowner-cost-burden-42776.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42776>
+- [Homeowner Cost Burden in ZIP Code 42784 (Upton, KY): 24.8% Spend 30% or More](homeowner-cost-burden-42784.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/42784>
+- [Homeowner Cost Burden in ZIP Code 43001 (Alexandria, OH)](homeowner-cost-burden-43001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43001>
+- [Homeowner Cost Burden in ZIP Code 43003 (Ashley, OH): 23.3% Spend 30% or More](homeowner-cost-burden-43003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43003>
+- [Homeowner Cost Burden in ZIP Code 43008 (Buckeye Lake, OH)](homeowner-cost-burden-43008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43008>
+- [Homeowner Cost Burden in ZIP Code 43009 (Cable, OH): 29.6% Spend 30% or More](homeowner-cost-burden-43009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43009>
+- [Homeowner Cost Burden in ZIP Code 43011 (Centerburg, OH)](homeowner-cost-burden-43011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43011>
+- [Homeowner Cost Burden in ZIP Code 43013 (Croton, OH): 10.9% Spend 30% or More](homeowner-cost-burden-43013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43013>
+- [Homeowner Cost Burden in ZIP Code 43014 (Danville, OH): 7.0% Spend 30% or More](homeowner-cost-burden-43014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43014>
+- [Homeowner Cost Burden in ZIP Code 43016 (Dublin, OH): 16.7% Spend 30% or More](homeowner-cost-burden-43016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43016>
+- [Homeowner Cost Burden in ZIP Code 43017 (Dublin, OH): 19.1% Spend 30% or More](homeowner-cost-burden-43017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43017>
+- [Homeowner Cost Burden in ZIP Code 43019 (Fredericktown, OH)](homeowner-cost-burden-43019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43019>
+- [Homeowner Cost Burden in ZIP Code 43021 (Galena, OH): 20.5% Spend 30% or More](homeowner-cost-burden-43021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43021>
+- [Homeowner Cost Burden in ZIP Code 43022 (Gambier, OH): 9.5% Spend 30% or More](homeowner-cost-burden-43022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43022>
+- [Homeowner Cost Burden in ZIP Code 43025 (Hebron, OH): 23.2% Spend 30% or More](homeowner-cost-burden-43025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43025>
+- [Homeowner Cost Burden in ZIP Code 43026 (Hilliard, OH)](homeowner-cost-burden-43026.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43026>
+- [Homeowner Cost Burden in ZIP Code 43028 (Howard, OH): 17.4% Spend 30% or More](homeowner-cost-burden-43028.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43028>
+- [Homeowner Cost Burden in ZIP Code 43035 (Lewis Center, OH)](homeowner-cost-burden-43035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43035>
+- [Homeowner Cost Burden in ZIP Code 43040 (Marysville, OH)](homeowner-cost-burden-43040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43040>
+- [Homeowner Cost Burden in ZIP Code 43044 (Mechanicsburg, OH)](homeowner-cost-burden-43044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43044>
+- [Homeowner Cost Burden in ZIP Code 43045 (Milford Center, OH)](homeowner-cost-burden-43045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43045>
+- [Homeowner Cost Burden in ZIP Code 43046 (Millersport, OH)](homeowner-cost-burden-43046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43046>
+- [Homeowner Cost Burden in ZIP Code 43050 (Mount Vernon, OH)](homeowner-cost-burden-43050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43050>
+- [Homeowner Cost Burden in ZIP Code 43054 (New Albany, OH)](homeowner-cost-burden-43054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43054>
+- [Homeowner Cost Burden in ZIP Code 43055 (Newark, OH): 15.3% Spend 30% or More](homeowner-cost-burden-43055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43055>
+- [Homeowner Cost Burden in ZIP Code 43056 (Heath, OH): 17.4% Spend 30% or More](homeowner-cost-burden-43056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43056>
+- [Homeowner Cost Burden in ZIP Code 43060 (North Lewisburg, OH)](homeowner-cost-burden-43060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43060>
+- [Homeowner Cost Burden in ZIP Code 43061 (Ostrander, OH)](homeowner-cost-burden-43061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43061>
+- [Homeowner Cost Burden in ZIP Code 43062 (Pataskala, OH)](homeowner-cost-burden-43062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43062>
+- [Homeowner Cost Burden in ZIP Code 43064 (Plain City, OH)](homeowner-cost-burden-43064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43064>
+- [Homeowner Cost Burden in ZIP Code 43066 (Radnor, OH): 17.9% Spend 30% or More](homeowner-cost-burden-43066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43066>
+- [Homeowner Cost Burden in ZIP Code 43067 (Raymond, OH): 25.0% Spend 30% or More](homeowner-cost-burden-43067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43067>
+- [Homeowner Cost Burden in ZIP Code 43068 (Reynoldsburg, OH)](homeowner-cost-burden-43068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43068>
+- [Homeowner Cost Burden in ZIP Code 43071 (Saint Louisville, OH)](homeowner-cost-burden-43071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43071>
+- [Homeowner Cost Burden in ZIP Code 43072 (Saint Paris, OH)](homeowner-cost-burden-43072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43072>
+- [Homeowner Cost Burden in ZIP Code 43074 (Sunbury, OH): 15.8% Spend 30% or More](homeowner-cost-burden-43074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43074>
+- [Homeowner Cost Burden in ZIP Code 43076 (Thornville, OH)](homeowner-cost-burden-43076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43076>
+- [Homeowner Cost Burden in ZIP Code 43078 (Urbana, OH): 18.0% Spend 30% or More](homeowner-cost-burden-43078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43078>
+- [Homeowner Cost Burden in ZIP Code 43080 (Utica, OH): 15.3% Spend 30% or More](homeowner-cost-burden-43080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43080>
+- [Homeowner Cost Burden in ZIP Code 43081 (Westerville, OH)](homeowner-cost-burden-43081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43081>
+- [Homeowner Cost Burden in ZIP Code 43085 (Columbus, OH)](homeowner-cost-burden-43085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43085>
+- [Homeowner Cost Burden in ZIP Code 43102 (Amanda, OH): 25.2% Spend 30% or More](homeowner-cost-burden-43102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43102>
+- [Homeowner Cost Burden in ZIP Code 43103 (Ashville, OH)](homeowner-cost-burden-43103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43103>
+- [Homeowner Cost Burden in ZIP Code 43105 (Baltimore, OH)](homeowner-cost-burden-43105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43105>
+- [Homeowner Cost Burden in ZIP Code 43107 (Bremen, OH): 22.5% Spend 30% or More](homeowner-cost-burden-43107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43107>
+- [Homeowner Cost Burden in ZIP Code 43112 (Carroll, OH): 21.3% Spend 30% or More](homeowner-cost-burden-43112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43112>
+- [Homeowner Cost Burden in ZIP Code 43113 (Circleville, OH)](homeowner-cost-burden-43113.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43113>
+- [Homeowner Cost Burden in ZIP Code 43116 (Commercial Point, OH)](homeowner-cost-burden-43116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43116>
+- [Homeowner Cost Burden in ZIP Code 43119 (Galloway, OH)](homeowner-cost-burden-43119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43119>
+- [Homeowner Cost Burden in ZIP Code 43123 (Grove City, OH)](homeowner-cost-burden-43123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43123>
+- [Homeowner Cost Burden in ZIP Code 43125 (Groveport, OH)](homeowner-cost-burden-43125.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43125>
+- [Homeowner Cost Burden in ZIP Code 43130 (Lancaster, OH)](homeowner-cost-burden-43130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43130>
+- [Homeowner Cost Burden in ZIP Code 43135 (Laurelville, OH)](homeowner-cost-burden-43135.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43135>
+- [Homeowner Cost Burden in ZIP Code 43136 (Lithopolis, OH)](homeowner-cost-burden-43136.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43136>
+- [Homeowner Cost Burden in ZIP Code 43137 (Lockbourne, OH)](homeowner-cost-burden-43137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43137>
+- [Homeowner Cost Burden in ZIP Code 43138 (Logan, OH): 14.3% Spend 30% or More](homeowner-cost-burden-43138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43138>
+- [Homeowner Cost Burden in ZIP Code 43143 (Mount Sterling, OH)](homeowner-cost-burden-43143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43143>
+- [Homeowner Cost Burden in ZIP Code 43145 (New Holland, OH)](homeowner-cost-burden-43145.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43145>
+- [Homeowner Cost Burden in ZIP Code 43146 (Orient, OH): 25.3% Spend 30% or More](homeowner-cost-burden-43146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43146>
+- [Homeowner Cost Burden in ZIP Code 43147 (Pickerington, OH)](homeowner-cost-burden-43147.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43147>
+- [Homeowner Cost Burden in ZIP Code 43148 (Pleasantville, OH)](homeowner-cost-burden-43148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43148>
+- [Homeowner Cost Burden in ZIP Code 43149 (Rockbridge, OH)](homeowner-cost-burden-43149.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43149>
+- [Homeowner Cost Burden in ZIP Code 43150 (Rushville, OH)](homeowner-cost-burden-43150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43150>
+- [Homeowner Cost Burden in ZIP Code 43154 (Stoutsville, OH)](homeowner-cost-burden-43154.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43154>
+- [Homeowner Cost Burden in ZIP Code 43155 (Sugar Grove, OH)](homeowner-cost-burden-43155.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43155>
+- [Homeowner Cost Burden in ZIP Code 43160 (Washington Court House, OH)](homeowner-cost-burden-43160.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43160>
+- [Homeowner Cost Burden in ZIP Code 43162 (West Jefferson, OH)](homeowner-cost-burden-43162.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43162>
+- [Homeowner Cost Burden in ZIP Code 43164 (Williamsport, OH)](homeowner-cost-burden-43164.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43164>
+- [Homeowner Cost Burden in ZIP Code 43201 (Columbus, OH)](homeowner-cost-burden-43201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43201>
+- [Homeowner Cost Burden in ZIP Code 43202 (Columbus, OH)](homeowner-cost-burden-43202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43202>
+- [Homeowner Cost Burden in ZIP Code 43203 (Columbus, OH)](homeowner-cost-burden-43203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43203>
+- [Homeowner Cost Burden in ZIP Code 43204 (Columbus, OH)](homeowner-cost-burden-43204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43204>
+- [Homeowner Cost Burden in ZIP Code 43205 (Columbus, OH)](homeowner-cost-burden-43205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43205>
+- [Homeowner Cost Burden in ZIP Code 43206 (Columbus, OH)](homeowner-cost-burden-43206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43206>
+- [Homeowner Cost Burden in ZIP Code 43207 (Columbus, OH)](homeowner-cost-burden-43207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43207>
+- [Homeowner Cost Burden in ZIP Code 43209 (Columbus, OH)](homeowner-cost-burden-43209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43209>
+- [Homeowner Cost Burden in ZIP Code 43211 (Columbus, OH)](homeowner-cost-burden-43211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43211>
+- [Homeowner Cost Burden in ZIP Code 43212 (Columbus, OH)](homeowner-cost-burden-43212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43212>
+- [Homeowner Cost Burden in ZIP Code 43214 (Columbus, OH)](homeowner-cost-burden-43214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43214>
+- [Homeowner Cost Burden in ZIP Code 43215 (Columbus, OH)](homeowner-cost-burden-43215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43215>
+- [Homeowner Cost Burden in ZIP Code 43219 (Columbus, OH)](homeowner-cost-burden-43219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43219>
+- [Homeowner Cost Burden in ZIP Code 43220 (Columbus, OH)](homeowner-cost-burden-43220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43220>
+- [Homeowner Cost Burden in ZIP Code 43222 (Columbus, OH)](homeowner-cost-burden-43222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43222>
+- [Homeowner Cost Burden in ZIP Code 43223 (Columbus, OH)](homeowner-cost-burden-43223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43223>
+- [Homeowner Cost Burden in ZIP Code 43224 (Columbus, OH)](homeowner-cost-burden-43224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43224>
+- [Homeowner Cost Burden in ZIP Code 43227 (Columbus, OH)](homeowner-cost-burden-43227.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43227>
+- [Homeowner Cost Burden in ZIP Code 43228 (Columbus, OH)](homeowner-cost-burden-43228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43228>
+- [Homeowner Cost Burden in ZIP Code 43232 (Columbus, OH)](homeowner-cost-burden-43232.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43232>
+- [Homeowner Cost Burden in ZIP Code 43235 (Columbus, OH)](homeowner-cost-burden-43235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43235>
+- [Homeowner Cost Burden in ZIP Code 43240 (Columbus, OH)](homeowner-cost-burden-43240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43240>
+- [Homeowner Cost Burden in ZIP Code 43302 (Marion, OH): 17.1% Spend 30% or More](homeowner-cost-burden-43302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43302>
+- [Homeowner Cost Burden in ZIP Code 43310 (Belle Center, OH)](homeowner-cost-burden-43310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43310>
+- [Homeowner Cost Burden in ZIP Code 43311 (Bellefontaine, OH)](homeowner-cost-burden-43311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43311>
+- [Homeowner Cost Burden in ZIP Code 43314 (Caledonia, OH)](homeowner-cost-burden-43314.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43314>
+- [Homeowner Cost Burden in ZIP Code 43315 (Cardington, OH)](homeowner-cost-burden-43315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43315>
+- [Homeowner Cost Burden in ZIP Code 43316 (Carey, OH): 13.0% Spend 30% or More](homeowner-cost-burden-43316.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43316>
+- [Homeowner Cost Burden in ZIP Code 43318 (De Graff, OH)](homeowner-cost-burden-43318.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43318>
+- [Homeowner Cost Burden in ZIP Code 43326 (Kenton, OH): 14.1% Spend 30% or More](homeowner-cost-burden-43326.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43326>
+- [Homeowner Cost Burden in ZIP Code 43332 (La Rue, OH): 15.4% Spend 30% or More](homeowner-cost-burden-43332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43332>
+- [Homeowner Cost Burden in ZIP Code 43338 (Mount Gilead, OH)](homeowner-cost-burden-43338.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43338>
+- [Homeowner Cost Burden in ZIP Code 43342 (Prospect, OH)](homeowner-cost-burden-43342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43342>
+- [Homeowner Cost Burden in ZIP Code 43344 (Richwood, OH)](homeowner-cost-burden-43344.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43344>
+- [Homeowner Cost Burden in ZIP Code 43348 (Russells Point, OH)](homeowner-cost-burden-43348.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43348>
+- [Homeowner Cost Burden in ZIP Code 43351 (Upper Sandusky, OH)](homeowner-cost-burden-43351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43351>
+- [Homeowner Cost Burden in ZIP Code 43357 (West Liberty, OH)](homeowner-cost-burden-43357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43357>
+- [Homeowner Cost Burden in ZIP Code 43358 (West Mansfield, OH)](homeowner-cost-burden-43358.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43358>
+- [Homeowner Cost Burden in ZIP Code 43360 (Zanesfield, OH)](homeowner-cost-burden-43360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43360>
+- [Homeowner Cost Burden in ZIP Code 43402 (Bowling Green, OH)](homeowner-cost-burden-43402.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43402>
+- [Homeowner Cost Burden in ZIP Code 43406 (Bradner, OH): 14.5% Spend 30% or More](homeowner-cost-burden-43406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43406>
+- [Homeowner Cost Burden in ZIP Code 43410 (Clyde, OH): 19.3% Spend 30% or More](homeowner-cost-burden-43410.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43410>
+- [Homeowner Cost Burden in ZIP Code 43412 (Curtice, OH): 14.0% Spend 30% or More](homeowner-cost-burden-43412.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43412>
+- [Homeowner Cost Burden in ZIP Code 43416 (Elmore, OH): 17.5% Spend 30% or More](homeowner-cost-burden-43416.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43416>
+- [Homeowner Cost Burden in ZIP Code 43420 (Fremont, OH): 17.8% Spend 30% or More](homeowner-cost-burden-43420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43420>
+- [Homeowner Cost Burden in ZIP Code 43430 (Genoa, OH): 13.1% Spend 30% or More](homeowner-cost-burden-43430.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43430>
+- [Homeowner Cost Burden in ZIP Code 43431 (Gibsonburg, OH)](homeowner-cost-burden-43431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43431>
+- [Homeowner Cost Burden in ZIP Code 43432 (Graytown, OH)](homeowner-cost-burden-43432.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43432>
+- [Homeowner Cost Burden in ZIP Code 43440 (Lakeside Marblehead, OH)](homeowner-cost-burden-43440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43440>
+- [Homeowner Cost Burden in ZIP Code 43443 (Luckey, OH): 13.9% Spend 30% or More](homeowner-cost-burden-43443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43443>
+- [Homeowner Cost Burden in ZIP Code 43447 (Millbury, OH)](homeowner-cost-burden-43447.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43447>
+- [Homeowner Cost Burden in ZIP Code 43449 (Oak Harbor, OH)](homeowner-cost-burden-43449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43449>
+- [Homeowner Cost Burden in ZIP Code 43450 (Pemberville, OH)](homeowner-cost-burden-43450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43450>
+- [Homeowner Cost Burden in ZIP Code 43452 (Port Clinton, OH)](homeowner-cost-burden-43452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43452>
+- [Homeowner Cost Burden in ZIP Code 43460 (Rossford, OH)](homeowner-cost-burden-43460.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43460>
+- [Homeowner Cost Burden in ZIP Code 43464 (Vickery, OH): 25.6% Spend 30% or More](homeowner-cost-burden-43464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43464>
+- [Homeowner Cost Burden in ZIP Code 43465 (Walbridge, OH)](homeowner-cost-burden-43465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43465>
+- [Homeowner Cost Burden in ZIP Code 43466 (Wayne, OH): 18.5% Spend 30% or More](homeowner-cost-burden-43466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43466>
+- [Homeowner Cost Burden in ZIP Code 43469 (Woodville, OH)](homeowner-cost-burden-43469.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43469>
+- [Homeowner Cost Burden in ZIP Code 43502 (Archbold, OH)](homeowner-cost-burden-43502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43502>
+- [Homeowner Cost Burden in ZIP Code 43506 (Bryan, OH): 17.7% Spend 30% or More](homeowner-cost-burden-43506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43506>
+- [Homeowner Cost Burden in ZIP Code 43512 (Defiance, OH)](homeowner-cost-burden-43512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43512>
+- [Homeowner Cost Burden in ZIP Code 43515 (Delta, OH): 16.3% Spend 30% or More](homeowner-cost-burden-43515.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43515>
+- [Homeowner Cost Burden in ZIP Code 43516 (Deshler, OH): 14.0% Spend 30% or More](homeowner-cost-burden-43516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43516>
+- [Homeowner Cost Burden in ZIP Code 43517 (Edgerton, OH)](homeowner-cost-burden-43517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43517>
+- [Homeowner Cost Burden in ZIP Code 43518 (Edon, OH): 10.2% Spend 30% or More](homeowner-cost-burden-43518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43518>
+- [Homeowner Cost Burden in ZIP Code 43526 (Hicksville, OH)](homeowner-cost-burden-43526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43526>
+- [Homeowner Cost Burden in ZIP Code 43527 (Holgate, OH): 9.8% Spend 30% or More](homeowner-cost-burden-43527.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43527>
+- [Homeowner Cost Burden in ZIP Code 43528 (Holland, OH): 16.8% Spend 30% or More](homeowner-cost-burden-43528.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43528>
+- [Homeowner Cost Burden in ZIP Code 43532 (Liberty Center, OH)](homeowner-cost-burden-43532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43532>
+- [Homeowner Cost Burden in ZIP Code 43533 (Lyons, OH): 13.4% Spend 30% or More](homeowner-cost-burden-43533.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43533>
+- [Homeowner Cost Burden in ZIP Code 43534 (Mc Clure, OH)](homeowner-cost-burden-43534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43534>
+- [Homeowner Cost Burden in ZIP Code 43537 (Maumee, OH): 15.6% Spend 30% or More](homeowner-cost-burden-43537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43537>
+- [Homeowner Cost Burden in ZIP Code 43542 (Monclova, OH)](homeowner-cost-burden-43542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43542>
+- [Homeowner Cost Burden in ZIP Code 43543 (Montpelier, OH)](homeowner-cost-burden-43543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43543>
+- [Homeowner Cost Burden in ZIP Code 43545 (Napoleon, OH)](homeowner-cost-burden-43545.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43545>
+- [Homeowner Cost Burden in ZIP Code 43551 (Perrysburg, OH)](homeowner-cost-burden-43551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43551>
+- [Homeowner Cost Burden in ZIP Code 43556 (Sherwood, OH)](homeowner-cost-burden-43556.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43556>
+- [Homeowner Cost Burden in ZIP Code 43557 (Stryker, OH): 13.0% Spend 30% or More](homeowner-cost-burden-43557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43557>
+- [Homeowner Cost Burden in ZIP Code 43558 (Swanton, OH): 18.5% Spend 30% or More](homeowner-cost-burden-43558.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43558>
+- [Homeowner Cost Burden in ZIP Code 43560 (Sylvania, OH)](homeowner-cost-burden-43560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43560>
+- [Homeowner Cost Burden in ZIP Code 43566 (Waterville, OH)](homeowner-cost-burden-43566.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43566>
+- [Homeowner Cost Burden in ZIP Code 43567 (Wauseon, OH): 16.2% Spend 30% or More](homeowner-cost-burden-43567.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43567>
+- [Homeowner Cost Burden in ZIP Code 43569 (Weston, OH): 9.5% Spend 30% or More](homeowner-cost-burden-43569.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43569>
+- [Homeowner Cost Burden in ZIP Code 43570 (West Unity, OH)](homeowner-cost-burden-43570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43570>
+- [Homeowner Cost Burden in ZIP Code 43571 (Whitehouse, OH)](homeowner-cost-burden-43571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43571>
+- [Homeowner Cost Burden in ZIP Code 43604 (Toledo, OH): 22.7% Spend 30% or More](homeowner-cost-burden-43604.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43604>
+- [Homeowner Cost Burden in ZIP Code 43605 (Toledo, OH): 20.8% Spend 30% or More](homeowner-cost-burden-43605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43605>
+- [Homeowner Cost Burden in ZIP Code 43606 (Toledo, OH): 14.4% Spend 30% or More](homeowner-cost-burden-43606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43606>
+- [Homeowner Cost Burden in ZIP Code 43607 (Toledo, OH): 22.9% Spend 30% or More](homeowner-cost-burden-43607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43607>
+- [Homeowner Cost Burden in ZIP Code 43608 (Toledo, OH): 22.6% Spend 30% or More](homeowner-cost-burden-43608.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43608>
+- [Homeowner Cost Burden in ZIP Code 43609 (Toledo, OH): 19.1% Spend 30% or More](homeowner-cost-burden-43609.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43609>
+- [Homeowner Cost Burden in ZIP Code 43610 (Toledo, OH): 25.3% Spend 30% or More](homeowner-cost-burden-43610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43610>
+- [Homeowner Cost Burden in ZIP Code 43611 (Toledo, OH): 15.8% Spend 30% or More](homeowner-cost-burden-43611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43611>
+- [Homeowner Cost Burden in ZIP Code 43612 (Toledo, OH): 22.4% Spend 30% or More](homeowner-cost-burden-43612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43612>
+- [Homeowner Cost Burden in ZIP Code 43613 (Toledo, OH): 17.3% Spend 30% or More](homeowner-cost-burden-43613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43613>
+- [Homeowner Cost Burden in ZIP Code 43614 (Toledo, OH): 20.8% Spend 30% or More](homeowner-cost-burden-43614.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43614>
+- [Homeowner Cost Burden in ZIP Code 43615 (Toledo, OH): 20.0% Spend 30% or More](homeowner-cost-burden-43615.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43615>
+- [Homeowner Cost Burden in ZIP Code 43616 (Oregon, OH): 15.0% Spend 30% or More](homeowner-cost-burden-43616.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43616>
+- [Homeowner Cost Burden in ZIP Code 43617 (Toledo, OH): 13.2% Spend 30% or More](homeowner-cost-burden-43617.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43617>
+- [Homeowner Cost Burden in ZIP Code 43620 (Toledo, OH): 31.8% Spend 30% or More](homeowner-cost-burden-43620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43620>
+- [Homeowner Cost Burden in ZIP Code 43701 (Zanesville, OH)](homeowner-cost-burden-43701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43701>
+- [Homeowner Cost Burden in ZIP Code 43713 (Barnesville, OH)](homeowner-cost-burden-43713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43713>
+- [Homeowner Cost Burden in ZIP Code 43716 (Beallsville, OH)](homeowner-cost-burden-43716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43716>
+- [Homeowner Cost Burden in ZIP Code 43718 (Belmont, OH): 14.2% Spend 30% or More](homeowner-cost-burden-43718.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43718>
+- [Homeowner Cost Burden in ZIP Code 43719 (Bethesda, OH)](homeowner-cost-burden-43719.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43719>
+- [Homeowner Cost Burden in ZIP Code 43723 (Byesville, OH)](homeowner-cost-burden-43723.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43723>
+- [Homeowner Cost Burden in ZIP Code 43724 (Caldwell, OH)](homeowner-cost-burden-43724.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43724>
+- [Homeowner Cost Burden in ZIP Code 43725 (Cambridge, OH)](homeowner-cost-burden-43725.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43725>
+- [Homeowner Cost Burden in ZIP Code 43727 (Chandlersville, OH)](homeowner-cost-burden-43727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43727>
+- [Homeowner Cost Burden in ZIP Code 43730 (Corning, OH): 16.6% Spend 30% or More](homeowner-cost-burden-43730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43730>
+- [Homeowner Cost Burden in ZIP Code 43731 (Crooksville, OH)](homeowner-cost-burden-43731.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43731>
+- [Homeowner Cost Burden in ZIP Code 43734 (Duncan Falls, OH)](homeowner-cost-burden-43734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43734>
+- [Homeowner Cost Burden in ZIP Code 43739 (Glenford, OH)](homeowner-cost-burden-43739.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43739>
+- [Homeowner Cost Burden in ZIP Code 43748 (Junction City, OH)](homeowner-cost-burden-43748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43748>
+- [Homeowner Cost Burden in ZIP Code 43749 (Kimbolton, OH)](homeowner-cost-burden-43749.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43749>
+- [Homeowner Cost Burden in ZIP Code 43754 (Lewisville, OH)](homeowner-cost-burden-43754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43754>
+- [Homeowner Cost Burden in ZIP Code 43755 (Lore City, OH)](homeowner-cost-burden-43755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43755>
+- [Homeowner Cost Burden in ZIP Code 43756 (Mcconnelsville, OH)](homeowner-cost-burden-43756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43756>
+- [Homeowner Cost Burden in ZIP Code 43758 (Malta, OH): 20.3% Spend 30% or More](homeowner-cost-burden-43758.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43758>
+- [Homeowner Cost Burden in ZIP Code 43762 (New Concord, OH)](homeowner-cost-burden-43762.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43762>
+- [Homeowner Cost Burden in ZIP Code 43764 (New Lexington, OH)](homeowner-cost-burden-43764.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43764>
+- [Homeowner Cost Burden in ZIP Code 43767 (Norwich, OH): 14.6% Spend 30% or More](homeowner-cost-burden-43767.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43767>
+- [Homeowner Cost Burden in ZIP Code 43771 (Philo, OH): 34.9% Spend 30% or More](homeowner-cost-burden-43771.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43771>
+- [Homeowner Cost Burden in ZIP Code 43773 (Quaker City, OH)](homeowner-cost-burden-43773.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43773>
+- [Homeowner Cost Burden in ZIP Code 43777 (Roseville, OH)](homeowner-cost-burden-43777.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43777>
+- [Homeowner Cost Burden in ZIP Code 43780 (Senecaville, OH)](homeowner-cost-burden-43780.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43780>
+- [Homeowner Cost Burden in ZIP Code 43783 (Somerset, OH)](homeowner-cost-burden-43783.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43783>
+- [Homeowner Cost Burden in ZIP Code 43787 (Stockport, OH)](homeowner-cost-burden-43787.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43787>
+- [Homeowner Cost Burden in ZIP Code 43793 (Woodsfield, OH)](homeowner-cost-burden-43793.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43793>
+- [Homeowner Cost Burden in ZIP Code 43812 (Coshocton, OH)](homeowner-cost-burden-43812.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43812>
+- [Homeowner Cost Burden in ZIP Code 43821 (Dresden, OH): 12.7% Spend 30% or More](homeowner-cost-burden-43821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43821>
+- [Homeowner Cost Burden in ZIP Code 43822 (Frazeysburg, OH)](homeowner-cost-burden-43822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43822>
+- [Homeowner Cost Burden in ZIP Code 43824 (Fresno, OH): 28.2% Spend 30% or More](homeowner-cost-burden-43824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43824>
+- [Homeowner Cost Burden in ZIP Code 43830 (Nashport, OH)](homeowner-cost-burden-43830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43830>
+- [Homeowner Cost Burden in ZIP Code 43832 (Newcomerstown, OH)](homeowner-cost-burden-43832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43832>
+- [Homeowner Cost Burden in ZIP Code 43845 (West Lafayette, OH)](homeowner-cost-burden-43845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43845>

@@ -1,0 +1,76 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 42220 (Elkton, KY): 9.4% Spend 30% or More"
+description: "In ZIP Code 42220 (Elkton, KY), 9.4% of homeowners spend 30% or more of income on housing. That is less than half the U.S. share (22.7%). ZIP 42220 ha"
+---
+
+# Homeowner Cost Burden in ZIP Code 42220 (Elkton, KY): 9.4% Spend 30% or More
+
+In ZIP Code 42220 (Elkton, KY), 9.4% of homeowners spend 30% or more of income on housing. That is less than half the U.S. share (22.7%). ZIP 42220 has the
+
+## Homeowner Cost Burden in ZIP Code 42220 (Elkton, KY)
+
+In ZIP Code 42220 (Elkton, KY), 9.4% of homeowners spend 30% or more of income on housing. That is less than half the U.S. share (22.7%).
+
+ZIP 42220 has the 17th lowest share of 371 Kentucky ZIP codes.
+
+It also stands out on “Under 20% of income”: 81.3%, against 58.1% nationwide.
+
+It is lower than in about 97% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 42220 9.4% Todd County 15.8% Kentucky 18.1% United States 22.7%
+
+## The full picture in ZIP 42220
+
+The dark line marks the U.S. share.
+
+Under 20% of income 81.3% 20–29.9% 9.3% 30–49.9% 4.4% 50% or more 5.0% Group Owner-occupied homes Share Kentucky U.S.
+
+Under 20% of income 1,380 81.3% 65.0% 58.1%
+
+20–29.9% 157 9.3% 16.9% 19.2%
+
+30–49.9% 75 4.4% 10.5% 13.0%
+
+50% or more 85 5.0% 7.6% 9.7%
+
+## Where ZIP 42220 falls among Kentucky ZIP codes
+
+Each bar counts Kentucky ZIP codes. The purple bar is where ZIP 42220 falls. The ends group the lowest and highest 1%.
+
+## ZIP 42220's statistical twins
+
+We compared ZIP 42220 with 444 other Kentucky ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 42261.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 42220 5,947 9.4%
+
+ZIP 42261 9,641 14.7%
+
+ZIP 42211 13,475 17.2%
+
+ZIP 42721 4,353 15.2%
+
+ZIP 42141 31,506 14.4%
+
+ZIP 42164 17,673 18.6%
+
+## What else is unusual about ZIP 42220
+
+Measure ZIP 42220 Against U.S. ZIP codes
+
+Share of commuters who leave before 6 a.m. 31.9% higher than about 97%
+
+Income gap between owners and renters 3.22 times higher than about 96%
+
+Unemployment rate 0.7% lower than about 94%
+
+Share of households without internet 19.1% higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/42220](https://www.aptologia.com/us/studies/homeowner-cost-burden/42220)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
