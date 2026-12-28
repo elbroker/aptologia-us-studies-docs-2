@@ -1,0 +1,118 @@
+---
+title: "Home Value Distribution in Brookdale, NJ: 4.7% Worth $1 Million or More"
+description: "In Brookdale, NJ, 4.7% of owner-occupied homes are worth $1 million or more. That is 2.5 percentage points below the U.S. share (7.1%). It also stands"
+---
+
+# Home Value Distribution in Brookdale, NJ: 4.7% Worth $1 Million or More
+
+In Brookdale, NJ, 4.7% of owner-occupied homes are worth $1 million or more. That is 2.5 percentage points below the U.S. share (7.1%). It also stands out
+
+In Brookdale, NJ, 4.7% of owner-occupied homes are worth $1 million or more. That is 2.5 percentage points below the U.S. share (7.1%). It also stands out on…
+
+## Home Value Distribution in Brookdale, NJ
+
+In Brookdale, NJ, 4.7% of owner-occupied homes are worth $1 million or more. That is 2.5 percentage points below the U.S. share (7.1%).
+
+It also stands out on “$500,000–$749,999”: 54.3%, against 14.2% nationwide.
+
+Brookdale has the 147th highest share of 494 New Jersey cities and towns.
+
+## How it compares
+
+Brookdale 4.7% Essex County 12.9% New Jersey 7.6% United States 7.1%
+
+## The full picture in Brookdale
+
+The dark line marks the U.S. share.
+
+Under $100,000 1.1% $100,000–$199,999 1.5% $200,000–$299,999 1.1% $300,000–$399,999 9.6% $400,000–$499,999 20.7% $500,000–$749,999 54.3% $750,000–$999,999 7.0% $1 million or more 4.7% Group Owner-occupied homes Share New Jersey U.S.
+
+Under $100,000 34 1.1% 4.3% 11.4%
+
+$100,000–$199,999 45 1.5% 6.5% 15.8%
+
+$200,000–$299,999 35 1.1% 12.9% 17.8%
+
+$300,000–$399,999 293 9.6% 16.8% 15.2%
+
+$400,000–$499,999 632 20.7% 17.4% 11.7%
+
+$500,000–$749,999 1,659 54.3% 23.9% 14.2%
+
+$750,000–$999,999 213 7.0% 10.6% 6.8%
+
+$1 million or more 142 4.7% 7.6% 7.1%
+
+## Where Brookdale falls among New Jersey cities and towns
+
+Each bar counts New Jersey cities and towns. The purple bar is where Brookdale falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 541 New Jersey cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.60). Brookdale's share of households earning $200,000 or more is 38.8%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 18.4%. It is 4.7%.
+
+↑ Share of homes worth $1 million or more (0.0% to 83.3%) Share of households earning $200,000 or more (1.0% to 65.0%) → Each dot is one of the New Jersey cities and towns; 181 of 541 are drawn. The purple dot is Brookdale. Two things moving together does not mean one causes the other.
+
+## Brookdale's statistical twins
+
+We compared Brookdale with 551 other New Jersey cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Fair Lawn.
+
+City or town Residents Share of homes worth $1 million or more
+
+Brookdale 9,960 4.7%
+
+Fair Lawn 35,610 3.3%
+
+River Edge 12,091 10.3%
+
+Hillsdale 10,144 5.0%
+
+Metuchen 15,144 7.6%
+
+Ramsey 14,805 14.0%
+
+## What else is unusual about Brookdale
+
+Measure Brookdale Against U.S. cities and towns
+
+Share of commuters who leave before 6 a.m. 3.0% lower than about 98%
+
+Share of homes heated with electricity 5.9% lower than about 96%
+
+Median household income $161,779 higher than about 96%
+
+Share of adults with a bachelor's degree 62.5% higher than about 94%
+
+Share of residents who came from another state 6.2% higher than about 94%
+
+## Highest and lowest in Essex County
+
+City or town Share of homes worth $1 million or more
+
+Short Hills 91.6%
+
+Essex Fells 55.3%
+
+Upper Montclair 48.4%
+
+North Caldwell 36.9%
+
+Glen Ridge 31.4%
+
+Newark 2.1%
+
+Caldwell 2.0%
+
+East Orange 1.4%
+
+Ampere North 0.0%
+
+Watsessing 0.0%
+
+13 cities and towns in Essex County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/brookdale-nj](https://www.aptologia.com/us/studies/home-value-distribution/brookdale-nj)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

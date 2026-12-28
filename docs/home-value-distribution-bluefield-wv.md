@@ -1,0 +1,70 @@
+---
+title: "Home Value Distribution in Bluefield, WV: 0.4% Worth $1 Million or More"
+description: "In Bluefield, WV, 0.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on “Unde"
+---
+
+# Home Value Distribution in Bluefield, WV: 0.4% Worth $1 Million or More
+
+In Bluefield, WV, 0.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on “Under…
+
+## Home Value Distribution in Bluefield, WV
+
+In Bluefield, WV, 0.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “Under $100,000”: 46.3%, against 11.4% nationwide.
+
+Bluefield has the 26th highest share of 92 West Virginia cities and towns.
+
+## How it compares
+
+Bluefield 0.4% Mercer County 0.7% West Virginia 0.8% United States 7.1%
+
+## The full picture in Bluefield
+
+The dark line marks the U.S. share.
+
+Under $100,000 46.3% $100,000–$199,999 39.2% $200,000–$299,999 3.1% $300,000–$399,999 7.7% $400,000–$499,999 0.4% $500,000–$749,999 2.9% $750,000–$999,999 0.0% $1 million or more 0.4% Group Owner-occupied homes Share West Virginia U.S.
+
+Under $100,000 1,213 46.3% 30.4% 11.4%
+
+$100,000–$199,999 1,027 39.2% 30.2% 15.8%
+
+$200,000–$299,999 82 3.1% 20.2% 17.8%
+
+$300,000–$399,999 201 7.7% 9.6% 15.2%
+
+$400,000–$499,999 11 0.4% 4.6% 11.7%
+
+$500,000–$749,999 75 2.9% 3.5% 14.2%
+
+$750,000–$999,999 0 0.0% 0.8% 6.8%
+
+$1 million or more 11 0.4% 0.8% 7.1%
+
+## Where Bluefield falls among West Virginia cities and towns
+
+Each bar counts West Virginia cities and towns. The purple bar is where Bluefield falls. The ends group the lowest and highest 1%.
+
+## Bluefield's statistical twins
+
+We compared Bluefield with 149 other West Virginia cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Parkersburg.
+
+City or town Residents Share of homes worth $1 million or more
+
+Bluefield 9,387 0.4%
+
+Parkersburg 29,240 0.6%
+
+South Charleston 13,457 0.0%
+
+Weirton 18,647 0.0%
+
+Elkins 6,811 0.3%
+
+Wheeling 26,350 0.6%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/bluefield-wv](https://www.aptologia.com/us/studies/home-value-distribution/bluefield-wv)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
