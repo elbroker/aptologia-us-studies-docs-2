@@ -1,0 +1,84 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 72903 (Fort Smith, AR)"
+description: "In ZIP Code 72903 (Fort Smith, AR), 16.0% of homeowners spend 30% or more of income on housing. That is 6.7 percentage points below the U.S. share (22"
+---
+
+# Homeowner Cost Burden in ZIP Code 72903 (Fort Smith, AR)
+
+In ZIP Code 72903 (Fort Smith, AR), 16.0% of homeowners spend 30% or more of income on housing. That is 6.7 percentage points below the U.S. share (22.7%)…
+
+It also stands out on “Under 20% of income”: 67.5%, against 58.1% nationwide.
+
+ZIP 72903 has the 127th lowest share of 268 Arkansas ZIP codes.
+
+## How it compares
+
+ZIP 72903 16.0% Sebastian County 16.0% Arkansas 17.1% United States 22.7%
+
+## The full picture in ZIP 72903
+
+The dark line marks the U.S. share.
+
+Under 20% of income 67.5% 20–29.9% 16.5% 30–49.9% 9.4% 50% or more 6.6% Group Owner-occupied homes Share Arkansas U.S.
+
+Under 20% of income 4,075 67.5% 67.4% 58.1%
+
+20–29.9% 995 16.5% 15.5% 19.2%
+
+30–49.9% 569 9.4% 9.9% 13.0%
+
+50% or more 398 6.6% 7.2% 9.7%
+
+## Where ZIP 72903 falls among Arkansas ZIP codes
+
+Each bar counts Arkansas ZIP codes. The purple bar is where ZIP 72903 falls. The ends group the lowest and highest 1%.
+
+## ZIP 72903's statistical twins
+
+We compared ZIP 72903 with 336 other Arkansas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 71901.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 72903 27,242 16.0%
+
+ZIP 71901 28,937 19.2%
+
+ZIP 72908 14,288 16.9%
+
+ZIP 72143 35,000 15.3%
+
+ZIP 72210 15,621 19.5%
+
+ZIP 72401 42,602 12.3%
+
+## Highest and lowest in Sebastian County
+
+ZIP code Share of homeowners spending 30% or more on housing
+
+ZIP 72940 25.4%
+
+ZIP 72901 21.4%
+
+ZIP 72923 18.0%
+
+ZIP 72908 16.9%
+
+ZIP 72916 16.5%
+
+ZIP 72904 15.6%
+
+ZIP 72944 15.4%
+
+ZIP 72941 13.9%
+
+ZIP 72937 11.3%
+
+ZIP 72936 10.0%
+
+11 ZIP codes in Sebastian County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/72903](https://www.aptologia.com/us/studies/homeowner-cost-burden/72903)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
