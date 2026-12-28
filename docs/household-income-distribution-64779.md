@@ -1,0 +1,82 @@
+---
+title: "Household Income Distribution in ZIP Code 64779 (Rich Hill, MO)"
+description: "In ZIP Code 64779 (Rich Hill, MO), 2.5% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…"
+---
+
+# Household Income Distribution in ZIP Code 64779 (Rich Hill, MO)
+
+In ZIP Code 64779 (Rich Hill, MO), 2.5% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…
+
+In ZIP Code 64779 (Rich Hill, MO), 2.5% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “$25,000–$49,999”: 26.1%, against 16.7% nationwide.
+
+ZIP 64779 has the 126th lowest share of 552 Missouri ZIP codes.
+
+## How it compares
+
+ZIP 64779 2.5% Bates County 3.5% Missouri 8.7% United States 13.4%
+
+## The full picture in ZIP 64779
+
+The dark line marks the U.S. share.
+
+Under $25,000 19.0% $25,000–$49,999 26.1% $50,000–$74,999 22.1% $75,000–$99,999 7.1% $100,000–$149,999 17.4% $150,000–$199,999 5.8% $200,000 or more 2.5% Group Households Share Missouri U.S.
+
+Under $25,000 182 19.0% 15.8% 14.6%
+
+$25,000–$49,999 250 26.1% 19.6% 16.7%
+
+$50,000–$74,999 212 22.1% 17.4% 15.5%
+
+$75,000–$99,999 68 7.1% 13.2% 12.6%
+
+$100,000–$149,999 167 17.4% 17.1% 17.5%
+
+$150,000–$199,999 56 5.8% 8.2% 9.6%
+
+$200,000 or more 24 2.5% 8.7% 13.4%
+
+## Where ZIP 64779 falls among Missouri ZIP codes
+
+Each bar counts Missouri ZIP codes. The purple bar is where ZIP 64779 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 615 Missouri ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.84). ZIP 64779's median home value is $120,600. Going by that alone, you would expect its share of households earning $200,000 or more to be about 1.4%. It is 2.5%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.0% to 33.2%) Median home value ($65,100 to $583,400) → Each dot is one of the Missouri ZIP codes; 205 of 615 are drawn. The purple dot is ZIP 64779. Two things moving together does not mean one causes the other.
+
+## ZIP 64779's statistical twins
+
+We compared ZIP 64779 with 620 other Missouri ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 64744.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 64779 2,688 2.5%
+
+ZIP 64744 8,242 4.5%
+
+ZIP 65605 11,514 4.5%
+
+ZIP 65608 8,545 2.8%
+
+ZIP 63648 1,858 0.8%
+
+ZIP 65705 4,949 3.7%
+
+## What else is unusual about ZIP 64779
+
+Measure ZIP 64779 Against U.S. ZIP codes
+
+Share of residents without health insurance 19.9% higher than about 95%
+
+Share of commuters traveling an hour or more 21.1% higher than about 95%
+
+Share of adults with a bachelor's degree 10.3% lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/64779](https://www.aptologia.com/us/studies/household-income-distribution/64779)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

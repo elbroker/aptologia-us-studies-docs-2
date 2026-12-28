@@ -1,0 +1,82 @@
+---
+title: "Household Income Distribution in ZIP Code 66713 (Baxter Springs, KS)"
+description: "In ZIP Code 66713 (Baxter Springs, KS), 1.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on"
+---
+
+# Household Income Distribution in ZIP Code 66713 (Baxter Springs, KS)
+
+In ZIP Code 66713 (Baxter Springs, KS), 1.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…
+
+In ZIP Code 66713 (Baxter Springs, KS), 1.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “$150,000–$199,999”: 1.8%, against 9.6% nationwide.
+
+It is lower than in about 91% of U.S. ZIP codes.
+
+ZIP 66713 has the 29th lowest share of 305 Kansas ZIP codes.
+
+## How it compares
+
+ZIP 66713 1.9% Cherokee County 3.4% Kansas 9.6% United States 13.4%
+
+## The full picture in ZIP 66713
+
+The dark line marks the U.S. share.
+
+Under $25,000 22.1% $25,000–$49,999 17.4% $50,000–$74,999 23.6% $75,000–$99,999 11.4% $100,000–$149,999 21.9% $150,000–$199,999 1.8% $200,000 or more 1.9% Group Households Share Kansas U.S.
+
+Under $25,000 475 22.1% 13.9% 14.6%
+
+$25,000–$49,999 375 17.4% 18.9% 16.7%
+
+$50,000–$74,999 508 23.6% 17.7% 15.5%
+
+$75,000–$99,999 245 11.4% 13.5% 12.6%
+
+$100,000–$149,999 471 21.9% 17.7% 17.5%
+
+$150,000–$199,999 38 1.8% 8.8% 9.6%
+
+$200,000 or more 41 1.9% 9.6% 13.4%
+
+## Where ZIP 66713 falls among Kansas ZIP codes
+
+Each bar counts Kansas ZIP codes. The purple bar is where ZIP 66713 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 324 Kansas ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.84). ZIP 66713's median home value is $96,400. Going by that alone, you would expect its share of households earning $200,000 or more to be about 2.4%. It is 1.9%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.8% to 44.6%) Median home value ($67,800 to $652,300) → Each dot is one of the Kansas ZIP codes; 162 of 324 are drawn. The purple dot is ZIP 66713. Two things moving together does not mean one causes the other.
+
+## ZIP 66713's statistical twins
+
+We compared ZIP 66713 with 330 other Kansas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 67114.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 66713 5,635 1.9%
+
+ZIP 67114 20,919 5.4%
+
+ZIP 67501 24,605 1.9%
+
+ZIP 67301 12,953 3.4%
+
+ZIP 66067 16,330 1.9%
+
+ZIP 67337 10,890 2.8%
+
+## What else is unusual about ZIP 66713
+
+Measure ZIP 66713 Against U.S. ZIP codes
+
+Share of commuters traveling an hour or more 0.9% lower than about 98%
+
+Median home value $96,400 lower than about 97%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/66713](https://www.aptologia.com/us/studies/household-income-distribution/66713)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
