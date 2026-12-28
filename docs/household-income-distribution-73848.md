@@ -1,0 +1,82 @@
+---
+title: "Household Income Distribution in ZIP Code 73848 (Laverne, OK)"
+description: "In ZIP Code 73848 (Laverne, OK), 5.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…"
+---
+
+# Household Income Distribution in ZIP Code 73848 (Laverne, OK)
+
+In ZIP Code 73848 (Laverne, OK), 5.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…
+
+In ZIP Code 73848 (Laverne, OK), 5.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “$50,000–$74,999”: 28.3%, against 15.5% nationwide.
+
+ZIP 73848 has the 127th highest share of 363 Oklahoma ZIP codes.
+
+## How it compares
+
+ZIP 73848 5.9% Beaver County 4.8% Oklahoma 7.2% United States 13.4%
+
+## The full picture in ZIP 73848
+
+The dark line marks the U.S. share.
+
+Under $25,000 23.4% $25,000–$49,999 17.7% $50,000–$74,999 28.3% $75,000–$99,999 11.6% $100,000–$149,999 7.8% $150,000–$199,999 5.2% $200,000 or more 5.9% Group Households Share Oklahoma U.S.
+
+Under $25,000 165 23.4% 17.5% 14.6%
+
+$25,000–$49,999 125 17.7% 20.9% 16.7%
+
+$50,000–$74,999 200 28.3% 18.0% 15.5%
+
+$75,000–$99,999 82 11.6% 13.1% 12.6%
+
+$100,000–$149,999 55 7.8% 16.1% 17.5%
+
+$150,000–$199,999 37 5.2% 7.2% 9.6%
+
+$200,000 or more 42 5.9% 7.2% 13.4%
+
+## Where ZIP 73848 falls among Oklahoma ZIP codes
+
+Each bar counts Oklahoma ZIP codes. The purple bar is where ZIP 73848 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 393 Oklahoma ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.82). ZIP 73848's median home value is $124,200. Going by that alone, you would expect its share of households earning $200,000 or more to be about 3.0%. It is 5.9%.
+
+↑ Share of households earning $200,000 or more (0.2% to 30.3%) Median home value ($67,500 to $441,500) → Each dot is one of the Oklahoma ZIP codes; 197 of 393 are drawn. The purple dot is ZIP 73848. Two things moving together does not mean one causes the other.
+
+## ZIP 73848's statistical twins
+
+We compared ZIP 73848 with 399 other Oklahoma ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 73062.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 73848 1,555 5.9%
+
+ZIP 73062 1,105 6.2%
+
+ZIP 74631 6,689 3.2%
+
+ZIP 73852 2,688 3.8%
+
+ZIP 73858 1,461 0.2%
+
+ZIP 74347 2,757 6.0%
+
+## What else is unusual about ZIP 73848
+
+Measure ZIP 73848 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 4.9% lower than about 99%
+
+Share of workers in education and health care 12.8% lower than about 97%
+
+Income gap between owners and renters 1.11 times lower than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/73848](https://www.aptologia.com/us/studies/household-income-distribution/73848)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

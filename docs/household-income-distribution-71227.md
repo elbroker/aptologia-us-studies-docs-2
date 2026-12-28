@@ -1,0 +1,90 @@
+---
+title: "Household Income Distribution in ZIP Code 71227 (Choudrant, LA)"
+description: "In ZIP Code 71227 (Choudrant, LA), 14.8% of households earn $200,000 or more. That is 1.4 percentage points above the U.S. share (13.4%). It is the hi"
+---
+
+# Household Income Distribution in ZIP Code 71227 (Choudrant, LA)
+
+In ZIP Code 71227 (Choudrant, LA), 14.8% of households earn $200,000 or more. That is 1.4 percentage points above the U.S. share (13.4%). It is the highest
+
+In ZIP Code 71227 (Choudrant, LA), 14.8% of households earn $200,000 or more. That is 1.4 percentage points above the U.S. share (13.4%).
+
+It is the highest of the 5 ZIP codes measured in Lincoln Parish.
+
+It also stands out on “$75,000–$99,999”: 8.2%, against 12.6% nationwide.
+
+ZIP 71227 has the 31st highest share of 360 Louisiana ZIP codes.
+
+## How it compares
+
+ZIP 71227 14.8% Lincoln Parish 5.1% Louisiana 7.8% United States 13.4%
+
+## The full picture in ZIP 71227
+
+The dark line marks the U.S. share.
+
+Under $25,000 14.6% $25,000–$49,999 21.5% $50,000–$74,999 18.6% $75,000–$99,999 8.2% $100,000–$149,999 16.5% $150,000–$199,999 5.8% $200,000 or more 14.8% Group Households Share Louisiana U.S.
+
+Under $25,000 208 14.6% 22.4% 14.6%
+
+$25,000–$49,999 307 21.5% 20.2% 16.7%
+
+$50,000–$74,999 266 18.6% 15.9% 15.5%
+
+$75,000–$99,999 117 8.2% 11.7% 12.6%
+
+$100,000–$149,999 236 16.5% 14.8% 17.5%
+
+$150,000–$199,999 83 5.8% 7.3% 9.6%
+
+$200,000 or more 211 14.8% 7.8% 13.4%
+
+## Where ZIP 71227 falls among Louisiana ZIP codes
+
+Each bar counts Louisiana ZIP codes. The purple bar is where ZIP 71227 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 376 Louisiana ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.68). ZIP 71227's median home value is $255,800. Going by that alone, you would expect its share of households earning $200,000 or more to be about 9.4%. It is 14.8%.
+
+↑ Share of households earning $200,000 or more (0.0% to 24.3%) Median home value ($66,700 to $465,600) → Each dot is one of the Louisiana ZIP codes; 188 of 376 are drawn. The purple dot is ZIP 71227. Two things moving together does not mean one causes the other.
+
+## ZIP 71227's statistical twins
+
+We compared ZIP 71227 with 387 other Louisiana ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 71078.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 71227 3,783 14.8%
+
+ZIP 71078 7,653 10.7%
+
+ZIP 71291 35,269 7.0%
+
+ZIP 70445 9,288 14.4%
+
+ZIP 70301 50,095 8.2%
+
+ZIP 70563 20,165 7.0%
+
+## Highest and lowest in Lincoln Parish
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 71227 14.8%
+
+ZIP 71235 9.6%
+
+ZIP 71270 4.0%
+
+ZIP 71275 2.6%
+
+ZIP 71245 0.2%
+
+5 ZIP codes in Lincoln Parish have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/71227](https://www.aptologia.com/us/studies/household-income-distribution/71227)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

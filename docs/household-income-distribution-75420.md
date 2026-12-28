@@ -1,0 +1,104 @@
+---
+title: "Household Income Distribution in ZIP Code 75420 (Brashear, TX)"
+description: "In ZIP Code 75420 (Brashear, TX), 3.3% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…"
+---
+
+# Household Income Distribution in ZIP Code 75420 (Brashear, TX)
+
+In ZIP Code 75420 (Brashear, TX), 3.3% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…
+
+In ZIP Code 75420 (Brashear, TX), 3.3% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “$50,000–$74,999”: 37.3%, against 15.5% nationwide.
+
+It is the lowest of the 5 ZIP codes measured in Hopkins County.
+
+ZIP 75420 has the 242nd lowest share of 1,371 Texas ZIP codes.
+
+## How it compares
+
+ZIP 75420 3.3% Hopkins County 6.8% Texas 12.5% United States 13.4%
+
+## The full picture in ZIP 75420
+
+The dark line marks the U.S. share.
+
+Under $25,000 26.1% $25,000–$49,999 9.3% $50,000–$74,999 37.3% $75,000–$99,999 1.2% $100,000–$149,999 16.8% $150,000–$199,999 6.2% $200,000 or more 3.3% Group Households Share Texas U.S.
+
+Under $25,000 135 26.1% 14.6% 14.6%
+
+$25,000–$49,999 48 9.3% 17.3% 16.7%
+
+$50,000–$74,999 193 37.3% 16.1% 15.5%
+
+$75,000–$99,999 6 1.2% 12.8% 12.6%
+
+$100,000–$149,999 87 16.8% 17.3% 17.5%
+
+$150,000–$199,999 32 6.2% 9.5% 9.6%
+
+$200,000 or more 17 3.3% 12.5% 13.4%
+
+## Where ZIP 75420 falls among Texas ZIP codes
+
+Each bar counts Texas ZIP codes. The purple bar is where ZIP 75420 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,432 Texas ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.83). ZIP 75420's median home value is $134,000. Going by that alone, you would expect its share of households earning $200,000 or more to be about 4.4%. It is 3.3%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.0% to 44.4%) Median home value ($66,700 to $867,500) → Each dot is one of the Texas ZIP codes; 239 of 1,432 are drawn. The purple dot is ZIP 75420. Two things moving together does not mean one causes the other.
+
+## ZIP 75420's statistical twins
+
+We compared ZIP 75420 with 1,469 other Texas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 75432.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 75420 1,041 3.3%
+
+ZIP 75432 3,049 2.6%
+
+ZIP 75446 3,814 11.9%
+
+ZIP 77482 2,050 9.8%
+
+ZIP 79510 8,369 5.2%
+
+ZIP 79313 1,527 7.5%
+
+## What else is unusual about ZIP 75420
+
+Measure ZIP 75420 Against U.S. ZIP codes
+
+Income gap between owners and renters 29.17 times higher than about 99%
+
+Share of one-person households 54.2% higher than about 99%
+
+Share of adults who are veterans 17.5% higher than about 99%
+
+Share of workers in management, science and arts 19.7% lower than about 97%
+
+Share of households that rent 8.5% lower than about 94%
+
+## Highest and lowest in Hopkins County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 75433 7.1%
+
+ZIP 75482 7.0%
+
+ZIP 75431 6.9%
+
+ZIP 75471 6.3%
+
+ZIP 75420 3.3%
+
+5 ZIP codes in Hopkins County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/75420](https://www.aptologia.com/us/studies/household-income-distribution/75420)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
