@@ -1,0 +1,100 @@
+---
+title: "Household Size in ZIP Code 18834 (New Milford, PA): 32.7% Live Alone"
+description: "In ZIP Code 18834 (New Milford, PA), 32.7% of households are one person living alone. That is 3.9 percentage points above the U.S. share (28.7%). It a"
+---
+
+# Household Size in ZIP Code 18834 (New Milford, PA): 32.7% Live Alone
+
+In ZIP Code 18834 (New Milford, PA), 32.7% of households are one person living alone. That is 3.9 percentage points above the U.S. share (28.7%). It also…
+
+## Household Size in ZIP Code 18834 (New Milford, PA)
+
+In ZIP Code 18834 (New Milford, PA), 32.7% of households are one person living alone. That is 3.9 percentage points above the U.S. share (28.7%).
+
+It also stands out on “3 people”: 9.9%, against 15.3% nationwide.
+
+ZIP 18834 has the 319th highest share of 1,090 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 18834 32.7% Susquehanna County 30.0% Pennsylvania 30.9% United States 28.7%
+
+## The full picture in ZIP 18834
+
+The dark line marks the U.S. share.
+
+1 person 32.7% 2 people 38.9% 3 people 9.9% 4 people 10.9% 5 people 6.5% 6 people 1.2% 7 or more 0.0% Group Households Share Pennsylvania U.S.
+
+1 person 441 32.7% 30.9% 28.7%
+
+2 people 525 38.9% 34.7% 33.8%
+
+3 people 133 9.9% 14.9% 15.3%
+
+4 people 147 10.9% 11.7% 12.6%
+
+5 people 88 6.5% 5.0% 5.9%
+
+6 people 16 1.2% 1.7% 2.2%
+
+7 or more 0 0.0% 1.1% 1.4%
+
+## Where ZIP 18834 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 18834 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,146 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of one-person households (correlation 0.66). ZIP 18834's share of households that rent is 21.3%. Going by that alone, you would expect its share of one-person households to be about 27.4%. It is 32.7%.
+
+↑ Share of one-person households (10.1% to 55.6%) Share of households that rent (3.4% to 73.5%) → Each dot is one of the Pennsylvania ZIP codes; 230 of 1,146 are drawn. The purple dot is ZIP 18834. Two things moving together does not mean one causes the other.
+
+## ZIP 18834's statistical twins
+
+We compared ZIP 18834 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 18801.
+
+ZIP code Residents Share of one-person households
+
+ZIP 18834 3,245 32.7%
+
+ZIP 18801 8,102 28.3%
+
+ZIP 18465 1,324 26.0%
+
+ZIP 16314 5,188 26.2%
+
+ZIP 18661 5,759 33.0%
+
+ZIP 15537 8,083 28.7%
+
+## Highest and lowest in Susquehanna County
+
+ZIP code Share of one-person households
+
+ZIP 18847 33.2%
+
+ZIP 18834 32.7%
+
+ZIP 18470 32.6%
+
+ZIP 18822 31.6%
+
+ZIP 18421 29.3%
+
+ZIP 18826 26.7%
+
+ZIP 18465 26.0%
+
+ZIP 18818 25.1%
+
+ZIP 18630 24.6%
+
+ZIP 18812 20.6%
+
+14 ZIP codes in Susquehanna County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/18834](https://www.aptologia.com/us/studies/household-size/18834)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

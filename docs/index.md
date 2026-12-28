@@ -68021,3 +68021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Household Size in ZIP Code 13820 (Oneonta, NY): 35.2% Live Alone](household-size-13820.md) — source: <https://www.aptologia.com/us/studies/household-size/13820>
 - [Household Size in ZIP Code 13827 (Owego, NY): 32.2% Live Alone](household-size-13827.md) — source: <https://www.aptologia.com/us/studies/household-size/13827>
 - [Household Size in ZIP Code 13830 (Oxford, NY): 25.2% Live Alone](household-size-13830.md) — source: <https://www.aptologia.com/us/studies/household-size/13830>
+- [Household Size in ZIP Code 13835 (Richford, NY): 29.0% Live Alone](household-size-13835.md) — source: <https://www.aptologia.com/us/studies/household-size/13835>
+- [Household Size in ZIP Code 13839 (Sidney Center, NY): 26.5% Live Alone](household-size-13839.md) — source: <https://www.aptologia.com/us/studies/household-size/13839>
+- [Household Size in ZIP Code 13850 (Vestal, NY): 31.7% Live Alone](household-size-13850.md) — source: <https://www.aptologia.com/us/studies/household-size/13850>
+- [Household Size in ZIP Code 13856 (Walton, NY): 34.9% Live Alone](household-size-13856.md) — source: <https://www.aptologia.com/us/studies/household-size/13856>
+- [Household Size in ZIP Code 13862 (Whitney Point, NY): 28.6% Live Alone](household-size-13862.md) — source: <https://www.aptologia.com/us/studies/household-size/13862>
+- [Household Size in ZIP Code 13865 (Windsor, NY): 30.0% Live Alone](household-size-13865.md) — source: <https://www.aptologia.com/us/studies/household-size/13865>
+- [Household Size in ZIP Code 13901 (Binghamton, NY): 41.3% Live Alone](household-size-13901.md) — source: <https://www.aptologia.com/us/studies/household-size/13901>
+- [Household Size in ZIP Code 13904 (Binghamton, NY): 30.4% Live Alone](household-size-13904.md) — source: <https://www.aptologia.com/us/studies/household-size/13904>
+- [Household Size in ZIP Code 14001 (Akron, NY): 34.5% Live Alone](household-size-14001.md) — source: <https://www.aptologia.com/us/studies/household-size/14001>
+- [Household Size in ZIP Code 14006 (Angola, NY): 31.4% Live Alone](household-size-14006.md) — source: <https://www.aptologia.com/us/studies/household-size/14006>
+- [Household Size in ZIP Code 14008 (Appleton, NY): 36.5% Live Alone](household-size-14008.md) — source: <https://www.aptologia.com/us/studies/household-size/14008>
+- [Household Size in ZIP Code 14009 (Arcade, NY): 35.3% Live Alone](household-size-14009.md) — source: <https://www.aptologia.com/us/studies/household-size/14009>
+- [Household Size in ZIP Code 14012 (Barker, NY): 22.3% Live Alone](household-size-14012.md) — source: <https://www.aptologia.com/us/studies/household-size/14012>
+- [Household Size in ZIP Code 14013 (Basom, NY): 30.2% Live Alone](household-size-14013.md) — source: <https://www.aptologia.com/us/studies/household-size/14013>
+- [Household Size in ZIP Code 14024 (Bliss, NY): 23.6% Live Alone](household-size-14024.md) — source: <https://www.aptologia.com/us/studies/household-size/14024>
+- [Household Size in ZIP Code 14028 (Burt, NY): 26.9% Live Alone](household-size-14028.md) — source: <https://www.aptologia.com/us/studies/household-size/14028>
+- [Household Size in ZIP Code 14032 (Clarence Center, NY): 18.0% Live Alone](household-size-14032.md) — source: <https://www.aptologia.com/us/studies/household-size/14032>
+- [Household Size in ZIP Code 14033 (Colden, NY): 27.7% Live Alone](household-size-14033.md) — source: <https://www.aptologia.com/us/studies/household-size/14033>
+- [Household Size in ZIP Code 14034 (Collins, NY): 37.7% Live Alone](household-size-14034.md) — source: <https://www.aptologia.com/us/studies/household-size/14034>
+- [Household Size in ZIP Code 14040 (Darien Center, NY): 15.3% Live Alone](household-size-14040.md) — source: <https://www.aptologia.com/us/studies/household-size/14040>
+- [Household Size in ZIP Code 14042 (Delevan, NY): 29.0% Live Alone](household-size-14042.md) — source: <https://www.aptologia.com/us/studies/household-size/14042>
+- [Household Size in ZIP Code 14047 (Derby, NY): 32.9% Live Alone](household-size-14047.md) — source: <https://www.aptologia.com/us/studies/household-size/14047>
+- [Household Size in ZIP Code 14051 (East Amherst, NY): 22.7% Live Alone](household-size-14051.md) — source: <https://www.aptologia.com/us/studies/household-size/14051>
+- [Household Size in ZIP Code 14055 (East Concord, NY): 42.0% Live Alone](household-size-14055.md) — source: <https://www.aptologia.com/us/studies/household-size/14055>
+- [Household Size in ZIP Code 14057 (Eden, NY): 20.9% Live Alone](household-size-14057.md) — source: <https://www.aptologia.com/us/studies/household-size/14057>
+- [Household Size in ZIP Code 14058 (Elba, NY): 17.3% Live Alone](household-size-14058.md) — source: <https://www.aptologia.com/us/studies/household-size/14058>
+- [Household Size in ZIP Code 14062 (Forestville, NY): 25.2% Live Alone](household-size-14062.md) — source: <https://www.aptologia.com/us/studies/household-size/14062>
+- [Household Size in ZIP Code 14063 (Fredonia, NY): 36.9% Live Alone](household-size-14063.md) — source: <https://www.aptologia.com/us/studies/household-size/14063>
+- [Household Size in ZIP Code 14067 (Gasport, NY): 25.3% Live Alone](household-size-14067.md) — source: <https://www.aptologia.com/us/studies/household-size/14067>
+- [Household Size in ZIP Code 14070 (Gowanda, NY): 32.4% Live Alone](household-size-14070.md) — source: <https://www.aptologia.com/us/studies/household-size/14070>
+- [Household Size in ZIP Code 14080 (Holland, NY): 36.2% Live Alone](household-size-14080.md) — source: <https://www.aptologia.com/us/studies/household-size/14080>
+- [Household Size in ZIP Code 14081 (Irving, NY): 28.1% Live Alone](household-size-14081.md) — source: <https://www.aptologia.com/us/studies/household-size/14081>
+- [Household Size in ZIP Code 14085 (Lake View, NY): 18.5% Live Alone](household-size-14085.md) — source: <https://www.aptologia.com/us/studies/household-size/14085>
+- [Household Size in ZIP Code 14091 (Lawtons, NY): 8.5% Live Alone](household-size-14091.md) — source: <https://www.aptologia.com/us/studies/household-size/14091>
+- [Household Size in ZIP Code 14092 (Lewiston, NY): 42.2% Live Alone](household-size-14092.md) — source: <https://www.aptologia.com/us/studies/household-size/14092>
+- [Household Size in ZIP Code 14098 (Lyndonville, NY): 19.8% Live Alone](household-size-14098.md) — source: <https://www.aptologia.com/us/studies/household-size/14098>
+- [Household Size in ZIP Code 14102 (Marilla, NY): 15.9% Live Alone](household-size-14102.md) — source: <https://www.aptologia.com/us/studies/household-size/14102>
+- [Household Size in ZIP Code 14108 (Newfane, NY): 27.3% Live Alone](household-size-14108.md) — source: <https://www.aptologia.com/us/studies/household-size/14108>
+- [Household Size in ZIP Code 14111 (North Collins, NY): 30.7% Live Alone](household-size-14111.md) — source: <https://www.aptologia.com/us/studies/household-size/14111>
+- [Household Size in ZIP Code 14120 (North Tonawanda, NY): 30.4% Live Alone](household-size-14120.md) — source: <https://www.aptologia.com/us/studies/household-size/14120>
+- [Household Size in ZIP Code 14127 (Orchard Park, NY): 28.5% Live Alone](household-size-14127.md) — source: <https://www.aptologia.com/us/studies/household-size/14127>
+- [Household Size in ZIP Code 14131 (Ransomville, NY): 25.6% Live Alone](household-size-14131.md) — source: <https://www.aptologia.com/us/studies/household-size/14131>
+- [Household Size in ZIP Code 14136 (Silver Creek, NY): 27.7% Live Alone](household-size-14136.md) — source: <https://www.aptologia.com/us/studies/household-size/14136>
+- [Household Size in ZIP Code 14139 (South Wales, NY): 25.1% Live Alone](household-size-14139.md) — source: <https://www.aptologia.com/us/studies/household-size/14139>
+- [Household Size in ZIP Code 14150 (Tonawanda, NY): 37.6% Live Alone](household-size-14150.md) — source: <https://www.aptologia.com/us/studies/household-size/14150>
+- [Household Size in ZIP Code 14167 (Varysburg, NY): 32.3% Live Alone](household-size-14167.md) — source: <https://www.aptologia.com/us/studies/household-size/14167>
+- [Household Size in ZIP Code 14170 (West Falls, NY): 17.9% Live Alone](household-size-14170.md) — source: <https://www.aptologia.com/us/studies/household-size/14170>
+- [Household Size in ZIP Code 14172 (Wilson, NY): 23.9% Live Alone](household-size-14172.md) — source: <https://www.aptologia.com/us/studies/household-size/14172>
+- [Household Size in ZIP Code 14174 (Youngstown, NY): 25.0% Live Alone](household-size-14174.md) — source: <https://www.aptologia.com/us/studies/household-size/14174>
+- [Household Size in ZIP Code 14202 (Buffalo, NY): 63.5% Live Alone](household-size-14202.md) — source: <https://www.aptologia.com/us/studies/household-size/14202>
+- [Household Size in ZIP Code 14204 (Buffalo, NY): 57.2% Live Alone](household-size-14204.md) — source: <https://www.aptologia.com/us/studies/household-size/14204>
+- [Household Size in ZIP Code 14208 (Buffalo, NY): 44.7% Live Alone](household-size-14208.md) — source: <https://www.aptologia.com/us/studies/household-size/14208>
+- [Household Size in ZIP Code 14209 (Buffalo, NY): 56.6% Live Alone](household-size-14209.md) — source: <https://www.aptologia.com/us/studies/household-size/14209>
+- [Household Size in ZIP Code 14210 (Buffalo, NY): 40.9% Live Alone](household-size-14210.md) — source: <https://www.aptologia.com/us/studies/household-size/14210>
+- [Household Size in ZIP Code 14212 (Buffalo, NY): 32.7% Live Alone](household-size-14212.md) — source: <https://www.aptologia.com/us/studies/household-size/14212>
+- [Household Size in ZIP Code 14213 (Buffalo, NY): 34.5% Live Alone](household-size-14213.md) — source: <https://www.aptologia.com/us/studies/household-size/14213>
+- [Household Size in ZIP Code 14215 (Buffalo, NY): 34.4% Live Alone](household-size-14215.md) — source: <https://www.aptologia.com/us/studies/household-size/14215>
+- [Household Size in ZIP Code 14217 (Buffalo, NY): 40.0% Live Alone](household-size-14217.md) — source: <https://www.aptologia.com/us/studies/household-size/14217>
+- [Household Size in ZIP Code 14220 (Buffalo, NY): 33.0% Live Alone](household-size-14220.md) — source: <https://www.aptologia.com/us/studies/household-size/14220>
+- [Household Size in ZIP Code 14221 (Buffalo, NY): 34.7% Live Alone](household-size-14221.md) — source: <https://www.aptologia.com/us/studies/household-size/14221>
+- [Household Size in ZIP Code 14222 (Buffalo, NY): 44.4% Live Alone](household-size-14222.md) — source: <https://www.aptologia.com/us/studies/household-size/14222>
+- [Household Size in ZIP Code 14223 (Buffalo, NY): 33.1% Live Alone](household-size-14223.md) — source: <https://www.aptologia.com/us/studies/household-size/14223>
+- [Household Size in ZIP Code 14225 (Buffalo, NY): 36.2% Live Alone](household-size-14225.md) — source: <https://www.aptologia.com/us/studies/household-size/14225>
+- [Household Size in ZIP Code 14226 (Buffalo, NY): 34.4% Live Alone](household-size-14226.md) — source: <https://www.aptologia.com/us/studies/household-size/14226>
+- [Household Size in ZIP Code 14228 (Buffalo, NY): 36.0% Live Alone](household-size-14228.md) — source: <https://www.aptologia.com/us/studies/household-size/14228>
+- [Household Size in ZIP Code 14303 (Niagara Falls, NY): 47.6% Live Alone](household-size-14303.md) — source: <https://www.aptologia.com/us/studies/household-size/14303>
+- [Household Size in ZIP Code 14411 (Albion, NY): 36.9% Live Alone](household-size-14411.md) — source: <https://www.aptologia.com/us/studies/household-size/14411>
+- [Household Size in ZIP Code 14414 (Avon, NY): 30.3% Live Alone](household-size-14414.md) — source: <https://www.aptologia.com/us/studies/household-size/14414>
+- [Household Size in ZIP Code 14416 (Bergen, NY): 24.6% Live Alone](household-size-14416.md) — source: <https://www.aptologia.com/us/studies/household-size/14416>
+- [Household Size in ZIP Code 14422 (Byron, NY): 12.7% Live Alone](household-size-14422.md) — source: <https://www.aptologia.com/us/studies/household-size/14422>
+- [Household Size in ZIP Code 14423 (Caledonia, NY): 27.6% Live Alone](household-size-14423.md) — source: <https://www.aptologia.com/us/studies/household-size/14423>
+- [Household Size in ZIP Code 14425 (Farmington, NY): 21.5% Live Alone](household-size-14425.md) — source: <https://www.aptologia.com/us/studies/household-size/14425>
+- [Household Size in ZIP Code 14428 (Churchville, NY): 28.8% Live Alone](household-size-14428.md) — source: <https://www.aptologia.com/us/studies/household-size/14428>
+- [Household Size in ZIP Code 14435 (Conesus, NY): 31.7% Live Alone](household-size-14435.md) — source: <https://www.aptologia.com/us/studies/household-size/14435>
+- [Household Size in ZIP Code 14437 (Dansville, NY): 30.1% Live Alone](household-size-14437.md) — source: <https://www.aptologia.com/us/studies/household-size/14437>
+- [Household Size in ZIP Code 14445 (East Rochester, NY): 35.7% Live Alone](household-size-14445.md) — source: <https://www.aptologia.com/us/studies/household-size/14445>
+- [Household Size in ZIP Code 14454 (Geneseo, NY): 31.2% Live Alone](household-size-14454.md) — source: <https://www.aptologia.com/us/studies/household-size/14454>
+- [Household Size in ZIP Code 14456 (Geneva, NY): 37.7% Live Alone](household-size-14456.md) — source: <https://www.aptologia.com/us/studies/household-size/14456>
+- [Household Size in ZIP Code 14466 (Hemlock, NY): 8.8% Live Alone](household-size-14466.md) — source: <https://www.aptologia.com/us/studies/household-size/14466>
+- [Household Size in ZIP Code 14468 (Hilton, NY): 17.4% Live Alone](household-size-14468.md) — source: <https://www.aptologia.com/us/studies/household-size/14468>
+- [Household Size in ZIP Code 14471 (Honeoye, NY): 33.8% Live Alone](household-size-14471.md) — source: <https://www.aptologia.com/us/studies/household-size/14471>
+- [Household Size in ZIP Code 14472 (Honeoye Falls, NY): 19.9% Live Alone](household-size-14472.md) — source: <https://www.aptologia.com/us/studies/household-size/14472>
+- [Household Size in ZIP Code 14476 (Kendall, NY): 21.4% Live Alone](household-size-14476.md) — source: <https://www.aptologia.com/us/studies/household-size/14476>
+- [Household Size in ZIP Code 14481 (Leicester, NY): 31.3% Live Alone](household-size-14481.md) — source: <https://www.aptologia.com/us/studies/household-size/14481>
+- [Household Size in ZIP Code 14482 (Le Roy, NY): 33.9% Live Alone](household-size-14482.md) — source: <https://www.aptologia.com/us/studies/household-size/14482>
+- [Household Size in ZIP Code 14487 (Livonia, NY): 22.5% Live Alone](household-size-14487.md) — source: <https://www.aptologia.com/us/studies/household-size/14487>
+- [Household Size in ZIP Code 14502 (Macedon, NY): 29.0% Live Alone](household-size-14502.md) — source: <https://www.aptologia.com/us/studies/household-size/14502>
+- [Household Size in ZIP Code 14507 (Middlesex, NY): 27.8% Live Alone](household-size-14507.md) — source: <https://www.aptologia.com/us/studies/household-size/14507>
+- [Household Size in ZIP Code 14510 (Mount Morris, NY): 36.6% Live Alone](household-size-14510.md) — source: <https://www.aptologia.com/us/studies/household-size/14510>
+- [Household Size in ZIP Code 14512 (Naples, NY): 23.3% Live Alone](household-size-14512.md) — source: <https://www.aptologia.com/us/studies/household-size/14512>
+- [Household Size in ZIP Code 14514 (North Chili, NY): 33.1% Live Alone](household-size-14514.md) — source: <https://www.aptologia.com/us/studies/household-size/14514>
+- [Household Size in ZIP Code 14516 (North Rose, NY): 27.4% Live Alone](household-size-14516.md) — source: <https://www.aptologia.com/us/studies/household-size/14516>
+- [Household Size in ZIP Code 14519 (Ontario, NY): 27.2% Live Alone](household-size-14519.md) — source: <https://www.aptologia.com/us/studies/household-size/14519>
+- [Household Size in ZIP Code 14522 (Palmyra, NY): 31.1% Live Alone](household-size-14522.md) — source: <https://www.aptologia.com/us/studies/household-size/14522>
+- [Household Size in ZIP Code 14527 (Penn Yan, NY): 29.8% Live Alone](household-size-14527.md) — source: <https://www.aptologia.com/us/studies/household-size/14527>
+- [Household Size in ZIP Code 14530 (Perry, NY): 25.6% Live Alone](household-size-14530.md) — source: <https://www.aptologia.com/us/studies/household-size/14530>
+- [Household Size in ZIP Code 14532 (Phelps, NY): 27.2% Live Alone](household-size-14532.md) — source: <https://www.aptologia.com/us/studies/household-size/14532>
+- [Household Size in ZIP Code 14534 (Pittsford, NY): 19.3% Live Alone](household-size-14534.md) — source: <https://www.aptologia.com/us/studies/household-size/14534>
+- [Household Size in ZIP Code 14541 (Romulus, NY): 17.7% Live Alone](household-size-14541.md) — source: <https://www.aptologia.com/us/studies/household-size/14541>
+- [Household Size in ZIP Code 14544 (Rushville, NY): 19.9% Live Alone](household-size-14544.md) — source: <https://www.aptologia.com/us/studies/household-size/14544>
+- [Household Size in ZIP Code 14548 (Shortsville, NY): 29.9% Live Alone](household-size-14548.md) — source: <https://www.aptologia.com/us/studies/household-size/14548>
+- [Household Size in ZIP Code 14555 (Sodus Point, NY): 33.9% Live Alone](household-size-14555.md) — source: <https://www.aptologia.com/us/studies/household-size/14555>
+- [Household Size in ZIP Code 14559 (Spencerport, NY): 26.1% Live Alone](household-size-14559.md) — source: <https://www.aptologia.com/us/studies/household-size/14559>
+- [Household Size in ZIP Code 14560 (Springwater, NY): 22.3% Live Alone](household-size-14560.md) — source: <https://www.aptologia.com/us/studies/household-size/14560>
+- [Household Size in ZIP Code 14564 (Victor, NY): 27.4% Live Alone](household-size-14564.md) — source: <https://www.aptologia.com/us/studies/household-size/14564>
+- [Household Size in ZIP Code 14568 (Walworth, NY): 22.1% Live Alone](household-size-14568.md) — source: <https://www.aptologia.com/us/studies/household-size/14568>
+- [Household Size in ZIP Code 14572 (Wayland, NY): 24.0% Live Alone](household-size-14572.md) — source: <https://www.aptologia.com/us/studies/household-size/14572>
+- [Household Size in ZIP Code 14580 (Webster, NY): 30.6% Live Alone](household-size-14580.md) — source: <https://www.aptologia.com/us/studies/household-size/14580>
+- [Household Size in ZIP Code 14589 (Williamson, NY): 17.8% Live Alone](household-size-14589.md) — source: <https://www.aptologia.com/us/studies/household-size/14589>
+- [Household Size in ZIP Code 14604 (Rochester, NY): 72.5% Live Alone](household-size-14604.md) — source: <https://www.aptologia.com/us/studies/household-size/14604>
+- [Household Size in ZIP Code 14605 (Rochester, NY): 36.9% Live Alone](household-size-14605.md) — source: <https://www.aptologia.com/us/studies/household-size/14605>
+- [Household Size in ZIP Code 14606 (Rochester, NY): 29.1% Live Alone](household-size-14606.md) — source: <https://www.aptologia.com/us/studies/household-size/14606>
+- [Household Size in ZIP Code 14608 (Rochester, NY): 49.8% Live Alone](household-size-14608.md) — source: <https://www.aptologia.com/us/studies/household-size/14608>
+- [Household Size in ZIP Code 14609 (Rochester, NY): 35.8% Live Alone](household-size-14609.md) — source: <https://www.aptologia.com/us/studies/household-size/14609>
+- [Household Size in ZIP Code 14611 (Rochester, NY): 40.0% Live Alone](household-size-14611.md) — source: <https://www.aptologia.com/us/studies/household-size/14611>
+- [Household Size in ZIP Code 14613 (Rochester, NY): 33.2% Live Alone](household-size-14613.md) — source: <https://www.aptologia.com/us/studies/household-size/14613>
+- [Household Size in ZIP Code 14617 (Rochester, NY): 31.3% Live Alone](household-size-14617.md) — source: <https://www.aptologia.com/us/studies/household-size/14617>
+- [Household Size in ZIP Code 14618 (Rochester, NY): 23.4% Live Alone](household-size-14618.md) — source: <https://www.aptologia.com/us/studies/household-size/14618>
+- [Household Size in ZIP Code 14619 (Rochester, NY): 27.6% Live Alone](household-size-14619.md) — source: <https://www.aptologia.com/us/studies/household-size/14619>
+- [Household Size in ZIP Code 14621 (Rochester, NY): 39.0% Live Alone](household-size-14621.md) — source: <https://www.aptologia.com/us/studies/household-size/14621>
+- [Household Size in ZIP Code 14622 (Rochester, NY): 32.7% Live Alone](household-size-14622.md) — source: <https://www.aptologia.com/us/studies/household-size/14622>
+- [Household Size in ZIP Code 14624 (Rochester, NY): 24.5% Live Alone](household-size-14624.md) — source: <https://www.aptologia.com/us/studies/household-size/14624>
+- [Household Size in ZIP Code 14626 (Rochester, NY): 32.4% Live Alone](household-size-14626.md) — source: <https://www.aptologia.com/us/studies/household-size/14626>
+- [Household Size in ZIP Code 14709 (Angelica, NY): 35.6% Live Alone](household-size-14709.md) — source: <https://www.aptologia.com/us/studies/household-size/14709>
+- [Household Size in ZIP Code 14710 (Ashville, NY): 25.3% Live Alone](household-size-14710.md) — source: <https://www.aptologia.com/us/studies/household-size/14710>
+- [Household Size in ZIP Code 14711 (Belfast, NY): 30.4% Live Alone](household-size-14711.md) — source: <https://www.aptologia.com/us/studies/household-size/14711>
+- [Household Size in ZIP Code 14715 (Bolivar, NY): 28.3% Live Alone](household-size-14715.md) — source: <https://www.aptologia.com/us/studies/household-size/14715>
+- [Household Size in ZIP Code 14716 (Brocton, NY): 24.7% Live Alone](household-size-14716.md) — source: <https://www.aptologia.com/us/studies/household-size/14716>
+- [Household Size in ZIP Code 14719 (Cattaraugus, NY): 26.4% Live Alone](household-size-14719.md) — source: <https://www.aptologia.com/us/studies/household-size/14719>
+- [Household Size in ZIP Code 14726 (Conewango Valley, NY): 17.0% Live Alone](household-size-14726.md) — source: <https://www.aptologia.com/us/studies/household-size/14726>
+- [Household Size in ZIP Code 14733 (Falconer, NY): 28.5% Live Alone](household-size-14733.md) — source: <https://www.aptologia.com/us/studies/household-size/14733>
+- [Household Size in ZIP Code 14735 (Fillmore, NY): 20.0% Live Alone](household-size-14735.md) — source: <https://www.aptologia.com/us/studies/household-size/14735>
+- [Household Size in ZIP Code 14737 (Franklinville, NY): 30.0% Live Alone](household-size-14737.md) — source: <https://www.aptologia.com/us/studies/household-size/14737>
+- [Household Size in ZIP Code 14739 (Friendship, NY): 33.7% Live Alone](household-size-14739.md) — source: <https://www.aptologia.com/us/studies/household-size/14739>
+- [Household Size in ZIP Code 14741 (Great Valley, NY): 26.6% Live Alone](household-size-14741.md) — source: <https://www.aptologia.com/us/studies/household-size/14741>
+- [Household Size in ZIP Code 14747 (Kennedy, NY): 28.5% Live Alone](household-size-14747.md) — source: <https://www.aptologia.com/us/studies/household-size/14747>
+- [Household Size in ZIP Code 14755 (Little Valley, NY): 33.7% Live Alone](household-size-14755.md) — source: <https://www.aptologia.com/us/studies/household-size/14755>
+- [Household Size in ZIP Code 14767 (Panama, NY): 19.2% Live Alone](household-size-14767.md) — source: <https://www.aptologia.com/us/studies/household-size/14767>
+- [Household Size in ZIP Code 14770 (Portville, NY): 34.6% Live Alone](household-size-14770.md) — source: <https://www.aptologia.com/us/studies/household-size/14770>
+- [Household Size in ZIP Code 14772 (Randolph, NY): 21.3% Live Alone](household-size-14772.md) — source: <https://www.aptologia.com/us/studies/household-size/14772>
+- [Household Size in ZIP Code 14779 (Salamanca, NY): 33.8% Live Alone](household-size-14779.md) — source: <https://www.aptologia.com/us/studies/household-size/14779>
+- [Household Size in ZIP Code 14781 (Sherman, NY): 25.9% Live Alone](household-size-14781.md) — source: <https://www.aptologia.com/us/studies/household-size/14781>
+- [Household Size in ZIP Code 14787 (Westfield, NY): 46.0% Live Alone](household-size-14787.md) — source: <https://www.aptologia.com/us/studies/household-size/14787>
+- [Household Size in ZIP Code 14802 (Alfred, NY): 47.1% Live Alone](household-size-14802.md) — source: <https://www.aptologia.com/us/studies/household-size/14802>
+- [Household Size in ZIP Code 14806 (Andover, NY): 21.9% Live Alone](household-size-14806.md) — source: <https://www.aptologia.com/us/studies/household-size/14806>
+- [Household Size in ZIP Code 14807 (Arkport, NY): 32.5% Live Alone](household-size-14807.md) — source: <https://www.aptologia.com/us/studies/household-size/14807>
+- [Household Size in ZIP Code 14809 (Avoca, NY): 25.0% Live Alone](household-size-14809.md) — source: <https://www.aptologia.com/us/studies/household-size/14809>
+- [Household Size in ZIP Code 14812 (Beaver Dams, NY): 30.8% Live Alone](household-size-14812.md) — source: <https://www.aptologia.com/us/studies/household-size/14812>
+- [Household Size in ZIP Code 14813 (Belmont, NY): 34.1% Live Alone](household-size-14813.md) — source: <https://www.aptologia.com/us/studies/household-size/14813>
+- [Household Size in ZIP Code 14817 (Brooktondale, NY): 27.5% Live Alone](household-size-14817.md) — source: <https://www.aptologia.com/us/studies/household-size/14817>
+- [Household Size in ZIP Code 14821 (Campbell, NY): 20.3% Live Alone](household-size-14821.md) — source: <https://www.aptologia.com/us/studies/household-size/14821>
+- [Household Size in ZIP Code 14830 (Corning, NY): 34.8% Live Alone](household-size-14830.md) — source: <https://www.aptologia.com/us/studies/household-size/14830>
+- [Household Size in ZIP Code 14836 (Dalton, NY): 34.4% Live Alone](household-size-14836.md) — source: <https://www.aptologia.com/us/studies/household-size/14836>
+- [Household Size in ZIP Code 14837 (Dundee, NY): 31.7% Live Alone](household-size-14837.md) — source: <https://www.aptologia.com/us/studies/household-size/14837>
+- [Household Size in ZIP Code 14840 (Hammondsport, NY): 28.2% Live Alone](household-size-14840.md) — source: <https://www.aptologia.com/us/studies/household-size/14840>
+- [Household Size in ZIP Code 14843 (Hornell, NY): 37.0% Live Alone](household-size-14843.md) — source: <https://www.aptologia.com/us/studies/household-size/14843>
+- [Household Size in ZIP Code 14847 (Interlaken, NY): 29.3% Live Alone](household-size-14847.md) — source: <https://www.aptologia.com/us/studies/household-size/14847>
+- [Household Size in ZIP Code 14850 (Ithaca, NY): 37.5% Live Alone](household-size-14850.md) — source: <https://www.aptologia.com/us/studies/household-size/14850>
+- [Household Size in ZIP Code 14861 (Lowman, NY): 24.8% Live Alone](household-size-14861.md) — source: <https://www.aptologia.com/us/studies/household-size/14861>
+- [Household Size in ZIP Code 14867 (Newfield, NY): 23.5% Live Alone](household-size-14867.md) — source: <https://www.aptologia.com/us/studies/household-size/14867>
+- [Household Size in ZIP Code 14870 (Painted Post, NY): 30.9% Live Alone](household-size-14870.md) — source: <https://www.aptologia.com/us/studies/household-size/14870>
+- [Household Size in ZIP Code 14871 (Pine City, NY): 31.6% Live Alone](household-size-14871.md) — source: <https://www.aptologia.com/us/studies/household-size/14871>
+- [Household Size in ZIP Code 14879 (Savona, NY): 22.2% Live Alone](household-size-14879.md) — source: <https://www.aptologia.com/us/studies/household-size/14879>
+- [Household Size in ZIP Code 14880 (Scio, NY): 42.1% Live Alone](household-size-14880.md) — source: <https://www.aptologia.com/us/studies/household-size/14880>
+- [Household Size in ZIP Code 14883 (Spencer, NY): 28.3% Live Alone](household-size-14883.md) — source: <https://www.aptologia.com/us/studies/household-size/14883>
+- [Household Size in ZIP Code 14889 (Van Etten, NY): 32.2% Live Alone](household-size-14889.md) — source: <https://www.aptologia.com/us/studies/household-size/14889>
+- [Household Size in ZIP Code 14895 (Wellsville, NY): 33.9% Live Alone](household-size-14895.md) — source: <https://www.aptologia.com/us/studies/household-size/14895>
+- [Household Size in ZIP Code 14898 (Woodhull, NY): 20.5% Live Alone](household-size-14898.md) — source: <https://www.aptologia.com/us/studies/household-size/14898>
+- [Household Size in ZIP Code 14901 (Elmira, NY): 44.3% Live Alone](household-size-14901.md) — source: <https://www.aptologia.com/us/studies/household-size/14901>
+- [Household Size in ZIP Code 14904 (Elmira, NY): 35.5% Live Alone](household-size-14904.md) — source: <https://www.aptologia.com/us/studies/household-size/14904>
+- [Household Size in ZIP Code 14905 (Elmira, NY): 28.1% Live Alone](household-size-14905.md) — source: <https://www.aptologia.com/us/studies/household-size/14905>
+- [Household Size in ZIP Code 15003 (Ambridge, PA): 37.7% Live Alone](household-size-15003.md) — source: <https://www.aptologia.com/us/studies/household-size/15003>
+- [Household Size in ZIP Code 15009 (Beaver, PA): 33.9% Live Alone](household-size-15009.md) — source: <https://www.aptologia.com/us/studies/household-size/15009>
+- [Household Size in ZIP Code 15014 (Brackenridge, PA): 36.0% Live Alone](household-size-15014.md) — source: <https://www.aptologia.com/us/studies/household-size/15014>
+- [Household Size in ZIP Code 15015 (Bradfordwoods, PA): 17.4% Live Alone](household-size-15015.md) — source: <https://www.aptologia.com/us/studies/household-size/15015>
+- [Household Size in ZIP Code 15017 (Bridgeville, PA): 37.3% Live Alone](household-size-15017.md) — source: <https://www.aptologia.com/us/studies/household-size/15017>
+- [Household Size in ZIP Code 15021 (Burgettstown, PA): 28.0% Live Alone](household-size-15021.md) — source: <https://www.aptologia.com/us/studies/household-size/15021>
+- [Household Size in ZIP Code 15022 (Charleroi, PA): 34.0% Live Alone](household-size-15022.md) — source: <https://www.aptologia.com/us/studies/household-size/15022>
+- [Household Size in ZIP Code 15025 (Clairton, PA): 31.2% Live Alone](household-size-15025.md) — source: <https://www.aptologia.com/us/studies/household-size/15025>
+- [Household Size in ZIP Code 15027 (Conway, PA): 39.9% Live Alone](household-size-15027.md) — source: <https://www.aptologia.com/us/studies/household-size/15027>
+- [Household Size in ZIP Code 15035 (East Mc Keesport, PA): 41.9% Live Alone](household-size-15035.md) — source: <https://www.aptologia.com/us/studies/household-size/15035>
+- [Household Size in ZIP Code 15037 (Elizabeth, PA): 32.3% Live Alone](household-size-15037.md) — source: <https://www.aptologia.com/us/studies/household-size/15037>
+- [Household Size in ZIP Code 15042 (Freedom, PA): 26.6% Live Alone](household-size-15042.md) — source: <https://www.aptologia.com/us/studies/household-size/15042>
+- [Household Size in ZIP Code 15044 (Gibsonia, PA): 21.6% Live Alone](household-size-15044.md) — source: <https://www.aptologia.com/us/studies/household-size/15044>
+- [Household Size in ZIP Code 15045 (Glassport, PA): 35.4% Live Alone](household-size-15045.md) — source: <https://www.aptologia.com/us/studies/household-size/15045>
+- [Household Size in ZIP Code 15049 (Harwick, PA): 40.3% Live Alone](household-size-15049.md) — source: <https://www.aptologia.com/us/studies/household-size/15049>
+- [Household Size in ZIP Code 15052 (Industry, PA): 22.1% Live Alone](household-size-15052.md) — source: <https://www.aptologia.com/us/studies/household-size/15052>
+- [Household Size in ZIP Code 15057 (Mc Donald, PA): 18.1% Live Alone](household-size-15057.md) — source: <https://www.aptologia.com/us/studies/household-size/15057>
+- [Household Size in ZIP Code 15059 (Midland, PA): 23.3% Live Alone](household-size-15059.md) — source: <https://www.aptologia.com/us/studies/household-size/15059>
+- [Household Size in ZIP Code 15061 (Monaca, PA): 36.2% Live Alone](household-size-15061.md) — source: <https://www.aptologia.com/us/studies/household-size/15061>
+- [Household Size in ZIP Code 15063 (Monongahela, PA): 40.2% Live Alone](household-size-15063.md) — source: <https://www.aptologia.com/us/studies/household-size/15063>
+- [Household Size in ZIP Code 15065 (Natrona Heights, PA): 34.0% Live Alone](household-size-15065.md) — source: <https://www.aptologia.com/us/studies/household-size/15065>
+- [Household Size in ZIP Code 15067 (New Eagle, PA): 39.2% Live Alone](household-size-15067.md) — source: <https://www.aptologia.com/us/studies/household-size/15067>
+- [Household Size in ZIP Code 15068 (New Kensington, PA): 37.6% Live Alone](household-size-15068.md) — source: <https://www.aptologia.com/us/studies/household-size/15068>
+- [Household Size in ZIP Code 15074 (Rochester, PA): 38.3% Live Alone](household-size-15074.md) — source: <https://www.aptologia.com/us/studies/household-size/15074>
+- [Household Size in ZIP Code 15089 (West Newton, PA): 27.4% Live Alone](household-size-15089.md) — source: <https://www.aptologia.com/us/studies/household-size/15089>
+- [Household Size in ZIP Code 15090 (Wexford, PA): 17.2% Live Alone](household-size-15090.md) — source: <https://www.aptologia.com/us/studies/household-size/15090>
+- [Household Size in ZIP Code 15101 (Allison Park, PA): 26.8% Live Alone](household-size-15101.md) — source: <https://www.aptologia.com/us/studies/household-size/15101>
+- [Household Size in ZIP Code 15104 (Braddock, PA): 51.5% Live Alone](household-size-15104.md) — source: <https://www.aptologia.com/us/studies/household-size/15104>
+- [Household Size in ZIP Code 15106 (Carnegie, PA): 40.8% Live Alone](household-size-15106.md) — source: <https://www.aptologia.com/us/studies/household-size/15106>
+- [Household Size in ZIP Code 15108 (Coraopolis, PA): 28.5% Live Alone](household-size-15108.md) — source: <https://www.aptologia.com/us/studies/household-size/15108>
+- [Household Size in ZIP Code 15112 (East Pittsburgh, PA): 40.9% Live Alone](household-size-15112.md) — source: <https://www.aptologia.com/us/studies/household-size/15112>
+- [Household Size in ZIP Code 15120 (Homestead, PA): 40.9% Live Alone](household-size-15120.md) — source: <https://www.aptologia.com/us/studies/household-size/15120>
+- [Household Size in ZIP Code 15129 (South Park, PA): 29.1% Live Alone](household-size-15129.md) — source: <https://www.aptologia.com/us/studies/household-size/15129>
+- [Household Size in ZIP Code 15131 (Mckeesport, PA): 46.4% Live Alone](household-size-15131.md) — source: <https://www.aptologia.com/us/studies/household-size/15131>
+- [Household Size in ZIP Code 15132 (Mckeesport, PA): 46.6% Live Alone](household-size-15132.md) — source: <https://www.aptologia.com/us/studies/household-size/15132>
+- [Household Size in ZIP Code 15135 (Mckeesport, PA): 29.0% Live Alone](household-size-15135.md) — source: <https://www.aptologia.com/us/studies/household-size/15135>
+- [Household Size in ZIP Code 15136 (Mc Kees Rocks, PA): 36.1% Live Alone](household-size-15136.md) — source: <https://www.aptologia.com/us/studies/household-size/15136>
+- [Household Size in ZIP Code 15139 (Oakmont, PA): 43.8% Live Alone](household-size-15139.md) — source: <https://www.aptologia.com/us/studies/household-size/15139>
+- [Household Size in ZIP Code 15142 (Presto, PA): 30.5% Live Alone](household-size-15142.md) — source: <https://www.aptologia.com/us/studies/household-size/15142>
+- [Household Size in ZIP Code 15145 (Turtle Creek, PA): 35.6% Live Alone](household-size-15145.md) — source: <https://www.aptologia.com/us/studies/household-size/15145>
+- [Household Size in ZIP Code 15146 (Monroeville, PA): 36.5% Live Alone](household-size-15146.md) — source: <https://www.aptologia.com/us/studies/household-size/15146>
+- [Household Size in ZIP Code 15147 (Verona, PA): 38.7% Live Alone](household-size-15147.md) — source: <https://www.aptologia.com/us/studies/household-size/15147>
+- [Household Size in ZIP Code 15201 (Pittsburgh, PA): 43.3% Live Alone](household-size-15201.md) — source: <https://www.aptologia.com/us/studies/household-size/15201>
+- [Household Size in ZIP Code 15202 (Pittsburgh, PA): 46.4% Live Alone](household-size-15202.md) — source: <https://www.aptologia.com/us/studies/household-size/15202>
+- [Household Size in ZIP Code 15204 (Pittsburgh, PA): 34.0% Live Alone](household-size-15204.md) — source: <https://www.aptologia.com/us/studies/household-size/15204>
+- [Household Size in ZIP Code 15206 (Pittsburgh, PA): 45.5% Live Alone](household-size-15206.md) — source: <https://www.aptologia.com/us/studies/household-size/15206>
+- [Household Size in ZIP Code 15209 (Pittsburgh, PA): 33.3% Live Alone](household-size-15209.md) — source: <https://www.aptologia.com/us/studies/household-size/15209>
+- [Household Size in ZIP Code 15210 (Pittsburgh, PA): 36.3% Live Alone](household-size-15210.md) — source: <https://www.aptologia.com/us/studies/household-size/15210>
+- [Household Size in ZIP Code 15211 (Pittsburgh, PA): 50.9% Live Alone](household-size-15211.md) — source: <https://www.aptologia.com/us/studies/household-size/15211>
+- [Household Size in ZIP Code 15213 (Pittsburgh, PA): 54.7% Live Alone](household-size-15213.md) — source: <https://www.aptologia.com/us/studies/household-size/15213>
+- [Household Size in ZIP Code 15214 (Pittsburgh, PA): 39.0% Live Alone](household-size-15214.md) — source: <https://www.aptologia.com/us/studies/household-size/15214>
+- [Household Size in ZIP Code 15216 (Pittsburgh, PA): 41.5% Live Alone](household-size-15216.md) — source: <https://www.aptologia.com/us/studies/household-size/15216>
+- [Household Size in ZIP Code 15218 (Pittsburgh, PA): 42.8% Live Alone](household-size-15218.md) — source: <https://www.aptologia.com/us/studies/household-size/15218>
+- [Household Size in ZIP Code 15221 (Pittsburgh, PA): 46.1% Live Alone](household-size-15221.md) — source: <https://www.aptologia.com/us/studies/household-size/15221>
+- [Household Size in ZIP Code 15222 (Pittsburgh, PA): 67.9% Live Alone](household-size-15222.md) — source: <https://www.aptologia.com/us/studies/household-size/15222>
+- [Household Size in ZIP Code 15223 (Pittsburgh, PA): 42.7% Live Alone](household-size-15223.md) — source: <https://www.aptologia.com/us/studies/household-size/15223>
+- [Household Size in ZIP Code 15225 (Pittsburgh, PA): 53.0% Live Alone](household-size-15225.md) — source: <https://www.aptologia.com/us/studies/household-size/15225>
+- [Household Size in ZIP Code 15226 (Pittsburgh, PA): 36.5% Live Alone](household-size-15226.md) — source: <https://www.aptologia.com/us/studies/household-size/15226>
+- [Household Size in ZIP Code 15228 (Pittsburgh, PA): 28.6% Live Alone](household-size-15228.md) — source: <https://www.aptologia.com/us/studies/household-size/15228>
+- [Household Size in ZIP Code 15232 (Pittsburgh, PA): 52.5% Live Alone](household-size-15232.md) — source: <https://www.aptologia.com/us/studies/household-size/15232>
+- [Household Size in ZIP Code 15235 (Pittsburgh, PA): 37.5% Live Alone](household-size-15235.md) — source: <https://www.aptologia.com/us/studies/household-size/15235>
+- [Household Size in ZIP Code 15236 (Pittsburgh, PA): 28.5% Live Alone](household-size-15236.md) — source: <https://www.aptologia.com/us/studies/household-size/15236>
+- [Household Size in ZIP Code 15238 (Pittsburgh, PA): 35.8% Live Alone](household-size-15238.md) — source: <https://www.aptologia.com/us/studies/household-size/15238>
+- [Household Size in ZIP Code 15239 (Pittsburgh, PA): 22.3% Live Alone](household-size-15239.md) — source: <https://www.aptologia.com/us/studies/household-size/15239>
+- [Household Size in ZIP Code 15243 (Pittsburgh, PA): 29.6% Live Alone](household-size-15243.md) — source: <https://www.aptologia.com/us/studies/household-size/15243>
+- [Household Size in ZIP Code 15312 (Avella, PA): 25.4% Live Alone](household-size-15312.md) — source: <https://www.aptologia.com/us/studies/household-size/15312>
+- [Household Size in ZIP Code 15317 (Canonsburg, PA): 27.1% Live Alone](household-size-15317.md) — source: <https://www.aptologia.com/us/studies/household-size/15317>
+- [Household Size in ZIP Code 15320 (Carmichaels, PA): 33.9% Live Alone](household-size-15320.md) — source: <https://www.aptologia.com/us/studies/household-size/15320>
+- [Household Size in ZIP Code 15322 (Clarksville, PA): 26.6% Live Alone](household-size-15322.md) — source: <https://www.aptologia.com/us/studies/household-size/15322>
+- [Household Size in ZIP Code 15330 (Eighty Four, PA): 19.0% Live Alone](household-size-15330.md) — source: <https://www.aptologia.com/us/studies/household-size/15330>
+- [Household Size in ZIP Code 15332 (Finleyville, PA): 34.4% Live Alone](household-size-15332.md) — source: <https://www.aptologia.com/us/studies/household-size/15332>
+- [Household Size in ZIP Code 15333 (Fredericktown, PA): 26.1% Live Alone](household-size-15333.md) — source: <https://www.aptologia.com/us/studies/household-size/15333>
+- [Household Size in ZIP Code 15340 (Hickory, PA): 22.4% Live Alone](household-size-15340.md) — source: <https://www.aptologia.com/us/studies/household-size/15340>
+- [Household Size in ZIP Code 15342 (Houston, PA): 29.2% Live Alone](household-size-15342.md) — source: <https://www.aptologia.com/us/studies/household-size/15342>
+- [Household Size in ZIP Code 15345 (Marianna, PA): 30.6% Live Alone](household-size-15345.md) — source: <https://www.aptologia.com/us/studies/household-size/15345>
+- [Household Size in ZIP Code 15357 (Rices Landing, PA): 23.1% Live Alone](household-size-15357.md) — source: <https://www.aptologia.com/us/studies/household-size/15357>
+- [Household Size in ZIP Code 15370 (Waynesburg, PA): 30.7% Live Alone](household-size-15370.md) — source: <https://www.aptologia.com/us/studies/household-size/15370>
+- [Household Size in ZIP Code 15376 (West Alexander, PA): 16.9% Live Alone](household-size-15376.md) — source: <https://www.aptologia.com/us/studies/household-size/15376>
+- [Household Size in ZIP Code 15401 (Uniontown, PA): 39.8% Live Alone](household-size-15401.md) — source: <https://www.aptologia.com/us/studies/household-size/15401>
+- [Household Size in ZIP Code 15419 (California, PA): 33.4% Live Alone](household-size-15419.md) — source: <https://www.aptologia.com/us/studies/household-size/15419>
+- [Household Size in ZIP Code 15423 (Coal Center, PA): 23.5% Live Alone](household-size-15423.md) — source: <https://www.aptologia.com/us/studies/household-size/15423>
+- [Household Size in ZIP Code 15425 (Connellsville, PA): 35.9% Live Alone](household-size-15425.md) — source: <https://www.aptologia.com/us/studies/household-size/15425>
+- [Household Size in ZIP Code 15431 (Dunbar, PA): 24.0% Live Alone](household-size-15431.md) — source: <https://www.aptologia.com/us/studies/household-size/15431>
+- [Household Size in ZIP Code 15438 (Fayette City, PA): 41.5% Live Alone](household-size-15438.md) — source: <https://www.aptologia.com/us/studies/household-size/15438>
+- [Household Size in ZIP Code 15442 (Grindstone, PA): 21.6% Live Alone](household-size-15442.md) — source: <https://www.aptologia.com/us/studies/household-size/15442>
+- [Household Size in ZIP Code 15445 (Hopwood, PA): 46.9% Live Alone](household-size-15445.md) — source: <https://www.aptologia.com/us/studies/household-size/15445>
+- [Household Size in ZIP Code 15458 (Mc Clellandtown, PA): 15.8% Live Alone](household-size-15458.md) — source: <https://www.aptologia.com/us/studies/household-size/15458>
+- [Household Size in ZIP Code 15459 (Markleysburg, PA): 26.8% Live Alone](household-size-15459.md) — source: <https://www.aptologia.com/us/studies/household-size/15459>
+- [Household Size in ZIP Code 15464 (Mill Run, PA): 31.3% Live Alone](household-size-15464.md) — source: <https://www.aptologia.com/us/studies/household-size/15464>
+- [Household Size in ZIP Code 15469 (Normalville, PA): 14.8% Live Alone](household-size-15469.md) — source: <https://www.aptologia.com/us/studies/household-size/15469>
+- [Household Size in ZIP Code 15478 (Smithfield, PA): 26.7% Live Alone](household-size-15478.md) — source: <https://www.aptologia.com/us/studies/household-size/15478>
+- [Household Size in ZIP Code 15479 (Smithton, PA): 19.0% Live Alone](household-size-15479.md) — source: <https://www.aptologia.com/us/studies/household-size/15479>
+- [Household Size in ZIP Code 15480 (Smock, PA): 43.2% Live Alone](household-size-15480.md) — source: <https://www.aptologia.com/us/studies/household-size/15480>
+- [Household Size in ZIP Code 15501 (Somerset, PA): 31.9% Live Alone](household-size-15501.md) — source: <https://www.aptologia.com/us/studies/household-size/15501>
+- [Household Size in ZIP Code 15521 (Alum Bank, PA): 21.9% Live Alone](household-size-15521.md) — source: <https://www.aptologia.com/us/studies/household-size/15521>
+- [Household Size in ZIP Code 15530 (Berlin, PA): 23.2% Live Alone](household-size-15530.md) — source: <https://www.aptologia.com/us/studies/household-size/15530>
+- [Household Size in ZIP Code 15533 (Breezewood, PA): 28.8% Live Alone](household-size-15533.md) — source: <https://www.aptologia.com/us/studies/household-size/15533>
+- [Household Size in ZIP Code 15541 (Friedens, PA): 25.3% Live Alone](household-size-15541.md) — source: <https://www.aptologia.com/us/studies/household-size/15541>
+- [Household Size in ZIP Code 15545 (Hyndman, PA): 28.5% Live Alone](household-size-15545.md) — source: <https://www.aptologia.com/us/studies/household-size/15545>
+- [Household Size in ZIP Code 15550 (Manns Choice, PA): 41.4% Live Alone](household-size-15550.md) — source: <https://www.aptologia.com/us/studies/household-size/15550>
+- [Household Size in ZIP Code 15554 (New Paris, PA): 34.7% Live Alone](household-size-15554.md) — source: <https://www.aptologia.com/us/studies/household-size/15554>
+- [Household Size in ZIP Code 15557 (Rockwood, PA): 25.1% Live Alone](household-size-15557.md) — source: <https://www.aptologia.com/us/studies/household-size/15557>
+- [Household Size in ZIP Code 15559 (Schellsburg, PA): 22.2% Live Alone](household-size-15559.md) — source: <https://www.aptologia.com/us/studies/household-size/15559>
+- [Household Size in ZIP Code 15601 (Greensburg, PA): 34.4% Live Alone](household-size-15601.md) — source: <https://www.aptologia.com/us/studies/household-size/15601>
+- [Household Size in ZIP Code 15610 (Acme, PA): 23.0% Live Alone](household-size-15610.md) — source: <https://www.aptologia.com/us/studies/household-size/15610>
+- [Household Size in ZIP Code 15626 (Delmont, PA): 40.0% Live Alone](household-size-15626.md) — source: <https://www.aptologia.com/us/studies/household-size/15626>
+- [Household Size in ZIP Code 15627 (Derry, PA): 36.6% Live Alone](household-size-15627.md) — source: <https://www.aptologia.com/us/studies/household-size/15627>
+- [Household Size in ZIP Code 15632 (Export, PA): 27.6% Live Alone](household-size-15632.md) — source: <https://www.aptologia.com/us/studies/household-size/15632>
+- [Household Size in ZIP Code 15637 (Herminie, PA): 16.8% Live Alone](household-size-15637.md) — source: <https://www.aptologia.com/us/studies/household-size/15637>
+- [Household Size in ZIP Code 15639 (Hunker, PA): 19.2% Live Alone](household-size-15639.md) — source: <https://www.aptologia.com/us/studies/household-size/15639>
+- [Household Size in ZIP Code 15650 (Latrobe, PA): 35.8% Live Alone](household-size-15650.md) — source: <https://www.aptologia.com/us/studies/household-size/15650>
+- [Household Size in ZIP Code 15658 (Ligonier, PA): 32.4% Live Alone](household-size-15658.md) — source: <https://www.aptologia.com/us/studies/household-size/15658>
+- [Household Size in ZIP Code 15668 (Murrysville, PA): 20.1% Live Alone](household-size-15668.md) — source: <https://www.aptologia.com/us/studies/household-size/15668>
+- [Household Size in ZIP Code 15670 (New Alexandria, PA): 21.7% Live Alone](household-size-15670.md) — source: <https://www.aptologia.com/us/studies/household-size/15670>
+- [Household Size in ZIP Code 15672 (New Stanton, PA): 35.6% Live Alone](household-size-15672.md) — source: <https://www.aptologia.com/us/studies/household-size/15672>
+- [Household Size in ZIP Code 15679 (Ruffs Dale, PA): 41.7% Live Alone](household-size-15679.md) — source: <https://www.aptologia.com/us/studies/household-size/15679>
+- [Household Size in ZIP Code 15681 (Saltsburg, PA): 24.5% Live Alone](household-size-15681.md) — source: <https://www.aptologia.com/us/studies/household-size/15681>
+- [Household Size in ZIP Code 15687 (Stahlstown, PA): 30.6% Live Alone](household-size-15687.md) — source: <https://www.aptologia.com/us/studies/household-size/15687>
+- [Household Size in ZIP Code 15697 (Youngwood, PA): 37.3% Live Alone](household-size-15697.md) — source: <https://www.aptologia.com/us/studies/household-size/15697>
+- [Household Size in ZIP Code 15717 (Blairsville, PA): 29.7% Live Alone](household-size-15717.md) — source: <https://www.aptologia.com/us/studies/household-size/15717>
+- [Household Size in ZIP Code 15722 (Carrolltown, PA): 28.8% Live Alone](household-size-15722.md) — source: <https://www.aptologia.com/us/studies/household-size/15722>
+- [Household Size in ZIP Code 15724 (Cherry Tree, PA): 24.2% Live Alone](household-size-15724.md) — source: <https://www.aptologia.com/us/studies/household-size/15724>
+- [Household Size in ZIP Code 15732 (Creekside, PA): 18.0% Live Alone](household-size-15732.md) — source: <https://www.aptologia.com/us/studies/household-size/15732>
+- [Household Size in ZIP Code 15747 (Home, PA): 24.2% Live Alone](household-size-15747.md) — source: <https://www.aptologia.com/us/studies/household-size/15747>
+- [Household Size in ZIP Code 15757 (Mahaffey, PA): 29.4% Live Alone](household-size-15757.md) — source: <https://www.aptologia.com/us/studies/household-size/15757>
+- [Household Size in ZIP Code 15765 (Penn Run, PA): 22.1% Live Alone](household-size-15765.md) — source: <https://www.aptologia.com/us/studies/household-size/15765>
+- [Household Size in ZIP Code 15774 (Shelocta, PA): 30.4% Live Alone](household-size-15774.md) — source: <https://www.aptologia.com/us/studies/household-size/15774>
+- [Household Size in ZIP Code 15801 (Du Bois, PA): 32.4% Live Alone](household-size-15801.md) — source: <https://www.aptologia.com/us/studies/household-size/15801>
+- [Household Size in ZIP Code 15823 (Brockport, PA): 34.7% Live Alone](household-size-15823.md) — source: <https://www.aptologia.com/us/studies/household-size/15823>
+- [Household Size in ZIP Code 15825 (Brookville, PA): 31.7% Live Alone](household-size-15825.md) — source: <https://www.aptologia.com/us/studies/household-size/15825>
+- [Household Size in ZIP Code 15834 (Emporium, PA): 36.3% Live Alone](household-size-15834.md) — source: <https://www.aptologia.com/us/studies/household-size/15834>
+- [Household Size in ZIP Code 15845 (Johnsonburg, PA): 37.5% Live Alone](household-size-15845.md) — source: <https://www.aptologia.com/us/studies/household-size/15845>
+- [Household Size in ZIP Code 15849 (Penfield, PA): 25.9% Live Alone](household-size-15849.md) — source: <https://www.aptologia.com/us/studies/household-size/15849>
+- [Household Size in ZIP Code 15857 (Saint Marys, PA): 35.0% Live Alone](household-size-15857.md) — source: <https://www.aptologia.com/us/studies/household-size/15857>
+- [Household Size in ZIP Code 15860 (Sigel, PA): 27.4% Live Alone](household-size-15860.md) — source: <https://www.aptologia.com/us/studies/household-size/15860>
+- [Household Size in ZIP Code 15864 (Summerville, PA): 23.2% Live Alone](household-size-15864.md) — source: <https://www.aptologia.com/us/studies/household-size/15864>
+- [Household Size in ZIP Code 15901 (Johnstown, PA): 67.6% Live Alone](household-size-15901.md) — source: <https://www.aptologia.com/us/studies/household-size/15901>
+- [Household Size in ZIP Code 15902 (Johnstown, PA): 37.0% Live Alone](household-size-15902.md) — source: <https://www.aptologia.com/us/studies/household-size/15902>
+- [Household Size in ZIP Code 15905 (Johnstown, PA): 34.5% Live Alone](household-size-15905.md) — source: <https://www.aptologia.com/us/studies/household-size/15905>
+- [Household Size in ZIP Code 15909 (Johnstown, PA): 30.9% Live Alone](household-size-15909.md) — source: <https://www.aptologia.com/us/studies/household-size/15909>
+- [Household Size in ZIP Code 15928 (Davidsville, PA): 31.2% Live Alone](household-size-15928.md) — source: <https://www.aptologia.com/us/studies/household-size/15928>
+- [Household Size in ZIP Code 15931 (Ebensburg, PA): 41.3% Live Alone](household-size-15931.md) — source: <https://www.aptologia.com/us/studies/household-size/15931>
+- [Household Size in ZIP Code 15935 (Hollsopple, PA): 25.6% Live Alone](household-size-15935.md) — source: <https://www.aptologia.com/us/studies/household-size/15935>
+- [Household Size in ZIP Code 15938 (Lilly, PA): 26.0% Live Alone](household-size-15938.md) — source: <https://www.aptologia.com/us/studies/household-size/15938>
+- [Household Size in ZIP Code 15940 (Loretto, PA): 31.9% Live Alone](household-size-15940.md) — source: <https://www.aptologia.com/us/studies/household-size/15940>
+- [Household Size in ZIP Code 15943 (Nanty Glo, PA): 26.3% Live Alone](household-size-15943.md) — source: <https://www.aptologia.com/us/studies/household-size/15943>
+- [Household Size in ZIP Code 15946 (Portage, PA): 35.4% Live Alone](household-size-15946.md) — source: <https://www.aptologia.com/us/studies/household-size/15946>
+- [Household Size in ZIP Code 15956 (South Fork, PA): 35.6% Live Alone](household-size-15956.md) — source: <https://www.aptologia.com/us/studies/household-size/15956>
+- [Household Size in ZIP Code 15958 (Summerhill, PA): 21.8% Live Alone](household-size-15958.md) — source: <https://www.aptologia.com/us/studies/household-size/15958>
+- [Household Size in ZIP Code 15963 (Windber, PA): 30.0% Live Alone](household-size-15963.md) — source: <https://www.aptologia.com/us/studies/household-size/15963>
+- [Household Size in ZIP Code 16023 (Cabot, PA): 28.5% Live Alone](household-size-16023.md) — source: <https://www.aptologia.com/us/studies/household-size/16023>
+- [Household Size in ZIP Code 16025 (Chicora, PA): 27.7% Live Alone](household-size-16025.md) — source: <https://www.aptologia.com/us/studies/household-size/16025>
+- [Household Size in ZIP Code 16033 (Evans City, PA): 24.3% Live Alone](household-size-16033.md) — source: <https://www.aptologia.com/us/studies/household-size/16033>
+- [Household Size in ZIP Code 16037 (Harmony, PA): 17.5% Live Alone](household-size-16037.md) — source: <https://www.aptologia.com/us/studies/household-size/16037>
+- [Household Size in ZIP Code 16046 (Mars, PA): 22.4% Live Alone](household-size-16046.md) — source: <https://www.aptologia.com/us/studies/household-size/16046>
+- [Household Size in ZIP Code 16049 (Parker, PA): 30.3% Live Alone](household-size-16049.md) — source: <https://www.aptologia.com/us/studies/household-size/16049>
+- [Household Size in ZIP Code 16051 (Portersville, PA): 26.5% Live Alone](household-size-16051.md) — source: <https://www.aptologia.com/us/studies/household-size/16051>
+- [Household Size in ZIP Code 16053 (Renfrew, PA): 30.1% Live Alone](household-size-16053.md) — source: <https://www.aptologia.com/us/studies/household-size/16053>
+- [Household Size in ZIP Code 16055 (Sarver, PA): 23.3% Live Alone](household-size-16055.md) — source: <https://www.aptologia.com/us/studies/household-size/16055>
+- [Household Size in ZIP Code 16057 (Slippery Rock, PA): 32.2% Live Alone](household-size-16057.md) — source: <https://www.aptologia.com/us/studies/household-size/16057>
+- [Household Size in ZIP Code 16061 (West Sunbury, PA): 25.8% Live Alone](household-size-16061.md) — source: <https://www.aptologia.com/us/studies/household-size/16061>
+- [Household Size in ZIP Code 16066 (Cranberry Township, PA): 27.4% Live Alone](household-size-16066.md) — source: <https://www.aptologia.com/us/studies/household-size/16066>
+- [Household Size in ZIP Code 16102 (New Castle, PA): 33.2% Live Alone](household-size-16102.md) — source: <https://www.aptologia.com/us/studies/household-size/16102>
+- [Household Size in ZIP Code 16105 (New Castle, PA): 35.5% Live Alone](household-size-16105.md) — source: <https://www.aptologia.com/us/studies/household-size/16105>
+- [Household Size in ZIP Code 16112 (Bessemer, PA): 29.7% Live Alone](household-size-16112.md) — source: <https://www.aptologia.com/us/studies/household-size/16112>
+- [Household Size in ZIP Code 16116 (Edinburg, PA): 24.4% Live Alone](household-size-16116.md) — source: <https://www.aptologia.com/us/studies/household-size/16116>
+- [Household Size in ZIP Code 16117 (Ellwood City, PA): 30.6% Live Alone](household-size-16117.md) — source: <https://www.aptologia.com/us/studies/household-size/16117>
+- [Household Size in ZIP Code 16121 (Farrell, PA): 40.9% Live Alone](household-size-16121.md) — source: <https://www.aptologia.com/us/studies/household-size/16121>
+- [Household Size in ZIP Code 16124 (Fredonia, PA): 26.4% Live Alone](household-size-16124.md) — source: <https://www.aptologia.com/us/studies/household-size/16124>
+- [Household Size in ZIP Code 16130 (Hadley, PA): 26.4% Live Alone](household-size-16130.md) — source: <https://www.aptologia.com/us/studies/household-size/16130>
+- [Household Size in ZIP Code 16133 (Jackson Center, PA): 13.9% Live Alone](household-size-16133.md) — source: <https://www.aptologia.com/us/studies/household-size/16133>
+- [Household Size in ZIP Code 16134 (Jamestown, PA): 26.2% Live Alone](household-size-16134.md) — source: <https://www.aptologia.com/us/studies/household-size/16134>
+- [Household Size in ZIP Code 16141 (New Galilee, PA): 19.9% Live Alone](household-size-16141.md) — source: <https://www.aptologia.com/us/studies/household-size/16141>
+- [Household Size in ZIP Code 16142 (New Wilmington, PA): 25.9% Live Alone](household-size-16142.md) — source: <https://www.aptologia.com/us/studies/household-size/16142>
+- [Household Size in ZIP Code 16145 (Sandy Lake, PA): 22.5% Live Alone](household-size-16145.md) — source: <https://www.aptologia.com/us/studies/household-size/16145>
+- [Household Size in ZIP Code 16148 (Hermitage, PA): 37.3% Live Alone](household-size-16148.md) — source: <https://www.aptologia.com/us/studies/household-size/16148>
+- [Household Size in ZIP Code 16154 (Transfer, PA): 28.7% Live Alone](household-size-16154.md) — source: <https://www.aptologia.com/us/studies/household-size/16154>
+- [Household Size in ZIP Code 16156 (Volant, PA): 24.8% Live Alone](household-size-16156.md) — source: <https://www.aptologia.com/us/studies/household-size/16156>
+- [Household Size in ZIP Code 16157 (Wampum, PA): 33.7% Live Alone](household-size-16157.md) — source: <https://www.aptologia.com/us/studies/household-size/16157>
+- [Household Size in ZIP Code 16201 (Kittanning, PA): 26.9% Live Alone](household-size-16201.md) — source: <https://www.aptologia.com/us/studies/household-size/16201>
+- [Household Size in ZIP Code 16214 (Clarion, PA): 32.8% Live Alone](household-size-16214.md) — source: <https://www.aptologia.com/us/studies/household-size/16214>
+- [Household Size in ZIP Code 16226 (Ford City, PA): 33.6% Live Alone](household-size-16226.md) — source: <https://www.aptologia.com/us/studies/household-size/16226>
+- [Household Size in ZIP Code 16232 (Knox, PA): 24.8% Live Alone](household-size-16232.md) — source: <https://www.aptologia.com/us/studies/household-size/16232>
+- [Household Size in ZIP Code 16240 (Mayport, PA): 23.1% Live Alone](household-size-16240.md) — source: <https://www.aptologia.com/us/studies/household-size/16240>
+- [Household Size in ZIP Code 16242 (New Bethlehem, PA): 28.3% Live Alone](household-size-16242.md) — source: <https://www.aptologia.com/us/studies/household-size/16242>
+- [Household Size in ZIP Code 16248 (Rimersburg, PA): 27.3% Live Alone](household-size-16248.md) — source: <https://www.aptologia.com/us/studies/household-size/16248>
+- [Household Size in ZIP Code 16254 (Shippenville, PA): 32.5% Live Alone](household-size-16254.md) — source: <https://www.aptologia.com/us/studies/household-size/16254>
+- [Household Size in ZIP Code 16255 (Sligo, PA): 31.5% Live Alone](household-size-16255.md) — source: <https://www.aptologia.com/us/studies/household-size/16255>
+- [Household Size in ZIP Code 16259 (Templeton, PA): 26.0% Live Alone](household-size-16259.md) — source: <https://www.aptologia.com/us/studies/household-size/16259>
+- [Household Size in ZIP Code 16301 (Oil City, PA): 30.0% Live Alone](household-size-16301.md) — source: <https://www.aptologia.com/us/studies/household-size/16301>
+- [Household Size in ZIP Code 16316 (Conneaut Lake, PA): 34.7% Live Alone](household-size-16316.md) — source: <https://www.aptologia.com/us/studies/household-size/16316>
+- [Household Size in ZIP Code 16317 (Cooperstown, PA): 27.0% Live Alone](household-size-16317.md) — source: <https://www.aptologia.com/us/studies/household-size/16317>
+- [Household Size in ZIP Code 16323 (Franklin, PA): 30.3% Live Alone](household-size-16323.md) — source: <https://www.aptologia.com/us/studies/household-size/16323>
+- [Household Size in ZIP Code 16335 (Meadville, PA): 31.7% Live Alone](household-size-16335.md) — source: <https://www.aptologia.com/us/studies/household-size/16335>
+- [Household Size in ZIP Code 16340 (Pittsfield, PA): 26.2% Live Alone](household-size-16340.md) — source: <https://www.aptologia.com/us/studies/household-size/16340>
+- [Household Size in ZIP Code 16342 (Polk, PA): 38.9% Live Alone](household-size-16342.md) — source: <https://www.aptologia.com/us/studies/household-size/16342>
+- [Household Size in ZIP Code 16346 (Seneca, PA): 38.9% Live Alone](household-size-16346.md) — source: <https://www.aptologia.com/us/studies/household-size/16346>
+- [Household Size in ZIP Code 16351 (Tidioute, PA): 42.9% Live Alone](household-size-16351.md) — source: <https://www.aptologia.com/us/studies/household-size/16351>
+- [Household Size in ZIP Code 16353 (Tionesta, PA): 40.8% Live Alone](household-size-16353.md) — source: <https://www.aptologia.com/us/studies/household-size/16353>
+- [Household Size in ZIP Code 16354 (Titusville, PA): 36.9% Live Alone](household-size-16354.md) — source: <https://www.aptologia.com/us/studies/household-size/16354>
+- [Household Size in ZIP Code 16364 (Venus, PA): 21.3% Live Alone](household-size-16364.md) — source: <https://www.aptologia.com/us/studies/household-size/16364>
+- [Household Size in ZIP Code 16365 (Warren, PA): 36.2% Live Alone](household-size-16365.md) — source: <https://www.aptologia.com/us/studies/household-size/16365>
+- [Household Size in ZIP Code 16373 (Emlenton, PA): 29.8% Live Alone](household-size-16373.md) — source: <https://www.aptologia.com/us/studies/household-size/16373>
+- [Household Size in ZIP Code 16401 (Albion, PA): 30.8% Live Alone](household-size-16401.md) — source: <https://www.aptologia.com/us/studies/household-size/16401>
+- [Household Size in ZIP Code 16406 (Conneautville, PA): 18.9% Live Alone](household-size-16406.md) — source: <https://www.aptologia.com/us/studies/household-size/16406>
+- [Household Size in ZIP Code 16407 (Corry, PA): 37.6% Live Alone](household-size-16407.md) — source: <https://www.aptologia.com/us/studies/household-size/16407>
+- [Household Size in ZIP Code 16410 (Cranesville, PA): 11.8% Live Alone](household-size-16410.md) — source: <https://www.aptologia.com/us/studies/household-size/16410>
+- [Household Size in ZIP Code 16415 (Fairview, PA): 16.6% Live Alone](household-size-16415.md) — source: <https://www.aptologia.com/us/studies/household-size/16415>
+- [Household Size in ZIP Code 16417 (Girard, PA): 20.3% Live Alone](household-size-16417.md) — source: <https://www.aptologia.com/us/studies/household-size/16417>
+- [Household Size in ZIP Code 16423 (Lake City, PA): 32.5% Live Alone](household-size-16423.md) — source: <https://www.aptologia.com/us/studies/household-size/16423>
+- [Household Size in ZIP Code 16426 (Mc Kean, PA): 27.1% Live Alone](household-size-16426.md) — source: <https://www.aptologia.com/us/studies/household-size/16426>
+- [Household Size in ZIP Code 16434 (Spartansburg, PA): 21.2% Live Alone](household-size-16434.md) — source: <https://www.aptologia.com/us/studies/household-size/16434>
+- [Household Size in ZIP Code 16435 (Springboro, PA): 21.2% Live Alone](household-size-16435.md) — source: <https://www.aptologia.com/us/studies/household-size/16435>
+- [Household Size in ZIP Code 16438 (Union City, PA): 23.4% Live Alone](household-size-16438.md) — source: <https://www.aptologia.com/us/studies/household-size/16438>
+- [Household Size in ZIP Code 16442 (Wattsburg, PA): 23.2% Live Alone](household-size-16442.md) — source: <https://www.aptologia.com/us/studies/household-size/16442>
+- [Household Size in ZIP Code 16501 (Erie, PA): 81.9% Live Alone](household-size-16501.md) — source: <https://www.aptologia.com/us/studies/household-size/16501>
+- [Household Size in ZIP Code 16503 (Erie, PA): 35.9% Live Alone](household-size-16503.md) — source: <https://www.aptologia.com/us/studies/household-size/16503>
+- [Household Size in ZIP Code 16505 (Erie, PA): 41.9% Live Alone](household-size-16505.md) — source: <https://www.aptologia.com/us/studies/household-size/16505>
+- [Household Size in ZIP Code 16508 (Erie, PA): 35.9% Live Alone](household-size-16508.md) — source: <https://www.aptologia.com/us/studies/household-size/16508>
+- [Household Size in ZIP Code 16509 (Erie, PA): 33.2% Live Alone](household-size-16509.md) — source: <https://www.aptologia.com/us/studies/household-size/16509>
+- [Household Size in ZIP Code 16510 (Erie, PA): 29.2% Live Alone](household-size-16510.md) — source: <https://www.aptologia.com/us/studies/household-size/16510>
+- [Household Size in ZIP Code 16601 (Altoona, PA): 34.2% Live Alone](household-size-16601.md) — source: <https://www.aptologia.com/us/studies/household-size/16601>
+- [Household Size in ZIP Code 16602 (Altoona, PA): 35.7% Live Alone](household-size-16602.md) — source: <https://www.aptologia.com/us/studies/household-size/16602>
+- [Household Size in ZIP Code 16613 (Ashville, PA): 34.9% Live Alone](household-size-16613.md) — source: <https://www.aptologia.com/us/studies/household-size/16613>
+- [Household Size in ZIP Code 16625 (Claysburg, PA): 33.0% Live Alone](household-size-16625.md) — source: <https://www.aptologia.com/us/studies/household-size/16625>
+- [Household Size in ZIP Code 16635 (Duncansville, PA): 31.2% Live Alone](household-size-16635.md) — source: <https://www.aptologia.com/us/studies/household-size/16635>
+- [Household Size in ZIP Code 16637 (East Freedom, PA): 40.7% Live Alone](household-size-16637.md) — source: <https://www.aptologia.com/us/studies/household-size/16637>
+- [Household Size in ZIP Code 16639 (Fallentimber, PA): 24.2% Live Alone](household-size-16639.md) — source: <https://www.aptologia.com/us/studies/household-size/16639>
+- [Household Size in ZIP Code 16646 (Hastings, PA): 35.3% Live Alone](household-size-16646.md) — source: <https://www.aptologia.com/us/studies/household-size/16646>
+- [Household Size in ZIP Code 16648 (Hollidaysburg, PA): 32.1% Live Alone](household-size-16648.md) — source: <https://www.aptologia.com/us/studies/household-size/16648>
+- [Household Size in ZIP Code 16651 (Houtzdale, PA): 28.5% Live Alone](household-size-16651.md) — source: <https://www.aptologia.com/us/studies/household-size/16651>
+- [Household Size in ZIP Code 16655 (Imler, PA): 26.1% Live Alone](household-size-16655.md) — source: <https://www.aptologia.com/us/studies/household-size/16655>
+- [Household Size in ZIP Code 16664 (New Enterprise, PA): 17.5% Live Alone](household-size-16664.md) — source: <https://www.aptologia.com/us/studies/household-size/16664>
+- [Household Size in ZIP Code 16666 (Osceola Mills, PA): 30.5% Live Alone](household-size-16666.md) — source: <https://www.aptologia.com/us/studies/household-size/16666>
+- [Household Size in ZIP Code 16667 (Osterburg, PA): 24.3% Live Alone](household-size-16667.md) — source: <https://www.aptologia.com/us/studies/household-size/16667>
+- [Household Size in ZIP Code 16669 (Petersburg, PA): 26.4% Live Alone](household-size-16669.md) — source: <https://www.aptologia.com/us/studies/household-size/16669>
+- [Household Size in ZIP Code 16673 (Roaring Spring, PA): 28.6% Live Alone](household-size-16673.md) — source: <https://www.aptologia.com/us/studies/household-size/16673>
+- [Household Size in ZIP Code 16686 (Tyrone, PA): 33.0% Live Alone](household-size-16686.md) — source: <https://www.aptologia.com/us/studies/household-size/16686>
+- [Household Size in ZIP Code 16701 (Bradford, PA): 31.3% Live Alone](household-size-16701.md) — source: <https://www.aptologia.com/us/studies/household-size/16701>
+- [Household Size in ZIP Code 16735 (Kane, PA): 30.4% Live Alone](household-size-16735.md) — source: <https://www.aptologia.com/us/studies/household-size/16735>
+- [Household Size in ZIP Code 16743 (Port Allegany, PA): 27.6% Live Alone](household-size-16743.md) — source: <https://www.aptologia.com/us/studies/household-size/16743>
+- [Household Size in ZIP Code 16746 (Roulette, PA): 29.3% Live Alone](household-size-16746.md) — source: <https://www.aptologia.com/us/studies/household-size/16746>
+- [Household Size in ZIP Code 16749 (Smethport, PA): 30.5% Live Alone](household-size-16749.md) — source: <https://www.aptologia.com/us/studies/household-size/16749>
+- [Household Size in ZIP Code 16801 (State College, PA): 39.2% Live Alone](household-size-16801.md) — source: <https://www.aptologia.com/us/studies/household-size/16801>
+- [Household Size in ZIP Code 16803 (State College, PA): 36.3% Live Alone](household-size-16803.md) — source: <https://www.aptologia.com/us/studies/household-size/16803>
+- [Household Size in ZIP Code 16823 (Bellefonte, PA): 35.8% Live Alone](household-size-16823.md) — source: <https://www.aptologia.com/us/studies/household-size/16823>
+- [Household Size in ZIP Code 16828 (Centre Hall, PA): 17.3% Live Alone](household-size-16828.md) — source: <https://www.aptologia.com/us/studies/household-size/16828>
+- [Household Size in ZIP Code 16838 (Grampian, PA): 25.5% Live Alone](household-size-16838.md) — source: <https://www.aptologia.com/us/studies/household-size/16838>
+- [Household Size in ZIP Code 16841 (Howard, PA): 25.6% Live Alone](household-size-16841.md) — source: <https://www.aptologia.com/us/studies/household-size/16841>
+- [Household Size in ZIP Code 16844 (Julian, PA): 20.7% Live Alone](household-size-16844.md) — source: <https://www.aptologia.com/us/studies/household-size/16844>
+- [Household Size in ZIP Code 16865 (Pennsylvania Furnace, PA): 37.8% Live Alone](household-size-16865.md) — source: <https://www.aptologia.com/us/studies/household-size/16865>
+- [Household Size in ZIP Code 16866 (Philipsburg, PA): 41.8% Live Alone](household-size-16866.md) — source: <https://www.aptologia.com/us/studies/household-size/16866>
+- [Household Size in ZIP Code 16875 (Spring Mills, PA): 22.5% Live Alone](household-size-16875.md) — source: <https://www.aptologia.com/us/studies/household-size/16875>
+- [Household Size in ZIP Code 16878 (West Decatur, PA): 26.1% Live Alone](household-size-16878.md) — source: <https://www.aptologia.com/us/studies/household-size/16878>
+- [Household Size in ZIP Code 16912 (Blossburg, PA): 21.3% Live Alone](household-size-16912.md) — source: <https://www.aptologia.com/us/studies/household-size/16912>
+- [Household Size in ZIP Code 16914 (Columbia Cross Roads, PA): 16.2% Live Alone](household-size-16914.md) — source: <https://www.aptologia.com/us/studies/household-size/16914>
+- [Household Size in ZIP Code 16915 (Coudersport, PA): 28.4% Live Alone](household-size-16915.md) — source: <https://www.aptologia.com/us/studies/household-size/16915>
+- [Household Size in ZIP Code 16920 (Elkland, PA): 29.1% Live Alone](household-size-16920.md) — source: <https://www.aptologia.com/us/studies/household-size/16920>
+- [Household Size in ZIP Code 16922 (Galeton, PA): 30.5% Live Alone](household-size-16922.md) — source: <https://www.aptologia.com/us/studies/household-size/16922>
+- [Household Size in ZIP Code 16925 (Gillett, PA): 28.5% Live Alone](household-size-16925.md) — source: <https://www.aptologia.com/us/studies/household-size/16925>
+- [Household Size in ZIP Code 16929 (Lawrenceville, PA): 24.9% Live Alone](household-size-16929.md) — source: <https://www.aptologia.com/us/studies/household-size/16929>
+- [Household Size in ZIP Code 16946 (Tioga, PA): 28.0% Live Alone](household-size-16946.md) — source: <https://www.aptologia.com/us/studies/household-size/16946>
+- [Household Size in ZIP Code 16947 (Troy, PA): 29.5% Live Alone](household-size-16947.md) — source: <https://www.aptologia.com/us/studies/household-size/16947>
+- [Household Size in ZIP Code 16948 (Ulysses, PA): 30.8% Live Alone](household-size-16948.md) — source: <https://www.aptologia.com/us/studies/household-size/16948>
+- [Household Size in ZIP Code 17003 (Annville, PA): 25.0% Live Alone](household-size-17003.md) — source: <https://www.aptologia.com/us/studies/household-size/17003>
+- [Household Size in ZIP Code 17004 (Belleville, PA): 20.3% Live Alone](household-size-17004.md) — source: <https://www.aptologia.com/us/studies/household-size/17004>
+- [Household Size in ZIP Code 17009 (Burnham, PA): 31.6% Live Alone](household-size-17009.md) — source: <https://www.aptologia.com/us/studies/household-size/17009>
+- [Household Size in ZIP Code 17011 (Camp Hill, PA): 28.9% Live Alone](household-size-17011.md) — source: <https://www.aptologia.com/us/studies/household-size/17011>
+- [Household Size in ZIP Code 17013 (Carlisle, PA): 39.3% Live Alone](household-size-17013.md) — source: <https://www.aptologia.com/us/studies/household-size/17013>
+- [Household Size in ZIP Code 17017 (Dalmatia, PA): 31.3% Live Alone](household-size-17017.md) — source: <https://www.aptologia.com/us/studies/household-size/17017>
+- [Household Size in ZIP Code 17020 (Duncannon, PA): 27.0% Live Alone](household-size-17020.md) — source: <https://www.aptologia.com/us/studies/household-size/17020>
+- [Household Size in ZIP Code 17022 (Elizabethtown, PA): 29.4% Live Alone](household-size-17022.md) — source: <https://www.aptologia.com/us/studies/household-size/17022>
+- [Household Size in ZIP Code 17023 (Elizabethville, PA): 25.4% Live Alone](household-size-17023.md) — source: <https://www.aptologia.com/us/studies/household-size/17023>
+- [Household Size in ZIP Code 17025 (Enola, PA): 34.0% Live Alone](household-size-17025.md) — source: <https://www.aptologia.com/us/studies/household-size/17025>
+- [Household Size in ZIP Code 17026 (Fredericksburg, PA): 12.8% Live Alone](household-size-17026.md) — source: <https://www.aptologia.com/us/studies/household-size/17026>
+- [Household Size in ZIP Code 17032 (Halifax, PA): 25.7% Live Alone](household-size-17032.md) — source: <https://www.aptologia.com/us/studies/household-size/17032>
+- [Household Size in ZIP Code 17034 (Highspire, PA): 40.0% Live Alone](household-size-17034.md) — source: <https://www.aptologia.com/us/studies/household-size/17034>
+- [Household Size in ZIP Code 17040 (Landisburg, PA): 22.4% Live Alone](household-size-17040.md) — source: <https://www.aptologia.com/us/studies/household-size/17040>
+- [Household Size in ZIP Code 17042 (Lebanon, PA): 28.6% Live Alone](household-size-17042.md) — source: <https://www.aptologia.com/us/studies/household-size/17042>
+- [Household Size in ZIP Code 17043 (Lemoyne, PA): 49.5% Live Alone](household-size-17043.md) — source: <https://www.aptologia.com/us/studies/household-size/17043>
+- [Household Size in ZIP Code 17044 (Lewistown, PA): 34.9% Live Alone](household-size-17044.md) — source: <https://www.aptologia.com/us/studies/household-size/17044>
+- [Household Size in ZIP Code 17046 (Lebanon, PA): 25.7% Live Alone](household-size-17046.md) — source: <https://www.aptologia.com/us/studies/household-size/17046>
+- [Household Size in ZIP Code 17047 (Loysville, PA): 21.8% Live Alone](household-size-17047.md) — source: <https://www.aptologia.com/us/studies/household-size/17047>
+- [Household Size in ZIP Code 17049 (Mc Alisterville, PA): 21.6% Live Alone](household-size-17049.md) — source: <https://www.aptologia.com/us/studies/household-size/17049>
+- [Household Size in ZIP Code 17050 (Mechanicsburg, PA): 22.1% Live Alone](household-size-17050.md) — source: <https://www.aptologia.com/us/studies/household-size/17050>
+- [Household Size in ZIP Code 17052 (Mapleton Depot, PA): 25.4% Live Alone](household-size-17052.md) — source: <https://www.aptologia.com/us/studies/household-size/17052>
+- [Household Size in ZIP Code 17055 (Mechanicsburg, PA): 31.6% Live Alone](household-size-17055.md) — source: <https://www.aptologia.com/us/studies/household-size/17055>
+- [Household Size in ZIP Code 17058 (Mifflin, PA): 32.3% Live Alone](household-size-17058.md) — source: <https://www.aptologia.com/us/studies/household-size/17058>
+- [Household Size in ZIP Code 17059 (Mifflintown, PA): 22.4% Live Alone](household-size-17059.md) — source: <https://www.aptologia.com/us/studies/household-size/17059>
+- [Household Size in ZIP Code 17061 (Millersburg, PA): 36.2% Live Alone](household-size-17061.md) — source: <https://www.aptologia.com/us/studies/household-size/17061>
+- [Household Size in ZIP Code 17063 (Milroy, PA): 21.1% Live Alone](household-size-17063.md) — source: <https://www.aptologia.com/us/studies/household-size/17063>
+- [Household Size in ZIP Code 17065 (Mount Holly Springs, PA): 17.5% Live Alone](household-size-17065.md) — source: <https://www.aptologia.com/us/studies/household-size/17065>
+- [Household Size in ZIP Code 17067 (Myerstown, PA): 25.3% Live Alone](household-size-17067.md) — source: <https://www.aptologia.com/us/studies/household-size/17067>
+- [Household Size in ZIP Code 17070 (New Cumberland, PA): 32.0% Live Alone](household-size-17070.md) — source: <https://www.aptologia.com/us/studies/household-size/17070>
+- [Household Size in ZIP Code 17078 (Palmyra, PA): 28.1% Live Alone](household-size-17078.md) — source: <https://www.aptologia.com/us/studies/household-size/17078>
+- [Household Size in ZIP Code 17082 (Port Royal, PA): 21.2% Live Alone](household-size-17082.md) — source: <https://www.aptologia.com/us/studies/household-size/17082>
+- [Household Size in ZIP Code 17084 (Reedsville, PA): 24.9% Live Alone](household-size-17084.md) — source: <https://www.aptologia.com/us/studies/household-size/17084>
+- [Household Size in ZIP Code 17087 (Richland, PA): 21.0% Live Alone](household-size-17087.md) — source: <https://www.aptologia.com/us/studies/household-size/17087>
+- [Household Size in ZIP Code 17090 (Shermans Dale, PA): 26.4% Live Alone](household-size-17090.md) — source: <https://www.aptologia.com/us/studies/household-size/17090>
+- [Household Size in ZIP Code 17098 (Williamstown, PA): 27.8% Live Alone](household-size-17098.md) — source: <https://www.aptologia.com/us/studies/household-size/17098>
+- [Household Size in ZIP Code 17101 (Harrisburg, PA): 77.9% Live Alone](household-size-17101.md) — source: <https://www.aptologia.com/us/studies/household-size/17101>
+- [Household Size in ZIP Code 17104 (Harrisburg, PA): 33.8% Live Alone](household-size-17104.md) — source: <https://www.aptologia.com/us/studies/household-size/17104>
+- [Household Size in ZIP Code 17109 (Harrisburg, PA): 31.3% Live Alone](household-size-17109.md) — source: <https://www.aptologia.com/us/studies/household-size/17109>
+- [Household Size in ZIP Code 17110 (Harrisburg, PA): 33.7% Live Alone](household-size-17110.md) — source: <https://www.aptologia.com/us/studies/household-size/17110>
+- [Household Size in ZIP Code 17112 (Harrisburg, PA): 21.8% Live Alone](household-size-17112.md) — source: <https://www.aptologia.com/us/studies/household-size/17112>
+- [Household Size in ZIP Code 17201 (Chambersburg, PA): 37.3% Live Alone](household-size-17201.md) — source: <https://www.aptologia.com/us/studies/household-size/17201>
+- [Household Size in ZIP Code 17202 (Chambersburg, PA): 19.8% Live Alone](household-size-17202.md) — source: <https://www.aptologia.com/us/studies/household-size/17202>
+- [Household Size in ZIP Code 17222 (Fayetteville, PA): 29.3% Live Alone](household-size-17222.md) — source: <https://www.aptologia.com/us/studies/household-size/17222>
+- [Household Size in ZIP Code 17225 (Greencastle, PA): 24.8% Live Alone](household-size-17225.md) — source: <https://www.aptologia.com/us/studies/household-size/17225>
+- [Household Size in ZIP Code 17236 (Mercersburg, PA): 21.6% Live Alone](household-size-17236.md) — source: <https://www.aptologia.com/us/studies/household-size/17236>
+- [Household Size in ZIP Code 17237 (Mont Alto, PA): 13.6% Live Alone](household-size-17237.md) — source: <https://www.aptologia.com/us/studies/household-size/17237>
+- [Household Size in ZIP Code 17238 (Needmore, PA): 25.4% Live Alone](household-size-17238.md) — source: <https://www.aptologia.com/us/studies/household-size/17238>
+- [Household Size in ZIP Code 17241 (Newville, PA): 24.0% Live Alone](household-size-17241.md) — source: <https://www.aptologia.com/us/studies/household-size/17241>
+- [Household Size in ZIP Code 17243 (Orbisonia, PA): 43.3% Live Alone](household-size-17243.md) — source: <https://www.aptologia.com/us/studies/household-size/17243>
+- [Household Size in ZIP Code 17252 (Saint Thomas, PA): 7.5% Live Alone](household-size-17252.md) — source: <https://www.aptologia.com/us/studies/household-size/17252>
+- [Household Size in ZIP Code 17264 (Three Springs, PA): 34.0% Live Alone](household-size-17264.md) — source: <https://www.aptologia.com/us/studies/household-size/17264>
+- [Household Size in ZIP Code 17301 (Abbottstown, PA): 20.4% Live Alone](household-size-17301.md) — source: <https://www.aptologia.com/us/studies/household-size/17301>
+- [Household Size in ZIP Code 17302 (Airville, PA): 18.8% Live Alone](household-size-17302.md) — source: <https://www.aptologia.com/us/studies/household-size/17302>
+- [Household Size in ZIP Code 17304 (Aspers, PA): 13.9% Live Alone](household-size-17304.md) — source: <https://www.aptologia.com/us/studies/household-size/17304>
+- [Household Size in ZIP Code 17309 (Brogue, PA): 31.3% Live Alone](household-size-17309.md) — source: <https://www.aptologia.com/us/studies/household-size/17309>
+- [Household Size in ZIP Code 17313 (Dallastown, PA): 24.7% Live Alone](household-size-17313.md) — source: <https://www.aptologia.com/us/studies/household-size/17313>
+- [Household Size in ZIP Code 17315 (Dover, PA): 26.7% Live Alone](household-size-17315.md) — source: <https://www.aptologia.com/us/studies/household-size/17315>
+- [Household Size in ZIP Code 17319 (Etters, PA): 18.2% Live Alone](household-size-17319.md) — source: <https://www.aptologia.com/us/studies/household-size/17319>
+- [Household Size in ZIP Code 17322 (Felton, PA): 14.2% Live Alone](household-size-17322.md) — source: <https://www.aptologia.com/us/studies/household-size/17322>
+- [Household Size in ZIP Code 17324 (Gardners, PA): 19.8% Live Alone](household-size-17324.md) — source: <https://www.aptologia.com/us/studies/household-size/17324>
+- [Household Size in ZIP Code 17325 (Gettysburg, PA): 29.6% Live Alone](household-size-17325.md) — source: <https://www.aptologia.com/us/studies/household-size/17325>
+- [Household Size in ZIP Code 17329 (Glenville, PA): 8.7% Live Alone](household-size-17329.md) — source: <https://www.aptologia.com/us/studies/household-size/17329>
+- [Household Size in ZIP Code 17331 (Hanover, PA): 25.7% Live Alone](household-size-17331.md) — source: <https://www.aptologia.com/us/studies/household-size/17331>
+- [Household Size in ZIP Code 17339 (Lewisberry, PA): 26.3% Live Alone](household-size-17339.md) — source: <https://www.aptologia.com/us/studies/household-size/17339>
+- [Household Size in ZIP Code 17344 (Mc Sherrystown, PA): 31.8% Live Alone](household-size-17344.md) — source: <https://www.aptologia.com/us/studies/household-size/17344>
+- [Household Size in ZIP Code 17347 (Mount Wolf, PA): 18.5% Live Alone](household-size-17347.md) — source: <https://www.aptologia.com/us/studies/household-size/17347>
+- [Household Size in ZIP Code 17353 (Orrtanna, PA): 15.7% Live Alone](household-size-17353.md) — source: <https://www.aptologia.com/us/studies/household-size/17353>
+- [Household Size in ZIP Code 17356 (Red Lion, PA): 26.0% Live Alone](household-size-17356.md) — source: <https://www.aptologia.com/us/studies/household-size/17356>
+- [Household Size in ZIP Code 17360 (Seven Valleys, PA): 21.6% Live Alone](household-size-17360.md) — source: <https://www.aptologia.com/us/studies/household-size/17360>
+- [Household Size in ZIP Code 17362 (Spring Grove, PA): 21.3% Live Alone](household-size-17362.md) — source: <https://www.aptologia.com/us/studies/household-size/17362>
+- [Household Size in ZIP Code 17363 (Stewartstown, PA): 23.3% Live Alone](household-size-17363.md) — source: <https://www.aptologia.com/us/studies/household-size/17363>
+- [Household Size in ZIP Code 17365 (Wellsville, PA): 25.5% Live Alone](household-size-17365.md) — source: <https://www.aptologia.com/us/studies/household-size/17365>
+- [Household Size in ZIP Code 17368 (Wrightsville, PA): 27.5% Live Alone](household-size-17368.md) — source: <https://www.aptologia.com/us/studies/household-size/17368>
+- [Household Size in ZIP Code 17401 (York, PA): 41.1% Live Alone](household-size-17401.md) — source: <https://www.aptologia.com/us/studies/household-size/17401>
+- [Household Size in ZIP Code 17406 (York, PA): 23.5% Live Alone](household-size-17406.md) — source: <https://www.aptologia.com/us/studies/household-size/17406>
+- [Household Size in ZIP Code 17407 (York, PA): 15.3% Live Alone](household-size-17407.md) — source: <https://www.aptologia.com/us/studies/household-size/17407>
+- [Household Size in ZIP Code 17501 (Akron, PA): 26.7% Live Alone](household-size-17501.md) — source: <https://www.aptologia.com/us/studies/household-size/17501>
+- [Household Size in ZIP Code 17502 (Bainbridge, PA): 16.4% Live Alone](household-size-17502.md) — source: <https://www.aptologia.com/us/studies/household-size/17502>
+- [Household Size in ZIP Code 17509 (Christiana, PA): 18.9% Live Alone](household-size-17509.md) — source: <https://www.aptologia.com/us/studies/household-size/17509>
+- [Household Size in ZIP Code 17516 (Conestoga, PA): 18.6% Live Alone](household-size-17516.md) — source: <https://www.aptologia.com/us/studies/household-size/17516>
+- [Household Size in ZIP Code 17520 (East Petersburg, PA): 25.6% Live Alone](household-size-17520.md) — source: <https://www.aptologia.com/us/studies/household-size/17520>
+- [Household Size in ZIP Code 17522 (Ephrata, PA): 26.6% Live Alone](household-size-17522.md) — source: <https://www.aptologia.com/us/studies/household-size/17522>
+- [Household Size in ZIP Code 17527 (Gap, PA): 15.8% Live Alone](household-size-17527.md) — source: <https://www.aptologia.com/us/studies/household-size/17527>
+- [Household Size in ZIP Code 17529 (Gordonville, PA): 19.9% Live Alone](household-size-17529.md) — source: <https://www.aptologia.com/us/studies/household-size/17529>
+- [Household Size in ZIP Code 17535 (Kinzers, PA): 9.1% Live Alone](household-size-17535.md) — source: <https://www.aptologia.com/us/studies/household-size/17535>
+- [Household Size in ZIP Code 17536 (Kirkwood, PA): 6.3% Live Alone](household-size-17536.md) — source: <https://www.aptologia.com/us/studies/household-size/17536>
+- [Household Size in ZIP Code 17540 (Leola, PA): 25.2% Live Alone](household-size-17540.md) — source: <https://www.aptologia.com/us/studies/household-size/17540>
+- [Household Size in ZIP Code 17543 (Lititz, PA): 27.6% Live Alone](household-size-17543.md) — source: <https://www.aptologia.com/us/studies/household-size/17543>
+- [Household Size in ZIP Code 17547 (Marietta, PA): 17.2% Live Alone](household-size-17547.md) — source: <https://www.aptologia.com/us/studies/household-size/17547>
+- [Household Size in ZIP Code 17554 (Mountville, PA): 23.0% Live Alone](household-size-17554.md) — source: <https://www.aptologia.com/us/studies/household-size/17554>
+- [Household Size in ZIP Code 17555 (Narvon, PA): 12.1% Live Alone](household-size-17555.md) — source: <https://www.aptologia.com/us/studies/household-size/17555>
+- [Household Size in ZIP Code 17557 (New Holland, PA): 25.1% Live Alone](household-size-17557.md) — source: <https://www.aptologia.com/us/studies/household-size/17557>
+- [Household Size in ZIP Code 17562 (Paradise, PA): 15.9% Live Alone](household-size-17562.md) — source: <https://www.aptologia.com/us/studies/household-size/17562>
+- [Household Size in ZIP Code 17563 (Peach Bottom, PA): 23.4% Live Alone](household-size-17563.md) — source: <https://www.aptologia.com/us/studies/household-size/17563>
+- [Household Size in ZIP Code 17566 (Quarryville, PA): 21.4% Live Alone](household-size-17566.md) — source: <https://www.aptologia.com/us/studies/household-size/17566>
+- [Household Size in ZIP Code 17572 (Ronks, PA): 20.1% Live Alone](household-size-17572.md) — source: <https://www.aptologia.com/us/studies/household-size/17572>
+- [Household Size in ZIP Code 17582 (Washington Boro, PA): 24.2% Live Alone](household-size-17582.md) — source: <https://www.aptologia.com/us/studies/household-size/17582>
+- [Household Size in ZIP Code 17584 (Willow Street, PA): 21.1% Live Alone](household-size-17584.md) — source: <https://www.aptologia.com/us/studies/household-size/17584>
+- [Household Size in ZIP Code 17601 (Lancaster, PA): 26.8% Live Alone](household-size-17601.md) — source: <https://www.aptologia.com/us/studies/household-size/17601>
+- [Household Size in ZIP Code 17602 (Lancaster, PA): 25.8% Live Alone](household-size-17602.md) — source: <https://www.aptologia.com/us/studies/household-size/17602>
+- [Household Size in ZIP Code 17603 (Lancaster, PA): 30.5% Live Alone](household-size-17603.md) — source: <https://www.aptologia.com/us/studies/household-size/17603>
+- [Household Size in ZIP Code 17701 (Williamsport, PA): 37.8% Live Alone](household-size-17701.md) — source: <https://www.aptologia.com/us/studies/household-size/17701>
+- [Household Size in ZIP Code 17702 (Williamsport, PA): 31.3% Live Alone](household-size-17702.md) — source: <https://www.aptologia.com/us/studies/household-size/17702>
+- [Household Size in ZIP Code 17724 (Canton, PA): 29.9% Live Alone](household-size-17724.md) — source: <https://www.aptologia.com/us/studies/household-size/17724>
+- [Household Size in ZIP Code 17728 (Cogan Station, PA): 22.2% Live Alone](household-size-17728.md) — source: <https://www.aptologia.com/us/studies/household-size/17728>
+- [Household Size in ZIP Code 17740 (Jersey Shore, PA): 25.2% Live Alone](household-size-17740.md) — source: <https://www.aptologia.com/us/studies/household-size/17740>
+- [Household Size in ZIP Code 17745 (Lock Haven, PA): 30.3% Live Alone](household-size-17745.md) — source: <https://www.aptologia.com/us/studies/household-size/17745>
+- [Household Size in ZIP Code 17752 (Montgomery, PA): 18.4% Live Alone](household-size-17752.md) — source: <https://www.aptologia.com/us/studies/household-size/17752>
+- [Household Size in ZIP Code 17754 (Montoursville, PA): 31.7% Live Alone](household-size-17754.md) — source: <https://www.aptologia.com/us/studies/household-size/17754>
+- [Household Size in ZIP Code 17756 (Muncy, PA): 24.3% Live Alone](household-size-17756.md) — source: <https://www.aptologia.com/us/studies/household-size/17756>
+- [Household Size in ZIP Code 17771 (Trout Run, PA): 27.1% Live Alone](household-size-17771.md) — source: <https://www.aptologia.com/us/studies/household-size/17771>
+- [Household Size in ZIP Code 17772 (Turbotville, PA): 31.4% Live Alone](household-size-17772.md) — source: <https://www.aptologia.com/us/studies/household-size/17772>
+- [Household Size in ZIP Code 17801 (Sunbury, PA): 29.6% Live Alone](household-size-17801.md) — source: <https://www.aptologia.com/us/studies/household-size/17801>
+- [Household Size in ZIP Code 17812 (Beaver Springs, PA): 28.1% Live Alone](household-size-17812.md) — source: <https://www.aptologia.com/us/studies/household-size/17812>
+- [Household Size in ZIP Code 17815 (Bloomsburg, PA): 33.7% Live Alone](household-size-17815.md) — source: <https://www.aptologia.com/us/studies/household-size/17815>
+- [Household Size in ZIP Code 17820 (Catawissa, PA): 26.3% Live Alone](household-size-17820.md) — source: <https://www.aptologia.com/us/studies/household-size/17820>
+- [Household Size in ZIP Code 17821 (Danville, PA): 31.9% Live Alone](household-size-17821.md) — source: <https://www.aptologia.com/us/studies/household-size/17821>
+- [Household Size in ZIP Code 17830 (Herndon, PA): 25.2% Live Alone](household-size-17830.md) — source: <https://www.aptologia.com/us/studies/household-size/17830>
+- [Household Size in ZIP Code 17834 (Kulpmont, PA): 37.4% Live Alone](household-size-17834.md) — source: <https://www.aptologia.com/us/studies/household-size/17834>
+- [Household Size in ZIP Code 17841 (Mc Clure, PA): 17.7% Live Alone](household-size-17841.md) — source: <https://www.aptologia.com/us/studies/household-size/17841>
+- [Household Size in ZIP Code 17844 (Mifflinburg, PA): 26.0% Live Alone](household-size-17844.md) — source: <https://www.aptologia.com/us/studies/household-size/17844>
+- [Household Size in ZIP Code 17847 (Milton, PA): 35.9% Live Alone](household-size-17847.md) — source: <https://www.aptologia.com/us/studies/household-size/17847>
+- [Household Size in ZIP Code 17851 (Mount Carmel, PA): 33.3% Live Alone](household-size-17851.md) — source: <https://www.aptologia.com/us/studies/household-size/17851>
+- [Household Size in ZIP Code 17853 (Mount Pleasant Mills, PA): 16.2% Live Alone](household-size-17853.md) — source: <https://www.aptologia.com/us/studies/household-size/17853>
+- [Household Size in ZIP Code 17857 (Northumberland, PA): 30.0% Live Alone](household-size-17857.md) — source: <https://www.aptologia.com/us/studies/household-size/17857>
+- [Household Size in ZIP Code 17859 (Orangeville, PA): 29.3% Live Alone](household-size-17859.md) — source: <https://www.aptologia.com/us/studies/household-size/17859>
+- [Household Size in ZIP Code 17864 (Port Trevorton, PA): 13.8% Live Alone](household-size-17864.md) — source: <https://www.aptologia.com/us/studies/household-size/17864>
+- [Household Size in ZIP Code 17870 (Selinsgrove, PA): 33.6% Live Alone](household-size-17870.md) — source: <https://www.aptologia.com/us/studies/household-size/17870>
+- [Household Size in ZIP Code 17878 (Stillwater, PA): 18.9% Live Alone](household-size-17878.md) — source: <https://www.aptologia.com/us/studies/household-size/17878>
+- [Household Size in ZIP Code 17881 (Trevorton, PA): 35.9% Live Alone](household-size-17881.md) — source: <https://www.aptologia.com/us/studies/household-size/17881>
+- [Household Size in ZIP Code 17889 (Winfield, PA): 19.6% Live Alone](household-size-17889.md) — source: <https://www.aptologia.com/us/studies/household-size/17889>
+- [Household Size in ZIP Code 17921 (Ashland, PA): 29.7% Live Alone](household-size-17921.md) — source: <https://www.aptologia.com/us/studies/household-size/17921>
+- [Household Size in ZIP Code 17922 (Auburn, PA): 20.6% Live Alone](household-size-17922.md) — source: <https://www.aptologia.com/us/studies/household-size/17922>
+- [Household Size in ZIP Code 17931 (Frackville, PA): 38.3% Live Alone](household-size-17931.md) — source: <https://www.aptologia.com/us/studies/household-size/17931>
+- [Household Size in ZIP Code 17938 (Hegins, PA): 24.7% Live Alone](household-size-17938.md) — source: <https://www.aptologia.com/us/studies/household-size/17938>
+- [Household Size in ZIP Code 17959 (New Philadelphia, PA): 35.0% Live Alone](household-size-17959.md) — source: <https://www.aptologia.com/us/studies/household-size/17959>
+- [Household Size in ZIP Code 17960 (New Ringgold, PA): 27.0% Live Alone](household-size-17960.md) — source: <https://www.aptologia.com/us/studies/household-size/17960>
+- [Household Size in ZIP Code 17961 (Orwigsburg, PA): 31.2% Live Alone](household-size-17961.md) — source: <https://www.aptologia.com/us/studies/household-size/17961>
+- [Household Size in ZIP Code 17965 (Port Carbon, PA): 28.3% Live Alone](household-size-17965.md) — source: <https://www.aptologia.com/us/studies/household-size/17965>
+- [Household Size in ZIP Code 17967 (Ringtown, PA): 24.5% Live Alone](household-size-17967.md) — source: <https://www.aptologia.com/us/studies/household-size/17967>
+- [Household Size in ZIP Code 17972 (Schuylkill Haven, PA): 30.4% Live Alone](household-size-17972.md) — source: <https://www.aptologia.com/us/studies/household-size/17972>
+- [Household Size in ZIP Code 17980 (Tower City, PA): 27.5% Live Alone](household-size-17980.md) — source: <https://www.aptologia.com/us/studies/household-size/17980>
+- [Household Size in ZIP Code 17985 (Zion Grove, PA): 26.5% Live Alone](household-size-17985.md) — source: <https://www.aptologia.com/us/studies/household-size/17985>
+- [Household Size in ZIP Code 18011 (Alburtis, PA): 19.8% Live Alone](household-size-18011.md) — source: <https://www.aptologia.com/us/studies/household-size/18011>
+- [Household Size in ZIP Code 18013 (Bangor, PA): 25.1% Live Alone](household-size-18013.md) — source: <https://www.aptologia.com/us/studies/household-size/18013>
+- [Household Size in ZIP Code 18017 (Bethlehem, PA): 27.0% Live Alone](household-size-18017.md) — source: <https://www.aptologia.com/us/studies/household-size/18017>
+- [Household Size in ZIP Code 18018 (Bethlehem, PA): 39.1% Live Alone](household-size-18018.md) — source: <https://www.aptologia.com/us/studies/household-size/18018>
+- [Household Size in ZIP Code 18020 (Bethlehem, PA): 20.7% Live Alone](household-size-18020.md) — source: <https://www.aptologia.com/us/studies/household-size/18020>
+- [Household Size in ZIP Code 18032 (Catasauqua, PA): 33.3% Live Alone](household-size-18032.md) — source: <https://www.aptologia.com/us/studies/household-size/18032>
+- [Household Size in ZIP Code 18036 (Coopersburg, PA): 20.4% Live Alone](household-size-18036.md) — source: <https://www.aptologia.com/us/studies/household-size/18036>
+- [Household Size in ZIP Code 18040 (Easton, PA): 20.5% Live Alone](household-size-18040.md) — source: <https://www.aptologia.com/us/studies/household-size/18040>
+- [Household Size in ZIP Code 18041 (East Greenville, PA): 24.1% Live Alone](household-size-18041.md) — source: <https://www.aptologia.com/us/studies/household-size/18041>
+- [Household Size in ZIP Code 18042 (Easton, PA): 25.9% Live Alone](household-size-18042.md) — source: <https://www.aptologia.com/us/studies/household-size/18042>
+- [Household Size in ZIP Code 18045 (Easton, PA): 24.3% Live Alone](household-size-18045.md) — source: <https://www.aptologia.com/us/studies/household-size/18045>
+- [Household Size in ZIP Code 18051 (Fogelsville, PA): 18.5% Live Alone](household-size-18051.md) — source: <https://www.aptologia.com/us/studies/household-size/18051>
+- [Household Size in ZIP Code 18052 (Whitehall, PA): 26.6% Live Alone](household-size-18052.md) — source: <https://www.aptologia.com/us/studies/household-size/18052>
+- [Household Size in ZIP Code 18054 (Green Lane, PA): 20.5% Live Alone](household-size-18054.md) — source: <https://www.aptologia.com/us/studies/household-size/18054>
+- [Household Size in ZIP Code 18058 (Kunkletown, PA): 23.8% Live Alone](household-size-18058.md) — source: <https://www.aptologia.com/us/studies/household-size/18058>
+- [Household Size in ZIP Code 18066 (New Tripoli, PA): 20.3% Live Alone](household-size-18066.md) — source: <https://www.aptologia.com/us/studies/household-size/18066>
+- [Household Size in ZIP Code 18067 (Northampton, PA): 25.8% Live Alone](household-size-18067.md) — source: <https://www.aptologia.com/us/studies/household-size/18067>
+- [Household Size in ZIP Code 18069 (Orefield, PA): 20.5% Live Alone](household-size-18069.md) — source: <https://www.aptologia.com/us/studies/household-size/18069>
+- [Household Size in ZIP Code 18072 (Pen Argyl, PA): 21.3% Live Alone](household-size-18072.md) — source: <https://www.aptologia.com/us/studies/household-size/18072>
+- [Household Size in ZIP Code 18073 (Pennsburg, PA): 17.5% Live Alone](household-size-18073.md) — source: <https://www.aptologia.com/us/studies/household-size/18073>
+- [Household Size in ZIP Code 18076 (Red Hill, PA): 36.7% Live Alone](household-size-18076.md) — source: <https://www.aptologia.com/us/studies/household-size/18076>
+- [Household Size in ZIP Code 18078 (Schnecksville, PA): 16.6% Live Alone](household-size-18078.md) — source: <https://www.aptologia.com/us/studies/household-size/18078>
+- [Household Size in ZIP Code 18091 (Wind Gap, PA): 26.0% Live Alone](household-size-18091.md) — source: <https://www.aptologia.com/us/studies/household-size/18091>
+- [Household Size in ZIP Code 18092 (Zionsville, PA): 16.4% Live Alone](household-size-18092.md) — source: <https://www.aptologia.com/us/studies/household-size/18092>
+- [Household Size in ZIP Code 18101 (Allentown, PA): 47.1% Live Alone](household-size-18101.md) — source: <https://www.aptologia.com/us/studies/household-size/18101>
+- [Household Size in ZIP Code 18104 (Allentown, PA): 31.7% Live Alone](household-size-18104.md) — source: <https://www.aptologia.com/us/studies/household-size/18104>
+- [Household Size in ZIP Code 18109 (Allentown, PA): 30.1% Live Alone](household-size-18109.md) — source: <https://www.aptologia.com/us/studies/household-size/18109>
+- [Household Size in ZIP Code 18201 (Hazleton, PA): 33.5% Live Alone](household-size-18201.md) — source: <https://www.aptologia.com/us/studies/household-size/18201>
+- [Household Size in ZIP Code 18210 (Albrightsville, PA): 27.4% Live Alone](household-size-18210.md) — source: <https://www.aptologia.com/us/studies/household-size/18210>
+- [Household Size in ZIP Code 18214 (Barnesville, PA): 29.0% Live Alone](household-size-18214.md) — source: <https://www.aptologia.com/us/studies/household-size/18214>
+- [Household Size in ZIP Code 18222 (Drums, PA): 24.2% Live Alone](household-size-18222.md) — source: <https://www.aptologia.com/us/studies/household-size/18222>
+- [Household Size in ZIP Code 18224 (Freeland, PA): 25.5% Live Alone](household-size-18224.md) — source: <https://www.aptologia.com/us/studies/household-size/18224>
+- [Household Size in ZIP Code 18229 (Jim Thorpe, PA): 27.4% Live Alone](household-size-18229.md) — source: <https://www.aptologia.com/us/studies/household-size/18229>
+- [Household Size in ZIP Code 18235 (Lehighton, PA): 26.3% Live Alone](household-size-18235.md) — source: <https://www.aptologia.com/us/studies/household-size/18235>
+- [Household Size in ZIP Code 18237 (Mcadoo, PA): 32.5% Live Alone](household-size-18237.md) — source: <https://www.aptologia.com/us/studies/household-size/18237>
+- [Household Size in ZIP Code 18249 (Sugarloaf, PA): 19.1% Live Alone](household-size-18249.md) — source: <https://www.aptologia.com/us/studies/household-size/18249>
+- [Household Size in ZIP Code 18252 (Tamaqua, PA): 28.2% Live Alone](household-size-18252.md) — source: <https://www.aptologia.com/us/studies/household-size/18252>
+- [Household Size in ZIP Code 18302 (East Stroudsburg, PA): 24.1% Live Alone](household-size-18302.md) — source: <https://www.aptologia.com/us/studies/household-size/18302>
+- [Household Size in ZIP Code 18321 (Bartonsville, PA): 8.3% Live Alone](household-size-18321.md) — source: <https://www.aptologia.com/us/studies/household-size/18321>
+- [Household Size in ZIP Code 18322 (Brodheadsville, PA): 10.9% Live Alone](household-size-18322.md) — source: <https://www.aptologia.com/us/studies/household-size/18322>
+- [Household Size in ZIP Code 18325 (Canadensis, PA): 12.9% Live Alone](household-size-18325.md) — source: <https://www.aptologia.com/us/studies/household-size/18325>
+- [Household Size in ZIP Code 18326 (Cresco, PA): 24.6% Live Alone](household-size-18326.md) — source: <https://www.aptologia.com/us/studies/household-size/18326>
+- [Household Size in ZIP Code 18330 (Effort, PA): 14.5% Live Alone](household-size-18330.md) — source: <https://www.aptologia.com/us/studies/household-size/18330>
+- [Household Size in ZIP Code 18334 (Long Pond, PA): 36.4% Live Alone](household-size-18334.md) — source: <https://www.aptologia.com/us/studies/household-size/18334>
+- [Household Size in ZIP Code 18343 (Mount Bethel, PA): 27.5% Live Alone](household-size-18343.md) — source: <https://www.aptologia.com/us/studies/household-size/18343>
+- [Household Size in ZIP Code 18344 (Mount Pocono, PA): 30.0% Live Alone](household-size-18344.md) — source: <https://www.aptologia.com/us/studies/household-size/18344>
+- [Household Size in ZIP Code 18346 (Pocono Summit, PA): 32.8% Live Alone](household-size-18346.md) — source: <https://www.aptologia.com/us/studies/household-size/18346>
+- [Household Size in ZIP Code 18353 (Saylorsburg, PA): 27.7% Live Alone](household-size-18353.md) — source: <https://www.aptologia.com/us/studies/household-size/18353>
+- [Household Size in ZIP Code 18355 (Scotrun, PA): 17.2% Live Alone](household-size-18355.md) — source: <https://www.aptologia.com/us/studies/household-size/18355>
+- [Household Size in ZIP Code 18372 (Tannersville, PA): 11.7% Live Alone](household-size-18372.md) — source: <https://www.aptologia.com/us/studies/household-size/18372>
+- [Household Size in ZIP Code 18405 (Beach Lake, PA): 29.5% Live Alone](household-size-18405.md) — source: <https://www.aptologia.com/us/studies/household-size/18405>
+- [Household Size in ZIP Code 18414 (Dalton, PA): 19.5% Live Alone](household-size-18414.md) — source: <https://www.aptologia.com/us/studies/household-size/18414>
+- [Household Size in ZIP Code 18417 (Equinunk, PA): 28.8% Live Alone](household-size-18417.md) — source: <https://www.aptologia.com/us/studies/household-size/18417>
+- [Household Size in ZIP Code 18419 (Factoryville, PA): 29.0% Live Alone](household-size-18419.md) — source: <https://www.aptologia.com/us/studies/household-size/18419>
+- [Household Size in ZIP Code 18424 (Gouldsboro, PA): 27.7% Live Alone](household-size-18424.md) — source: <https://www.aptologia.com/us/studies/household-size/18424>
+- [Household Size in ZIP Code 18426 (Greentown, PA): 20.4% Live Alone](household-size-18426.md) — source: <https://www.aptologia.com/us/studies/household-size/18426>
+- [Household Size in ZIP Code 18431 (Honesdale, PA): 38.2% Live Alone](household-size-18431.md) — source: <https://www.aptologia.com/us/studies/household-size/18431>
+- [Household Size in ZIP Code 18434 (Jessup, PA): 26.2% Live Alone](household-size-18434.md) — source: <https://www.aptologia.com/us/studies/household-size/18434>
+- [Household Size in ZIP Code 18444 (Moscow, PA): 25.6% Live Alone](household-size-18444.md) — source: <https://www.aptologia.com/us/studies/household-size/18444>
+- [Household Size in ZIP Code 18445 (Newfoundland, PA): 33.8% Live Alone](household-size-18445.md) — source: <https://www.aptologia.com/us/studies/household-size/18445>
+- [Household Size in ZIP Code 18446 (Nicholson, PA): 28.9% Live Alone](household-size-18446.md) — source: <https://www.aptologia.com/us/studies/household-size/18446>
+- [Household Size in ZIP Code 18452 (Peckville, PA): 40.0% Live Alone](household-size-18452.md) — source: <https://www.aptologia.com/us/studies/household-size/18452>
+- [Household Size in ZIP Code 18453 (Pleasant Mount, PA): 17.4% Live Alone](household-size-18453.md) — source: <https://www.aptologia.com/us/studies/household-size/18453>
+- [Household Size in ZIP Code 18464 (Tafton, PA): 20.0% Live Alone](household-size-18464.md) — source: <https://www.aptologia.com/us/studies/household-size/18464>
+- [Household Size in ZIP Code 18466 (Tobyhanna, PA): 16.5% Live Alone](household-size-18466.md) — source: <https://www.aptologia.com/us/studies/household-size/18466>
+- [Household Size in ZIP Code 18503 (Scranton, PA): 74.7% Live Alone](household-size-18503.md) — source: <https://www.aptologia.com/us/studies/household-size/18503>
+- [Household Size in ZIP Code 18504 (Scranton, PA): 30.8% Live Alone](household-size-18504.md) — source: <https://www.aptologia.com/us/studies/household-size/18504>
+- [Household Size in ZIP Code 18505 (Scranton, PA): 33.4% Live Alone](household-size-18505.md) — source: <https://www.aptologia.com/us/studies/household-size/18505>
+- [Household Size in ZIP Code 18508 (Scranton, PA): 39.3% Live Alone](household-size-18508.md) — source: <https://www.aptologia.com/us/studies/household-size/18508>
+- [Household Size in ZIP Code 18509 (Scranton, PA): 44.2% Live Alone](household-size-18509.md) — source: <https://www.aptologia.com/us/studies/household-size/18509>
+- [Household Size in ZIP Code 18512 (Scranton, PA): 37.7% Live Alone](household-size-18512.md) — source: <https://www.aptologia.com/us/studies/household-size/18512>
+- [Household Size in ZIP Code 18518 (Old Forge, PA): 42.0% Live Alone](household-size-18518.md) — source: <https://www.aptologia.com/us/studies/household-size/18518>
+- [Household Size in ZIP Code 18610 (Blakeslee, PA): 24.3% Live Alone](household-size-18610.md) — source: <https://www.aptologia.com/us/studies/household-size/18610>
+- [Household Size in ZIP Code 18612 (Dallas, PA): 26.4% Live Alone](household-size-18612.md) — source: <https://www.aptologia.com/us/studies/household-size/18612>
+- [Household Size in ZIP Code 18614 (Dushore, PA): 35.4% Live Alone](household-size-18614.md) — source: <https://www.aptologia.com/us/studies/household-size/18614>
+- [Household Size in ZIP Code 18617 (Glen Lyon, PA): 55.6% Live Alone](household-size-18617.md) — source: <https://www.aptologia.com/us/studies/household-size/18617>
+- [Household Size in ZIP Code 18618 (Harveys Lake, PA): 29.8% Live Alone](household-size-18618.md) — source: <https://www.aptologia.com/us/studies/household-size/18618>
+- [Household Size in ZIP Code 18623 (Laceyville, PA): 26.2% Live Alone](household-size-18623.md) — source: <https://www.aptologia.com/us/studies/household-size/18623>
+- [Household Size in ZIP Code 18630 (Meshoppen, PA): 24.6% Live Alone](household-size-18630.md) — source: <https://www.aptologia.com/us/studies/household-size/18630>
+- [Household Size in ZIP Code 18635 (Nescopeck, PA): 28.8% Live Alone](household-size-18635.md) — source: <https://www.aptologia.com/us/studies/household-size/18635>
+- [Household Size in ZIP Code 18636 (Noxen, PA): 32.4% Live Alone](household-size-18636.md) — source: <https://www.aptologia.com/us/studies/household-size/18636>
+- [Household Size in ZIP Code 18640 (Pittston, PA): 35.8% Live Alone](household-size-18640.md) — source: <https://www.aptologia.com/us/studies/household-size/18640>
+- [Household Size in ZIP Code 18642 (Duryea, PA): 33.9% Live Alone](household-size-18642.md) — source: <https://www.aptologia.com/us/studies/household-size/18642>
+- [Household Size in ZIP Code 18643 (Pittston, PA): 34.9% Live Alone](household-size-18643.md) — source: <https://www.aptologia.com/us/studies/household-size/18643>
+- [Household Size in ZIP Code 18651 (Plymouth, PA): 35.2% Live Alone](household-size-18651.md) — source: <https://www.aptologia.com/us/studies/household-size/18651>
+- [Household Size in ZIP Code 18656 (Sweet Valley, PA): 23.1% Live Alone](household-size-18656.md) — source: <https://www.aptologia.com/us/studies/household-size/18656>
+- [Household Size in ZIP Code 18661 (White Haven, PA): 33.0% Live Alone](household-size-18661.md) — source: <https://www.aptologia.com/us/studies/household-size/18661>
+- [Household Size in ZIP Code 18701 (Wilkes Barre, PA): 59.2% Live Alone](household-size-18701.md) — source: <https://www.aptologia.com/us/studies/household-size/18701>
+- [Household Size in ZIP Code 18702 (Wilkes Barre, PA): 36.6% Live Alone](household-size-18702.md) — source: <https://www.aptologia.com/us/studies/household-size/18702>
+- [Household Size in ZIP Code 18704 (Kingston, PA): 37.1% Live Alone](household-size-18704.md) — source: <https://www.aptologia.com/us/studies/household-size/18704>
+- [Household Size in ZIP Code 18706 (Wilkes Barre, PA): 29.7% Live Alone](household-size-18706.md) — source: <https://www.aptologia.com/us/studies/household-size/18706>
+- [Household Size in ZIP Code 18707 (Mountain Top, PA): 20.4% Live Alone](household-size-18707.md) — source: <https://www.aptologia.com/us/studies/household-size/18707>
+- [Household Size in ZIP Code 18709 (Luzerne, PA): 47.2% Live Alone](household-size-18709.md) — source: <https://www.aptologia.com/us/studies/household-size/18709>
+- [Household Size in ZIP Code 18810 (Athens, PA): 43.9% Live Alone](household-size-18810.md) — source: <https://www.aptologia.com/us/studies/household-size/18810>
+- [Household Size in ZIP Code 18822 (Hallstead, PA): 31.6% Live Alone](household-size-18822.md) — source: <https://www.aptologia.com/us/studies/household-size/18822>
+- [Household Size in ZIP Code 18824 (Hop Bottom, PA): 27.9% Live Alone](household-size-18824.md) — source: <https://www.aptologia.com/us/studies/household-size/18824>
+- [Household Size in ZIP Code 18826 (Kingsley, PA): 26.7% Live Alone](household-size-18826.md) — source: <https://www.aptologia.com/us/studies/household-size/18826>
+- [Household Size in ZIP Code 18833 (New Albany, PA): 27.0% Live Alone](household-size-18833.md) — source: <https://www.aptologia.com/us/studies/household-size/18833>
+- [Household Size in ZIP Code 18834 (New Milford, PA): 32.7% Live Alone](household-size-18834.md) — source: <https://www.aptologia.com/us/studies/household-size/18834>
+- [Household Size in ZIP Code 18840 (Sayre, PA): 40.2% Live Alone](household-size-18840.md) — source: <https://www.aptologia.com/us/studies/household-size/18840>
+- [Household Size in ZIP Code 18847 (Susquehanna, PA): 33.2% Live Alone](household-size-18847.md) — source: <https://www.aptologia.com/us/studies/household-size/18847>
+- [Household Size in ZIP Code 18853 (Wyalusing, PA): 26.9% Live Alone](household-size-18853.md) — source: <https://www.aptologia.com/us/studies/household-size/18853>
+- [Household Size in ZIP Code 18854 (Wysox, PA): 19.4% Live Alone](household-size-18854.md) — source: <https://www.aptologia.com/us/studies/household-size/18854>
+- [Household Size in ZIP Code 18901 (Doylestown, PA): 32.1% Live Alone](household-size-18901.md) — source: <https://www.aptologia.com/us/studies/household-size/18901>
+- [Household Size in ZIP Code 18914 (Chalfont, PA): 14.1% Live Alone](household-size-18914.md) — source: <https://www.aptologia.com/us/studies/household-size/18914>
+- [Household Size in ZIP Code 18915 (Colmar, PA): 18.2% Live Alone](household-size-18915.md) — source: <https://www.aptologia.com/us/studies/household-size/18915>
+- [Household Size in ZIP Code 18925 (Furlong, PA): 12.3% Live Alone](household-size-18925.md) — source: <https://www.aptologia.com/us/studies/household-size/18925>
+- [Household Size in ZIP Code 18930 (Kintnersville, PA): 24.0% Live Alone](household-size-18930.md) — source: <https://www.aptologia.com/us/studies/household-size/18930>
+- [Household Size in ZIP Code 18942 (Ottsville, PA): 27.9% Live Alone](household-size-18942.md) — source: <https://www.aptologia.com/us/studies/household-size/18942>
+- [Household Size in ZIP Code 18944 (Perkasie, PA): 19.8% Live Alone](household-size-18944.md) — source: <https://www.aptologia.com/us/studies/household-size/18944>
+- [Household Size in ZIP Code 18947 (Pipersville, PA): 18.1% Live Alone](household-size-18947.md) — source: <https://www.aptologia.com/us/studies/household-size/18947>
+- [Household Size in ZIP Code 18951 (Quakertown, PA): 24.9% Live Alone](household-size-18951.md) — source: <https://www.aptologia.com/us/studies/household-size/18951>
+- [Household Size in ZIP Code 18955 (Richlandtown, PA): 29.6% Live Alone](household-size-18955.md) — source: <https://www.aptologia.com/us/studies/household-size/18955>
+- [Household Size in ZIP Code 18960 (Sellersville, PA): 24.2% Live Alone](household-size-18960.md) — source: <https://www.aptologia.com/us/studies/household-size/18960>
+- [Household Size in ZIP Code 18966 (Southampton, PA): 23.3% Live Alone](household-size-18966.md) — source: <https://www.aptologia.com/us/studies/household-size/18966>
+- [Household Size in ZIP Code 18969 (Telford, PA): 26.2% Live Alone](household-size-18969.md) — source: <https://www.aptologia.com/us/studies/household-size/18969>
+- [Household Size in ZIP Code 18974 (Warminster, PA): 28.0% Live Alone](household-size-18974.md) — source: <https://www.aptologia.com/us/studies/household-size/18974>
+- [Household Size in ZIP Code 18976 (Warrington, PA): 22.0% Live Alone](household-size-18976.md) — source: <https://www.aptologia.com/us/studies/household-size/18976>
+- [Household Size in ZIP Code 19002 (Ambler, PA): 25.2% Live Alone](household-size-19002.md) — source: <https://www.aptologia.com/us/studies/household-size/19002>
+- [Household Size in ZIP Code 19003 (Ardmore, PA): 37.0% Live Alone](household-size-19003.md) — source: <https://www.aptologia.com/us/studies/household-size/19003>
+- [Household Size in ZIP Code 19004 (Bala Cynwyd, PA): 30.3% Live Alone](household-size-19004.md) — source: <https://www.aptologia.com/us/studies/household-size/19004>
+- [Household Size in ZIP Code 19007 (Bristol, PA): 28.7% Live Alone](household-size-19007.md) — source: <https://www.aptologia.com/us/studies/household-size/19007>
+- [Household Size in ZIP Code 19008 (Broomall, PA): 18.2% Live Alone](household-size-19008.md) — source: <https://www.aptologia.com/us/studies/household-size/19008>
+- [Household Size in ZIP Code 19012 (Cheltenham, PA): 24.6% Live Alone](household-size-19012.md) — source: <https://www.aptologia.com/us/studies/household-size/19012>
+- [Household Size in ZIP Code 19013 (Chester, PA): 41.5% Live Alone](household-size-19013.md) — source: <https://www.aptologia.com/us/studies/household-size/19013>
+- [Household Size in ZIP Code 19015 (Brookhaven, PA): 33.0% Live Alone](household-size-19015.md) — source: <https://www.aptologia.com/us/studies/household-size/19015>
+- [Household Size in ZIP Code 19022 (Crum Lynne, PA): 48.9% Live Alone](household-size-19022.md) — source: <https://www.aptologia.com/us/studies/household-size/19022>
+- [Household Size in ZIP Code 19023 (Darby, PA): 39.7% Live Alone](household-size-19023.md) — source: <https://www.aptologia.com/us/studies/household-size/19023>
+- [Household Size in ZIP Code 19025 (Dresher, PA): 16.4% Live Alone](household-size-19025.md) — source: <https://www.aptologia.com/us/studies/household-size/19025>
+- [Household Size in ZIP Code 19027 (Elkins Park, PA): 29.7% Live Alone](household-size-19027.md) — source: <https://www.aptologia.com/us/studies/household-size/19027>
+- [Household Size in ZIP Code 19029 (Essington, PA): 33.5% Live Alone](household-size-19029.md) — source: <https://www.aptologia.com/us/studies/household-size/19029>
+- [Household Size in ZIP Code 19031 (Flourtown, PA): 36.3% Live Alone](household-size-19031.md) — source: <https://www.aptologia.com/us/studies/household-size/19031>
+- [Household Size in ZIP Code 19033 (Folsom, PA): 20.1% Live Alone](household-size-19033.md) — source: <https://www.aptologia.com/us/studies/household-size/19033>
+- [Household Size in ZIP Code 19036 (Glenolden, PA): 30.9% Live Alone](household-size-19036.md) — source: <https://www.aptologia.com/us/studies/household-size/19036>
+- [Household Size in ZIP Code 19038 (Glenside, PA): 25.3% Live Alone](household-size-19038.md) — source: <https://www.aptologia.com/us/studies/household-size/19038>
+- [Household Size in ZIP Code 19040 (Hatboro, PA): 24.3% Live Alone](household-size-19040.md) — source: <https://www.aptologia.com/us/studies/household-size/19040>
+- [Household Size in ZIP Code 19043 (Holmes, PA): 17.6% Live Alone](household-size-19043.md) — source: <https://www.aptologia.com/us/studies/household-size/19043>
+- [Household Size in ZIP Code 19044 (Horsham, PA): 28.8% Live Alone](household-size-19044.md) — source: <https://www.aptologia.com/us/studies/household-size/19044>
+- [Household Size in ZIP Code 19050 (Lansdowne, PA): 42.1% Live Alone](household-size-19050.md) — source: <https://www.aptologia.com/us/studies/household-size/19050>
+- [Household Size in ZIP Code 19054 (Levittown, PA): 22.9% Live Alone](household-size-19054.md) — source: <https://www.aptologia.com/us/studies/household-size/19054>
+- [Household Size in ZIP Code 19057 (Levittown, PA): 27.1% Live Alone](household-size-19057.md) — source: <https://www.aptologia.com/us/studies/household-size/19057>
+- [Household Size in ZIP Code 19060 (Garnet Valley, PA): 15.1% Live Alone](household-size-19060.md) — source: <https://www.aptologia.com/us/studies/household-size/19060>
+- [Household Size in ZIP Code 19061 (Marcus Hook, PA): 28.3% Live Alone](household-size-19061.md) — source: <https://www.aptologia.com/us/studies/household-size/19061>
+- [Household Size in ZIP Code 19063 (Media, PA): 29.9% Live Alone](household-size-19063.md) — source: <https://www.aptologia.com/us/studies/household-size/19063>
+- [Household Size in ZIP Code 19066 (Merion Station, PA): 16.7% Live Alone](household-size-19066.md) — source: <https://www.aptologia.com/us/studies/household-size/19066>
+- [Household Size in ZIP Code 19067 (Morrisville, PA): 21.2% Live Alone](household-size-19067.md) — source: <https://www.aptologia.com/us/studies/household-size/19067>
+- [Household Size in ZIP Code 19070 (Morton, PA): 33.4% Live Alone](household-size-19070.md) — source: <https://www.aptologia.com/us/studies/household-size/19070>
+- [Household Size in ZIP Code 19073 (Newtown Square, PA): 31.8% Live Alone](household-size-19073.md) — source: <https://www.aptologia.com/us/studies/household-size/19073>
+- [Household Size in ZIP Code 19075 (Oreland, PA): 24.3% Live Alone](household-size-19075.md) — source: <https://www.aptologia.com/us/studies/household-size/19075>
+- [Household Size in ZIP Code 19079 (Sharon Hill, PA): 26.6% Live Alone](household-size-19079.md) — source: <https://www.aptologia.com/us/studies/household-size/19079>
+- [Household Size in ZIP Code 19081 (Swarthmore, PA): 31.7% Live Alone](household-size-19081.md) — source: <https://www.aptologia.com/us/studies/household-size/19081>
+- [Household Size in ZIP Code 19085 (Villanova, PA): 7.7% Live Alone](household-size-19085.md) — source: <https://www.aptologia.com/us/studies/household-size/19085>
+- [Household Size in ZIP Code 19087 (Wayne, PA): 22.4% Live Alone](household-size-19087.md) — source: <https://www.aptologia.com/us/studies/household-size/19087>
+- [Household Size in ZIP Code 19090 (Willow Grove, PA): 25.7% Live Alone](household-size-19090.md) — source: <https://www.aptologia.com/us/studies/household-size/19090>
+- [Household Size in ZIP Code 19095 (Wyncote, PA): 36.1% Live Alone](household-size-19095.md) — source: <https://www.aptologia.com/us/studies/household-size/19095>
+- [Household Size in ZIP Code 19102 (Philadelphia, PA): 67.6% Live Alone](household-size-19102.md) — source: <https://www.aptologia.com/us/studies/household-size/19102>
+- [Household Size in ZIP Code 19104 (Philadelphia, PA): 50.7% Live Alone](household-size-19104.md) — source: <https://www.aptologia.com/us/studies/household-size/19104>
+- [Household Size in ZIP Code 19107 (Philadelphia, PA): 58.0% Live Alone](household-size-19107.md) — source: <https://www.aptologia.com/us/studies/household-size/19107>
+- [Household Size in ZIP Code 19111 (Philadelphia, PA): 31.9% Live Alone](household-size-19111.md) — source: <https://www.aptologia.com/us/studies/household-size/19111>
+- [Household Size in ZIP Code 19114 (Philadelphia, PA): 38.5% Live Alone](household-size-19114.md) — source: <https://www.aptologia.com/us/studies/household-size/19114>
+- [Household Size in ZIP Code 19115 (Philadelphia, PA): 33.1% Live Alone](household-size-19115.md) — source: <https://www.aptologia.com/us/studies/household-size/19115>
+- [Household Size in ZIP Code 19116 (Philadelphia, PA): 30.1% Live Alone](household-size-19116.md) — source: <https://www.aptologia.com/us/studies/household-size/19116>
+- [Household Size in ZIP Code 19118 (Philadelphia, PA): 41.7% Live Alone](household-size-19118.md) — source: <https://www.aptologia.com/us/studies/household-size/19118>
+- [Household Size in ZIP Code 19120 (Philadelphia, PA): 24.5% Live Alone](household-size-19120.md) — source: <https://www.aptologia.com/us/studies/household-size/19120>
+- [Household Size in ZIP Code 19121 (Philadelphia, PA): 39.6% Live Alone](household-size-19121.md) — source: <https://www.aptologia.com/us/studies/household-size/19121>
+- [Household Size in ZIP Code 19122 (Philadelphia, PA): 42.7% Live Alone](household-size-19122.md) — source: <https://www.aptologia.com/us/studies/household-size/19122>
+- [Household Size in ZIP Code 19123 (Philadelphia, PA): 45.1% Live Alone](household-size-19123.md) — source: <https://www.aptologia.com/us/studies/household-size/19123>
+- [Household Size in ZIP Code 19124 (Philadelphia, PA): 30.2% Live Alone](household-size-19124.md) — source: <https://www.aptologia.com/us/studies/household-size/19124>
+- [Household Size in ZIP Code 19126 (Philadelphia, PA): 40.1% Live Alone](household-size-19126.md) — source: <https://www.aptologia.com/us/studies/household-size/19126>
+- [Household Size in ZIP Code 19129 (Philadelphia, PA): 43.8% Live Alone](household-size-19129.md) — source: <https://www.aptologia.com/us/studies/household-size/19129>
+- [Household Size in ZIP Code 19131 (Philadelphia, PA): 46.1% Live Alone](household-size-19131.md) — source: <https://www.aptologia.com/us/studies/household-size/19131>
+- [Household Size in ZIP Code 19133 (Philadelphia, PA): 34.2% Live Alone](household-size-19133.md) — source: <https://www.aptologia.com/us/studies/household-size/19133>
+- [Household Size in ZIP Code 19134 (Philadelphia, PA): 35.7% Live Alone](household-size-19134.md) — source: <https://www.aptologia.com/us/studies/household-size/19134>
+- [Household Size in ZIP Code 19137 (Philadelphia, PA): 27.7% Live Alone](household-size-19137.md) — source: <https://www.aptologia.com/us/studies/household-size/19137>
+- [Household Size in ZIP Code 19138 (Philadelphia, PA): 38.4% Live Alone](household-size-19138.md) — source: <https://www.aptologia.com/us/studies/household-size/19138>
+- [Household Size in ZIP Code 19140 (Philadelphia, PA): 34.5% Live Alone](household-size-19140.md) — source: <https://www.aptologia.com/us/studies/household-size/19140>
+- [Household Size in ZIP Code 19142 (Philadelphia, PA): 42.0% Live Alone](household-size-19142.md) — source: <https://www.aptologia.com/us/studies/household-size/19142>
+- [Household Size in ZIP Code 19143 (Philadelphia, PA): 43.5% Live Alone](household-size-19143.md) — source: <https://www.aptologia.com/us/studies/household-size/19143>
+- [Household Size in ZIP Code 19144 (Philadelphia, PA): 50.0% Live Alone](household-size-19144.md) — source: <https://www.aptologia.com/us/studies/household-size/19144>
+- [Household Size in ZIP Code 19145 (Philadelphia, PA): 34.6% Live Alone](household-size-19145.md) — source: <https://www.aptologia.com/us/studies/household-size/19145>
+- [Household Size in ZIP Code 19146 (Philadelphia, PA): 36.5% Live Alone](household-size-19146.md) — source: <https://www.aptologia.com/us/studies/household-size/19146>
+- [Household Size in ZIP Code 19147 (Philadelphia, PA): 39.9% Live Alone](household-size-19147.md) — source: <https://www.aptologia.com/us/studies/household-size/19147>
+- [Household Size in ZIP Code 19149 (Philadelphia, PA): 24.9% Live Alone](household-size-19149.md) — source: <https://www.aptologia.com/us/studies/household-size/19149>
+- [Household Size in ZIP Code 19150 (Philadelphia, PA): 34.7% Live Alone](household-size-19150.md) — source: <https://www.aptologia.com/us/studies/household-size/19150>
+- [Household Size in ZIP Code 19152 (Philadelphia, PA): 27.5% Live Alone](household-size-19152.md) — source: <https://www.aptologia.com/us/studies/household-size/19152>
+- [Household Size in ZIP Code 19153 (Philadelphia, PA): 41.3% Live Alone](household-size-19153.md) — source: <https://www.aptologia.com/us/studies/household-size/19153>
+- [Household Size in ZIP Code 19310 (Atglen, PA): 20.3% Live Alone](household-size-19310.md) — source: <https://www.aptologia.com/us/studies/household-size/19310>
+- [Household Size in ZIP Code 19317 (Chadds Ford, PA): 19.7% Live Alone](household-size-19317.md) — source: <https://www.aptologia.com/us/studies/household-size/19317>
+- [Household Size in ZIP Code 19330 (Cochranville, PA): 23.2% Live Alone](household-size-19330.md) — source: <https://www.aptologia.com/us/studies/household-size/19330>
+- [Household Size in ZIP Code 19333 (Devon, PA): 22.9% Live Alone](household-size-19333.md) — source: <https://www.aptologia.com/us/studies/household-size/19333>
+- [Household Size in ZIP Code 19335 (Downingtown, PA): 21.2% Live Alone](household-size-19335.md) — source: <https://www.aptologia.com/us/studies/household-size/19335>
+- [Household Size in ZIP Code 19342 (Glen Mills, PA): 31.9% Live Alone](household-size-19342.md) — source: <https://www.aptologia.com/us/studies/household-size/19342>
+- [Household Size in ZIP Code 19343 (Glenmoore, PA): 16.5% Live Alone](household-size-19343.md) — source: <https://www.aptologia.com/us/studies/household-size/19343>
+- [Household Size in ZIP Code 19348 (Kennett Square, PA): 23.3% Live Alone](household-size-19348.md) — source: <https://www.aptologia.com/us/studies/household-size/19348>
+- [Household Size in ZIP Code 19352 (Lincoln University, PA): 6.6% Live Alone](household-size-19352.md) — source: <https://www.aptologia.com/us/studies/household-size/19352>
+- [Household Size in ZIP Code 19363 (Oxford, PA): 19.2% Live Alone](household-size-19363.md) — source: <https://www.aptologia.com/us/studies/household-size/19363>
+- [Household Size in ZIP Code 19365 (Parkesburg, PA): 24.5% Live Alone](household-size-19365.md) — source: <https://www.aptologia.com/us/studies/household-size/19365>
+- [Household Size in ZIP Code 19372 (Thorndale, PA): 25.0% Live Alone](household-size-19372.md) — source: <https://www.aptologia.com/us/studies/household-size/19372>
+- [Household Size in ZIP Code 19380 (West Chester, PA): 28.5% Live Alone](household-size-19380.md) — source: <https://www.aptologia.com/us/studies/household-size/19380>
+- [Household Size in ZIP Code 19382 (West Chester, PA): 27.9% Live Alone](household-size-19382.md) — source: <https://www.aptologia.com/us/studies/household-size/19382>
+- [Household Size in ZIP Code 19390 (West Grove, PA): 19.0% Live Alone](household-size-19390.md) — source: <https://www.aptologia.com/us/studies/household-size/19390>
+- [Household Size in ZIP Code 19401 (Norristown, PA): 35.1% Live Alone](household-size-19401.md) — source: <https://www.aptologia.com/us/studies/household-size/19401>
+- [Household Size in ZIP Code 19403 (Norristown, PA): 32.3% Live Alone](household-size-19403.md) — source: <https://www.aptologia.com/us/studies/household-size/19403>
+- [Household Size in ZIP Code 19405 (Bridgeport, PA): 39.9% Live Alone](household-size-19405.md) — source: <https://www.aptologia.com/us/studies/household-size/19405>
+- [Household Size in ZIP Code 19422 (Blue Bell, PA): 26.8% Live Alone](household-size-19422.md) — source: <https://www.aptologia.com/us/studies/household-size/19422>
+- [Household Size in ZIP Code 19426 (Collegeville, PA): 21.5% Live Alone](household-size-19426.md) — source: <https://www.aptologia.com/us/studies/household-size/19426>
+- [Household Size in ZIP Code 19428 (Conshohocken, PA): 34.8% Live Alone](household-size-19428.md) — source: <https://www.aptologia.com/us/studies/household-size/19428>
+- [Household Size in ZIP Code 19444 (Lafayette Hill, PA): 31.8% Live Alone](household-size-19444.md) — source: <https://www.aptologia.com/us/studies/household-size/19444>
+- [Household Size in ZIP Code 19453 (Mont Clare, PA): 40.6% Live Alone](household-size-19453.md) — source: <https://www.aptologia.com/us/studies/household-size/19453>
+- [Household Size in ZIP Code 19454 (North Wales, PA): 25.9% Live Alone](household-size-19454.md) — source: <https://www.aptologia.com/us/studies/household-size/19454>
+- [Household Size in ZIP Code 19464 (Pottstown, PA): 28.3% Live Alone](household-size-19464.md) — source: <https://www.aptologia.com/us/studies/household-size/19464>
+- [Household Size in ZIP Code 19465 (Pottstown, PA): 22.9% Live Alone](household-size-19465.md) — source: <https://www.aptologia.com/us/studies/household-size/19465>
+- [Household Size in ZIP Code 19468 (Royersford, PA): 28.9% Live Alone](household-size-19468.md) — source: <https://www.aptologia.com/us/studies/household-size/19468>
+- [Household Size in ZIP Code 19475 (Spring City, PA): 29.8% Live Alone](household-size-19475.md) — source: <https://www.aptologia.com/us/studies/household-size/19475>
+- [Household Size in ZIP Code 19504 (Barto, PA): 18.4% Live Alone](household-size-19504.md) — source: <https://www.aptologia.com/us/studies/household-size/19504>
+- [Household Size in ZIP Code 19507 (Bethel, PA): 30.0% Live Alone](household-size-19507.md) — source: <https://www.aptologia.com/us/studies/household-size/19507>
+- [Household Size in ZIP Code 19508 (Birdsboro, PA): 24.3% Live Alone](household-size-19508.md) — source: <https://www.aptologia.com/us/studies/household-size/19508>
+- [Household Size in ZIP Code 19510 (Blandon, PA): 18.4% Live Alone](household-size-19510.md) — source: <https://www.aptologia.com/us/studies/household-size/19510>
+- [Household Size in ZIP Code 19518 (Douglassville, PA): 20.6% Live Alone](household-size-19518.md) — source: <https://www.aptologia.com/us/studies/household-size/19518>
+- [Household Size in ZIP Code 19520 (Elverson, PA): 25.3% Live Alone](household-size-19520.md) — source: <https://www.aptologia.com/us/studies/household-size/19520>
+- [Household Size in ZIP Code 19525 (Gilbertsville, PA): 16.2% Live Alone](household-size-19525.md) — source: <https://www.aptologia.com/us/studies/household-size/19525>
+- [Household Size in ZIP Code 19529 (Kempton, PA): 27.4% Live Alone](household-size-19529.md) — source: <https://www.aptologia.com/us/studies/household-size/19529>
+- [Household Size in ZIP Code 19534 (Lenhartsville, PA): 20.3% Live Alone](household-size-19534.md) — source: <https://www.aptologia.com/us/studies/household-size/19534>
+- [Household Size in ZIP Code 19539 (Mertztown, PA): 16.7% Live Alone](household-size-19539.md) — source: <https://www.aptologia.com/us/studies/household-size/19539>
+- [Household Size in ZIP Code 19540 (Mohnton, PA): 20.3% Live Alone](household-size-19540.md) — source: <https://www.aptologia.com/us/studies/household-size/19540>
+- [Household Size in ZIP Code 19543 (Morgantown, PA): 15.4% Live Alone](household-size-19543.md) — source: <https://www.aptologia.com/us/studies/household-size/19543>
+- [Household Size in ZIP Code 19547 (Oley, PA): 25.8% Live Alone](household-size-19547.md) — source: <https://www.aptologia.com/us/studies/household-size/19547>
+- [Household Size in ZIP Code 19555 (Shoemakersville, PA): 25.7% Live Alone](household-size-19555.md) — source: <https://www.aptologia.com/us/studies/household-size/19555>
+- [Household Size in ZIP Code 19562 (Topton, PA): 38.8% Live Alone](household-size-19562.md) — source: <https://www.aptologia.com/us/studies/household-size/19562>
+- [Household Size in ZIP Code 19601 (Reading, PA): 31.6% Live Alone](household-size-19601.md) — source: <https://www.aptologia.com/us/studies/household-size/19601>
+- [Household Size in ZIP Code 19602 (Reading, PA): 30.0% Live Alone](household-size-19602.md) — source: <https://www.aptologia.com/us/studies/household-size/19602>
+- [Household Size in ZIP Code 19604 (Reading, PA): 24.6% Live Alone](household-size-19604.md) — source: <https://www.aptologia.com/us/studies/household-size/19604>
+- [Household Size in ZIP Code 19605 (Reading, PA): 22.1% Live Alone](household-size-19605.md) — source: <https://www.aptologia.com/us/studies/household-size/19605>
+- [Household Size in ZIP Code 19608 (Reading, PA): 25.2% Live Alone](household-size-19608.md) — source: <https://www.aptologia.com/us/studies/household-size/19608>
+- [Household Size in ZIP Code 19609 (Reading, PA): 33.4% Live Alone](household-size-19609.md) — source: <https://www.aptologia.com/us/studies/household-size/19609>
+- [Household Size in ZIP Code 19611 (Reading, PA): 41.5% Live Alone](household-size-19611.md) — source: <https://www.aptologia.com/us/studies/household-size/19611>
+- [Household Size in ZIP Code 19702 (Newark, DE): 26.2% Live Alone](household-size-19702.md) — source: <https://www.aptologia.com/us/studies/household-size/19702>
+- [Household Size in ZIP Code 19703 (Claymont, DE): 35.9% Live Alone](household-size-19703.md) — source: <https://www.aptologia.com/us/studies/household-size/19703>
+- [Household Size in ZIP Code 19706 (Delaware City, DE): 30.9% Live Alone](household-size-19706.md) — source: <https://www.aptologia.com/us/studies/household-size/19706>
+- [Household Size in ZIP Code 19707 (Hockessin, DE): 20.3% Live Alone](household-size-19707.md) — source: <https://www.aptologia.com/us/studies/household-size/19707>
+- [Household Size in ZIP Code 19709 (Middletown, DE): 15.3% Live Alone](household-size-19709.md) — source: <https://www.aptologia.com/us/studies/household-size/19709>
+- [Household Size in ZIP Code 19711 (Newark, DE): 26.7% Live Alone](household-size-19711.md) — source: <https://www.aptologia.com/us/studies/household-size/19711>
+- [Household Size in ZIP Code 19713 (Newark, DE): 35.6% Live Alone](household-size-19713.md) — source: <https://www.aptologia.com/us/studies/household-size/19713>
+- [Household Size in ZIP Code 19734 (Townsend, DE): 19.6% Live Alone](household-size-19734.md) — source: <https://www.aptologia.com/us/studies/household-size/19734>
+- [Household Size in ZIP Code 19801 (Wilmington, DE): 52.3% Live Alone](household-size-19801.md) — source: <https://www.aptologia.com/us/studies/household-size/19801>
+- [Household Size in ZIP Code 19805 (Wilmington, DE): 34.7% Live Alone](household-size-19805.md) — source: <https://www.aptologia.com/us/studies/household-size/19805>
+- [Household Size in ZIP Code 19806 (Wilmington, DE): 61.5% Live Alone](household-size-19806.md) — source: <https://www.aptologia.com/us/studies/household-size/19806>
+- [Household Size in ZIP Code 19807 (Wilmington, DE): 31.6% Live Alone](household-size-19807.md) — source: <https://www.aptologia.com/us/studies/household-size/19807>
+- [Household Size in ZIP Code 19808 (Wilmington, DE): 29.1% Live Alone](household-size-19808.md) — source: <https://www.aptologia.com/us/studies/household-size/19808>
+- [Household Size in ZIP Code 19809 (Wilmington, DE): 34.9% Live Alone](household-size-19809.md) — source: <https://www.aptologia.com/us/studies/household-size/19809>
+- [Household Size in ZIP Code 19810 (Wilmington, DE): 25.6% Live Alone](household-size-19810.md) — source: <https://www.aptologia.com/us/studies/household-size/19810>
+- [Household Size in ZIP Code 19904 (Dover, DE): 30.9% Live Alone](household-size-19904.md) — source: <https://www.aptologia.com/us/studies/household-size/19904>
+- [Household Size in ZIP Code 19930 (Bethany Beach, DE): 22.9% Live Alone](household-size-19930.md) — source: <https://www.aptologia.com/us/studies/household-size/19930>
+- [Household Size in ZIP Code 19938 (Clayton, DE): 18.6% Live Alone](household-size-19938.md) — source: <https://www.aptologia.com/us/studies/household-size/19938>
+- [Household Size in ZIP Code 19939 (Dagsboro, DE): 22.8% Live Alone](household-size-19939.md) — source: <https://www.aptologia.com/us/studies/household-size/19939>
+- [Household Size in ZIP Code 19940 (Delmar, DE): 30.7% Live Alone](household-size-19940.md) — source: <https://www.aptologia.com/us/studies/household-size/19940>
+- [Household Size in ZIP Code 19941 (Ellendale, DE): 17.9% Live Alone](household-size-19941.md) — source: <https://www.aptologia.com/us/studies/household-size/19941>
+- [Household Size in ZIP Code 19943 (Felton, DE): 24.3% Live Alone](household-size-19943.md) — source: <https://www.aptologia.com/us/studies/household-size/19943>
+- [Household Size in ZIP Code 19945 (Frankford, DE): 19.8% Live Alone](household-size-19945.md) — source: <https://www.aptologia.com/us/studies/household-size/19945>
+- [Household Size in ZIP Code 19950 (Greenwood, DE): 28.1% Live Alone](household-size-19950.md) — source: <https://www.aptologia.com/us/studies/household-size/19950>
+- [Household Size in ZIP Code 19951 (Harbeson, DE): 26.3% Live Alone](household-size-19951.md) — source: <https://www.aptologia.com/us/studies/household-size/19951>
+- [Household Size in ZIP Code 19954 (Houston, DE): 30.0% Live Alone](household-size-19954.md) — source: <https://www.aptologia.com/us/studies/household-size/19954>
+- [Household Size in ZIP Code 19956 (Laurel, DE): 22.5% Live Alone](household-size-19956.md) — source: <https://www.aptologia.com/us/studies/household-size/19956>
+- [Household Size in ZIP Code 19958 (Lewes, DE): 28.7% Live Alone](household-size-19958.md) — source: <https://www.aptologia.com/us/studies/household-size/19958>
+- [Household Size in ZIP Code 19960 (Lincoln, DE): 15.8% Live Alone](household-size-19960.md) — source: <https://www.aptologia.com/us/studies/household-size/19960>
+- [Household Size in ZIP Code 19962 (Magnolia, DE): 20.4% Live Alone](household-size-19962.md) — source: <https://www.aptologia.com/us/studies/household-size/19962>
+- [Household Size in ZIP Code 19963 (Milford, DE): 34.5% Live Alone](household-size-19963.md) — source: <https://www.aptologia.com/us/studies/household-size/19963>
+- [Household Size in ZIP Code 19964 (Marydel, DE): 18.5% Live Alone](household-size-19964.md) — source: <https://www.aptologia.com/us/studies/household-size/19964>
+- [Household Size in ZIP Code 19967 (Millville, DE): 33.4% Live Alone](household-size-19967.md) — source: <https://www.aptologia.com/us/studies/household-size/19967>
+- [Household Size in ZIP Code 19968 (Milton, DE): 24.8% Live Alone](household-size-19968.md) — source: <https://www.aptologia.com/us/studies/household-size/19968>
+- [Household Size in ZIP Code 19975 (Selbyville, DE): 30.5% Live Alone](household-size-19975.md) — source: <https://www.aptologia.com/us/studies/household-size/19975>
+- [Household Size in ZIP Code 19977 (Smyrna, DE): 22.9% Live Alone](household-size-19977.md) — source: <https://www.aptologia.com/us/studies/household-size/19977>
+- [Household Size in ZIP Code 20001 (Washington, DC): 50.2% Live Alone](household-size-20001.md) — source: <https://www.aptologia.com/us/studies/household-size/20001>
+- [Household Size in ZIP Code 20002 (Washington, DC): 44.3% Live Alone](household-size-20002.md) — source: <https://www.aptologia.com/us/studies/household-size/20002>
+- [Household Size in ZIP Code 20003 (Washington, DC): 49.5% Live Alone](household-size-20003.md) — source: <https://www.aptologia.com/us/studies/household-size/20003>
+- [Household Size in ZIP Code 20004 (Washington, DC): 56.8% Live Alone](household-size-20004.md) — source: <https://www.aptologia.com/us/studies/household-size/20004>
+- [Household Size in ZIP Code 20006 (Washington, DC): 67.4% Live Alone](household-size-20006.md) — source: <https://www.aptologia.com/us/studies/household-size/20006>
+- [Household Size in ZIP Code 20007 (Washington, DC): 45.2% Live Alone](household-size-20007.md) — source: <https://www.aptologia.com/us/studies/household-size/20007>
+- [Household Size in ZIP Code 20010 (Washington, DC): 43.8% Live Alone](household-size-20010.md) — source: <https://www.aptologia.com/us/studies/household-size/20010>
+- [Household Size in ZIP Code 20011 (Washington, DC): 39.4% Live Alone](household-size-20011.md) — source: <https://www.aptologia.com/us/studies/household-size/20011>
+- [Household Size in ZIP Code 20012 (Washington, DC): 39.0% Live Alone](household-size-20012.md) — source: <https://www.aptologia.com/us/studies/household-size/20012>
+- [Household Size in ZIP Code 20015 (Washington, DC): 30.2% Live Alone](household-size-20015.md) — source: <https://www.aptologia.com/us/studies/household-size/20015>
+- [Household Size in ZIP Code 20016 (Washington, DC): 44.2% Live Alone](household-size-20016.md) — source: <https://www.aptologia.com/us/studies/household-size/20016>
+- [Household Size in ZIP Code 20017 (Washington, DC): 37.9% Live Alone](household-size-20017.md) — source: <https://www.aptologia.com/us/studies/household-size/20017>
+- [Household Size in ZIP Code 20020 (Washington, DC): 39.5% Live Alone](household-size-20020.md) — source: <https://www.aptologia.com/us/studies/household-size/20020>
+- [Household Size in ZIP Code 20024 (Washington, DC): 64.3% Live Alone](household-size-20024.md) — source: <https://www.aptologia.com/us/studies/household-size/20024>
+- [Household Size in ZIP Code 20037 (Washington, DC): 61.7% Live Alone](household-size-20037.md) — source: <https://www.aptologia.com/us/studies/household-size/20037>
+- [Household Size in ZIP Code 20105 (Aldie, VA): 6.4% Live Alone](household-size-20105.md) — source: <https://www.aptologia.com/us/studies/household-size/20105>
+- [Household Size in ZIP Code 20109 (Manassas, VA): 23.1% Live Alone](household-size-20109.md) — source: <https://www.aptologia.com/us/studies/household-size/20109>
+- [Household Size in ZIP Code 20110 (Manassas, VA): 21.1% Live Alone](household-size-20110.md) — source: <https://www.aptologia.com/us/studies/household-size/20110>
+- [Household Size in ZIP Code 20111 (Manassas, VA): 19.3% Live Alone](household-size-20111.md) — source: <https://www.aptologia.com/us/studies/household-size/20111>
+- [Household Size in ZIP Code 20112 (Manassas, VA): 11.2% Live Alone](household-size-20112.md) — source: <https://www.aptologia.com/us/studies/household-size/20112>
+- [Household Size in ZIP Code 20119 (Catlett, VA): 17.2% Live Alone](household-size-20119.md) — source: <https://www.aptologia.com/us/studies/household-size/20119>
+- [Household Size in ZIP Code 20120 (Centreville, VA): 17.6% Live Alone](household-size-20120.md) — source: <https://www.aptologia.com/us/studies/household-size/20120>
+- [Household Size in ZIP Code 20121 (Centreville, VA): 22.2% Live Alone](household-size-20121.md) — source: <https://www.aptologia.com/us/studies/household-size/20121>
+- [Household Size in ZIP Code 20124 (Clifton, VA): 10.3% Live Alone](household-size-20124.md) — source: <https://www.aptologia.com/us/studies/household-size/20124>
+- [Household Size in ZIP Code 20135 (Bluemont, VA): 24.6% Live Alone](household-size-20135.md) — source: <https://www.aptologia.com/us/studies/household-size/20135>
+- [Household Size in ZIP Code 20136 (Bristow, VA): 12.7% Live Alone](household-size-20136.md) — source: <https://www.aptologia.com/us/studies/household-size/20136>
+- [Household Size in ZIP Code 20141 (Round Hill, VA): 11.7% Live Alone](household-size-20141.md) — source: <https://www.aptologia.com/us/studies/household-size/20141>
+- [Household Size in ZIP Code 20147 (Ashburn, VA): 24.9% Live Alone](household-size-20147.md) — source: <https://www.aptologia.com/us/studies/household-size/20147>
+- [Household Size in ZIP Code 20151 (Chantilly, VA): 14.4% Live Alone](household-size-20151.md) — source: <https://www.aptologia.com/us/studies/household-size/20151>
+- [Household Size in ZIP Code 20152 (Chantilly, VA): 9.2% Live Alone](household-size-20152.md) — source: <https://www.aptologia.com/us/studies/household-size/20152>
+- [Household Size in ZIP Code 20155 (Gainesville, VA): 20.9% Live Alone](household-size-20155.md) — source: <https://www.aptologia.com/us/studies/household-size/20155>
+- [Household Size in ZIP Code 20169 (Haymarket, VA): 15.1% Live Alone](household-size-20169.md) — source: <https://www.aptologia.com/us/studies/household-size/20169>
+- [Household Size in ZIP Code 20171 (Herndon, VA): 21.0% Live Alone](household-size-20171.md) — source: <https://www.aptologia.com/us/studies/household-size/20171>
+- [Household Size in ZIP Code 20175 (Leesburg, VA): 22.2% Live Alone](household-size-20175.md) — source: <https://www.aptologia.com/us/studies/household-size/20175>
+- [Household Size in ZIP Code 20176 (Leesburg, VA): 16.0% Live Alone](household-size-20176.md) — source: <https://www.aptologia.com/us/studies/household-size/20176>
+- [Household Size in ZIP Code 20180 (Lovettsville, VA): 11.8% Live Alone](household-size-20180.md) — source: <https://www.aptologia.com/us/studies/household-size/20180>
+- [Household Size in ZIP Code 20181 (Nokesville, VA): 14.4% Live Alone](household-size-20181.md) — source: <https://www.aptologia.com/us/studies/household-size/20181>
+- [Household Size in ZIP Code 20187 (Warrenton, VA): 19.6% Live Alone](household-size-20187.md) — source: <https://www.aptologia.com/us/studies/household-size/20187>
+- [Household Size in ZIP Code 20190 (Reston, VA): 45.5% Live Alone](household-size-20190.md) — source: <https://www.aptologia.com/us/studies/household-size/20190>
+- [Household Size in ZIP Code 20194 (Reston, VA): 36.1% Live Alone](household-size-20194.md) — source: <https://www.aptologia.com/us/studies/household-size/20194>
+- [Household Size in ZIP Code 20198 (The Plains, VA): 24.3% Live Alone](household-size-20198.md) — source: <https://www.aptologia.com/us/studies/household-size/20198>
+- [Household Size in ZIP Code 20603 (Waldorf, MD): 24.2% Live Alone](household-size-20603.md) — source: <https://www.aptologia.com/us/studies/household-size/20603>
+- [Household Size in ZIP Code 20607 (Accokeek, MD): 13.5% Live Alone](household-size-20607.md) — source: <https://www.aptologia.com/us/studies/household-size/20607>
+- [Household Size in ZIP Code 20613 (Brandywine, MD): 20.9% Live Alone](household-size-20613.md) — source: <https://www.aptologia.com/us/studies/household-size/20613>
+- [Household Size in ZIP Code 20616 (Bryans Road, MD): 23.1% Live Alone](household-size-20616.md) — source: <https://www.aptologia.com/us/studies/household-size/20616>
+- [Household Size in ZIP Code 20619 (California, MD): 26.9% Live Alone](household-size-20619.md) — source: <https://www.aptologia.com/us/studies/household-size/20619>
+- [Household Size in ZIP Code 20621 (Chaptico, MD): 41.8% Live Alone](household-size-20621.md) — source: <https://www.aptologia.com/us/studies/household-size/20621>
+- [Household Size in ZIP Code 20623 (Cheltenham, MD): 19.6% Live Alone](household-size-20623.md) — source: <https://www.aptologia.com/us/studies/household-size/20623>
+- [Household Size in ZIP Code 20634 (Great Mills, MD): 26.0% Live Alone](household-size-20634.md) — source: <https://www.aptologia.com/us/studies/household-size/20634>
+- [Household Size in ZIP Code 20639 (Huntingtown, MD): 13.4% Live Alone](household-size-20639.md) — source: <https://www.aptologia.com/us/studies/household-size/20639>
+- [Household Size in ZIP Code 20640 (Indian Head, MD): 35.8% Live Alone](household-size-20640.md) — source: <https://www.aptologia.com/us/studies/household-size/20640>
+- [Household Size in ZIP Code 20646 (La Plata, MD): 29.3% Live Alone](household-size-20646.md) — source: <https://www.aptologia.com/us/studies/household-size/20646>
+- [Household Size in ZIP Code 20653 (Lexington Park, MD): 30.4% Live Alone](household-size-20653.md) — source: <https://www.aptologia.com/us/studies/household-size/20653>
+- [Household Size in ZIP Code 20657 (Lusby, MD): 17.3% Live Alone](household-size-20657.md) — source: <https://www.aptologia.com/us/studies/household-size/20657>
+- [Household Size in ZIP Code 20662 (Nanjemoy, MD): 31.9% Live Alone](household-size-20662.md) — source: <https://www.aptologia.com/us/studies/household-size/20662>
+- [Household Size in ZIP Code 20675 (Pomfret, MD): 17.8% Live Alone](household-size-20675.md) — source: <https://www.aptologia.com/us/studies/household-size/20675>
+- [Household Size in ZIP Code 20678 (Prince Frederick, MD): 23.3% Live Alone](household-size-20678.md) — source: <https://www.aptologia.com/us/studies/household-size/20678>
+- [Household Size in ZIP Code 20685 (Saint Leonard, MD): 14.6% Live Alone](household-size-20685.md) — source: <https://www.aptologia.com/us/studies/household-size/20685>
+- [Household Size in ZIP Code 20688 (Solomons, MD): 48.5% Live Alone](household-size-20688.md) — source: <https://www.aptologia.com/us/studies/household-size/20688>
+- [Household Size in ZIP Code 20695 (White Plains, MD): 22.0% Live Alone](household-size-20695.md) — source: <https://www.aptologia.com/us/studies/household-size/20695>
+- [Household Size in ZIP Code 20705 (Beltsville, MD): 21.8% Live Alone](household-size-20705.md) — source: <https://www.aptologia.com/us/studies/household-size/20705>
+- [Household Size in ZIP Code 20706 (Lanham, MD): 20.6% Live Alone](household-size-20706.md) — source: <https://www.aptologia.com/us/studies/household-size/20706>
+- [Household Size in ZIP Code 20707 (Laurel, MD): 33.0% Live Alone](household-size-20707.md) — source: <https://www.aptologia.com/us/studies/household-size/20707>
+- [Household Size in ZIP Code 20710 (Bladensburg, MD): 29.8% Live Alone](household-size-20710.md) — source: <https://www.aptologia.com/us/studies/household-size/20710>
+- [Household Size in ZIP Code 20712 (Mount Rainier, MD): 50.6% Live Alone](household-size-20712.md) — source: <https://www.aptologia.com/us/studies/household-size/20712>
+- [Household Size in ZIP Code 20716 (Bowie, MD): 34.5% Live Alone](household-size-20716.md) — source: <https://www.aptologia.com/us/studies/household-size/20716>
+- [Household Size in ZIP Code 20720 (Bowie, MD): 16.1% Live Alone](household-size-20720.md) — source: <https://www.aptologia.com/us/studies/household-size/20720>
+- [Household Size in ZIP Code 20722 (Brentwood, MD): 31.0% Live Alone](household-size-20722.md) — source: <https://www.aptologia.com/us/studies/household-size/20722>
+- [Household Size in ZIP Code 20723 (Laurel, MD): 20.9% Live Alone](household-size-20723.md) — source: <https://www.aptologia.com/us/studies/household-size/20723>
+- [Household Size in ZIP Code 20732 (Chesapeake Beach, MD): 25.2% Live Alone](household-size-20732.md) — source: <https://www.aptologia.com/us/studies/household-size/20732>
+- [Household Size in ZIP Code 20733 (Churchton, MD): 19.6% Live Alone](household-size-20733.md) — source: <https://www.aptologia.com/us/studies/household-size/20733>
+- [Household Size in ZIP Code 20735 (Clinton, MD): 24.2% Live Alone](household-size-20735.md) — source: <https://www.aptologia.com/us/studies/household-size/20735>
+- [Household Size in ZIP Code 20737 (Riverdale, MD): 17.3% Live Alone](household-size-20737.md) — source: <https://www.aptologia.com/us/studies/household-size/20737>
+- [Household Size in ZIP Code 20744 (Fort Washington, MD): 28.7% Live Alone](household-size-20744.md) — source: <https://www.aptologia.com/us/studies/household-size/20744>
+- [Household Size in ZIP Code 20746 (Suitland, MD): 44.7% Live Alone](household-size-20746.md) — source: <https://www.aptologia.com/us/studies/household-size/20746>
+- [Household Size in ZIP Code 20747 (District Heights, MD): 39.0% Live Alone](household-size-20747.md) — source: <https://www.aptologia.com/us/studies/household-size/20747>
+- [Household Size in ZIP Code 20748 (Temple Hills, MD): 34.7% Live Alone](household-size-20748.md) — source: <https://www.aptologia.com/us/studies/household-size/20748>
+- [Household Size in ZIP Code 20755 (Fort George G Meade, MD): 12.6% Live Alone](household-size-20755.md) — source: <https://www.aptologia.com/us/studies/household-size/20755>
+- [Household Size in ZIP Code 20759 (Fulton, MD): 5.6% Live Alone](household-size-20759.md) — source: <https://www.aptologia.com/us/studies/household-size/20759>
+- [Household Size in ZIP Code 20762 (Andrews Air Force Base, MD)](household-size-20762.md) — source: <https://www.aptologia.com/us/studies/household-size/20762>
+- [Household Size in ZIP Code 20764 (Shady Side, MD): 27.9% Live Alone](household-size-20764.md) — source: <https://www.aptologia.com/us/studies/household-size/20764>
+- [Household Size in ZIP Code 20769 (Glenn Dale, MD): 29.3% Live Alone](household-size-20769.md) — source: <https://www.aptologia.com/us/studies/household-size/20769>
+- [Household Size in ZIP Code 20772 (Upper Marlboro, MD): 26.9% Live Alone](household-size-20772.md) — source: <https://www.aptologia.com/us/studies/household-size/20772>
+- [Household Size in ZIP Code 20774 (Upper Marlboro, MD): 34.8% Live Alone](household-size-20774.md) — source: <https://www.aptologia.com/us/studies/household-size/20774>
+- [Household Size in ZIP Code 20776 (Harwood, MD): 20.6% Live Alone](household-size-20776.md) — source: <https://www.aptologia.com/us/studies/household-size/20776>
+- [Household Size in ZIP Code 20778 (West River, MD): 19.3% Live Alone](household-size-20778.md) — source: <https://www.aptologia.com/us/studies/household-size/20778>
+- [Household Size in ZIP Code 20782 (Hyattsville, MD): 27.9% Live Alone](household-size-20782.md) — source: <https://www.aptologia.com/us/studies/household-size/20782>
+- [Household Size in ZIP Code 20785 (Hyattsville, MD): 35.7% Live Alone](household-size-20785.md) — source: <https://www.aptologia.com/us/studies/household-size/20785>
+- [Household Size in ZIP Code 20814 (Bethesda, MD): 39.3% Live Alone](household-size-20814.md) — source: <https://www.aptologia.com/us/studies/household-size/20814>
+- [Household Size in ZIP Code 20815 (Chevy Chase, MD): 34.2% Live Alone](household-size-20815.md) — source: <https://www.aptologia.com/us/studies/household-size/20815>
+- [Household Size in ZIP Code 20816 (Bethesda, MD): 20.0% Live Alone](household-size-20816.md) — source: <https://www.aptologia.com/us/studies/household-size/20816>
+- [Household Size in ZIP Code 20818 (Cabin John, MD): 17.2% Live Alone](household-size-20818.md) — source: <https://www.aptologia.com/us/studies/household-size/20818>
+- [Household Size in ZIP Code 20833 (Brookeville, MD): 13.9% Live Alone](household-size-20833.md) — source: <https://www.aptologia.com/us/studies/household-size/20833>
+- [Household Size in ZIP Code 20837 (Poolesville, MD): 14.7% Live Alone](household-size-20837.md) — source: <https://www.aptologia.com/us/studies/household-size/20837>
+- [Household Size in ZIP Code 20842 (Dickerson, MD): 16.0% Live Alone](household-size-20842.md) — source: <https://www.aptologia.com/us/studies/household-size/20842>
+- [Household Size in ZIP Code 20852 (Rockville, MD): 40.7% Live Alone](household-size-20852.md) — source: <https://www.aptologia.com/us/studies/household-size/20852>
+- [Household Size in ZIP Code 20853 (Rockville, MD): 16.5% Live Alone](household-size-20853.md) — source: <https://www.aptologia.com/us/studies/household-size/20853>
+- [Household Size in ZIP Code 20854 (Potomac, MD): 13.6% Live Alone](household-size-20854.md) — source: <https://www.aptologia.com/us/studies/household-size/20854>
+- [Household Size in ZIP Code 20855 (Derwood, MD): 22.8% Live Alone](household-size-20855.md) — source: <https://www.aptologia.com/us/studies/household-size/20855>
+- [Household Size in ZIP Code 20866 (Burtonsville, MD): 16.3% Live Alone](household-size-20866.md) — source: <https://www.aptologia.com/us/studies/household-size/20866>
+- [Household Size in ZIP Code 20871 (Clarksburg, MD): 11.4% Live Alone](household-size-20871.md) — source: <https://www.aptologia.com/us/studies/household-size/20871>
+- [Household Size in ZIP Code 20872 (Damascus, MD): 17.5% Live Alone](household-size-20872.md) — source: <https://www.aptologia.com/us/studies/household-size/20872>
+- [Household Size in ZIP Code 20874 (Germantown, MD): 25.5% Live Alone](household-size-20874.md) — source: <https://www.aptologia.com/us/studies/household-size/20874>
+- [Household Size in ZIP Code 20877 (Gaithersburg, MD): 27.0% Live Alone](household-size-20877.md) — source: <https://www.aptologia.com/us/studies/household-size/20877>
+- [Household Size in ZIP Code 20878 (Gaithersburg, MD): 22.1% Live Alone](household-size-20878.md) — source: <https://www.aptologia.com/us/studies/household-size/20878>
+- [Household Size in ZIP Code 20879 (Gaithersburg, MD): 24.7% Live Alone](household-size-20879.md) — source: <https://www.aptologia.com/us/studies/household-size/20879>
+- [Household Size in ZIP Code 20882 (Gaithersburg, MD): 13.4% Live Alone](household-size-20882.md) — source: <https://www.aptologia.com/us/studies/household-size/20882>
+- [Household Size in ZIP Code 20886 (Montgomery Village, MD): 27.9% Live Alone](household-size-20886.md) — source: <https://www.aptologia.com/us/studies/household-size/20886>
+- [Household Size in ZIP Code 20902 (Silver Spring, MD): 25.7% Live Alone](household-size-20902.md) — source: <https://www.aptologia.com/us/studies/household-size/20902>
+- [Household Size in ZIP Code 20903 (Silver Spring, MD): 12.9% Live Alone](household-size-20903.md) — source: <https://www.aptologia.com/us/studies/household-size/20903>
+- [Household Size in ZIP Code 20904 (Silver Spring, MD): 29.9% Live Alone](household-size-20904.md) — source: <https://www.aptologia.com/us/studies/household-size/20904>
+- [Household Size in ZIP Code 20912 (Takoma Park, MD): 33.9% Live Alone](household-size-20912.md) — source: <https://www.aptologia.com/us/studies/household-size/20912>
+- [Household Size in ZIP Code 21012 (Arnold, MD): 21.4% Live Alone](household-size-21012.md) — source: <https://www.aptologia.com/us/studies/household-size/21012>
+- [Household Size in ZIP Code 21013 (Baldwin, MD): 15.1% Live Alone](household-size-21013.md) — source: <https://www.aptologia.com/us/studies/household-size/21013>
+- [Household Size in ZIP Code 21014 (Bel Air, MD): 27.9% Live Alone](household-size-21014.md) — source: <https://www.aptologia.com/us/studies/household-size/21014>
+- [Household Size in ZIP Code 21015 (Bel Air, MD): 18.9% Live Alone](household-size-21015.md) — source: <https://www.aptologia.com/us/studies/household-size/21015>
+- [Household Size in ZIP Code 21028 (Churchville, MD): 19.0% Live Alone](household-size-21028.md) — source: <https://www.aptologia.com/us/studies/household-size/21028>
+- [Household Size in ZIP Code 21029 (Clarksville, MD): 4.9% Live Alone](household-size-21029.md) — source: <https://www.aptologia.com/us/studies/household-size/21029>
+- [Household Size in ZIP Code 21032 (Crownsville, MD): 14.6% Live Alone](household-size-21032.md) — source: <https://www.aptologia.com/us/studies/household-size/21032>
+- [Household Size in ZIP Code 21035 (Davidsonville, MD): 11.1% Live Alone](household-size-21035.md) — source: <https://www.aptologia.com/us/studies/household-size/21035>
+- [Household Size in ZIP Code 21040 (Edgewood, MD): 31.2% Live Alone](household-size-21040.md) — source: <https://www.aptologia.com/us/studies/household-size/21040>
+- [Household Size in ZIP Code 21042 (Ellicott City, MD): 16.4% Live Alone](household-size-21042.md) — source: <https://www.aptologia.com/us/studies/household-size/21042>
+- [Household Size in ZIP Code 21043 (Ellicott City, MD): 22.4% Live Alone](household-size-21043.md) — source: <https://www.aptologia.com/us/studies/household-size/21043>
+- [Household Size in ZIP Code 21044 (Columbia, MD): 30.0% Live Alone](household-size-21044.md) — source: <https://www.aptologia.com/us/studies/household-size/21044>
+- [Household Size in ZIP Code 21045 (Columbia, MD): 27.5% Live Alone](household-size-21045.md) — source: <https://www.aptologia.com/us/studies/household-size/21045>
+- [Household Size in ZIP Code 21046 (Columbia, MD): 23.7% Live Alone](household-size-21046.md) — source: <https://www.aptologia.com/us/studies/household-size/21046>
+- [Household Size in ZIP Code 21047 (Fallston, MD): 14.4% Live Alone](household-size-21047.md) — source: <https://www.aptologia.com/us/studies/household-size/21047>
+- [Household Size in ZIP Code 21050 (Forest Hill, MD): 20.7% Live Alone](household-size-21050.md) — source: <https://www.aptologia.com/us/studies/household-size/21050>
+- [Household Size in ZIP Code 21053 (Freeland, MD): 30.7% Live Alone](household-size-21053.md) — source: <https://www.aptologia.com/us/studies/household-size/21053>
+- [Household Size in ZIP Code 21057 (Glen Arm, MD): 23.1% Live Alone](household-size-21057.md) — source: <https://www.aptologia.com/us/studies/household-size/21057>
+- [Household Size in ZIP Code 21060 (Glen Burnie, MD): 28.7% Live Alone](household-size-21060.md) — source: <https://www.aptologia.com/us/studies/household-size/21060>
+- [Household Size in ZIP Code 21075 (Elkridge, MD): 19.9% Live Alone](household-size-21075.md) — source: <https://www.aptologia.com/us/studies/household-size/21075>
+- [Household Size in ZIP Code 21076 (Hanover, MD): 32.2% Live Alone](household-size-21076.md) — source: <https://www.aptologia.com/us/studies/household-size/21076>
+- [Household Size in ZIP Code 21085 (Joppa, MD): 24.8% Live Alone](household-size-21085.md) — source: <https://www.aptologia.com/us/studies/household-size/21085>
+- [Household Size in ZIP Code 21087 (Kingsville, MD): 24.4% Live Alone](household-size-21087.md) — source: <https://www.aptologia.com/us/studies/household-size/21087>
+- [Household Size in ZIP Code 21090 (Linthicum Heights, MD): 22.0% Live Alone](household-size-21090.md) — source: <https://www.aptologia.com/us/studies/household-size/21090>
+- [Household Size in ZIP Code 21093 (Lutherville Timonium, MD): 31.2% Live Alone](household-size-21093.md) — source: <https://www.aptologia.com/us/studies/household-size/21093>
+- [Household Size in ZIP Code 21104 (Marriottsville, MD): 12.8% Live Alone](household-size-21104.md) — source: <https://www.aptologia.com/us/studies/household-size/21104>
+- [Household Size in ZIP Code 21108 (Millersville, MD): 15.5% Live Alone](household-size-21108.md) — source: <https://www.aptologia.com/us/studies/household-size/21108>
+- [Household Size in ZIP Code 21114 (Crofton, MD): 23.1% Live Alone](household-size-21114.md) — source: <https://www.aptologia.com/us/studies/household-size/21114>
+- [Household Size in ZIP Code 21122 (Pasadena, MD): 18.8% Live Alone](household-size-21122.md) — source: <https://www.aptologia.com/us/studies/household-size/21122>
+- [Household Size in ZIP Code 21128 (Perry Hall, MD): 24.5% Live Alone](household-size-21128.md) — source: <https://www.aptologia.com/us/studies/household-size/21128>
+- [Household Size in ZIP Code 21133 (Randallstown, MD): 31.9% Live Alone](household-size-21133.md) — source: <https://www.aptologia.com/us/studies/household-size/21133>
+- [Household Size in ZIP Code 21136 (Reisterstown, MD): 25.9% Live Alone](household-size-21136.md) — source: <https://www.aptologia.com/us/studies/household-size/21136>
+- [Household Size in ZIP Code 21140 (Riva, MD): 8.1% Live Alone](household-size-21140.md) — source: <https://www.aptologia.com/us/studies/household-size/21140>
+- [Household Size in ZIP Code 21144 (Severn, MD): 17.5% Live Alone](household-size-21144.md) — source: <https://www.aptologia.com/us/studies/household-size/21144>
+- [Household Size in ZIP Code 21146 (Severna Park, MD): 18.2% Live Alone](household-size-21146.md) — source: <https://www.aptologia.com/us/studies/household-size/21146>
+- [Household Size in ZIP Code 21152 (Sparks Glencoe, MD): 20.5% Live Alone](household-size-21152.md) — source: <https://www.aptologia.com/us/studies/household-size/21152>
+- [Household Size in ZIP Code 21155 (Upperco, MD): 19.9% Live Alone](household-size-21155.md) — source: <https://www.aptologia.com/us/studies/household-size/21155>

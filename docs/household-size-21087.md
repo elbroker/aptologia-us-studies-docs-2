@@ -1,0 +1,116 @@
+---
+title: "Household Size in ZIP Code 21087 (Kingsville, MD): 24.4% Live Alone"
+description: "In ZIP Code 21087 (Kingsville, MD), 24.4% of households are one person living alone. That is 4.3 percentage points below the U.S. share (28.7%). It al"
+---
+
+# Household Size in ZIP Code 21087 (Kingsville, MD): 24.4% Live Alone
+
+In ZIP Code 21087 (Kingsville, MD), 24.4% of households are one person living alone. That is 4.3 percentage points below the U.S. share (28.7%). It also…
+
+## Household Size in ZIP Code 21087 (Kingsville, MD)
+
+In ZIP Code 21087 (Kingsville, MD), 24.4% of households are one person living alone. That is 4.3 percentage points below the U.S. share (28.7%).
+
+It also stands out on “4 people”: 17.6%, against 12.6% nationwide.
+
+ZIP 21087 has the 160th lowest share of 332 Maryland ZIP codes.
+
+## How it compares
+
+ZIP 21087 24.4% Baltimore County 30.4% Maryland 28.7% United States 28.7%
+
+## The full picture in ZIP 21087
+
+The dark line marks the U.S. share.
+
+1 person 24.4% 2 people 36.5% 3 people 15.2% 4 people 17.6% 5 people 2.4% 6 people 2.6% 7 or more 1.2% Group Households Share Maryland U.S.
+
+1 person 525 24.4% 28.7% 28.7%
+
+2 people 785 36.5% 32.1% 33.8%
+
+3 people 328 15.2% 16.0% 15.3%
+
+4 people 379 17.6% 13.3% 12.6%
+
+5 people 52 2.4% 6.0% 5.9%
+
+6 people 57 2.6% 2.4% 2.2%
+
+7 or more 25 1.2% 1.5% 1.4%
+
+## Where ZIP 21087 falls among Maryland ZIP codes
+
+Each bar counts Maryland ZIP codes. The purple bar is where ZIP 21087 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 344 Maryland ZIP codes with 1,000 or more residents, those with a higher share of homes with four or more bedrooms tend to have a lower share of one-person households (correlation -0.69). ZIP 21087's share of homes with four or more bedrooms is 44.3%. Going by that alone, you would expect its share of one-person households to be about 21.8%. It is 24.4%, close to what you would expect.
+
+↑ Share of one-person households (4.9% to 50.6%) Share of homes with four or more bedrooms (6.8% to 83.8%) → Each dot is one of the Maryland ZIP codes; 172 of 344 are drawn. The purple dot is ZIP 21087. Two things moving together does not mean one causes the other.
+
+## ZIP 21087's statistical twins
+
+We compared ZIP 21087 with 348 other Maryland ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 20776.
+
+ZIP code Residents Share of one-person households
+
+ZIP 21087 5,537 24.4%
+
+ZIP 20776 3,315 20.6%
+
+ZIP 21140 4,417 8.1%
+
+ZIP 21047 13,852 14.4%
+
+ZIP 21163 7,539 26.2%
+
+ZIP 21048 10,481 23.6%
+
+## What else is unusual about ZIP 21087
+
+Measure ZIP 21087 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 100.0% higher than about 99%
+
+Share of homes with nine or more rooms 48.1% higher than about 99%
+
+Income gap between owners and renters 10.43 times higher than about 99%
+
+Share of households that rent 6.6% lower than about 97%
+
+Median rent $721 lower than about 96%
+
+Share of households that moved in since 2020 10.4% lower than about 94%
+
+## Highest and lowest in Baltimore County
+
+ZIP code Share of one-person households
+
+ZIP 21204 39.9%
+
+ZIP 21208 39.0%
+
+ZIP 21207 36.6%
+
+ZIP 21209 36.3%
+
+ZIP 21286 35.4%
+
+ZIP 21152 20.5%
+
+ZIP 21155 19.9%
+
+ZIP 21013 15.1%
+
+ZIP 21131 13.1%
+
+ZIP 21120 12.3%
+
+32 ZIP codes in Baltimore County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/21087](https://www.aptologia.com/us/studies/household-size/21087)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

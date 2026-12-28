@@ -1,0 +1,100 @@
+---
+title: "Household Size in ZIP Code 18104 (Allentown, PA): 31.7% Live Alone"
+description: "In ZIP Code 18104 (Allentown, PA), 31.7% of households are one person living alone. That is 3.0 percentage points above the U.S. share (28.7%). ZIP 18"
+---
+
+# Household Size in ZIP Code 18104 (Allentown, PA): 31.7% Live Alone
+
+In ZIP Code 18104 (Allentown, PA), 31.7% of households are one person living alone. That is 3.0 percentage points above the U.S. share (28.7%). ZIP 18104 h
+
+In ZIP Code 18104 (Allentown, PA), 31.7% of households are one person living alone. That is 3.0 percentage points above the U.S. share (28.7%). ZIP 18104 has…
+
+## Household Size in ZIP Code 18104 (Allentown, PA)
+
+In ZIP Code 18104 (Allentown, PA), 31.7% of households are one person living alone. That is 3.0 percentage points above the U.S. share (28.7%).
+
+ZIP 18104 has the 361st highest share of 1,090 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 18104 31.7% Lehigh County 26.8% Pennsylvania 30.9% United States 28.7%
+
+## The full picture in ZIP 18104
+
+The dark line marks the U.S. share.
+
+1 person 31.7% 2 people 31.5% 3 people 15.3% 4 people 16.0% 5 people 3.7% 6 people 1.1% 7 or more 0.8% Group Households Share Pennsylvania U.S.
+
+1 person 5,877 31.7% 30.9% 28.7%
+
+2 people 5,829 31.5% 34.7% 33.8%
+
+3 people 2,828 15.3% 14.9% 15.3%
+
+4 people 2,964 16.0% 11.7% 12.6%
+
+5 people 691 3.7% 5.0% 5.9%
+
+6 people 200 1.1% 1.7% 2.2%
+
+7 or more 143 0.8% 1.1% 1.4%
+
+## Where ZIP 18104 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 18104 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,146 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of one-person households (correlation 0.66). ZIP 18104's share of households that rent is 29.0%. Going by that alone, you would expect its share of one-person households to be about 30.5%. It is 31.7%, close to what you would expect.
+
+↑ Share of one-person households (10.1% to 55.6%) Share of households that rent (3.4% to 73.5%) → Each dot is one of the Pennsylvania ZIP codes; 230 of 1,146 are drawn. The purple dot is ZIP 18104. Two things moving together does not mean one causes the other.
+
+## ZIP 18104's statistical twins
+
+We compared ZIP 18104 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 19403.
+
+ZIP code Residents Share of one-person households
+
+ZIP 18104 48,683 31.7%
+
+ZIP 19403 44,017 32.3%
+
+ZIP 18017 40,640 27.0%
+
+ZIP 17601 56,382 26.8%
+
+ZIP 19040 22,078 24.3%
+
+ZIP 19047 34,563 23.8%
+
+## Highest and lowest in Lehigh County
+
+ZIP code Share of one-person households
+
+ZIP 18101 47.1%
+
+ZIP 18018 39.1%
+
+ZIP 18037 34.6%
+
+ZIP 18032 33.3%
+
+ZIP 18104 31.7%
+
+ZIP 18051 18.5%
+
+ZIP 18031 17.4%
+
+ZIP 18034 16.8%
+
+ZIP 18078 16.6%
+
+ZIP 18092 16.4%
+
+22 ZIP codes in Lehigh County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/18104](https://www.aptologia.com/us/studies/household-size/18104)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
