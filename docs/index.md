@@ -19021,3 +19021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Homeowner Cost Burden in ZIP Code 10309 (Staten Island, NY)](homeowner-cost-burden-10309.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10309>
 - [Homeowner Cost Burden in ZIP Code 10310 (Staten Island, NY)](homeowner-cost-burden-10310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10310>
 - [Homeowner Cost Burden in ZIP Code 10312 (Staten Island, NY)](homeowner-cost-burden-10312.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10312>
+- [Homeowner Cost Burden in ZIP Code 10314 (Staten Island, NY)](homeowner-cost-burden-10314.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10314>
+- [Homeowner Cost Burden in ZIP Code 10451 (Bronx, NY): 29.3% Spend 30% or More](homeowner-cost-burden-10451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10451>
+- [Homeowner Cost Burden in ZIP Code 10454 (Bronx, NY): 52.1% Spend 30% or More](homeowner-cost-burden-10454.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10454>
+- [Homeowner Cost Burden in ZIP Code 10455 (Bronx, NY): 34.9% Spend 30% or More](homeowner-cost-burden-10455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10455>
+- [Homeowner Cost Burden in ZIP Code 10456 (Bronx, NY): 44.2% Spend 30% or More](homeowner-cost-burden-10456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10456>
+- [Homeowner Cost Burden in ZIP Code 10457 (Bronx, NY): 34.4% Spend 30% or More](homeowner-cost-burden-10457.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10457>
+- [Homeowner Cost Burden in ZIP Code 10459 (Bronx, NY): 40.5% Spend 30% or More](homeowner-cost-burden-10459.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10459>
+- [Homeowner Cost Burden in ZIP Code 10461 (Bronx, NY): 44.2% Spend 30% or More](homeowner-cost-burden-10461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10461>
+- [Homeowner Cost Burden in ZIP Code 10462 (Bronx, NY): 42.7% Spend 30% or More](homeowner-cost-burden-10462.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10462>
+- [Homeowner Cost Burden in ZIP Code 10463 (Bronx, NY): 20.4% Spend 30% or More](homeowner-cost-burden-10463.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10463>
+- [Homeowner Cost Burden in ZIP Code 10464 (Bronx, NY): 39.9% Spend 30% or More](homeowner-cost-burden-10464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10464>
+- [Homeowner Cost Burden in ZIP Code 10465 (Bronx, NY): 41.6% Spend 30% or More](homeowner-cost-burden-10465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10465>
+- [Homeowner Cost Burden in ZIP Code 10466 (Bronx, NY): 44.7% Spend 30% or More](homeowner-cost-burden-10466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10466>
+- [Homeowner Cost Burden in ZIP Code 10467 (Bronx, NY): 39.7% Spend 30% or More](homeowner-cost-burden-10467.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10467>
+- [Homeowner Cost Burden in ZIP Code 10468 (Bronx, NY): 33.0% Spend 30% or More](homeowner-cost-burden-10468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10468>
+- [Homeowner Cost Burden in ZIP Code 10469 (Bronx, NY): 45.4% Spend 30% or More](homeowner-cost-burden-10469.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10469>
+- [Homeowner Cost Burden in ZIP Code 10470 (Bronx, NY): 27.9% Spend 30% or More](homeowner-cost-burden-10470.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10470>
+- [Homeowner Cost Burden in ZIP Code 10471 (Bronx, NY): 17.0% Spend 30% or More](homeowner-cost-burden-10471.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10471>
+- [Homeowner Cost Burden in ZIP Code 10472 (Bronx, NY): 44.9% Spend 30% or More](homeowner-cost-burden-10472.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10472>
+- [Homeowner Cost Burden in ZIP Code 10475 (Bronx, NY): 21.2% Spend 30% or More](homeowner-cost-burden-10475.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10475>
+- [Homeowner Cost Burden in ZIP Code 10502 (Ardsley, NY): 32.3% Spend 30% or More](homeowner-cost-burden-10502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10502>
+- [Homeowner Cost Burden in ZIP Code 10504 (Armonk, NY): 28.2% Spend 30% or More](homeowner-cost-burden-10504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10504>
+- [Homeowner Cost Burden in ZIP Code 10506 (Bedford, NY): 34.4% Spend 30% or More](homeowner-cost-burden-10506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10506>
+- [Homeowner Cost Burden in ZIP Code 10507 (Bedford Hills, NY)](homeowner-cost-burden-10507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10507>
+- [Homeowner Cost Burden in ZIP Code 10509 (Brewster, NY)](homeowner-cost-burden-10509.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10509>
+- [Homeowner Cost Burden in ZIP Code 10510 (Briarcliff Manor, NY)](homeowner-cost-burden-10510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10510>
+- [Homeowner Cost Burden in ZIP Code 10511 (Buchanan, NY)](homeowner-cost-burden-10511.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10511>
+- [Homeowner Cost Burden in ZIP Code 10512 (Carmel, NY): 30.4% Spend 30% or More](homeowner-cost-burden-10512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10512>
+- [Homeowner Cost Burden in ZIP Code 10514 (Chappaqua, NY)](homeowner-cost-burden-10514.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10514>
+- [Homeowner Cost Burden in ZIP Code 10516 (Cold Spring, NY)](homeowner-cost-burden-10516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10516>
+- [Homeowner Cost Burden in ZIP Code 10520 (Croton On Hudson, NY)](homeowner-cost-burden-10520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10520>
+- [Homeowner Cost Burden in ZIP Code 10522 (Dobbs Ferry, NY)](homeowner-cost-burden-10522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10522>
+- [Homeowner Cost Burden in ZIP Code 10523 (Elmsford, NY)](homeowner-cost-burden-10523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10523>
+- [Homeowner Cost Burden in ZIP Code 10524 (Garrison, NY)](homeowner-cost-burden-10524.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10524>
+- [Homeowner Cost Burden in ZIP Code 10526 (Goldens Bridge, NY)](homeowner-cost-burden-10526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10526>
+- [Homeowner Cost Burden in ZIP Code 10528 (Harrison, NY)](homeowner-cost-burden-10528.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10528>
+- [Homeowner Cost Burden in ZIP Code 10530 (Hartsdale, NY)](homeowner-cost-burden-10530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10530>
+- [Homeowner Cost Burden in ZIP Code 10532 (Hawthorne, NY)](homeowner-cost-burden-10532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10532>
+- [Homeowner Cost Burden in ZIP Code 10533 (Irvington, NY)](homeowner-cost-burden-10533.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10533>
+- [Homeowner Cost Burden in ZIP Code 10536 (Katonah, NY): 16.9% Spend 30% or More](homeowner-cost-burden-10536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10536>
+- [Homeowner Cost Burden in ZIP Code 10537 (Lake Peekskill, NY)](homeowner-cost-burden-10537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10537>
+- [Homeowner Cost Burden in ZIP Code 10538 (Larchmont, NY)](homeowner-cost-burden-10538.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10538>
+- [Homeowner Cost Burden in ZIP Code 10541 (Mahopac, NY): 31.3% Spend 30% or More](homeowner-cost-burden-10541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10541>
+- [Homeowner Cost Burden in ZIP Code 10543 (Mamaroneck, NY)](homeowner-cost-burden-10543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10543>
+- [Homeowner Cost Burden in ZIP Code 10547 (Mohegan Lake, NY)](homeowner-cost-burden-10547.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10547>
+- [Homeowner Cost Burden in ZIP Code 10548 (Montrose, NY)](homeowner-cost-burden-10548.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10548>
+- [Homeowner Cost Burden in ZIP Code 10549 (Mount Kisco, NY)](homeowner-cost-burden-10549.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10549>
+- [Homeowner Cost Burden in ZIP Code 10550 (Mount Vernon, NY)](homeowner-cost-burden-10550.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10550>
+- [Homeowner Cost Burden in ZIP Code 10552 (Mount Vernon, NY)](homeowner-cost-burden-10552.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10552>
+- [Homeowner Cost Burden in ZIP Code 10553 (Mount Vernon, NY)](homeowner-cost-burden-10553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10553>
+- [Homeowner Cost Burden in ZIP Code 10560 (North Salem, NY)](homeowner-cost-burden-10560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10560>
+- [Homeowner Cost Burden in ZIP Code 10562 (Ossining, NY)](homeowner-cost-burden-10562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10562>
+- [Homeowner Cost Burden in ZIP Code 10566 (Peekskill, NY)](homeowner-cost-burden-10566.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10566>
+- [Homeowner Cost Burden in ZIP Code 10567 (Cortlandt Manor, NY)](homeowner-cost-burden-10567.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10567>
+- [Homeowner Cost Burden in ZIP Code 10570 (Pleasantville, NY)](homeowner-cost-burden-10570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10570>
+- [Homeowner Cost Burden in ZIP Code 10573 (Port Chester, NY)](homeowner-cost-burden-10573.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10573>
+- [Homeowner Cost Burden in ZIP Code 10576 (Pound Ridge, NY)](homeowner-cost-burden-10576.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10576>
+- [Homeowner Cost Burden in ZIP Code 10577 (Purchase, NY)](homeowner-cost-burden-10577.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10577>
+- [Homeowner Cost Burden in ZIP Code 10578 (Purdys, NY): 3.6% Spend 30% or More](homeowner-cost-burden-10578.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10578>
+- [Homeowner Cost Burden in ZIP Code 10579 (Putnam Valley, NY)](homeowner-cost-burden-10579.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10579>
+- [Homeowner Cost Burden in ZIP Code 10580 (Rye, NY): 23.1% Spend 30% or More](homeowner-cost-burden-10580.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10580>
+- [Homeowner Cost Burden in ZIP Code 10583 (Scarsdale, NY)](homeowner-cost-burden-10583.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10583>
+- [Homeowner Cost Burden in ZIP Code 10588 (Shrub Oak, NY)](homeowner-cost-burden-10588.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10588>
+- [Homeowner Cost Burden in ZIP Code 10589 (Somers, NY): 28.6% Spend 30% or More](homeowner-cost-burden-10589.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10589>
+- [Homeowner Cost Burden in ZIP Code 10590 (South Salem, NY)](homeowner-cost-burden-10590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10590>
+- [Homeowner Cost Burden in ZIP Code 10591 (Tarrytown, NY)](homeowner-cost-burden-10591.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10591>
+- [Homeowner Cost Burden in ZIP Code 10594 (Thornwood, NY)](homeowner-cost-burden-10594.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10594>
+- [Homeowner Cost Burden in ZIP Code 10595 (Valhalla, NY)](homeowner-cost-burden-10595.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10595>
+- [Homeowner Cost Burden in ZIP Code 10598 (Yorktown Heights, NY)](homeowner-cost-burden-10598.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10598>
+- [Homeowner Cost Burden in ZIP Code 10601 (White Plains, NY)](homeowner-cost-burden-10601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10601>
+- [Homeowner Cost Burden in ZIP Code 10603 (White Plains, NY)](homeowner-cost-burden-10603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10603>
+- [Homeowner Cost Burden in ZIP Code 10604 (West Harrison, NY)](homeowner-cost-burden-10604.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10604>
+- [Homeowner Cost Burden in ZIP Code 10605 (White Plains, NY)](homeowner-cost-burden-10605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10605>
+- [Homeowner Cost Burden in ZIP Code 10606 (White Plains, NY)](homeowner-cost-burden-10606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10606>
+- [Homeowner Cost Burden in ZIP Code 10607 (White Plains, NY)](homeowner-cost-burden-10607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10607>
+- [Homeowner Cost Burden in ZIP Code 10701 (Yonkers, NY): 32.9% Spend 30% or More](homeowner-cost-burden-10701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10701>
+- [Homeowner Cost Burden in ZIP Code 10703 (Yonkers, NY): 31.6% Spend 30% or More](homeowner-cost-burden-10703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10703>
+- [Homeowner Cost Burden in ZIP Code 10704 (Yonkers, NY): 43.1% Spend 30% or More](homeowner-cost-burden-10704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10704>
+- [Homeowner Cost Burden in ZIP Code 10705 (Yonkers, NY): 30.9% Spend 30% or More](homeowner-cost-burden-10705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10705>
+- [Homeowner Cost Burden in ZIP Code 10706 (Hastings On Hudson, NY)](homeowner-cost-burden-10706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10706>
+- [Homeowner Cost Burden in ZIP Code 10707 (Tuckahoe, NY)](homeowner-cost-burden-10707.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10707>
+- [Homeowner Cost Burden in ZIP Code 10708 (Bronxville, NY)](homeowner-cost-burden-10708.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10708>
+- [Homeowner Cost Burden in ZIP Code 10709 (Eastchester, NY)](homeowner-cost-burden-10709.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10709>
+- [Homeowner Cost Burden in ZIP Code 10710 (Yonkers, NY): 31.7% Spend 30% or More](homeowner-cost-burden-10710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10710>
+- [Homeowner Cost Burden in ZIP Code 10801 (New Rochelle, NY)](homeowner-cost-burden-10801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10801>
+- [Homeowner Cost Burden in ZIP Code 10803 (Pelham, NY): 28.9% Spend 30% or More](homeowner-cost-burden-10803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10803>
+- [Homeowner Cost Burden in ZIP Code 10804 (New Rochelle, NY)](homeowner-cost-burden-10804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10804>
+- [Homeowner Cost Burden in ZIP Code 10805 (New Rochelle, NY)](homeowner-cost-burden-10805.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10805>
+- [Homeowner Cost Burden in ZIP Code 10901 (Suffern, NY): 39.9% Spend 30% or More](homeowner-cost-burden-10901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10901>
+- [Homeowner Cost Burden in ZIP Code 10913 (Blauvelt, NY)](homeowner-cost-burden-10913.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10913>
+- [Homeowner Cost Burden in ZIP Code 10916 (Campbell Hall, NY)](homeowner-cost-burden-10916.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10916>
+- [Homeowner Cost Burden in ZIP Code 10918 (Chester, NY): 33.1% Spend 30% or More](homeowner-cost-burden-10918.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10918>
+- [Homeowner Cost Burden in ZIP Code 10919 (Circleville, NY)](homeowner-cost-burden-10919.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10919>
+- [Homeowner Cost Burden in ZIP Code 10920 (Congers, NY): 30.4% Spend 30% or More](homeowner-cost-burden-10920.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10920>
+- [Homeowner Cost Burden in ZIP Code 10921 (Florida, NY): 21.7% Spend 30% or More](homeowner-cost-burden-10921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10921>
+- [Homeowner Cost Burden in ZIP Code 10923 (Garnerville, NY)](homeowner-cost-burden-10923.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10923>
+- [Homeowner Cost Burden in ZIP Code 10924 (Goshen, NY): 33.5% Spend 30% or More](homeowner-cost-burden-10924.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10924>
+- [Homeowner Cost Burden in ZIP Code 10925 (Greenwood Lake, NY)](homeowner-cost-burden-10925.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10925>
+- [Homeowner Cost Burden in ZIP Code 10926 (Harriman, NY)](homeowner-cost-burden-10926.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10926>
+- [Homeowner Cost Burden in ZIP Code 10927 (Haverstraw, NY)](homeowner-cost-burden-10927.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10927>
+- [Homeowner Cost Burden in ZIP Code 10928 (Highland Falls, NY)](homeowner-cost-burden-10928.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10928>
+- [Homeowner Cost Burden in ZIP Code 10930 (Highland Mills, NY)](homeowner-cost-burden-10930.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10930>
+- [Homeowner Cost Burden in ZIP Code 10940 (Middletown, NY)](homeowner-cost-burden-10940.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10940>
+- [Homeowner Cost Burden in ZIP Code 10941 (Middletown, NY)](homeowner-cost-burden-10941.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10941>
+- [Homeowner Cost Burden in ZIP Code 10952 (Monsey, NY): 54.3% Spend 30% or More](homeowner-cost-burden-10952.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10952>
+- [Homeowner Cost Burden in ZIP Code 10954 (Nanuet, NY): 36.4% Spend 30% or More](homeowner-cost-burden-10954.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10954>
+- [Homeowner Cost Burden in ZIP Code 10956 (New City, NY)](homeowner-cost-burden-10956.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10956>
+- [Homeowner Cost Burden in ZIP Code 10958 (New Hampton, NY)](homeowner-cost-burden-10958.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10958>
+- [Homeowner Cost Burden in ZIP Code 10960 (Nyack, NY): 38.1% Spend 30% or More](homeowner-cost-burden-10960.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10960>
+- [Homeowner Cost Burden in ZIP Code 10962 (Orangeburg, NY)](homeowner-cost-burden-10962.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10962>
+- [Homeowner Cost Burden in ZIP Code 10963 (Otisville, NY)](homeowner-cost-burden-10963.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10963>
+- [Homeowner Cost Burden in ZIP Code 10965 (Pearl River, NY)](homeowner-cost-burden-10965.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10965>
+- [Homeowner Cost Burden in ZIP Code 10968 (Piermont, NY)](homeowner-cost-burden-10968.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10968>
+- [Homeowner Cost Burden in ZIP Code 10970 (Pomona, NY): 46.6% Spend 30% or More](homeowner-cost-burden-10970.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10970>
+- [Homeowner Cost Burden in ZIP Code 10973 (Slate Hill, NY)](homeowner-cost-burden-10973.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10973>
+- [Homeowner Cost Burden in ZIP Code 10974 (Sloatsburg, NY)](homeowner-cost-burden-10974.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10974>
+- [Homeowner Cost Burden in ZIP Code 10980 (Stony Point, NY)](homeowner-cost-burden-10980.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10980>
+- [Homeowner Cost Burden in ZIP Code 10983 (Tappan, NY): 31.2% Spend 30% or More](homeowner-cost-burden-10983.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10983>
+- [Homeowner Cost Burden in ZIP Code 10984 (Thiells, NY): 47.4% Spend 30% or More](homeowner-cost-burden-10984.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10984>
+- [Homeowner Cost Burden in ZIP Code 10986 (Tomkins Cove, NY)](homeowner-cost-burden-10986.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10986>
+- [Homeowner Cost Burden in ZIP Code 10987 (Tuxedo Park, NY)](homeowner-cost-burden-10987.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10987>
+- [Homeowner Cost Burden in ZIP Code 10989 (Valley Cottage, NY)](homeowner-cost-burden-10989.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10989>
+- [Homeowner Cost Burden in ZIP Code 10990 (Warwick, NY): 27.8% Spend 30% or More](homeowner-cost-burden-10990.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10990>
+- [Homeowner Cost Burden in ZIP Code 10992 (Washingtonville, NY)](homeowner-cost-burden-10992.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10992>
+- [Homeowner Cost Burden in ZIP Code 10993 (West Haverstraw, NY)](homeowner-cost-burden-10993.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10993>
+- [Homeowner Cost Burden in ZIP Code 10994 (West Nyack, NY)](homeowner-cost-burden-10994.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10994>
+- [Homeowner Cost Burden in ZIP Code 10998 (Westtown, NY)](homeowner-cost-burden-10998.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10998>
+- [Homeowner Cost Burden in ZIP Code 11001 (Floral Park, NY)](homeowner-cost-burden-11001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11001>
+- [Homeowner Cost Burden in ZIP Code 11003 (Elmont, NY): 37.3% Spend 30% or More](homeowner-cost-burden-11003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11003>
+- [Homeowner Cost Burden in ZIP Code 11004 (Glen Oaks, NY)](homeowner-cost-burden-11004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11004>
+- [Homeowner Cost Burden in ZIP Code 11005 (Floral Park, NY)](homeowner-cost-burden-11005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11005>
+- [Homeowner Cost Burden in ZIP Code 11010 (Franklin Square, NY)](homeowner-cost-burden-11010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11010>
+- [Homeowner Cost Burden in ZIP Code 11020 (Great Neck, NY)](homeowner-cost-burden-11020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11020>
+- [Homeowner Cost Burden in ZIP Code 11021 (Great Neck, NY)](homeowner-cost-burden-11021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11021>
+- [Homeowner Cost Burden in ZIP Code 11023 (Great Neck, NY)](homeowner-cost-burden-11023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11023>
+- [Homeowner Cost Burden in ZIP Code 11024 (Great Neck, NY)](homeowner-cost-burden-11024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11024>
+- [Homeowner Cost Burden in ZIP Code 11030 (Manhasset, NY)](homeowner-cost-burden-11030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11030>
+- [Homeowner Cost Burden in ZIP Code 11040 (New Hyde Park, NY)](homeowner-cost-burden-11040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11040>
+- [Homeowner Cost Burden in ZIP Code 11050 (Port Washington, NY)](homeowner-cost-burden-11050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11050>
+- [Homeowner Cost Burden in ZIP Code 11096 (Inwood, NY): 35.5% Spend 30% or More](homeowner-cost-burden-11096.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11096>
+- [Homeowner Cost Burden in ZIP Code 11101 (Long Island City, NY)](homeowner-cost-burden-11101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11101>
+- [Homeowner Cost Burden in ZIP Code 11102 (Astoria, NY): 34.3% Spend 30% or More](homeowner-cost-burden-11102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11102>
+- [Homeowner Cost Burden in ZIP Code 11103 (Astoria, NY): 36.9% Spend 30% or More](homeowner-cost-burden-11103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11103>
+- [Homeowner Cost Burden in ZIP Code 11104 (Sunnyside, NY)](homeowner-cost-burden-11104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11104>
+- [Homeowner Cost Burden in ZIP Code 11105 (Astoria, NY): 42.3% Spend 30% or More](homeowner-cost-burden-11105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11105>
+- [Homeowner Cost Burden in ZIP Code 11106 (Astoria, NY): 29.5% Spend 30% or More](homeowner-cost-burden-11106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11106>
+- [Homeowner Cost Burden in ZIP Code 11109 (Long Island City, NY)](homeowner-cost-burden-11109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11109>
+- [Homeowner Cost Burden in ZIP Code 11203 (Brooklyn, NY)](homeowner-cost-burden-11203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11203>
+- [Homeowner Cost Burden in ZIP Code 11204 (Brooklyn, NY)](homeowner-cost-burden-11204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11204>
+- [Homeowner Cost Burden in ZIP Code 11205 (Brooklyn, NY)](homeowner-cost-burden-11205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11205>
+- [Homeowner Cost Burden in ZIP Code 11206 (Brooklyn, NY)](homeowner-cost-burden-11206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11206>
+- [Homeowner Cost Burden in ZIP Code 11207 (Brooklyn, NY)](homeowner-cost-burden-11207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11207>
+- [Homeowner Cost Burden in ZIP Code 11208 (Brooklyn, NY)](homeowner-cost-burden-11208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11208>
+- [Homeowner Cost Burden in ZIP Code 11209 (Brooklyn, NY)](homeowner-cost-burden-11209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11209>
+- [Homeowner Cost Burden in ZIP Code 11211 (Brooklyn, NY)](homeowner-cost-burden-11211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11211>
+- [Homeowner Cost Burden in ZIP Code 11212 (Brooklyn, NY)](homeowner-cost-burden-11212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11212>
+- [Homeowner Cost Burden in ZIP Code 11215 (Brooklyn, NY)](homeowner-cost-burden-11215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11215>
+- [Homeowner Cost Burden in ZIP Code 11216 (Brooklyn, NY)](homeowner-cost-burden-11216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11216>
+- [Homeowner Cost Burden in ZIP Code 11217 (Brooklyn, NY)](homeowner-cost-burden-11217.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11217>
+- [Homeowner Cost Burden in ZIP Code 11218 (Brooklyn, NY)](homeowner-cost-burden-11218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11218>
+- [Homeowner Cost Burden in ZIP Code 11219 (Brooklyn, NY)](homeowner-cost-burden-11219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11219>
+- [Homeowner Cost Burden in ZIP Code 11220 (Brooklyn, NY)](homeowner-cost-burden-11220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11220>
+- [Homeowner Cost Burden in ZIP Code 11221 (Brooklyn, NY)](homeowner-cost-burden-11221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11221>
+- [Homeowner Cost Burden in ZIP Code 11222 (Brooklyn, NY)](homeowner-cost-burden-11222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11222>
+- [Homeowner Cost Burden in ZIP Code 11224 (Brooklyn, NY)](homeowner-cost-burden-11224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11224>
+- [Homeowner Cost Burden in ZIP Code 11226 (Brooklyn, NY)](homeowner-cost-burden-11226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11226>
+- [Homeowner Cost Burden in ZIP Code 11228 (Brooklyn, NY)](homeowner-cost-burden-11228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11228>
+- [Homeowner Cost Burden in ZIP Code 11229 (Brooklyn, NY)](homeowner-cost-burden-11229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11229>
+- [Homeowner Cost Burden in ZIP Code 11231 (Brooklyn, NY)](homeowner-cost-burden-11231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11231>
+- [Homeowner Cost Burden in ZIP Code 11232 (Brooklyn, NY)](homeowner-cost-burden-11232.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11232>
+- [Homeowner Cost Burden in ZIP Code 11234 (Brooklyn, NY)](homeowner-cost-burden-11234.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11234>
+- [Homeowner Cost Burden in ZIP Code 11235 (Brooklyn, NY)](homeowner-cost-burden-11235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11235>
+- [Homeowner Cost Burden in ZIP Code 11236 (Brooklyn, NY)](homeowner-cost-burden-11236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11236>
+- [Homeowner Cost Burden in ZIP Code 11237 (Brooklyn, NY)](homeowner-cost-burden-11237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11237>
+- [Homeowner Cost Burden in ZIP Code 11238 (Brooklyn, NY)](homeowner-cost-burden-11238.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11238>
+- [Homeowner Cost Burden in ZIP Code 11239 (Brooklyn, NY)](homeowner-cost-burden-11239.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11239>
+- [Homeowner Cost Burden in ZIP Code 11249 (Brooklyn, NY)](homeowner-cost-burden-11249.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11249>
+- [Homeowner Cost Burden in ZIP Code 11354 (Flushing, NY)](homeowner-cost-burden-11354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11354>
+- [Homeowner Cost Burden in ZIP Code 11355 (Flushing, NY)](homeowner-cost-burden-11355.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11355>
+- [Homeowner Cost Burden in ZIP Code 11356 (College Point, NY)](homeowner-cost-burden-11356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11356>
+- [Homeowner Cost Burden in ZIP Code 11357 (Whitestone, NY)](homeowner-cost-burden-11357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11357>
+- [Homeowner Cost Burden in ZIP Code 11358 (Flushing, NY)](homeowner-cost-burden-11358.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11358>
+- [Homeowner Cost Burden in ZIP Code 11360 (Bayside, NY): 39.5% Spend 30% or More](homeowner-cost-burden-11360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11360>
+- [Homeowner Cost Burden in ZIP Code 11361 (Bayside, NY): 42.3% Spend 30% or More](homeowner-cost-burden-11361.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11361>
+- [Homeowner Cost Burden in ZIP Code 11362 (Little Neck, NY)](homeowner-cost-burden-11362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11362>
+- [Homeowner Cost Burden in ZIP Code 11363 (Little Neck, NY)](homeowner-cost-burden-11363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11363>
+- [Homeowner Cost Burden in ZIP Code 11364 (Oakland Gardens, NY)](homeowner-cost-burden-11364.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11364>
+- [Homeowner Cost Burden in ZIP Code 11365 (Fresh Meadows, NY)](homeowner-cost-burden-11365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11365>
+- [Homeowner Cost Burden in ZIP Code 11366 (Fresh Meadows, NY)](homeowner-cost-burden-11366.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11366>
+- [Homeowner Cost Burden in ZIP Code 11367 (Flushing, NY)](homeowner-cost-burden-11367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11367>
+- [Homeowner Cost Burden in ZIP Code 11368 (Corona, NY): 43.1% Spend 30% or More](homeowner-cost-burden-11368.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11368>
+- [Homeowner Cost Burden in ZIP Code 11369 (East Elmhurst, NY)](homeowner-cost-burden-11369.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11369>
+- [Homeowner Cost Burden in ZIP Code 11370 (East Elmhurst, NY)](homeowner-cost-burden-11370.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11370>
+- [Homeowner Cost Burden in ZIP Code 11372 (Jackson Heights, NY)](homeowner-cost-burden-11372.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11372>
+- [Homeowner Cost Burden in ZIP Code 11374 (Rego Park, NY)](homeowner-cost-burden-11374.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11374>
+- [Homeowner Cost Burden in ZIP Code 11375 (Forest Hills, NY)](homeowner-cost-burden-11375.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11375>
+- [Homeowner Cost Burden in ZIP Code 11377 (Woodside, NY)](homeowner-cost-burden-11377.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11377>
+- [Homeowner Cost Burden in ZIP Code 11378 (Maspeth, NY): 35.5% Spend 30% or More](homeowner-cost-burden-11378.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11378>
+- [Homeowner Cost Burden in ZIP Code 11379 (Middle Village, NY)](homeowner-cost-burden-11379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11379>
+- [Homeowner Cost Burden in ZIP Code 11411 (Cambria Heights, NY)](homeowner-cost-burden-11411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11411>
+- [Homeowner Cost Burden in ZIP Code 11412 (Saint Albans, NY)](homeowner-cost-burden-11412.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11412>
+- [Homeowner Cost Burden in ZIP Code 11413 (Springfield Gardens, NY)](homeowner-cost-burden-11413.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11413>
+- [Homeowner Cost Burden in ZIP Code 11414 (Howard Beach, NY)](homeowner-cost-burden-11414.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11414>
+- [Homeowner Cost Burden in ZIP Code 11415 (Kew Gardens, NY)](homeowner-cost-burden-11415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11415>
+- [Homeowner Cost Burden in ZIP Code 11416 (Ozone Park, NY)](homeowner-cost-burden-11416.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11416>
+- [Homeowner Cost Burden in ZIP Code 11417 (Ozone Park, NY)](homeowner-cost-burden-11417.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11417>
+- [Homeowner Cost Burden in ZIP Code 11418 (Richmond Hill, NY)](homeowner-cost-burden-11418.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11418>
+- [Homeowner Cost Burden in ZIP Code 11419 (South Richmond Hill, NY)](homeowner-cost-burden-11419.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11419>
+- [Homeowner Cost Burden in ZIP Code 11420 (South Ozone Park, NY)](homeowner-cost-burden-11420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11420>
+- [Homeowner Cost Burden in ZIP Code 11421 (Woodhaven, NY)](homeowner-cost-burden-11421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11421>
+- [Homeowner Cost Burden in ZIP Code 11422 (Rosedale, NY)](homeowner-cost-burden-11422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11422>
+- [Homeowner Cost Burden in ZIP Code 11423 (Hollis, NY): 42.3% Spend 30% or More](homeowner-cost-burden-11423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11423>
+- [Homeowner Cost Burden in ZIP Code 11426 (Bellerose, NY)](homeowner-cost-burden-11426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11426>
+- [Homeowner Cost Burden in ZIP Code 11427 (Queens Village, NY)](homeowner-cost-burden-11427.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11427>
+- [Homeowner Cost Burden in ZIP Code 11428 (Queens Village, NY)](homeowner-cost-burden-11428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11428>
+- [Homeowner Cost Burden in ZIP Code 11429 (Queens Village, NY)](homeowner-cost-burden-11429.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11429>
+- [Homeowner Cost Burden in ZIP Code 11433 (Jamaica, NY): 46.6% Spend 30% or More](homeowner-cost-burden-11433.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11433>
+- [Homeowner Cost Burden in ZIP Code 11435 (Jamaica, NY): 36.4% Spend 30% or More](homeowner-cost-burden-11435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11435>
+- [Homeowner Cost Burden in ZIP Code 11436 (Jamaica, NY): 48.2% Spend 30% or More](homeowner-cost-burden-11436.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11436>
+- [Homeowner Cost Burden in ZIP Code 11501 (Mineola, NY): 26.9% Spend 30% or More](homeowner-cost-burden-11501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11501>
+- [Homeowner Cost Burden in ZIP Code 11507 (Albertson, NY)](homeowner-cost-burden-11507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11507>
+- [Homeowner Cost Burden in ZIP Code 11509 (Atlantic Beach, NY)](homeowner-cost-burden-11509.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11509>
+- [Homeowner Cost Burden in ZIP Code 11510 (Baldwin, NY): 34.9% Spend 30% or More](homeowner-cost-burden-11510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11510>
+- [Homeowner Cost Burden in ZIP Code 11514 (Carle Place, NY)](homeowner-cost-burden-11514.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11514>
+- [Homeowner Cost Burden in ZIP Code 11516 (Cedarhurst, NY)](homeowner-cost-burden-11516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11516>
+- [Homeowner Cost Burden in ZIP Code 11518 (East Rockaway, NY)](homeowner-cost-burden-11518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11518>
+- [Homeowner Cost Burden in ZIP Code 11520 (Freeport, NY)](homeowner-cost-burden-11520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11520>
+- [Homeowner Cost Burden in ZIP Code 11530 (Garden City, NY)](homeowner-cost-burden-11530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11530>
+- [Homeowner Cost Burden in ZIP Code 11542 (Glen Cove, NY)](homeowner-cost-burden-11542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11542>
+- [Homeowner Cost Burden in ZIP Code 11545 (Glen Head, NY)](homeowner-cost-burden-11545.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11545>
+- [Homeowner Cost Burden in ZIP Code 11550 (Hempstead, NY)](homeowner-cost-burden-11550.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11550>
+- [Homeowner Cost Burden in ZIP Code 11552 (West Hempstead, NY)](homeowner-cost-burden-11552.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11552>
+- [Homeowner Cost Burden in ZIP Code 11553 (Uniondale, NY)](homeowner-cost-burden-11553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11553>
+- [Homeowner Cost Burden in ZIP Code 11554 (East Meadow, NY)](homeowner-cost-burden-11554.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11554>
+- [Homeowner Cost Burden in ZIP Code 11557 (Hewlett, NY): 30.7% Spend 30% or More](homeowner-cost-burden-11557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11557>
+- [Homeowner Cost Burden in ZIP Code 11558 (Island Park, NY)](homeowner-cost-burden-11558.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11558>
+- [Homeowner Cost Burden in ZIP Code 11559 (Lawrence, NY)](homeowner-cost-burden-11559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11559>
+- [Homeowner Cost Burden in ZIP Code 11560 (Locust Valley, NY)](homeowner-cost-burden-11560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11560>
+- [Homeowner Cost Burden in ZIP Code 11561 (Long Beach, NY)](homeowner-cost-burden-11561.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11561>
+- [Homeowner Cost Burden in ZIP Code 11563 (Lynbrook, NY)](homeowner-cost-burden-11563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11563>
+- [Homeowner Cost Burden in ZIP Code 11565 (Malverne, NY)](homeowner-cost-burden-11565.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11565>
+- [Homeowner Cost Burden in ZIP Code 11566 (Merrick, NY): 34.0% Spend 30% or More](homeowner-cost-burden-11566.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11566>
+- [Homeowner Cost Burden in ZIP Code 11568 (Old Westbury, NY)](homeowner-cost-burden-11568.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11568>
+- [Homeowner Cost Burden in ZIP Code 11570 (Rockville Centre, NY)](homeowner-cost-burden-11570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11570>
+- [Homeowner Cost Burden in ZIP Code 11572 (Oceanside, NY)](homeowner-cost-burden-11572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11572>
+- [Homeowner Cost Burden in ZIP Code 11575 (Roosevelt, NY)](homeowner-cost-burden-11575.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11575>
+- [Homeowner Cost Burden in ZIP Code 11576 (Roslyn, NY): 34.1% Spend 30% or More](homeowner-cost-burden-11576.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11576>
+- [Homeowner Cost Burden in ZIP Code 11577 (Roslyn Heights, NY)](homeowner-cost-burden-11577.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11577>
+- [Homeowner Cost Burden in ZIP Code 11579 (Sea Cliff, NY)](homeowner-cost-burden-11579.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11579>
+- [Homeowner Cost Burden in ZIP Code 11580 (Valley Stream, NY)](homeowner-cost-burden-11580.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11580>
+- [Homeowner Cost Burden in ZIP Code 11581 (Valley Stream, NY)](homeowner-cost-burden-11581.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11581>
+- [Homeowner Cost Burden in ZIP Code 11590 (Westbury, NY)](homeowner-cost-burden-11590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11590>
+- [Homeowner Cost Burden in ZIP Code 11596 (Williston Park, NY)](homeowner-cost-burden-11596.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11596>
+- [Homeowner Cost Burden in ZIP Code 11598 (Woodmere, NY)](homeowner-cost-burden-11598.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11598>
+- [Homeowner Cost Burden in ZIP Code 11691 (Far Rockaway, NY)](homeowner-cost-burden-11691.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11691>
+- [Homeowner Cost Burden in ZIP Code 11692 (Arverne, NY): 41.4% Spend 30% or More](homeowner-cost-burden-11692.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11692>
+- [Homeowner Cost Burden in ZIP Code 11693 (Far Rockaway, NY)](homeowner-cost-burden-11693.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11693>
+- [Homeowner Cost Burden in ZIP Code 11694 (Rockaway Park, NY)](homeowner-cost-burden-11694.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11694>
+- [Homeowner Cost Burden in ZIP Code 11697 (Breezy Point, NY)](homeowner-cost-burden-11697.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11697>
+- [Homeowner Cost Burden in ZIP Code 11701 (Amityville, NY)](homeowner-cost-burden-11701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11701>
+- [Homeowner Cost Burden in ZIP Code 11702 (Babylon, NY): 35.3% Spend 30% or More](homeowner-cost-burden-11702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11702>
+- [Homeowner Cost Burden in ZIP Code 11703 (North Babylon, NY)](homeowner-cost-burden-11703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11703>
+- [Homeowner Cost Burden in ZIP Code 11704 (West Babylon, NY)](homeowner-cost-burden-11704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11704>
+- [Homeowner Cost Burden in ZIP Code 11705 (Bayport, NY): 31.4% Spend 30% or More](homeowner-cost-burden-11705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11705>
+- [Homeowner Cost Burden in ZIP Code 11706 (Bay Shore, NY)](homeowner-cost-burden-11706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11706>
+- [Homeowner Cost Burden in ZIP Code 11709 (Bayville, NY)](homeowner-cost-burden-11709.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11709>
+- [Homeowner Cost Burden in ZIP Code 11710 (Bellmore, NY)](homeowner-cost-burden-11710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11710>
+- [Homeowner Cost Burden in ZIP Code 11713 (Bellport, NY)](homeowner-cost-burden-11713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11713>
+- [Homeowner Cost Burden in ZIP Code 11714 (Bethpage, NY)](homeowner-cost-burden-11714.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11714>
+- [Homeowner Cost Burden in ZIP Code 11715 (Blue Point, NY)](homeowner-cost-burden-11715.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11715>
+- [Homeowner Cost Burden in ZIP Code 11716 (Bohemia, NY): 30.4% Spend 30% or More](homeowner-cost-burden-11716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11716>
+- [Homeowner Cost Burden in ZIP Code 11718 (Brightwaters, NY)](homeowner-cost-burden-11718.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11718>
+- [Homeowner Cost Burden in ZIP Code 11719 (Brookhaven, NY)](homeowner-cost-burden-11719.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11719>
+- [Homeowner Cost Burden in ZIP Code 11720 (Centereach, NY)](homeowner-cost-burden-11720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11720>
+- [Homeowner Cost Burden in ZIP Code 11721 (Centerport, NY)](homeowner-cost-burden-11721.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11721>
+- [Homeowner Cost Burden in ZIP Code 11722 (Central Islip, NY)](homeowner-cost-burden-11722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11722>
+- [Homeowner Cost Burden in ZIP Code 11724 (Cold Spring Harbor, NY)](homeowner-cost-burden-11724.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11724>
+- [Homeowner Cost Burden in ZIP Code 11725 (Commack, NY): 32.9% Spend 30% or More](homeowner-cost-burden-11725.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11725>
+- [Homeowner Cost Burden in ZIP Code 11726 (Copiague, NY)](homeowner-cost-burden-11726.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11726>
+- [Homeowner Cost Burden in ZIP Code 11727 (Coram, NY): 41.8% Spend 30% or More](homeowner-cost-burden-11727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11727>
+- [Homeowner Cost Burden in ZIP Code 11729 (Deer Park, NY)](homeowner-cost-burden-11729.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11729>
+- [Homeowner Cost Burden in ZIP Code 11730 (East Islip, NY)](homeowner-cost-burden-11730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11730>
+- [Homeowner Cost Burden in ZIP Code 11731 (East Northport, NY)](homeowner-cost-burden-11731.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11731>
+- [Homeowner Cost Burden in ZIP Code 11732 (East Norwich, NY)](homeowner-cost-burden-11732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11732>
+- [Homeowner Cost Burden in ZIP Code 11733 (East Setauket, NY)](homeowner-cost-burden-11733.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11733>
+- [Homeowner Cost Burden in ZIP Code 11735 (Farmingdale, NY)](homeowner-cost-burden-11735.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11735>
+- [Homeowner Cost Burden in ZIP Code 11738 (Farmingville, NY)](homeowner-cost-burden-11738.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11738>
+- [Homeowner Cost Burden in ZIP Code 11740 (Greenlawn, NY)](homeowner-cost-burden-11740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11740>
+- [Homeowner Cost Burden in ZIP Code 11741 (Holbrook, NY)](homeowner-cost-burden-11741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11741>
+- [Homeowner Cost Burden in ZIP Code 11742 (Holtsville, NY)](homeowner-cost-burden-11742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11742>
+- [Homeowner Cost Burden in ZIP Code 11743 (Huntington, NY)](homeowner-cost-burden-11743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11743>
+- [Homeowner Cost Burden in ZIP Code 11746 (Huntington Station, NY)](homeowner-cost-burden-11746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11746>
+- [Homeowner Cost Burden in ZIP Code 11747 (Melville, NY)](homeowner-cost-burden-11747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11747>
+- [Homeowner Cost Burden in ZIP Code 11749 (Islandia, NY)](homeowner-cost-burden-11749.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11749>
+- [Homeowner Cost Burden in ZIP Code 11751 (Islip, NY): 31.9% Spend 30% or More](homeowner-cost-burden-11751.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11751>
+- [Homeowner Cost Burden in ZIP Code 11752 (Islip Terrace, NY)](homeowner-cost-burden-11752.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11752>
+- [Homeowner Cost Burden in ZIP Code 11753 (Jericho, NY): 38.5% Spend 30% or More](homeowner-cost-burden-11753.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11753>
+- [Homeowner Cost Burden in ZIP Code 11754 (Kings Park, NY)](homeowner-cost-burden-11754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11754>
+- [Homeowner Cost Burden in ZIP Code 11755 (Lake Grove, NY)](homeowner-cost-burden-11755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11755>
+- [Homeowner Cost Burden in ZIP Code 11756 (Levittown, NY)](homeowner-cost-burden-11756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11756>
+- [Homeowner Cost Burden in ZIP Code 11757 (Lindenhurst, NY)](homeowner-cost-burden-11757.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11757>
+- [Homeowner Cost Burden in ZIP Code 11758 (Massapequa, NY)](homeowner-cost-burden-11758.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11758>
+- [Homeowner Cost Burden in ZIP Code 11762 (Massapequa Park, NY)](homeowner-cost-burden-11762.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11762>
+- [Homeowner Cost Burden in ZIP Code 11763 (Medford, NY): 35.0% Spend 30% or More](homeowner-cost-burden-11763.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11763>
+- [Homeowner Cost Burden in ZIP Code 11764 (Miller Place, NY)](homeowner-cost-burden-11764.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11764>
+- [Homeowner Cost Burden in ZIP Code 11766 (Mount Sinai, NY)](homeowner-cost-burden-11766.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11766>
+- [Homeowner Cost Burden in ZIP Code 11767 (Nesconset, NY)](homeowner-cost-burden-11767.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11767>
+- [Homeowner Cost Burden in ZIP Code 11768 (Northport, NY)](homeowner-cost-burden-11768.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11768>
+- [Homeowner Cost Burden in ZIP Code 11769 (Oakdale, NY): 28.3% Spend 30% or More](homeowner-cost-burden-11769.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11769>
+- [Homeowner Cost Burden in ZIP Code 11771 (Oyster Bay, NY)](homeowner-cost-burden-11771.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11771>
+- [Homeowner Cost Burden in ZIP Code 11772 (Patchogue, NY)](homeowner-cost-burden-11772.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11772>
+- [Homeowner Cost Burden in ZIP Code 11776 (Port Jefferson Station, NY)](homeowner-cost-burden-11776.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11776>
+- [Homeowner Cost Burden in ZIP Code 11777 (Port Jefferson, NY)](homeowner-cost-burden-11777.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11777>
+- [Homeowner Cost Burden in ZIP Code 11778 (Rocky Point, NY)](homeowner-cost-burden-11778.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11778>
+- [Homeowner Cost Burden in ZIP Code 11779 (Ronkonkoma, NY)](homeowner-cost-burden-11779.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11779>
+- [Homeowner Cost Burden in ZIP Code 11780 (Saint James, NY)](homeowner-cost-burden-11780.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11780>
+- [Homeowner Cost Burden in ZIP Code 11782 (Sayville, NY)](homeowner-cost-burden-11782.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11782>
+- [Homeowner Cost Burden in ZIP Code 11783 (Seaford, NY): 25.8% Spend 30% or More](homeowner-cost-burden-11783.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11783>
+- [Homeowner Cost Burden in ZIP Code 11784 (Selden, NY): 41.2% Spend 30% or More](homeowner-cost-burden-11784.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11784>
+- [Homeowner Cost Burden in ZIP Code 11786 (Shoreham, NY)](homeowner-cost-burden-11786.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11786>
+- [Homeowner Cost Burden in ZIP Code 11787 (Smithtown, NY)](homeowner-cost-burden-11787.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11787>
+- [Homeowner Cost Burden in ZIP Code 11788 (Hauppauge, NY)](homeowner-cost-burden-11788.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11788>
+- [Homeowner Cost Burden in ZIP Code 11789 (Sound Beach, NY)](homeowner-cost-burden-11789.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11789>
+- [Homeowner Cost Burden in ZIP Code 11790 (Stony Brook, NY)](homeowner-cost-burden-11790.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11790>
+- [Homeowner Cost Burden in ZIP Code 11791 (Syosset, NY): 37.9% Spend 30% or More](homeowner-cost-burden-11791.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11791>
+- [Homeowner Cost Burden in ZIP Code 11792 (Wading River, NY)](homeowner-cost-burden-11792.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11792>
+- [Homeowner Cost Burden in ZIP Code 11793 (Wantagh, NY): 32.8% Spend 30% or More](homeowner-cost-burden-11793.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11793>
+- [Homeowner Cost Burden in ZIP Code 11795 (West Islip, NY)](homeowner-cost-burden-11795.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11795>
+- [Homeowner Cost Burden in ZIP Code 11796 (West Sayville, NY)](homeowner-cost-burden-11796.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11796>
+- [Homeowner Cost Burden in ZIP Code 11797 (Woodbury, NY)](homeowner-cost-burden-11797.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11797>
+- [Homeowner Cost Burden in ZIP Code 11801 (Hicksville, NY)](homeowner-cost-burden-11801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11801>
+- [Homeowner Cost Burden in ZIP Code 11803 (Plainview, NY)](homeowner-cost-burden-11803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11803>
+- [Homeowner Cost Burden in ZIP Code 11804 (Old Bethpage, NY)](homeowner-cost-burden-11804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11804>
+- [Homeowner Cost Burden in ZIP Code 11901 (Riverhead, NY)](homeowner-cost-burden-11901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11901>
+- [Homeowner Cost Burden in ZIP Code 11933 (Calverton, NY)](homeowner-cost-burden-11933.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11933>
+- [Homeowner Cost Burden in ZIP Code 11934 (Center Moriches, NY)](homeowner-cost-burden-11934.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11934>
+- [Homeowner Cost Burden in ZIP Code 11935 (Cutchogue, NY)](homeowner-cost-burden-11935.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11935>
+- [Homeowner Cost Burden in ZIP Code 11937 (East Hampton, NY)](homeowner-cost-burden-11937.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11937>
+- [Homeowner Cost Burden in ZIP Code 11939 (East Marion, NY)](homeowner-cost-burden-11939.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11939>
+- [Homeowner Cost Burden in ZIP Code 11940 (East Moriches, NY)](homeowner-cost-burden-11940.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11940>
+- [Homeowner Cost Burden in ZIP Code 11941 (Eastport, NY)](homeowner-cost-burden-11941.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11941>
+- [Homeowner Cost Burden in ZIP Code 11942 (East Quogue, NY)](homeowner-cost-burden-11942.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11942>
+- [Homeowner Cost Burden in ZIP Code 11944 (Greenport, NY)](homeowner-cost-burden-11944.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11944>
+- [Homeowner Cost Burden in ZIP Code 11946 (Hampton Bays, NY)](homeowner-cost-burden-11946.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11946>
+- [Homeowner Cost Burden in ZIP Code 11949 (Manorville, NY)](homeowner-cost-burden-11949.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11949>
+- [Homeowner Cost Burden in ZIP Code 11950 (Mastic, NY): 39.1% Spend 30% or More](homeowner-cost-burden-11950.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11950>
+- [Homeowner Cost Burden in ZIP Code 11951 (Mastic Beach, NY)](homeowner-cost-burden-11951.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11951>
+- [Homeowner Cost Burden in ZIP Code 11952 (Mattituck, NY)](homeowner-cost-burden-11952.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11952>
+- [Homeowner Cost Burden in ZIP Code 11953 (Middle Island, NY)](homeowner-cost-burden-11953.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11953>
+- [Homeowner Cost Burden in ZIP Code 11954 (Montauk, NY): 25.5% Spend 30% or More](homeowner-cost-burden-11954.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11954>
+- [Homeowner Cost Burden in ZIP Code 11955 (Moriches, NY)](homeowner-cost-burden-11955.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11955>
+- [Homeowner Cost Burden in ZIP Code 11957 (Orient, NY): 24.6% Spend 30% or More](homeowner-cost-burden-11957.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11957>
+- [Homeowner Cost Burden in ZIP Code 11961 (Ridge, NY): 39.5% Spend 30% or More](homeowner-cost-burden-11961.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11961>
+- [Homeowner Cost Burden in ZIP Code 11963 (Sag Harbor, NY)](homeowner-cost-burden-11963.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11963>
+- [Homeowner Cost Burden in ZIP Code 11964 (Shelter Island, NY)](homeowner-cost-burden-11964.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11964>
+- [Homeowner Cost Burden in ZIP Code 11967 (Shirley, NY): 31.3% Spend 30% or More](homeowner-cost-burden-11967.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11967>
+- [Homeowner Cost Burden in ZIP Code 11968 (Southampton, NY)](homeowner-cost-burden-11968.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11968>
+- [Homeowner Cost Burden in ZIP Code 11971 (Southold, NY)](homeowner-cost-burden-11971.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11971>
+- [Homeowner Cost Burden in ZIP Code 11976 (Water Mill, NY)](homeowner-cost-burden-11976.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11976>
+- [Homeowner Cost Burden in ZIP Code 11977 (Westhampton, NY)](homeowner-cost-burden-11977.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11977>
+- [Homeowner Cost Burden in ZIP Code 11978 (Westhampton Beach, NY)](homeowner-cost-burden-11978.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11978>
+- [Homeowner Cost Burden in ZIP Code 11980 (Yaphank, NY): 37.0% Spend 30% or More](homeowner-cost-burden-11980.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11980>
+- [Homeowner Cost Burden in ZIP Code 12009 (Altamont, NY)](homeowner-cost-burden-12009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12009>
+- [Homeowner Cost Burden in ZIP Code 12010 (Amsterdam, NY)](homeowner-cost-burden-12010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12010>
+- [Homeowner Cost Burden in ZIP Code 12015 (Athens, NY): 24.0% Spend 30% or More](homeowner-cost-burden-12015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12015>
+- [Homeowner Cost Burden in ZIP Code 12018 (Averill Park, NY)](homeowner-cost-burden-12018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12018>
+- [Homeowner Cost Burden in ZIP Code 12019 (Ballston Lake, NY)](homeowner-cost-burden-12019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12019>
+- [Homeowner Cost Burden in ZIP Code 12020 (Ballston Spa, NY)](homeowner-cost-burden-12020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12020>
+- [Homeowner Cost Burden in ZIP Code 12023 (Berne, NY): 15.0% Spend 30% or More](homeowner-cost-burden-12023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12023>
+- [Homeowner Cost Burden in ZIP Code 12025 (Broadalbin, NY)](homeowner-cost-burden-12025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12025>
+- [Homeowner Cost Burden in ZIP Code 12027 (Burnt Hills, NY)](homeowner-cost-burden-12027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12027>
+- [Homeowner Cost Burden in ZIP Code 12033 (Castleton On Hudson, NY)](homeowner-cost-burden-12033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12033>
+- [Homeowner Cost Burden in ZIP Code 12037 (Chatham, NY): 28.1% Spend 30% or More](homeowner-cost-burden-12037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12037>
+- [Homeowner Cost Burden in ZIP Code 12043 (Cobleskill, NY)](homeowner-cost-burden-12043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12043>
+- [Homeowner Cost Burden in ZIP Code 12047 (Cohoes, NY): 19.4% Spend 30% or More](homeowner-cost-burden-12047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12047>
+- [Homeowner Cost Burden in ZIP Code 12051 (Coxsackie, NY)](homeowner-cost-burden-12051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12051>
+- [Homeowner Cost Burden in ZIP Code 12052 (Cropseyville, NY)](homeowner-cost-burden-12052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12052>
+- [Homeowner Cost Burden in ZIP Code 12053 (Delanson, NY)](homeowner-cost-burden-12053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12053>
+- [Homeowner Cost Burden in ZIP Code 12054 (Delmar, NY): 14.0% Spend 30% or More](homeowner-cost-burden-12054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12054>
+- [Homeowner Cost Burden in ZIP Code 12056 (Duanesburg, NY)](homeowner-cost-burden-12056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12056>
+- [Homeowner Cost Burden in ZIP Code 12057 (Eagle Bridge, NY)](homeowner-cost-burden-12057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12057>
+- [Homeowner Cost Burden in ZIP Code 12059 (East Berne, NY)](homeowner-cost-burden-12059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12059>
+- [Homeowner Cost Burden in ZIP Code 12060 (East Chatham, NY)](homeowner-cost-burden-12060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12060>
+- [Homeowner Cost Burden in ZIP Code 12061 (East Greenbush, NY)](homeowner-cost-burden-12061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12061>
+- [Homeowner Cost Burden in ZIP Code 12062 (East Nassau, NY)](homeowner-cost-burden-12062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12062>
+- [Homeowner Cost Burden in ZIP Code 12065 (Clifton Park, NY)](homeowner-cost-burden-12065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12065>
+- [Homeowner Cost Burden in ZIP Code 12066 (Esperance, NY)](homeowner-cost-burden-12066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12066>
+- [Homeowner Cost Burden in ZIP Code 12068 (Fonda, NY): 31.2% Spend 30% or More](homeowner-cost-burden-12068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12068>
+- [Homeowner Cost Burden in ZIP Code 12070 (Fort Johnson, NY)](homeowner-cost-burden-12070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12070>
+- [Homeowner Cost Burden in ZIP Code 12072 (Fultonville, NY)](homeowner-cost-burden-12072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12072>
+- [Homeowner Cost Burden in ZIP Code 12074 (Galway, NY): 31.0% Spend 30% or More](homeowner-cost-burden-12074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12074>
+- [Homeowner Cost Burden in ZIP Code 12075 (Ghent, NY): 21.7% Spend 30% or More](homeowner-cost-burden-12075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12075>
+- [Homeowner Cost Burden in ZIP Code 12076 (Gilboa, NY): 23.4% Spend 30% or More](homeowner-cost-burden-12076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12076>
+- [Homeowner Cost Burden in ZIP Code 12077 (Glenmont, NY)](homeowner-cost-burden-12077.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12077>
+- [Homeowner Cost Burden in ZIP Code 12078 (Gloversville, NY)](homeowner-cost-burden-12078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12078>
+- [Homeowner Cost Burden in ZIP Code 12083 (Greenville, NY)](homeowner-cost-burden-12083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12083>
+- [Homeowner Cost Burden in ZIP Code 12084 (Guilderland, NY)](homeowner-cost-burden-12084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12084>
+- [Homeowner Cost Burden in ZIP Code 12086 (Hagaman, NY): 16.1% Spend 30% or More](homeowner-cost-burden-12086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12086>
+- [Homeowner Cost Burden in ZIP Code 12087 (Hannacroix, NY)](homeowner-cost-burden-12087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12087>
+- [Homeowner Cost Burden in ZIP Code 12090 (Hoosick Falls, NY)](homeowner-cost-burden-12090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12090>
+- [Homeowner Cost Burden in ZIP Code 12093 (Jefferson, NY)](homeowner-cost-burden-12093.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12093>
+- [Homeowner Cost Burden in ZIP Code 12094 (Johnsonville, NY)](homeowner-cost-burden-12094.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12094>
+- [Homeowner Cost Burden in ZIP Code 12095 (Johnstown, NY)](homeowner-cost-burden-12095.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12095>
+- [Homeowner Cost Burden in ZIP Code 12106 (Kinderhook, NY)](homeowner-cost-burden-12106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12106>
+- [Homeowner Cost Burden in ZIP Code 12110 (Latham, NY): 18.8% Spend 30% or More](homeowner-cost-burden-12110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12110>
+- [Homeowner Cost Burden in ZIP Code 12116 (Maryland, NY)](homeowner-cost-burden-12116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12116>
+- [Homeowner Cost Burden in ZIP Code 12117 (Mayfield, NY)](homeowner-cost-burden-12117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12117>
+- [Homeowner Cost Burden in ZIP Code 12118 (Mechanicville, NY)](homeowner-cost-burden-12118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12118>
+- [Homeowner Cost Burden in ZIP Code 12121 (Melrose, NY): 28.0% Spend 30% or More](homeowner-cost-burden-12121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12121>
+- [Homeowner Cost Burden in ZIP Code 12122 (Middleburgh, NY)](homeowner-cost-burden-12122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12122>
+- [Homeowner Cost Burden in ZIP Code 12123 (Nassau, NY): 24.6% Spend 30% or More](homeowner-cost-burden-12123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12123>
+- [Homeowner Cost Burden in ZIP Code 12134 (Northville, NY)](homeowner-cost-burden-12134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12134>
+- [Homeowner Cost Burden in ZIP Code 12137 (Pattersonville, NY)](homeowner-cost-burden-12137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12137>
+- [Homeowner Cost Burden in ZIP Code 12138 (Petersburg, NY)](homeowner-cost-burden-12138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12138>
+- [Homeowner Cost Burden in ZIP Code 12140 (Poestenkill, NY)](homeowner-cost-burden-12140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12140>
+- [Homeowner Cost Burden in ZIP Code 12143 (Ravena, NY): 18.3% Spend 30% or More](homeowner-cost-burden-12143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12143>
+- [Homeowner Cost Burden in ZIP Code 12144 (Rensselaer, NY)](homeowner-cost-burden-12144.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12144>
+- [Homeowner Cost Burden in ZIP Code 12148 (Rexford, NY): 14.4% Spend 30% or More](homeowner-cost-burden-12148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12148>
+- [Homeowner Cost Burden in ZIP Code 12149 (Richmondville, NY)](homeowner-cost-burden-12149.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12149>
+- [Homeowner Cost Burden in ZIP Code 12154 (Schaghticoke, NY)](homeowner-cost-burden-12154.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12154>
+- [Homeowner Cost Burden in ZIP Code 12155 (Schenevus, NY)](homeowner-cost-burden-12155.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12155>
+- [Homeowner Cost Burden in ZIP Code 12157 (Schoharie, NY)](homeowner-cost-burden-12157.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12157>
+- [Homeowner Cost Burden in ZIP Code 12158 (Selkirk, NY): 15.2% Spend 30% or More](homeowner-cost-burden-12158.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12158>
+- [Homeowner Cost Burden in ZIP Code 12159 (Slingerlands, NY)](homeowner-cost-burden-12159.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12159>
+- [Homeowner Cost Burden in ZIP Code 12166 (Sprakers, NY)](homeowner-cost-burden-12166.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12166>
+- [Homeowner Cost Burden in ZIP Code 12167 (Stamford, NY)](homeowner-cost-burden-12167.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12167>
+- [Homeowner Cost Burden in ZIP Code 12168 (Stephentown, NY)](homeowner-cost-burden-12168.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12168>
+- [Homeowner Cost Burden in ZIP Code 12170 (Stillwater, NY)](homeowner-cost-burden-12170.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12170>
+- [Homeowner Cost Burden in ZIP Code 12173 (Stuyvesant, NY)](homeowner-cost-burden-12173.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12173>
+- [Homeowner Cost Burden in ZIP Code 12180 (Troy, NY): 16.0% Spend 30% or More](homeowner-cost-burden-12180.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12180>
+- [Homeowner Cost Burden in ZIP Code 12182 (Troy, NY): 29.5% Spend 30% or More](homeowner-cost-burden-12182.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12182>
+- [Homeowner Cost Burden in ZIP Code 12184 (Valatie, NY): 19.3% Spend 30% or More](homeowner-cost-burden-12184.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12184>
+- [Homeowner Cost Burden in ZIP Code 12185 (Valley Falls, NY)](homeowner-cost-burden-12185.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12185>
+- [Homeowner Cost Burden in ZIP Code 12186 (Voorheesville, NY)](homeowner-cost-burden-12186.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12186>
+- [Homeowner Cost Burden in ZIP Code 12188 (Waterford, NY)](homeowner-cost-burden-12188.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12188>
+- [Homeowner Cost Burden in ZIP Code 12189 (Watervliet, NY)](homeowner-cost-burden-12189.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12189>
+- [Homeowner Cost Burden in ZIP Code 12193 (Westerlo, NY)](homeowner-cost-burden-12193.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12193>
+- [Homeowner Cost Burden in ZIP Code 12196 (West Sand Lake, NY)](homeowner-cost-burden-12196.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12196>
+- [Homeowner Cost Burden in ZIP Code 12197 (Worcester, NY)](homeowner-cost-burden-12197.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12197>
+- [Homeowner Cost Burden in ZIP Code 12198 (Wynantskill, NY)](homeowner-cost-burden-12198.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12198>
+- [Homeowner Cost Burden in ZIP Code 12202 (Albany, NY): 25.6% Spend 30% or More](homeowner-cost-burden-12202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12202>
+- [Homeowner Cost Burden in ZIP Code 12203 (Albany, NY): 18.3% Spend 30% or More](homeowner-cost-burden-12203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12203>
+- [Homeowner Cost Burden in ZIP Code 12204 (Albany, NY): 16.6% Spend 30% or More](homeowner-cost-burden-12204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12204>
+- [Homeowner Cost Burden in ZIP Code 12205 (Albany, NY): 17.6% Spend 30% or More](homeowner-cost-burden-12205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12205>
+- [Homeowner Cost Burden in ZIP Code 12206 (Albany, NY): 20.0% Spend 30% or More](homeowner-cost-burden-12206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12206>
+- [Homeowner Cost Burden in ZIP Code 12208 (Albany, NY): 21.4% Spend 30% or More](homeowner-cost-burden-12208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12208>
+- [Homeowner Cost Burden in ZIP Code 12209 (Albany, NY): 20.1% Spend 30% or More](homeowner-cost-burden-12209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12209>
+- [Homeowner Cost Burden in ZIP Code 12210 (Albany, NY): 21.7% Spend 30% or More](homeowner-cost-burden-12210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12210>
+- [Homeowner Cost Burden in ZIP Code 12211 (Albany, NY): 13.5% Spend 30% or More](homeowner-cost-burden-12211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12211>
+- [Homeowner Cost Burden in ZIP Code 12302 (Schenectady, NY)](homeowner-cost-burden-12302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12302>
+- [Homeowner Cost Burden in ZIP Code 12303 (Schenectady, NY)](homeowner-cost-burden-12303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12303>
+- [Homeowner Cost Burden in ZIP Code 12304 (Schenectady, NY)](homeowner-cost-burden-12304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12304>
+- [Homeowner Cost Burden in ZIP Code 12305 (Schenectady, NY)](homeowner-cost-burden-12305.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12305>
+- [Homeowner Cost Burden in ZIP Code 12306 (Schenectady, NY)](homeowner-cost-burden-12306.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12306>
+- [Homeowner Cost Burden in ZIP Code 12307 (Schenectady, NY)](homeowner-cost-burden-12307.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12307>
+- [Homeowner Cost Burden in ZIP Code 12308 (Schenectady, NY)](homeowner-cost-burden-12308.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12308>
+- [Homeowner Cost Burden in ZIP Code 12309 (Schenectady, NY)](homeowner-cost-burden-12309.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12309>
+- [Homeowner Cost Burden in ZIP Code 12401 (Kingston, NY)](homeowner-cost-burden-12401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12401>
+- [Homeowner Cost Burden in ZIP Code 12404 (Accord, NY): 31.0% Spend 30% or More](homeowner-cost-burden-12404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12404>
+- [Homeowner Cost Burden in ZIP Code 12413 (Cairo, NY): 25.5% Spend 30% or More](homeowner-cost-burden-12413.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12413>
+- [Homeowner Cost Burden in ZIP Code 12414 (Catskill, NY)](homeowner-cost-burden-12414.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12414>
+- [Homeowner Cost Burden in ZIP Code 12428 (Ellenville, NY)](homeowner-cost-burden-12428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12428>
+- [Homeowner Cost Burden in ZIP Code 12431 (Freehold, NY)](homeowner-cost-burden-12431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12431>
+- [Homeowner Cost Burden in ZIP Code 12440 (High Falls, NY)](homeowner-cost-burden-12440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12440>
+- [Homeowner Cost Burden in ZIP Code 12443 (Hurley, NY): 22.3% Spend 30% or More](homeowner-cost-burden-12443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12443>
+- [Homeowner Cost Burden in ZIP Code 12446 (Kerhonkson, NY)](homeowner-cost-burden-12446.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12446>
+- [Homeowner Cost Burden in ZIP Code 12449 (Lake Katrine, NY)](homeowner-cost-burden-12449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12449>
+- [Homeowner Cost Burden in ZIP Code 12455 (Margaretville, NY)](homeowner-cost-burden-12455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12455>
+- [Homeowner Cost Burden in ZIP Code 12458 (Napanoch, NY)](homeowner-cost-burden-12458.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12458>
+- [Homeowner Cost Burden in ZIP Code 12461 (Olivebridge, NY)](homeowner-cost-burden-12461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12461>
+- [Homeowner Cost Burden in ZIP Code 12466 (Port Ewen, NY)](homeowner-cost-burden-12466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12466>
+- [Homeowner Cost Burden in ZIP Code 12477 (Saugerties, NY)](homeowner-cost-burden-12477.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12477>
+- [Homeowner Cost Burden in ZIP Code 12481 (Shokan, NY): 27.5% Spend 30% or More](homeowner-cost-burden-12481.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12481>
+- [Homeowner Cost Burden in ZIP Code 12484 (Stone Ridge, NY)](homeowner-cost-burden-12484.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12484>
+- [Homeowner Cost Burden in ZIP Code 12487 (Ulster Park, NY)](homeowner-cost-burden-12487.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12487>
+- [Homeowner Cost Burden in ZIP Code 12491 (West Hurley, NY)](homeowner-cost-burden-12491.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12491>
+- [Homeowner Cost Burden in ZIP Code 12498 (Woodstock, NY)](homeowner-cost-burden-12498.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12498>
+- [Homeowner Cost Burden in ZIP Code 12501 (Amenia, NY): 36.1% Spend 30% or More](homeowner-cost-burden-12501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12501>
+- [Homeowner Cost Burden in ZIP Code 12508 (Beacon, NY): 28.6% Spend 30% or More](homeowner-cost-burden-12508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12508>
+- [Homeowner Cost Burden in ZIP Code 12514 (Clinton Corners, NY)](homeowner-cost-burden-12514.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12514>
+- [Homeowner Cost Burden in ZIP Code 12516 (Copake, NY): 13.9% Spend 30% or More](homeowner-cost-burden-12516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12516>
+- [Homeowner Cost Burden in ZIP Code 12518 (Cornwall, NY)](homeowner-cost-burden-12518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12518>
+- [Homeowner Cost Burden in ZIP Code 12520 (Cornwall On Hudson, NY)](homeowner-cost-burden-12520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12520>
+- [Homeowner Cost Burden in ZIP Code 12521 (Craryville, NY)](homeowner-cost-burden-12521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12521>
+- [Homeowner Cost Burden in ZIP Code 12522 (Dover Plains, NY)](homeowner-cost-burden-12522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12522>
+- [Homeowner Cost Burden in ZIP Code 12523 (Elizaville, NY)](homeowner-cost-burden-12523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12523>
+- [Homeowner Cost Burden in ZIP Code 12524 (Fishkill, NY)](homeowner-cost-burden-12524.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12524>
+- [Homeowner Cost Burden in ZIP Code 12525 (Gardiner, NY)](homeowner-cost-burden-12525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12525>
+- [Homeowner Cost Burden in ZIP Code 12526 (Germantown, NY)](homeowner-cost-burden-12526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12526>
+- [Homeowner Cost Burden in ZIP Code 12528 (Highland, NY)](homeowner-cost-burden-12528.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12528>
+- [Homeowner Cost Burden in ZIP Code 12529 (Hillsdale, NY)](homeowner-cost-burden-12529.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12529>
+- [Homeowner Cost Burden in ZIP Code 12531 (Holmes, NY): 23.1% Spend 30% or More](homeowner-cost-burden-12531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12531>
+- [Homeowner Cost Burden in ZIP Code 12533 (Hopewell Junction, NY)](homeowner-cost-burden-12533.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12533>
+- [Homeowner Cost Burden in ZIP Code 12534 (Hudson, NY): 23.4% Spend 30% or More](homeowner-cost-burden-12534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12534>
+- [Homeowner Cost Burden in ZIP Code 12538 (Hyde Park, NY)](homeowner-cost-burden-12538.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12538>
+- [Homeowner Cost Burden in ZIP Code 12540 (Lagrangeville, NY)](homeowner-cost-burden-12540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12540>
+- [Homeowner Cost Burden in ZIP Code 12542 (Marlboro, NY)](homeowner-cost-burden-12542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12542>
+- [Homeowner Cost Burden in ZIP Code 12543 (Maybrook, NY)](homeowner-cost-burden-12543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12543>
+- [Homeowner Cost Burden in ZIP Code 12545 (Millbrook, NY)](homeowner-cost-burden-12545.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12545>
+- [Homeowner Cost Burden in ZIP Code 12546 (Millerton, NY)](homeowner-cost-burden-12546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12546>
+- [Homeowner Cost Burden in ZIP Code 12547 (Milton, NY): 25.7% Spend 30% or More](homeowner-cost-burden-12547.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12547>
+- [Homeowner Cost Burden in ZIP Code 12549 (Montgomery, NY)](homeowner-cost-burden-12549.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12549>
+- [Homeowner Cost Burden in ZIP Code 12553 (New Windsor, NY)](homeowner-cost-burden-12553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12553>
+- [Homeowner Cost Burden in ZIP Code 12561 (New Paltz, NY)](homeowner-cost-burden-12561.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12561>
+- [Homeowner Cost Burden in ZIP Code 12563 (Patterson, NY)](homeowner-cost-burden-12563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12563>
+- [Homeowner Cost Burden in ZIP Code 12564 (Pawling, NY): 26.4% Spend 30% or More](homeowner-cost-burden-12564.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12564>
+- [Homeowner Cost Burden in ZIP Code 12566 (Pine Bush, NY)](homeowner-cost-burden-12566.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12566>
+- [Homeowner Cost Burden in ZIP Code 12567 (Pine Plains, NY)](homeowner-cost-burden-12567.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12567>
+- [Homeowner Cost Burden in ZIP Code 12569 (Pleasant Valley, NY)](homeowner-cost-burden-12569.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12569>
+- [Homeowner Cost Burden in ZIP Code 12570 (Poughquag, NY)](homeowner-cost-burden-12570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12570>
+- [Homeowner Cost Burden in ZIP Code 12571 (Red Hook, NY)](homeowner-cost-burden-12571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12571>
+- [Homeowner Cost Burden in ZIP Code 12572 (Rhinebeck, NY)](homeowner-cost-burden-12572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12572>
+- [Homeowner Cost Burden in ZIP Code 12575 (Rock Tavern, NY)](homeowner-cost-burden-12575.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12575>
+- [Homeowner Cost Burden in ZIP Code 12577 (Salisbury Mills, NY)](homeowner-cost-burden-12577.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12577>
+- [Homeowner Cost Burden in ZIP Code 12578 (Salt Point, NY)](homeowner-cost-burden-12578.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12578>
+- [Homeowner Cost Burden in ZIP Code 12580 (Staatsburg, NY)](homeowner-cost-burden-12580.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12580>
+- [Homeowner Cost Burden in ZIP Code 12581 (Stanfordville, NY)](homeowner-cost-burden-12581.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12581>
+- [Homeowner Cost Burden in ZIP Code 12582 (Stormville, NY)](homeowner-cost-burden-12582.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12582>
+- [Homeowner Cost Burden in ZIP Code 12583 (Tivoli, NY): 33.9% Spend 30% or More](homeowner-cost-burden-12583.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12583>
+- [Homeowner Cost Burden in ZIP Code 12586 (Walden, NY): 31.9% Spend 30% or More](homeowner-cost-burden-12586.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12586>
+- [Homeowner Cost Burden in ZIP Code 12589 (Wallkill, NY)](homeowner-cost-burden-12589.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12589>
+- [Homeowner Cost Burden in ZIP Code 12590 (Wappingers Falls, NY)](homeowner-cost-burden-12590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12590>
+- [Homeowner Cost Burden in ZIP Code 12594 (Wingdale, NY)](homeowner-cost-burden-12594.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12594>
+- [Homeowner Cost Burden in ZIP Code 12601 (Poughkeepsie, NY)](homeowner-cost-burden-12601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12601>
+- [Homeowner Cost Burden in ZIP Code 12603 (Poughkeepsie, NY)](homeowner-cost-burden-12603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12603>
+- [Homeowner Cost Burden in ZIP Code 12701 (Monticello, NY)](homeowner-cost-burden-12701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12701>
+- [Homeowner Cost Burden in ZIP Code 12719 (Barryville, NY)](homeowner-cost-burden-12719.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12719>
+- [Homeowner Cost Burden in ZIP Code 12721 (Bloomingburg, NY)](homeowner-cost-burden-12721.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12721>
+- [Homeowner Cost Burden in ZIP Code 12723 (Callicoon, NY)](homeowner-cost-burden-12723.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12723>
+- [Homeowner Cost Burden in ZIP Code 12726 (Cochecton, NY)](homeowner-cost-burden-12726.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12726>
+- [Homeowner Cost Burden in ZIP Code 12737 (Glen Spey, NY)](homeowner-cost-burden-12737.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12737>
+- [Homeowner Cost Burden in ZIP Code 12740 (Grahamsville, NY)](homeowner-cost-burden-12740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12740>
+- [Homeowner Cost Burden in ZIP Code 12747 (Hurleyville, NY)](homeowner-cost-burden-12747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12747>
+- [Homeowner Cost Burden in ZIP Code 12748 (Jeffersonville, NY)](homeowner-cost-burden-12748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12748>
+- [Homeowner Cost Burden in ZIP Code 12754 (Liberty, NY): 25.4% Spend 30% or More](homeowner-cost-burden-12754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12754>
+- [Homeowner Cost Burden in ZIP Code 12758 (Livingston Manor, NY)](homeowner-cost-burden-12758.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12758>
+- [Homeowner Cost Burden in ZIP Code 12764 (Narrowsburg, NY)](homeowner-cost-burden-12764.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12764>
+- [Homeowner Cost Burden in ZIP Code 12771 (Port Jervis, NY)](homeowner-cost-burden-12771.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12771>
+- [Homeowner Cost Burden in ZIP Code 12775 (Rock Hill, NY)](homeowner-cost-burden-12775.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12775>
+- [Homeowner Cost Burden in ZIP Code 12776 (Roscoe, NY): 24.2% Spend 30% or More](homeowner-cost-burden-12776.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12776>
+- [Homeowner Cost Burden in ZIP Code 12780 (Sparrow Bush, NY)](homeowner-cost-burden-12780.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12780>
+- [Homeowner Cost Burden in ZIP Code 12788 (Woodbourne, NY)](homeowner-cost-burden-12788.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12788>
+- [Homeowner Cost Burden in ZIP Code 12790 (Wurtsboro, NY)](homeowner-cost-burden-12790.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12790>
+- [Homeowner Cost Burden in ZIP Code 12801 (Glens Falls, NY)](homeowner-cost-burden-12801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12801>
+- [Homeowner Cost Burden in ZIP Code 12803 (South Glens Falls, NY)](homeowner-cost-burden-12803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12803>
+- [Homeowner Cost Burden in ZIP Code 12804 (Queensbury, NY)](homeowner-cost-burden-12804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12804>
+- [Homeowner Cost Burden in ZIP Code 12809 (Argyle, NY): 17.1% Spend 30% or More](homeowner-cost-burden-12809.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12809>
+- [Homeowner Cost Burden in ZIP Code 12814 (Bolton Landing, NY)](homeowner-cost-burden-12814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12814>
+- [Homeowner Cost Burden in ZIP Code 12816 (Cambridge, NY)](homeowner-cost-burden-12816.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12816>
+- [Homeowner Cost Burden in ZIP Code 12817 (Chestertown, NY)](homeowner-cost-burden-12817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12817>
+- [Homeowner Cost Burden in ZIP Code 12822 (Corinth, NY): 18.9% Spend 30% or More](homeowner-cost-burden-12822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12822>
+- [Homeowner Cost Burden in ZIP Code 12827 (Fort Ann, NY)](homeowner-cost-burden-12827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12827>
+- [Homeowner Cost Burden in ZIP Code 12828 (Fort Edward, NY)](homeowner-cost-burden-12828.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12828>
+- [Homeowner Cost Burden in ZIP Code 12831 (Gansevoort, NY)](homeowner-cost-burden-12831.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12831>
+- [Homeowner Cost Burden in ZIP Code 12832 (Granville, NY)](homeowner-cost-burden-12832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12832>
+- [Homeowner Cost Burden in ZIP Code 12833 (Greenfield Center, NY)](homeowner-cost-burden-12833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12833>
+- [Homeowner Cost Burden in ZIP Code 12834 (Greenwich, NY)](homeowner-cost-burden-12834.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12834>
+- [Homeowner Cost Burden in ZIP Code 12835 (Hadley, NY): 24.3% Spend 30% or More](homeowner-cost-burden-12835.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12835>
+- [Homeowner Cost Burden in ZIP Code 12839 (Hudson Falls, NY)](homeowner-cost-burden-12839.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12839>
+- [Homeowner Cost Burden in ZIP Code 12845 (Lake George, NY)](homeowner-cost-burden-12845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12845>
+- [Homeowner Cost Burden in ZIP Code 12846 (Lake Luzerne, NY)](homeowner-cost-burden-12846.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12846>
+- [Homeowner Cost Burden in ZIP Code 12850 (Middle Grove, NY)](homeowner-cost-burden-12850.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12850>
+- [Homeowner Cost Burden in ZIP Code 12859 (Porter Corners, NY)](homeowner-cost-burden-12859.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12859>
+- [Homeowner Cost Burden in ZIP Code 12865 (Salem, NY): 28.1% Spend 30% or More](homeowner-cost-burden-12865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12865>
+- [Homeowner Cost Burden in ZIP Code 12866 (Saratoga Springs, NY)](homeowner-cost-burden-12866.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12866>
+- [Homeowner Cost Burden in ZIP Code 12870 (Schroon Lake, NY)](homeowner-cost-burden-12870.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12870>
+- [Homeowner Cost Burden in ZIP Code 12871 (Schuylerville, NY)](homeowner-cost-burden-12871.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12871>
+- [Homeowner Cost Burden in ZIP Code 12883 (Ticonderoga, NY)](homeowner-cost-burden-12883.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12883>
+- [Homeowner Cost Burden in ZIP Code 12885 (Warrensburg, NY)](homeowner-cost-burden-12885.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12885>
+- [Homeowner Cost Burden in ZIP Code 12887 (Whitehall, NY)](homeowner-cost-burden-12887.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12887>
+- [Homeowner Cost Burden in ZIP Code 12901 (Plattsburgh, NY)](homeowner-cost-burden-12901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12901>
+- [Homeowner Cost Burden in ZIP Code 12910 (Altona, NY): 18.9% Spend 30% or More](homeowner-cost-burden-12910.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12910>
+- [Homeowner Cost Burden in ZIP Code 12912 (Au Sable Forks, NY)](homeowner-cost-burden-12912.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12912>
+- [Homeowner Cost Burden in ZIP Code 12916 (Brushton, NY)](homeowner-cost-burden-12916.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12916>
+- [Homeowner Cost Burden in ZIP Code 12918 (Cadyville, NY)](homeowner-cost-burden-12918.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12918>
+- [Homeowner Cost Burden in ZIP Code 12919 (Champlain, NY)](homeowner-cost-burden-12919.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12919>
+- [Homeowner Cost Burden in ZIP Code 12920 (Chateaugay, NY)](homeowner-cost-burden-12920.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12920>
+- [Homeowner Cost Burden in ZIP Code 12921 (Chazy, NY): 17.1% Spend 30% or More](homeowner-cost-burden-12921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12921>
+- [Homeowner Cost Burden in ZIP Code 12926 (Constable, NY)](homeowner-cost-burden-12926.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12926>
+- [Homeowner Cost Burden in ZIP Code 12928 (Crown Point, NY)](homeowner-cost-burden-12928.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12928>
+- [Homeowner Cost Burden in ZIP Code 12932 (Elizabethtown, NY)](homeowner-cost-burden-12932.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12932>
+- [Homeowner Cost Burden in ZIP Code 12941 (Jay, NY): 24.9% Spend 30% or More](homeowner-cost-burden-12941.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12941>
+- [Homeowner Cost Burden in ZIP Code 12944 (Keeseville, NY)](homeowner-cost-burden-12944.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12944>
+- [Homeowner Cost Burden in ZIP Code 12946 (Lake Placid, NY)](homeowner-cost-burden-12946.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12946>
+- [Homeowner Cost Burden in ZIP Code 12953 (Malone, NY): 17.1% Spend 30% or More](homeowner-cost-burden-12953.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12953>
+- [Homeowner Cost Burden in ZIP Code 12957 (Moira, NY): 7.2% Spend 30% or More](homeowner-cost-burden-12957.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12957>
+- [Homeowner Cost Burden in ZIP Code 12958 (Mooers, NY): 15.6% Spend 30% or More](homeowner-cost-burden-12958.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12958>
+- [Homeowner Cost Burden in ZIP Code 12959 (Mooers Forks, NY)](homeowner-cost-burden-12959.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12959>
+- [Homeowner Cost Burden in ZIP Code 12962 (Morrisonville, NY)](homeowner-cost-burden-12962.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12962>
+- [Homeowner Cost Burden in ZIP Code 12966 (North Bangor, NY)](homeowner-cost-burden-12966.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12966>
+- [Homeowner Cost Burden in ZIP Code 12972 (Peru, NY): 13.1% Spend 30% or More](homeowner-cost-burden-12972.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12972>
+- [Homeowner Cost Burden in ZIP Code 12974 (Port Henry, NY)](homeowner-cost-burden-12974.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12974>
+- [Homeowner Cost Burden in ZIP Code 12979 (Rouses Point, NY)](homeowner-cost-burden-12979.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12979>
+- [Homeowner Cost Burden in ZIP Code 12981 (Saranac, NY): 33.1% Spend 30% or More](homeowner-cost-burden-12981.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12981>
+- [Homeowner Cost Burden in ZIP Code 12983 (Saranac Lake, NY)](homeowner-cost-burden-12983.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12983>
+- [Homeowner Cost Burden in ZIP Code 12986 (Tupper Lake, NY)](homeowner-cost-burden-12986.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12986>
+- [Homeowner Cost Burden in ZIP Code 12992 (West Chazy, NY)](homeowner-cost-burden-12992.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12992>
+- [Homeowner Cost Burden in ZIP Code 12993 (Westport, NY)](homeowner-cost-burden-12993.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12993>
+- [Homeowner Cost Burden in ZIP Code 12996 (Willsboro, NY)](homeowner-cost-burden-12996.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/12996>
+- [Homeowner Cost Burden in ZIP Code 13021 (Auburn, NY): 21.0% Spend 30% or More](homeowner-cost-burden-13021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13021>
+- [Homeowner Cost Burden in ZIP Code 13027 (Baldwinsville, NY)](homeowner-cost-burden-13027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13027>
+- [Homeowner Cost Burden in ZIP Code 13029 (Brewerton, NY)](homeowner-cost-burden-13029.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13029>
+- [Homeowner Cost Burden in ZIP Code 13030 (Bridgeport, NY)](homeowner-cost-burden-13030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13030>
+- [Homeowner Cost Burden in ZIP Code 13031 (Camillus, NY)](homeowner-cost-burden-13031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13031>
+- [Homeowner Cost Burden in ZIP Code 13032 (Canastota, NY)](homeowner-cost-burden-13032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13032>
+- [Homeowner Cost Burden in ZIP Code 13033 (Cato, NY): 21.3% Spend 30% or More](homeowner-cost-burden-13033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13033>
+- [Homeowner Cost Burden in ZIP Code 13034 (Cayuga, NY): 13.0% Spend 30% or More](homeowner-cost-burden-13034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13034>
+- [Homeowner Cost Burden in ZIP Code 13035 (Cazenovia, NY)](homeowner-cost-burden-13035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13035>
+- [Homeowner Cost Burden in ZIP Code 13036 (Central Square, NY)](homeowner-cost-burden-13036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13036>
+- [Homeowner Cost Burden in ZIP Code 13037 (Chittenango, NY)](homeowner-cost-burden-13037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13037>
+- [Homeowner Cost Burden in ZIP Code 13039 (Cicero, NY): 18.7% Spend 30% or More](homeowner-cost-burden-13039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13039>
+- [Homeowner Cost Burden in ZIP Code 13040 (Cincinnatus, NY)](homeowner-cost-burden-13040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13040>
+- [Homeowner Cost Burden in ZIP Code 13041 (Clay, NY): 12.4% Spend 30% or More](homeowner-cost-burden-13041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13041>
+- [Homeowner Cost Burden in ZIP Code 13042 (Cleveland, NY)](homeowner-cost-burden-13042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13042>
+- [Homeowner Cost Burden in ZIP Code 13044 (Constantia, NY)](homeowner-cost-burden-13044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13044>
+- [Homeowner Cost Burden in ZIP Code 13045 (Cortland, NY)](homeowner-cost-burden-13045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13045>
+- [Homeowner Cost Burden in ZIP Code 13052 (De Ruyter, NY)](homeowner-cost-burden-13052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13052>
+- [Homeowner Cost Burden in ZIP Code 13053 (Dryden, NY): 17.2% Spend 30% or More](homeowner-cost-burden-13053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13053>
+- [Homeowner Cost Burden in ZIP Code 13057 (East Syracuse, NY)](homeowner-cost-burden-13057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13057>
+- [Homeowner Cost Burden in ZIP Code 13060 (Elbridge, NY)](homeowner-cost-burden-13060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13060>
+- [Homeowner Cost Burden in ZIP Code 13063 (Fabius, NY): 10.9% Spend 30% or More](homeowner-cost-burden-13063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13063>
+- [Homeowner Cost Burden in ZIP Code 13066 (Fayetteville, NY)](homeowner-cost-burden-13066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13066>
+- [Homeowner Cost Burden in ZIP Code 13068 (Freeville, NY)](homeowner-cost-burden-13068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13068>
+- [Homeowner Cost Burden in ZIP Code 13069 (Fulton, NY): 24.3% Spend 30% or More](homeowner-cost-burden-13069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13069>
+- [Homeowner Cost Burden in ZIP Code 13073 (Groton, NY): 15.3% Spend 30% or More](homeowner-cost-burden-13073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13073>
+- [Homeowner Cost Burden in ZIP Code 13074 (Hannibal, NY)](homeowner-cost-burden-13074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13074>
+- [Homeowner Cost Burden in ZIP Code 13076 (Hastings, NY)](homeowner-cost-burden-13076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13076>
+- [Homeowner Cost Burden in ZIP Code 13077 (Homer, NY): 19.1% Spend 30% or More](homeowner-cost-burden-13077.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13077>
+- [Homeowner Cost Burden in ZIP Code 13078 (Jamesville, NY)](homeowner-cost-burden-13078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13078>
+- [Homeowner Cost Burden in ZIP Code 13080 (Jordan, NY): 17.1% Spend 30% or More](homeowner-cost-burden-13080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13080>
+- [Homeowner Cost Burden in ZIP Code 13082 (Kirkville, NY)](homeowner-cost-burden-13082.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13082>
+- [Homeowner Cost Burden in ZIP Code 13083 (Lacona, NY): 16.4% Spend 30% or More](homeowner-cost-burden-13083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13083>
+- [Homeowner Cost Burden in ZIP Code 13084 (La Fayette, NY)](homeowner-cost-burden-13084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13084>
+- [Homeowner Cost Burden in ZIP Code 13088 (Liverpool, NY)](homeowner-cost-burden-13088.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13088>
+- [Homeowner Cost Burden in ZIP Code 13090 (Liverpool, NY)](homeowner-cost-burden-13090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13090>
+- [Homeowner Cost Burden in ZIP Code 13092 (Locke, NY): 17.0% Spend 30% or More](homeowner-cost-burden-13092.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13092>
+- [Homeowner Cost Burden in ZIP Code 13101 (Mc Graw, NY): 15.1% Spend 30% or More](homeowner-cost-burden-13101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13101>
+- [Homeowner Cost Burden in ZIP Code 13104 (Manlius, NY): 16.4% Spend 30% or More](homeowner-cost-burden-13104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13104>
+- [Homeowner Cost Burden in ZIP Code 13108 (Marcellus, NY)](homeowner-cost-burden-13108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13108>
+- [Homeowner Cost Burden in ZIP Code 13110 (Marietta, NY)](homeowner-cost-burden-13110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13110>
+- [Homeowner Cost Burden in ZIP Code 13112 (Memphis, NY): 11.5% Spend 30% or More](homeowner-cost-burden-13112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13112>
+- [Homeowner Cost Burden in ZIP Code 13114 (Mexico, NY): 30.3% Spend 30% or More](homeowner-cost-burden-13114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13114>
+- [Homeowner Cost Burden in ZIP Code 13116 (Minoa, NY): 22.8% Spend 30% or More](homeowner-cost-burden-13116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13116>
+- [Homeowner Cost Burden in ZIP Code 13118 (Moravia, NY): 26.5% Spend 30% or More](homeowner-cost-burden-13118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13118>
+- [Homeowner Cost Burden in ZIP Code 13120 (Nedrow, NY): 19.9% Spend 30% or More](homeowner-cost-burden-13120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13120>
+- [Homeowner Cost Burden in ZIP Code 13122 (New Woodstock, NY)](homeowner-cost-burden-13122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13122>
+- [Homeowner Cost Burden in ZIP Code 13126 (Oswego, NY): 15.6% Spend 30% or More](homeowner-cost-burden-13126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13126>
+- [Homeowner Cost Burden in ZIP Code 13131 (Parish, NY): 20.0% Spend 30% or More](homeowner-cost-burden-13131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13131>
+- [Homeowner Cost Burden in ZIP Code 13132 (Pennellville, NY)](homeowner-cost-burden-13132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13132>
+- [Homeowner Cost Burden in ZIP Code 13135 (Phoenix, NY): 17.5% Spend 30% or More](homeowner-cost-burden-13135.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13135>
+- [Homeowner Cost Burden in ZIP Code 13140 (Port Byron, NY)](homeowner-cost-burden-13140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13140>
+- [Homeowner Cost Burden in ZIP Code 13142 (Pulaski, NY): 18.6% Spend 30% or More](homeowner-cost-burden-13142.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13142>
+- [Homeowner Cost Burden in ZIP Code 13143 (Red Creek, NY)](homeowner-cost-burden-13143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13143>
+- [Homeowner Cost Burden in ZIP Code 13145 (Sandy Creek, NY)](homeowner-cost-burden-13145.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13145>
+- [Homeowner Cost Burden in ZIP Code 13146 (Savannah, NY)](homeowner-cost-burden-13146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13146>
+- [Homeowner Cost Burden in ZIP Code 13148 (Seneca Falls, NY)](homeowner-cost-burden-13148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13148>
+- [Homeowner Cost Burden in ZIP Code 13152 (Skaneateles, NY)](homeowner-cost-burden-13152.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13152>
+- [Homeowner Cost Burden in ZIP Code 13156 (Sterling, NY)](homeowner-cost-burden-13156.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13156>
+- [Homeowner Cost Burden in ZIP Code 13159 (Tully, NY): 23.5% Spend 30% or More](homeowner-cost-burden-13159.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13159>
+- [Homeowner Cost Burden in ZIP Code 13160 (Union Springs, NY)](homeowner-cost-burden-13160.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13160>
+- [Homeowner Cost Burden in ZIP Code 13164 (Warners, NY): 11.3% Spend 30% or More](homeowner-cost-burden-13164.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13164>
+- [Homeowner Cost Burden in ZIP Code 13165 (Waterloo, NY)](homeowner-cost-burden-13165.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13165>
+- [Homeowner Cost Burden in ZIP Code 13166 (Weedsport, NY)](homeowner-cost-burden-13166.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13166>
+- [Homeowner Cost Burden in ZIP Code 13167 (West Monroe, NY)](homeowner-cost-burden-13167.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13167>
+- [Homeowner Cost Burden in ZIP Code 13203 (Syracuse, NY)](homeowner-cost-burden-13203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13203>
+- [Homeowner Cost Burden in ZIP Code 13204 (Syracuse, NY)](homeowner-cost-burden-13204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13204>
+- [Homeowner Cost Burden in ZIP Code 13205 (Syracuse, NY)](homeowner-cost-burden-13205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13205>
+- [Homeowner Cost Burden in ZIP Code 13206 (Syracuse, NY)](homeowner-cost-burden-13206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13206>
+- [Homeowner Cost Burden in ZIP Code 13207 (Syracuse, NY)](homeowner-cost-burden-13207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13207>
+- [Homeowner Cost Burden in ZIP Code 13208 (Syracuse, NY)](homeowner-cost-burden-13208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13208>
+- [Homeowner Cost Burden in ZIP Code 13209 (Syracuse, NY)](homeowner-cost-burden-13209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13209>
+- [Homeowner Cost Burden in ZIP Code 13210 (Syracuse, NY)](homeowner-cost-burden-13210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13210>
+- [Homeowner Cost Burden in ZIP Code 13211 (Syracuse, NY)](homeowner-cost-burden-13211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13211>
+- [Homeowner Cost Burden in ZIP Code 13212 (Syracuse, NY)](homeowner-cost-burden-13212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13212>
+- [Homeowner Cost Burden in ZIP Code 13214 (Syracuse, NY)](homeowner-cost-burden-13214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13214>
+- [Homeowner Cost Burden in ZIP Code 13215 (Syracuse, NY)](homeowner-cost-burden-13215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13215>
+- [Homeowner Cost Burden in ZIP Code 13219 (Syracuse, NY)](homeowner-cost-burden-13219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13219>
+- [Homeowner Cost Burden in ZIP Code 13224 (Syracuse, NY)](homeowner-cost-burden-13224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13224>
+- [Homeowner Cost Burden in ZIP Code 13308 (Blossvale, NY)](homeowner-cost-burden-13308.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13308>
+- [Homeowner Cost Burden in ZIP Code 13309 (Boonville, NY)](homeowner-cost-burden-13309.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13309>
+- [Homeowner Cost Burden in ZIP Code 13316 (Camden, NY): 16.1% Spend 30% or More](homeowner-cost-burden-13316.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13316>
+- [Homeowner Cost Burden in ZIP Code 13317 (Canajoharie, NY)](homeowner-cost-burden-13317.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13317>
+- [Homeowner Cost Burden in ZIP Code 13320 (Cherry Valley, NY)](homeowner-cost-burden-13320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13320>
+- [Homeowner Cost Burden in ZIP Code 13323 (Clinton, NY): 25.4% Spend 30% or More](homeowner-cost-burden-13323.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13323>
+- [Homeowner Cost Burden in ZIP Code 13324 (Cold Brook, NY)](homeowner-cost-burden-13324.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13324>
+- [Homeowner Cost Burden in ZIP Code 13326 (Cooperstown, NY)](homeowner-cost-burden-13326.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13326>
+- [Homeowner Cost Burden in ZIP Code 13327 (Croghan, NY): 9.4% Spend 30% or More](homeowner-cost-burden-13327.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13327>
+- [Homeowner Cost Burden in ZIP Code 13328 (Deansboro, NY)](homeowner-cost-burden-13328.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13328>
+- [Homeowner Cost Burden in ZIP Code 13329 (Dolgeville, NY)](homeowner-cost-burden-13329.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13329>
+- [Homeowner Cost Burden in ZIP Code 13332 (Earlville, NY)](homeowner-cost-burden-13332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13332>
+- [Homeowner Cost Burden in ZIP Code 13338 (Forestport, NY)](homeowner-cost-burden-13338.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13338>
+- [Homeowner Cost Burden in ZIP Code 13339 (Fort Plain, NY)](homeowner-cost-burden-13339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13339>
+- [Homeowner Cost Burden in ZIP Code 13340 (Frankfort, NY)](homeowner-cost-burden-13340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13340>
+- [Homeowner Cost Burden in ZIP Code 13343 (Glenfield, NY)](homeowner-cost-burden-13343.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13343>
+- [Homeowner Cost Burden in ZIP Code 13346 (Hamilton, NY)](homeowner-cost-burden-13346.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13346>
+- [Homeowner Cost Burden in ZIP Code 13350 (Herkimer, NY)](homeowner-cost-burden-13350.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13350>
+- [Homeowner Cost Burden in ZIP Code 13354 (Holland Patent, NY)](homeowner-cost-burden-13354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13354>
+- [Homeowner Cost Burden in ZIP Code 13357 (Ilion, NY): 14.0% Spend 30% or More](homeowner-cost-burden-13357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13357>
+- [Homeowner Cost Burden in ZIP Code 13363 (Lee Center, NY)](homeowner-cost-burden-13363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13363>
+- [Homeowner Cost Burden in ZIP Code 13365 (Little Falls, NY)](homeowner-cost-burden-13365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13365>
+- [Homeowner Cost Burden in ZIP Code 13367 (Lowville, NY)](homeowner-cost-burden-13367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13367>
+- [Homeowner Cost Burden in ZIP Code 13403 (Marcy, NY): 10.7% Spend 30% or More](homeowner-cost-burden-13403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13403>
+- [Homeowner Cost Burden in ZIP Code 13407 (Mohawk, NY): 18.2% Spend 30% or More](homeowner-cost-burden-13407.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13407>
+- [Homeowner Cost Burden in ZIP Code 13408 (Morrisville, NY)](homeowner-cost-burden-13408.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13408>
+- [Homeowner Cost Burden in ZIP Code 13409 (Munnsville, NY)](homeowner-cost-burden-13409.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13409>
+- [Homeowner Cost Burden in ZIP Code 13411 (New Berlin, NY)](homeowner-cost-burden-13411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13411>
+- [Homeowner Cost Burden in ZIP Code 13413 (New Hartford, NY)](homeowner-cost-burden-13413.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13413>
+- [Homeowner Cost Burden in ZIP Code 13416 (Newport, NY): 14.2% Spend 30% or More](homeowner-cost-burden-13416.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13416>
+- [Homeowner Cost Burden in ZIP Code 13417 (New York Mills, NY)](homeowner-cost-burden-13417.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13417>
+- [Homeowner Cost Burden in ZIP Code 13421 (Oneida, NY): 16.2% Spend 30% or More](homeowner-cost-burden-13421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13421>
+- [Homeowner Cost Burden in ZIP Code 13424 (Oriskany, NY)](homeowner-cost-burden-13424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13424>
+- [Homeowner Cost Burden in ZIP Code 13425 (Oriskany Falls, NY)](homeowner-cost-burden-13425.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13425>
+- [Homeowner Cost Burden in ZIP Code 13428 (Palatine Bridge, NY)](homeowner-cost-burden-13428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13428>
+- [Homeowner Cost Burden in ZIP Code 13431 (Poland, NY): 24.7% Spend 30% or More](homeowner-cost-burden-13431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13431>
+- [Homeowner Cost Burden in ZIP Code 13433 (Port Leyden, NY)](homeowner-cost-burden-13433.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13433>
+- [Homeowner Cost Burden in ZIP Code 13438 (Remsen, NY): 25.4% Spend 30% or More](homeowner-cost-burden-13438.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13438>
+- [Homeowner Cost Burden in ZIP Code 13439 (Richfield Springs, NY)](homeowner-cost-burden-13439.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13439>
+- [Homeowner Cost Burden in ZIP Code 13440 (Rome, NY): 19.4% Spend 30% or More](homeowner-cost-burden-13440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13440>
+- [Homeowner Cost Burden in ZIP Code 13452 (Saint Johnsville, NY)](homeowner-cost-burden-13452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13452>
+- [Homeowner Cost Burden in ZIP Code 13456 (Sauquoit, NY)](homeowner-cost-burden-13456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13456>
+- [Homeowner Cost Burden in ZIP Code 13459 (Sharon Springs, NY)](homeowner-cost-burden-13459.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13459>
+- [Homeowner Cost Burden in ZIP Code 13460 (Sherburne, NY)](homeowner-cost-burden-13460.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13460>
+- [Homeowner Cost Burden in ZIP Code 13461 (Sherrill, NY)](homeowner-cost-burden-13461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13461>
+- [Homeowner Cost Burden in ZIP Code 13471 (Taberg, NY): 19.1% Spend 30% or More](homeowner-cost-burden-13471.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13471>
+- [Homeowner Cost Burden in ZIP Code 13476 (Vernon, NY): 14.3% Spend 30% or More](homeowner-cost-burden-13476.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13476>
+- [Homeowner Cost Burden in ZIP Code 13477 (Vernon Center, NY)](homeowner-cost-burden-13477.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13477>
+- [Homeowner Cost Burden in ZIP Code 13478 (Verona, NY): 16.8% Spend 30% or More](homeowner-cost-burden-13478.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13478>
+- [Homeowner Cost Burden in ZIP Code 13480 (Waterville, NY)](homeowner-cost-burden-13480.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13480>
+- [Homeowner Cost Burden in ZIP Code 13491 (West Winfield, NY)](homeowner-cost-burden-13491.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13491>
+- [Homeowner Cost Burden in ZIP Code 13492 (Whitesboro, NY)](homeowner-cost-burden-13492.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13492>
+- [Homeowner Cost Burden in ZIP Code 13493 (Williamstown, NY)](homeowner-cost-burden-13493.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13493>
+- [Homeowner Cost Burden in ZIP Code 13495 (Yorkville, NY)](homeowner-cost-burden-13495.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13495>
+- [Homeowner Cost Burden in ZIP Code 13501 (Utica, NY): 20.1% Spend 30% or More](homeowner-cost-burden-13501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13501>
+- [Homeowner Cost Burden in ZIP Code 13502 (Utica, NY): 21.5% Spend 30% or More](homeowner-cost-burden-13502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13502>
+- [Homeowner Cost Burden in ZIP Code 13601 (Watertown, NY)](homeowner-cost-burden-13601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13601>
+- [Homeowner Cost Burden in ZIP Code 13605 (Adams, NY): 20.2% Spend 30% or More](homeowner-cost-burden-13605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13605>
+- [Homeowner Cost Burden in ZIP Code 13606 (Adams Center, NY)](homeowner-cost-burden-13606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13606>
+- [Homeowner Cost Burden in ZIP Code 13607 (Alexandria Bay, NY)](homeowner-cost-burden-13607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13607>
+- [Homeowner Cost Burden in ZIP Code 13608 (Antwerp, NY): 14.9% Spend 30% or More](homeowner-cost-burden-13608.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13608>
+- [Homeowner Cost Burden in ZIP Code 13612 (Black River, NY)](homeowner-cost-burden-13612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13612>
+- [Homeowner Cost Burden in ZIP Code 13613 (Brasher Falls, NY)](homeowner-cost-burden-13613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13613>
+- [Homeowner Cost Burden in ZIP Code 13617 (Canton, NY): 14.2% Spend 30% or More](homeowner-cost-burden-13617.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13617>
+- [Homeowner Cost Burden in ZIP Code 13618 (Cape Vincent, NY)](homeowner-cost-burden-13618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13618>
+- [Homeowner Cost Burden in ZIP Code 13619 (Carthage, NY)](homeowner-cost-burden-13619.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13619>
+- [Homeowner Cost Burden in ZIP Code 13620 (Castorland, NY)](homeowner-cost-burden-13620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13620>
+- [Homeowner Cost Burden in ZIP Code 13622 (Chaumont, NY)](homeowner-cost-burden-13622.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13622>
+- [Homeowner Cost Burden in ZIP Code 13624 (Clayton, NY): 21.1% Spend 30% or More](homeowner-cost-burden-13624.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13624>
+- [Homeowner Cost Burden in ZIP Code 13625 (Colton, NY): 12.4% Spend 30% or More](homeowner-cost-burden-13625.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13625>
+- [Homeowner Cost Burden in ZIP Code 13626 (Copenhagen, NY)](homeowner-cost-burden-13626.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13626>
+- [Homeowner Cost Burden in ZIP Code 13634 (Dexter, NY): 12.2% Spend 30% or More](homeowner-cost-burden-13634.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13634>
+- [Homeowner Cost Burden in ZIP Code 13637 (Evans Mills, NY)](homeowner-cost-burden-13637.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13637>
+- [Homeowner Cost Burden in ZIP Code 13642 (Gouverneur, NY)](homeowner-cost-burden-13642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13642>
+- [Homeowner Cost Burden in ZIP Code 13646 (Hammond, NY): 25.1% Spend 30% or More](homeowner-cost-burden-13646.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13646>
+- [Homeowner Cost Burden in ZIP Code 13648 (Harrisville, NY)](homeowner-cost-burden-13648.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13648>
+- [Homeowner Cost Burden in ZIP Code 13650 (Henderson, NY)](homeowner-cost-burden-13650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13650>
+- [Homeowner Cost Burden in ZIP Code 13652 (Hermon, NY): 13.3% Spend 30% or More](homeowner-cost-burden-13652.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13652>
+- [Homeowner Cost Burden in ZIP Code 13654 (Heuvelton, NY)](homeowner-cost-burden-13654.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13654>
+- [Homeowner Cost Burden in ZIP Code 13655 (Hogansburg, NY)](homeowner-cost-burden-13655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13655>
+- [Homeowner Cost Burden in ZIP Code 13656 (La Fargeville, NY)](homeowner-cost-burden-13656.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13656>
+- [Homeowner Cost Burden in ZIP Code 13658 (Lisbon, NY): 8.7% Spend 30% or More](homeowner-cost-burden-13658.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13658>
+- [Homeowner Cost Burden in ZIP Code 13660 (Madrid, NY): 13.4% Spend 30% or More](homeowner-cost-burden-13660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13660>
+- [Homeowner Cost Burden in ZIP Code 13661 (Mannsville, NY)](homeowner-cost-burden-13661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13661>
+- [Homeowner Cost Burden in ZIP Code 13662 (Massena, NY): 17.9% Spend 30% or More](homeowner-cost-burden-13662.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13662>
+- [Homeowner Cost Burden in ZIP Code 13667 (Norfolk, NY): 14.0% Spend 30% or More](homeowner-cost-burden-13667.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13667>
+- [Homeowner Cost Burden in ZIP Code 13668 (Norwood, NY): 22.2% Spend 30% or More](homeowner-cost-burden-13668.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13668>
+- [Homeowner Cost Burden in ZIP Code 13669 (Ogdensburg, NY)](homeowner-cost-burden-13669.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13669>
+- [Homeowner Cost Burden in ZIP Code 13673 (Philadelphia, NY)](homeowner-cost-burden-13673.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13673>
+- [Homeowner Cost Burden in ZIP Code 13676 (Potsdam, NY): 21.9% Spend 30% or More](homeowner-cost-burden-13676.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13676>
+- [Homeowner Cost Burden in ZIP Code 13685 (Sackets Harbor, NY)](homeowner-cost-burden-13685.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13685>
+- [Homeowner Cost Burden in ZIP Code 13691 (Theresa, NY): 19.5% Spend 30% or More](homeowner-cost-burden-13691.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13691>
+- [Homeowner Cost Burden in ZIP Code 13697 (Winthrop, NY)](homeowner-cost-burden-13697.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13697>
+- [Homeowner Cost Burden in ZIP Code 13730 (Afton, NY): 22.1% Spend 30% or More](homeowner-cost-burden-13730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13730>
+- [Homeowner Cost Burden in ZIP Code 13732 (Apalachin, NY)](homeowner-cost-burden-13732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13732>
+- [Homeowner Cost Burden in ZIP Code 13733 (Bainbridge, NY)](homeowner-cost-burden-13733.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13733>
+- [Homeowner Cost Burden in ZIP Code 13734 (Barton, NY): 18.3% Spend 30% or More](homeowner-cost-burden-13734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13734>
+- [Homeowner Cost Burden in ZIP Code 13736 (Berkshire, NY)](homeowner-cost-burden-13736.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13736>
+- [Homeowner Cost Burden in ZIP Code 13743 (Candor, NY): 27.3% Spend 30% or More](homeowner-cost-burden-13743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13743>
+- [Homeowner Cost Burden in ZIP Code 13746 (Chenango Forks, NY)](homeowner-cost-burden-13746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13746>
+- [Homeowner Cost Burden in ZIP Code 13748 (Conklin, NY): 15.5% Spend 30% or More](homeowner-cost-burden-13748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13748>
+- [Homeowner Cost Burden in ZIP Code 13753 (Delhi, NY): 20.1% Spend 30% or More](homeowner-cost-burden-13753.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13753>
+- [Homeowner Cost Burden in ZIP Code 13754 (Deposit, NY): 15.8% Spend 30% or More](homeowner-cost-burden-13754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13754>
+- [Homeowner Cost Burden in ZIP Code 13760 (Endicott, NY)](homeowner-cost-burden-13760.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13760>
+- [Homeowner Cost Burden in ZIP Code 13775 (Franklin, NY)](homeowner-cost-burden-13775.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13775>
+- [Homeowner Cost Burden in ZIP Code 13778 (Greene, NY): 16.3% Spend 30% or More](homeowner-cost-burden-13778.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13778>
+- [Homeowner Cost Burden in ZIP Code 13783 (Hancock, NY): 21.3% Spend 30% or More](homeowner-cost-burden-13783.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13783>
+- [Homeowner Cost Burden in ZIP Code 13787 (Harpursville, NY)](homeowner-cost-burden-13787.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13787>
+- [Homeowner Cost Burden in ZIP Code 13790 (Johnson City, NY)](homeowner-cost-burden-13790.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13790>
+- [Homeowner Cost Burden in ZIP Code 13795 (Kirkwood, NY)](homeowner-cost-burden-13795.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13795>
+- [Homeowner Cost Burden in ZIP Code 13797 (Lisle, NY): 11.5% Spend 30% or More](homeowner-cost-burden-13797.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13797>
+- [Homeowner Cost Burden in ZIP Code 13801 (Mc Donough, NY)](homeowner-cost-burden-13801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13801>
+- [Homeowner Cost Burden in ZIP Code 13803 (Marathon, NY)](homeowner-cost-burden-13803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13803>
+- [Homeowner Cost Burden in ZIP Code 13808 (Morris, NY): 22.0% Spend 30% or More](homeowner-cost-burden-13808.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13808>
+- [Homeowner Cost Burden in ZIP Code 13811 (Newark Valley, NY)](homeowner-cost-burden-13811.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13811>
+- [Homeowner Cost Burden in ZIP Code 13812 (Nichols, NY): 10.3% Spend 30% or More](homeowner-cost-burden-13812.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13812>
+- [Homeowner Cost Burden in ZIP Code 13815 (Norwich, NY): 16.9% Spend 30% or More](homeowner-cost-burden-13815.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13815>
+- [Homeowner Cost Burden in ZIP Code 13820 (Oneonta, NY): 20.8% Spend 30% or More](homeowner-cost-burden-13820.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13820>
+- [Homeowner Cost Burden in ZIP Code 13825 (Otego, NY): 13.9% Spend 30% or More](homeowner-cost-burden-13825.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13825>
+- [Homeowner Cost Burden in ZIP Code 13827 (Owego, NY): 16.9% Spend 30% or More](homeowner-cost-burden-13827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13827>
+- [Homeowner Cost Burden in ZIP Code 13830 (Oxford, NY): 21.7% Spend 30% or More](homeowner-cost-burden-13830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13830>
+- [Homeowner Cost Burden in ZIP Code 13833 (Port Crane, NY)](homeowner-cost-burden-13833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13833>
+- [Homeowner Cost Burden in ZIP Code 13838 (Sidney, NY): 13.1% Spend 30% or More](homeowner-cost-burden-13838.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13838>
+- [Homeowner Cost Burden in ZIP Code 13839 (Sidney Center, NY)](homeowner-cost-burden-13839.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13839>
+- [Homeowner Cost Burden in ZIP Code 13843 (South New Berlin, NY)](homeowner-cost-burden-13843.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13843>
+- [Homeowner Cost Burden in ZIP Code 13849 (Unadilla, NY)](homeowner-cost-burden-13849.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13849>
+- [Homeowner Cost Burden in ZIP Code 13850 (Vestal, NY): 15.9% Spend 30% or More](homeowner-cost-burden-13850.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13850>
+- [Homeowner Cost Burden in ZIP Code 13856 (Walton, NY): 32.5% Spend 30% or More](homeowner-cost-burden-13856.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13856>
+- [Homeowner Cost Burden in ZIP Code 13862 (Whitney Point, NY)](homeowner-cost-burden-13862.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13862>
+- [Homeowner Cost Burden in ZIP Code 13865 (Windsor, NY): 24.3% Spend 30% or More](homeowner-cost-burden-13865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13865>
+- [Homeowner Cost Burden in ZIP Code 13901 (Binghamton, NY)](homeowner-cost-burden-13901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13901>
+- [Homeowner Cost Burden in ZIP Code 13903 (Binghamton, NY)](homeowner-cost-burden-13903.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13903>
+- [Homeowner Cost Burden in ZIP Code 13904 (Binghamton, NY)](homeowner-cost-burden-13904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13904>
+- [Homeowner Cost Burden in ZIP Code 13905 (Binghamton, NY)](homeowner-cost-burden-13905.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/13905>
+- [Homeowner Cost Burden in ZIP Code 14001 (Akron, NY): 22.1% Spend 30% or More](homeowner-cost-burden-14001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14001>
+- [Homeowner Cost Burden in ZIP Code 14004 (Alden, NY): 18.4% Spend 30% or More](homeowner-cost-burden-14004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14004>
+- [Homeowner Cost Burden in ZIP Code 14005 (Alexander, NY)](homeowner-cost-burden-14005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14005>
+- [Homeowner Cost Burden in ZIP Code 14006 (Angola, NY): 27.9% Spend 30% or More](homeowner-cost-burden-14006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14006>
+- [Homeowner Cost Burden in ZIP Code 14009 (Arcade, NY): 17.7% Spend 30% or More](homeowner-cost-burden-14009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14009>
+- [Homeowner Cost Burden in ZIP Code 14011 (Attica, NY): 16.9% Spend 30% or More](homeowner-cost-burden-14011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14011>
+- [Homeowner Cost Burden in ZIP Code 14012 (Barker, NY): 23.9% Spend 30% or More](homeowner-cost-burden-14012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14012>
+- [Homeowner Cost Burden in ZIP Code 14020 (Batavia, NY): 18.6% Spend 30% or More](homeowner-cost-burden-14020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14020>
+- [Homeowner Cost Burden in ZIP Code 14024 (Bliss, NY): 14.7% Spend 30% or More](homeowner-cost-burden-14024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14024>
+- [Homeowner Cost Burden in ZIP Code 14025 (Boston, NY): 13.4% Spend 30% or More](homeowner-cost-burden-14025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14025>
+- [Homeowner Cost Burden in ZIP Code 14030 (Chaffee, NY): 19.0% Spend 30% or More](homeowner-cost-burden-14030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14030>
+- [Homeowner Cost Burden in ZIP Code 14031 (Clarence, NY)](homeowner-cost-burden-14031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14031>
+- [Homeowner Cost Burden in ZIP Code 14032 (Clarence Center, NY)](homeowner-cost-burden-14032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14032>
+- [Homeowner Cost Burden in ZIP Code 14033 (Colden, NY): 17.0% Spend 30% or More](homeowner-cost-burden-14033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14033>
+- [Homeowner Cost Burden in ZIP Code 14034 (Collins, NY): 12.0% Spend 30% or More](homeowner-cost-burden-14034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14034>
+- [Homeowner Cost Burden in ZIP Code 14036 (Corfu, NY): 20.5% Spend 30% or More](homeowner-cost-burden-14036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14036>
+- [Homeowner Cost Burden in ZIP Code 14040 (Darien Center, NY)](homeowner-cost-burden-14040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14040>
+- [Homeowner Cost Burden in ZIP Code 14042 (Delevan, NY): 29.0% Spend 30% or More](homeowner-cost-burden-14042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14042>
+- [Homeowner Cost Burden in ZIP Code 14043 (Depew, NY): 19.7% Spend 30% or More](homeowner-cost-burden-14043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14043>
+- [Homeowner Cost Burden in ZIP Code 14047 (Derby, NY): 19.4% Spend 30% or More](homeowner-cost-burden-14047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14047>
+- [Homeowner Cost Burden in ZIP Code 14048 (Dunkirk, NY): 13.7% Spend 30% or More](homeowner-cost-burden-14048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14048>
+- [Homeowner Cost Burden in ZIP Code 14051 (East Amherst, NY)](homeowner-cost-burden-14051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14051>
+- [Homeowner Cost Burden in ZIP Code 14052 (East Aurora, NY)](homeowner-cost-burden-14052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14052>
+- [Homeowner Cost Burden in ZIP Code 14055 (East Concord, NY)](homeowner-cost-burden-14055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14055>
+- [Homeowner Cost Burden in ZIP Code 14057 (Eden, NY): 20.8% Spend 30% or More](homeowner-cost-burden-14057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14057>
+- [Homeowner Cost Burden in ZIP Code 14058 (Elba, NY): 13.5% Spend 30% or More](homeowner-cost-burden-14058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14058>
+- [Homeowner Cost Burden in ZIP Code 14059 (Elma, NY): 15.3% Spend 30% or More](homeowner-cost-burden-14059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14059>
+- [Homeowner Cost Burden in ZIP Code 14062 (Forestville, NY)](homeowner-cost-burden-14062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14062>
+- [Homeowner Cost Burden in ZIP Code 14063 (Fredonia, NY)](homeowner-cost-burden-14063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14063>
+- [Homeowner Cost Burden in ZIP Code 14065 (Freedom, NY): 22.2% Spend 30% or More](homeowner-cost-burden-14065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14065>
+- [Homeowner Cost Burden in ZIP Code 14067 (Gasport, NY): 17.8% Spend 30% or More](homeowner-cost-burden-14067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14067>
+- [Homeowner Cost Burden in ZIP Code 14068 (Getzville, NY)](homeowner-cost-burden-14068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14068>
+- [Homeowner Cost Burden in ZIP Code 14070 (Gowanda, NY): 16.7% Spend 30% or More](homeowner-cost-burden-14070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14070>
+- [Homeowner Cost Burden in ZIP Code 14072 (Grand Island, NY)](homeowner-cost-burden-14072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14072>
+- [Homeowner Cost Burden in ZIP Code 14075 (Hamburg, NY): 16.5% Spend 30% or More](homeowner-cost-burden-14075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14075>
+- [Homeowner Cost Burden in ZIP Code 14080 (Holland, NY): 25.2% Spend 30% or More](homeowner-cost-burden-14080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14080>
+- [Homeowner Cost Burden in ZIP Code 14081 (Irving, NY): 17.1% Spend 30% or More](homeowner-cost-burden-14081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14081>
+- [Homeowner Cost Burden in ZIP Code 14085 (Lake View, NY)](homeowner-cost-burden-14085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14085>
+- [Homeowner Cost Burden in ZIP Code 14086 (Lancaster, NY)](homeowner-cost-burden-14086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14086>
+- [Homeowner Cost Burden in ZIP Code 14092 (Lewiston, NY)](homeowner-cost-burden-14092.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14092>
+- [Homeowner Cost Burden in ZIP Code 14094 (Lockport, NY)](homeowner-cost-burden-14094.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14094>
+- [Homeowner Cost Burden in ZIP Code 14098 (Lyndonville, NY)](homeowner-cost-burden-14098.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14098>
+- [Homeowner Cost Burden in ZIP Code 14101 (Machias, NY): 23.4% Spend 30% or More](homeowner-cost-burden-14101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14101>
+- [Homeowner Cost Burden in ZIP Code 14102 (Marilla, NY): 11.6% Spend 30% or More](homeowner-cost-burden-14102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14102>
+- [Homeowner Cost Burden in ZIP Code 14103 (Medina, NY): 17.9% Spend 30% or More](homeowner-cost-burden-14103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14103>
+- [Homeowner Cost Burden in ZIP Code 14105 (Middleport, NY)](homeowner-cost-burden-14105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14105>
+- [Homeowner Cost Burden in ZIP Code 14108 (Newfane, NY): 23.8% Spend 30% or More](homeowner-cost-burden-14108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14108>
+- [Homeowner Cost Burden in ZIP Code 14111 (North Collins, NY)](homeowner-cost-burden-14111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14111>
+- [Homeowner Cost Burden in ZIP Code 14120 (North Tonawanda, NY)](homeowner-cost-burden-14120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14120>
+- [Homeowner Cost Burden in ZIP Code 14125 (Oakfield, NY)](homeowner-cost-burden-14125.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14125>
+- [Homeowner Cost Burden in ZIP Code 14127 (Orchard Park, NY)](homeowner-cost-burden-14127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14127>
+- [Homeowner Cost Burden in ZIP Code 14131 (Ransomville, NY)](homeowner-cost-burden-14131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14131>
+- [Homeowner Cost Burden in ZIP Code 14132 (Sanborn, NY): 20.1% Spend 30% or More](homeowner-cost-burden-14132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14132>
+- [Homeowner Cost Burden in ZIP Code 14136 (Silver Creek, NY)](homeowner-cost-burden-14136.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14136>
+- [Homeowner Cost Burden in ZIP Code 14138 (South Dayton, NY)](homeowner-cost-burden-14138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14138>
+- [Homeowner Cost Burden in ZIP Code 14139 (South Wales, NY)](homeowner-cost-burden-14139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14139>
+- [Homeowner Cost Burden in ZIP Code 14141 (Springville, NY)](homeowner-cost-burden-14141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14141>
+- [Homeowner Cost Burden in ZIP Code 14150 (Tonawanda, NY)](homeowner-cost-burden-14150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14150>
+- [Homeowner Cost Burden in ZIP Code 14167 (Varysburg, NY)](homeowner-cost-burden-14167.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14167>
+- [Homeowner Cost Burden in ZIP Code 14170 (West Falls, NY)](homeowner-cost-burden-14170.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14170>
+- [Homeowner Cost Burden in ZIP Code 14171 (West Valley, NY)](homeowner-cost-burden-14171.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14171>
+- [Homeowner Cost Burden in ZIP Code 14172 (Wilson, NY): 18.7% Spend 30% or More](homeowner-cost-burden-14172.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14172>
+- [Homeowner Cost Burden in ZIP Code 14174 (Youngstown, NY)](homeowner-cost-burden-14174.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14174>
+- [Homeowner Cost Burden in ZIP Code 14201 (Buffalo, NY): 28.2% Spend 30% or More](homeowner-cost-burden-14201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14201>
+- [Homeowner Cost Burden in ZIP Code 14204 (Buffalo, NY): 24.4% Spend 30% or More](homeowner-cost-burden-14204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14204>
+- [Homeowner Cost Burden in ZIP Code 14206 (Buffalo, NY): 17.8% Spend 30% or More](homeowner-cost-burden-14206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14206>
+- [Homeowner Cost Burden in ZIP Code 14207 (Buffalo, NY): 25.8% Spend 30% or More](homeowner-cost-burden-14207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14207>
+- [Homeowner Cost Burden in ZIP Code 14208 (Buffalo, NY): 18.7% Spend 30% or More](homeowner-cost-burden-14208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14208>
+- [Homeowner Cost Burden in ZIP Code 14209 (Buffalo, NY): 20.3% Spend 30% or More](homeowner-cost-burden-14209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14209>
+- [Homeowner Cost Burden in ZIP Code 14210 (Buffalo, NY): 12.4% Spend 30% or More](homeowner-cost-burden-14210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14210>
+- [Homeowner Cost Burden in ZIP Code 14211 (Buffalo, NY): 31.3% Spend 30% or More](homeowner-cost-burden-14211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14211>
+- [Homeowner Cost Burden in ZIP Code 14212 (Buffalo, NY): 20.0% Spend 30% or More](homeowner-cost-burden-14212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14212>
+- [Homeowner Cost Burden in ZIP Code 14213 (Buffalo, NY): 15.2% Spend 30% or More](homeowner-cost-burden-14213.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14213>
+- [Homeowner Cost Burden in ZIP Code 14214 (Buffalo, NY): 13.3% Spend 30% or More](homeowner-cost-burden-14214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14214>
+- [Homeowner Cost Burden in ZIP Code 14215 (Buffalo, NY): 19.5% Spend 30% or More](homeowner-cost-burden-14215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14215>
+- [Homeowner Cost Burden in ZIP Code 14216 (Buffalo, NY): 19.2% Spend 30% or More](homeowner-cost-burden-14216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14216>
+- [Homeowner Cost Burden in ZIP Code 14217 (Buffalo, NY): 16.6% Spend 30% or More](homeowner-cost-burden-14217.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14217>
+- [Homeowner Cost Burden in ZIP Code 14218 (Buffalo, NY): 20.1% Spend 30% or More](homeowner-cost-burden-14218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14218>
+- [Homeowner Cost Burden in ZIP Code 14219 (Buffalo, NY): 17.1% Spend 30% or More](homeowner-cost-burden-14219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14219>
+- [Homeowner Cost Burden in ZIP Code 14220 (Buffalo, NY): 14.5% Spend 30% or More](homeowner-cost-burden-14220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14220>
+- [Homeowner Cost Burden in ZIP Code 14221 (Buffalo, NY): 17.6% Spend 30% or More](homeowner-cost-burden-14221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14221>
+- [Homeowner Cost Burden in ZIP Code 14222 (Buffalo, NY): 19.9% Spend 30% or More](homeowner-cost-burden-14222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14222>
+- [Homeowner Cost Burden in ZIP Code 14223 (Buffalo, NY): 15.7% Spend 30% or More](homeowner-cost-burden-14223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14223>
+- [Homeowner Cost Burden in ZIP Code 14224 (Buffalo, NY): 16.5% Spend 30% or More](homeowner-cost-burden-14224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14224>
+- [Homeowner Cost Burden in ZIP Code 14225 (Buffalo, NY): 21.4% Spend 30% or More](homeowner-cost-burden-14225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14225>
+- [Homeowner Cost Burden in ZIP Code 14226 (Buffalo, NY): 14.9% Spend 30% or More](homeowner-cost-burden-14226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14226>
+- [Homeowner Cost Burden in ZIP Code 14227 (Buffalo, NY): 18.0% Spend 30% or More](homeowner-cost-burden-14227.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14227>
+- [Homeowner Cost Burden in ZIP Code 14228 (Buffalo, NY): 16.7% Spend 30% or More](homeowner-cost-burden-14228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14228>
+- [Homeowner Cost Burden in ZIP Code 14301 (Niagara Falls, NY)](homeowner-cost-burden-14301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14301>
+- [Homeowner Cost Burden in ZIP Code 14303 (Niagara Falls, NY)](homeowner-cost-burden-14303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14303>
+- [Homeowner Cost Burden in ZIP Code 14304 (Niagara Falls, NY)](homeowner-cost-burden-14304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14304>
+- [Homeowner Cost Burden in ZIP Code 14305 (Niagara Falls, NY)](homeowner-cost-burden-14305.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14305>
+- [Homeowner Cost Burden in ZIP Code 14411 (Albion, NY): 24.4% Spend 30% or More](homeowner-cost-burden-14411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14411>
+- [Homeowner Cost Burden in ZIP Code 14414 (Avon, NY): 15.3% Spend 30% or More](homeowner-cost-burden-14414.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14414>
+- [Homeowner Cost Burden in ZIP Code 14416 (Bergen, NY): 15.4% Spend 30% or More](homeowner-cost-burden-14416.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14416>
+- [Homeowner Cost Burden in ZIP Code 14420 (Brockport, NY)](homeowner-cost-burden-14420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14420>
+- [Homeowner Cost Burden in ZIP Code 14422 (Byron, NY): 18.0% Spend 30% or More](homeowner-cost-burden-14422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14422>
+- [Homeowner Cost Burden in ZIP Code 14423 (Caledonia, NY)](homeowner-cost-burden-14423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14423>
+- [Homeowner Cost Burden in ZIP Code 14424 (Canandaigua, NY)](homeowner-cost-burden-14424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14424>
+- [Homeowner Cost Burden in ZIP Code 14425 (Farmington, NY)](homeowner-cost-burden-14425.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14425>
+- [Homeowner Cost Burden in ZIP Code 14427 (Castile, NY): 30.0% Spend 30% or More](homeowner-cost-burden-14427.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14427>
+- [Homeowner Cost Burden in ZIP Code 14428 (Churchville, NY)](homeowner-cost-burden-14428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14428>
+- [Homeowner Cost Burden in ZIP Code 14432 (Clifton Springs, NY)](homeowner-cost-burden-14432.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14432>
+- [Homeowner Cost Burden in ZIP Code 14433 (Clyde, NY): 23.8% Spend 30% or More](homeowner-cost-burden-14433.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14433>
+- [Homeowner Cost Burden in ZIP Code 14435 (Conesus, NY): 24.7% Spend 30% or More](homeowner-cost-burden-14435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14435>
+- [Homeowner Cost Burden in ZIP Code 14437 (Dansville, NY)](homeowner-cost-burden-14437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14437>
+- [Homeowner Cost Burden in ZIP Code 14445 (East Rochester, NY)](homeowner-cost-burden-14445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14445>
+- [Homeowner Cost Burden in ZIP Code 14450 (Fairport, NY)](homeowner-cost-burden-14450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14450>
+- [Homeowner Cost Burden in ZIP Code 14454 (Geneseo, NY): 17.5% Spend 30% or More](homeowner-cost-burden-14454.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14454>
+- [Homeowner Cost Burden in ZIP Code 14456 (Geneva, NY): 14.1% Spend 30% or More](homeowner-cost-burden-14456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14456>
+- [Homeowner Cost Burden in ZIP Code 14464 (Hamlin, NY): 16.3% Spend 30% or More](homeowner-cost-burden-14464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14464>
+- [Homeowner Cost Burden in ZIP Code 14466 (Hemlock, NY): 18.6% Spend 30% or More](homeowner-cost-burden-14466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14466>
+- [Homeowner Cost Burden in ZIP Code 14467 (Henrietta, NY)](homeowner-cost-burden-14467.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14467>
+- [Homeowner Cost Burden in ZIP Code 14468 (Hilton, NY): 21.0% Spend 30% or More](homeowner-cost-burden-14468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14468>
+- [Homeowner Cost Burden in ZIP Code 14469 (Bloomfield, NY)](homeowner-cost-burden-14469.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14469>
+- [Homeowner Cost Burden in ZIP Code 14470 (Holley, NY): 25.8% Spend 30% or More](homeowner-cost-burden-14470.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14470>
+- [Homeowner Cost Burden in ZIP Code 14471 (Honeoye, NY): 14.9% Spend 30% or More](homeowner-cost-burden-14471.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14471>
+- [Homeowner Cost Burden in ZIP Code 14472 (Honeoye Falls, NY)](homeowner-cost-burden-14472.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14472>
+- [Homeowner Cost Burden in ZIP Code 14476 (Kendall, NY): 25.9% Spend 30% or More](homeowner-cost-burden-14476.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14476>
+- [Homeowner Cost Burden in ZIP Code 14477 (Kent, NY): 23.4% Spend 30% or More](homeowner-cost-burden-14477.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14477>
+- [Homeowner Cost Burden in ZIP Code 14481 (Leicester, NY)](homeowner-cost-burden-14481.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14481>
+- [Homeowner Cost Burden in ZIP Code 14482 (Le Roy, NY): 13.9% Spend 30% or More](homeowner-cost-burden-14482.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14482>
+- [Homeowner Cost Burden in ZIP Code 14485 (Lima, NY): 17.8% Spend 30% or More](homeowner-cost-burden-14485.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14485>
+- [Homeowner Cost Burden in ZIP Code 14487 (Livonia, NY): 21.5% Spend 30% or More](homeowner-cost-burden-14487.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14487>
+- [Homeowner Cost Burden in ZIP Code 14489 (Lyons, NY): 17.9% Spend 30% or More](homeowner-cost-burden-14489.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14489>
+- [Homeowner Cost Burden in ZIP Code 14502 (Macedon, NY): 28.9% Spend 30% or More](homeowner-cost-burden-14502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14502>
+- [Homeowner Cost Burden in ZIP Code 14504 (Manchester, NY)](homeowner-cost-burden-14504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14504>
+- [Homeowner Cost Burden in ZIP Code 14505 (Marion, NY): 15.2% Spend 30% or More](homeowner-cost-burden-14505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14505>
+- [Homeowner Cost Burden in ZIP Code 14510 (Mount Morris, NY)](homeowner-cost-burden-14510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14510>
+- [Homeowner Cost Burden in ZIP Code 14512 (Naples, NY): 25.4% Spend 30% or More](homeowner-cost-burden-14512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14512>
+- [Homeowner Cost Burden in ZIP Code 14513 (Newark, NY): 22.7% Spend 30% or More](homeowner-cost-burden-14513.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14513>
+- [Homeowner Cost Burden in ZIP Code 14514 (North Chili, NY)](homeowner-cost-burden-14514.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14514>
+- [Homeowner Cost Burden in ZIP Code 14516 (North Rose, NY)](homeowner-cost-burden-14516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14516>
+- [Homeowner Cost Burden in ZIP Code 14517 (Nunda, NY): 19.0% Spend 30% or More](homeowner-cost-burden-14517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14517>
+- [Homeowner Cost Burden in ZIP Code 14519 (Ontario, NY): 22.4% Spend 30% or More](homeowner-cost-burden-14519.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14519>
+- [Homeowner Cost Burden in ZIP Code 14521 (Ovid, NY): 19.9% Spend 30% or More](homeowner-cost-burden-14521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14521>
+- [Homeowner Cost Burden in ZIP Code 14522 (Palmyra, NY): 14.9% Spend 30% or More](homeowner-cost-burden-14522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14522>
+- [Homeowner Cost Burden in ZIP Code 14525 (Pavilion, NY)](homeowner-cost-burden-14525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14525>
+- [Homeowner Cost Burden in ZIP Code 14526 (Penfield, NY)](homeowner-cost-burden-14526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14526>
+- [Homeowner Cost Burden in ZIP Code 14527 (Penn Yan, NY)](homeowner-cost-burden-14527.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14527>
+- [Homeowner Cost Burden in ZIP Code 14530 (Perry, NY): 14.9% Spend 30% or More](homeowner-cost-burden-14530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14530>
+- [Homeowner Cost Burden in ZIP Code 14532 (Phelps, NY): 21.5% Spend 30% or More](homeowner-cost-burden-14532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14532>
+- [Homeowner Cost Burden in ZIP Code 14534 (Pittsford, NY)](homeowner-cost-burden-14534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14534>
+- [Homeowner Cost Burden in ZIP Code 14541 (Romulus, NY): 18.6% Spend 30% or More](homeowner-cost-burden-14541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14541>
+- [Homeowner Cost Burden in ZIP Code 14543 (Rush, NY): 16.9% Spend 30% or More](homeowner-cost-burden-14543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14543>
+- [Homeowner Cost Burden in ZIP Code 14544 (Rushville, NY)](homeowner-cost-burden-14544.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14544>
+- [Homeowner Cost Burden in ZIP Code 14546 (Scottsville, NY)](homeowner-cost-burden-14546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14546>
+- [Homeowner Cost Burden in ZIP Code 14548 (Shortsville, NY)](homeowner-cost-burden-14548.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14548>
+- [Homeowner Cost Burden in ZIP Code 14551 (Sodus, NY): 17.0% Spend 30% or More](homeowner-cost-burden-14551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14551>
+- [Homeowner Cost Burden in ZIP Code 14555 (Sodus Point, NY)](homeowner-cost-burden-14555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14555>
+- [Homeowner Cost Burden in ZIP Code 14559 (Spencerport, NY)](homeowner-cost-burden-14559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14559>
+- [Homeowner Cost Burden in ZIP Code 14560 (Springwater, NY)](homeowner-cost-burden-14560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14560>
+- [Homeowner Cost Burden in ZIP Code 14561 (Stanley, NY): 23.8% Spend 30% or More](homeowner-cost-burden-14561.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14561>
+- [Homeowner Cost Burden in ZIP Code 14564 (Victor, NY): 17.9% Spend 30% or More](homeowner-cost-burden-14564.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14564>
+- [Homeowner Cost Burden in ZIP Code 14568 (Walworth, NY)](homeowner-cost-burden-14568.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14568>
+- [Homeowner Cost Burden in ZIP Code 14569 (Warsaw, NY): 16.8% Spend 30% or More](homeowner-cost-burden-14569.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14569>
+- [Homeowner Cost Burden in ZIP Code 14572 (Wayland, NY): 18.7% Spend 30% or More](homeowner-cost-burden-14572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14572>
+- [Homeowner Cost Burden in ZIP Code 14580 (Webster, NY): 17.6% Spend 30% or More](homeowner-cost-burden-14580.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14580>
+- [Homeowner Cost Burden in ZIP Code 14586 (West Henrietta, NY)](homeowner-cost-burden-14586.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14586>
+- [Homeowner Cost Burden in ZIP Code 14589 (Williamson, NY)](homeowner-cost-burden-14589.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14589>
+- [Homeowner Cost Burden in ZIP Code 14590 (Wolcott, NY): 18.8% Spend 30% or More](homeowner-cost-burden-14590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14590>
+- [Homeowner Cost Burden in ZIP Code 14591 (Wyoming, NY): 15.2% Spend 30% or More](homeowner-cost-burden-14591.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14591>
+- [Homeowner Cost Burden in ZIP Code 14605 (Rochester, NY)](homeowner-cost-burden-14605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14605>
+- [Homeowner Cost Burden in ZIP Code 14606 (Rochester, NY)](homeowner-cost-burden-14606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14606>
+- [Homeowner Cost Burden in ZIP Code 14607 (Rochester, NY)](homeowner-cost-burden-14607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14607>
+- [Homeowner Cost Burden in ZIP Code 14608 (Rochester, NY)](homeowner-cost-burden-14608.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14608>
+- [Homeowner Cost Burden in ZIP Code 14609 (Rochester, NY)](homeowner-cost-burden-14609.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14609>
+- [Homeowner Cost Burden in ZIP Code 14610 (Rochester, NY)](homeowner-cost-burden-14610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14610>
+- [Homeowner Cost Burden in ZIP Code 14611 (Rochester, NY)](homeowner-cost-burden-14611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14611>
+- [Homeowner Cost Burden in ZIP Code 14612 (Rochester, NY)](homeowner-cost-burden-14612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14612>
+- [Homeowner Cost Burden in ZIP Code 14613 (Rochester, NY)](homeowner-cost-burden-14613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14613>
+- [Homeowner Cost Burden in ZIP Code 14615 (Rochester, NY)](homeowner-cost-burden-14615.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14615>
+- [Homeowner Cost Burden in ZIP Code 14616 (Rochester, NY)](homeowner-cost-burden-14616.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14616>
+- [Homeowner Cost Burden in ZIP Code 14617 (Rochester, NY)](homeowner-cost-burden-14617.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14617>
+- [Homeowner Cost Burden in ZIP Code 14618 (Rochester, NY)](homeowner-cost-burden-14618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14618>
+- [Homeowner Cost Burden in ZIP Code 14619 (Rochester, NY)](homeowner-cost-burden-14619.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14619>
+- [Homeowner Cost Burden in ZIP Code 14620 (Rochester, NY)](homeowner-cost-burden-14620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14620>
+- [Homeowner Cost Burden in ZIP Code 14621 (Rochester, NY)](homeowner-cost-burden-14621.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14621>
+- [Homeowner Cost Burden in ZIP Code 14622 (Rochester, NY)](homeowner-cost-burden-14622.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14622>
+- [Homeowner Cost Burden in ZIP Code 14623 (Rochester, NY)](homeowner-cost-burden-14623.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14623>
+- [Homeowner Cost Burden in ZIP Code 14624 (Rochester, NY)](homeowner-cost-burden-14624.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14624>
+- [Homeowner Cost Burden in ZIP Code 14625 (Rochester, NY)](homeowner-cost-burden-14625.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14625>
+- [Homeowner Cost Burden in ZIP Code 14626 (Rochester, NY)](homeowner-cost-burden-14626.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14626>
+- [Homeowner Cost Burden in ZIP Code 14701 (Jamestown, NY)](homeowner-cost-burden-14701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14701>
+- [Homeowner Cost Burden in ZIP Code 14706 (Allegany, NY)](homeowner-cost-burden-14706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14706>
+- [Homeowner Cost Burden in ZIP Code 14710 (Ashville, NY)](homeowner-cost-burden-14710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14710>
+- [Homeowner Cost Burden in ZIP Code 14711 (Belfast, NY): 16.7% Spend 30% or More](homeowner-cost-burden-14711.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14711>
+- [Homeowner Cost Burden in ZIP Code 14712 (Bemus Point, NY)](homeowner-cost-burden-14712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14712>
