@@ -1,0 +1,114 @@
+---
+title: "Home Value Distribution in Hawthorne, NY: 6.4% Worth $1 Million or More"
+description: "In Hawthorne, NY, 6.4% of owner-occupied homes are worth $1 million or more. That is 0.7 percentage points below the U.S. share (7.1%). It also stands"
+---
+
+# Home Value Distribution in Hawthorne, NY: 6.4% Worth $1 Million or More
+
+In Hawthorne, NY, 6.4% of owner-occupied homes are worth $1 million or more. That is 0.7 percentage points below the U.S. share (7.1%). It also stands out
+
+In Hawthorne, NY, 6.4% of owner-occupied homes are worth $1 million or more. That is 0.7 percentage points below the U.S. share (7.1%). It also stands out on…
+
+## Home Value Distribution in Hawthorne, NY
+
+In Hawthorne, NY, 6.4% of owner-occupied homes are worth $1 million or more. That is 0.7 percentage points below the U.S. share (7.1%).
+
+It also stands out on “$750,000–$999,999”: 32.6%, against 6.8% nationwide.
+
+Hawthorne has the 191st highest share of 661 New York cities and towns.
+
+## How it compares
+
+Hawthorne 6.4% Westchester County 21.4% New York 12.6% United States 7.1%
+
+## The full picture in Hawthorne
+
+The dark line marks the U.S. share.
+
+Under $100,000 1.8% $100,000–$199,999 2.2% $200,000–$299,999 0.0% $300,000–$399,999 0.0% $400,000–$499,999 9.4% $500,000–$749,999 47.5% $750,000–$999,999 32.6% $1 million or more 6.4% Group Owner-occupied homes Share New York U.S.
+
+Under $100,000 27 1.8% 9.5% 11.4%
+
+$100,000–$199,999 33 2.2% 14.9% 15.8%
+
+$200,000–$299,999 0 0.0% 13.2% 17.8%
+
+$300,000–$399,999 0 0.0% 10.1% 15.2%
+
+$400,000–$499,999 139 9.4% 9.5% 11.7%
+
+$500,000–$749,999 699 47.5% 18.8% 14.2%
+
+$750,000–$999,999 480 32.6% 11.3% 6.8%
+
+$1 million or more 95 6.4% 12.6% 7.1%
+
+## Where Hawthorne falls among New York cities and towns
+
+Each bar counts New York cities and towns. The purple bar is where Hawthorne falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 840 New York cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.71). Hawthorne's share of households earning $200,000 or more is 34.2%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 23.8%. It is 6.4%.
+
+↑ Share of homes worth $1 million or more (0.0% to 90.6%) Share of households earning $200,000 or more (0.0% to 67.8%) → Each dot is one of the New York cities and towns; 210 of 840 are drawn. The purple dot is Hawthorne. Two things moving together does not mean one causes the other.
+
+## Hawthorne's statistical twins
+
+We compared Hawthorne with 856 other New York cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Hauppauge.
+
+City or town Residents Share of homes worth $1 million or more
+
+Hawthorne 4,878 6.4%
+
+Hauppauge 20,793 4.2%
+
+Stewart Manor 1,797 9.3%
+
+Commack 36,558 7.5%
+
+South Farmingdale 14,676 2.0%
+
+Massapequa Park 16,963 6.1%
+
+## What else is unusual about Hawthorne
+
+Measure Hawthorne Against U.S. cities and towns
+
+Median rent $3,250 higher than about 99%
+
+Share of homeowners spending 30% or more on housing 36.3% higher than about 95%
+
+Share of households earning $200,000 or more 34.2% higher than about 94%
+
+## Highest and lowest in Westchester County
+
+City or town Share of homes worth $1 million or more
+
+Scarsdale 86.9%
+
+Larchmont 83.8%
+
+Rye 74.9%
+
+Bedford 70.3%
+
+Pelham Manor 57.0%
+
+Lake Mohegan 0.0%
+
+Montrose 0.0%
+
+Peekskill 0.0%
+
+Shenorock 0.0%
+
+Yorktown Heights 0.0%
+
+45 cities and towns in Westchester County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/hawthorne-ny](https://www.aptologia.com/us/studies/home-value-distribution/hawthorne-ny)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
