@@ -1,0 +1,100 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 49272 (Pleasant Lake, MI)"
+description: "In ZIP Code 49272 (Pleasant Lake, MI), 12.2% of homeowners spend 30% or more of income on housing. That is 10.5 percentage points below the U.S. share"
+---
+
+# Homeowner Cost Burden in ZIP Code 49272 (Pleasant Lake, MI)
+
+In ZIP Code 49272 (Pleasant Lake, MI), 12.2% of homeowners spend 30% or more of income on housing. That is 10.5 percentage points below the U.S. share…
+
+ZIP 49272 has the 33rd lowest share of 756 Michigan ZIP codes.
+
+It is lower than in about 93% of U.S. ZIP codes.
+
+It also stands out on “50% or more”: 3.6%, against 9.7% nationwide.
+
+## How it compares
+
+ZIP 49272 12.2% Jackson County 17.2% Michigan 19.6% United States 22.7%
+
+## The full picture in ZIP 49272
+
+The dark line marks the U.S. share.
+
+Under 20% of income 69.7% 20–29.9% 18.1% 30–49.9% 8.6% 50% or more 3.6% Group Owner-occupied homes Share Michigan U.S.
+
+Under 20% of income 704 69.7% 62.1% 58.1%
+
+20–29.9% 183 18.1% 18.2% 19.2%
+
+30–49.9% 87 8.6% 11.3% 13.0%
+
+50% or more 36 3.6% 8.3% 9.7%
+
+## Where ZIP 49272 falls among Michigan ZIP codes
+
+Each bar counts Michigan ZIP codes. The purple bar is where ZIP 49272 falls. The ends group the lowest and highest 1%.
+
+## ZIP 49272's statistical twins
+
+We compared ZIP 49272 with 816 other Michigan ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 48415.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 49272 2,883 12.2%
+
+ZIP 48415 8,918 11.9%
+
+ZIP 49251 5,958 14.7%
+
+ZIP 48088 22,991 20.9%
+
+ZIP 49445 21,289 19.1%
+
+ZIP 49233 2,938 10.3%
+
+## What else is unusual about ZIP 49272
+
+Measure ZIP 49272 Against U.S. ZIP codes
+
+Share of homes heated with electricity 2.5% lower than about 99%
+
+Share of workers in education and health care 14.4% lower than about 95%
+
+Share of households with only a smartphone 2.4% lower than about 94%
+
+Income gap between owners and renters 1.16 times lower than about 94%
+
+Share of households that rent 8.5% lower than about 94%
+
+## Highest and lowest in Jackson County
+
+ZIP code Share of homeowners spending 30% or more on housing
+
+ZIP 49254 23.0%
+
+ZIP 49284 20.8%
+
+ZIP 49202 19.5%
+
+ZIP 49230 19.0%
+
+ZIP 49283 18.5%
+
+ZIP 49241 14.3%
+
+ZIP 49269 13.9%
+
+ZIP 49237 13.1%
+
+ZIP 49272 12.2%
+
+ZIP 49233 10.3%
+
+17 ZIP codes in Jackson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/49272](https://www.aptologia.com/us/studies/homeowner-cost-burden/49272)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

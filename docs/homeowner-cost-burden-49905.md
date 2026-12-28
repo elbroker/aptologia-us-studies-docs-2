@@ -1,0 +1,84 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 49905 (Atlantic Mine, MI)"
+description: "In ZIP Code 49905 (Atlantic Mine, MI), 12.0% of homeowners spend 30% or more of income on housing. That is 10.7 percentage points below the U.S. share"
+---
+
+# Homeowner Cost Burden in ZIP Code 49905 (Atlantic Mine, MI)
+
+In ZIP Code 49905 (Atlantic Mine, MI), 12.0% of homeowners spend 30% or more of income on housing. That is 10.7 percentage points below the U.S. share…
+
+ZIP 49905 has the 31st lowest share of 756 Michigan ZIP codes.
+
+It also stands out on “Under 20% of income”: 75.9%, against 58.1% nationwide.
+
+It is lower than in about 93% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 49905 12.0% Houghton County 15.2% Michigan 19.6% United States 22.7%
+
+## The full picture in ZIP 49905
+
+The dark line marks the U.S. share.
+
+Under 20% of income 75.9% 20–29.9% 12.0% 30–49.9% 7.1% 50% or more 4.9% Group Owner-occupied homes Share Michigan U.S.
+
+Under 20% of income 523 75.9% 62.1% 58.1%
+
+20–29.9% 83 12.0% 18.2% 19.2%
+
+30–49.9% 49 7.1% 11.3% 13.0%
+
+50% or more 34 4.9% 8.3% 9.7%
+
+## Where ZIP 49905 falls among Michigan ZIP codes
+
+Each bar counts Michigan ZIP codes. The purple bar is where ZIP 49905 falls. The ends group the lowest and highest 1%.
+
+## ZIP 49905's statistical twins
+
+We compared ZIP 49905 with 816 other Michigan ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 49078.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 49905 2,281 12.0%
+
+ZIP 49078 10,018 12.8%
+
+ZIP 49326 3,980 11.4%
+
+ZIP 49807 3,162 21.1%
+
+ZIP 48182 20,179 15.3%
+
+ZIP 49680 2,206 21.2%
+
+## What else is unusual about ZIP 49905
+
+Measure ZIP 49905 Against U.S. ZIP codes
+
+Share of homes heated with electricity 2.4% lower than about 99%
+
+## Highest and lowest in Houghton County
+
+ZIP code Share of homeowners spending 30% or more on housing
+
+ZIP 49945 23.6%
+
+ZIP 49916 19.5%
+
+ZIP 49913 17.8%
+
+ZIP 49931 14.7%
+
+ZIP 49905 12.0%
+
+ZIP 49930 9.4%
+
+6 ZIP codes in Houghton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/49905](https://www.aptologia.com/us/studies/homeowner-cost-burden/49905)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

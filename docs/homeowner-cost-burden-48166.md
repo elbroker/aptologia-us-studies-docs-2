@@ -1,0 +1,94 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 48166 (Newport, MI): 25.1% Spend 30% or More"
+description: "In ZIP Code 48166 (Newport, MI), 25.1% of homeowners spend 30% or more of income on housing. That is 2.4 percentage points above the U.S. share (22.7%"
+---
+
+# Homeowner Cost Burden in ZIP Code 48166 (Newport, MI): 25.1% Spend 30% or More
+
+In ZIP Code 48166 (Newport, MI), 25.1% of homeowners spend 30% or more of income on housing. That is 2.4 percentage points above the U.S. share (22.7%). It
+
+## Homeowner Cost Burden in ZIP Code 48166 (Newport, MI)
+
+In ZIP Code 48166 (Newport, MI), 25.1% of homeowners spend 30% or more of income on housing. That is 2.4 percentage points above the U.S. share (22.7%).
+
+It is the highest of the 16 ZIP codes measured in Monroe County.
+
+ZIP 48166 has the 90th highest share of 756 Michigan ZIP codes.
+
+## How it compares
+
+ZIP 48166 25.1% Monroe County 18.9% Michigan 19.6% United States 22.7%
+
+## The full picture in ZIP 48166
+
+The dark line marks the U.S. share.
+
+Under 20% of income 54.9% 20–29.9% 20.0% 30–49.9% 12.3% 50% or more 12.8% Group Owner-occupied homes Share Michigan U.S.
+
+Under 20% of income 2,333 54.9% 62.1% 58.1%
+
+20–29.9% 848 20.0% 18.2% 19.2%
+
+30–49.9% 521 12.3% 11.3% 13.0%
+
+50% or more 545 12.8% 8.3% 9.7%
+
+## Where ZIP 48166 falls among Michigan ZIP codes
+
+Each bar counts Michigan ZIP codes. The purple bar is where ZIP 48166 falls. The ends group the lowest and highest 1%.
+
+## ZIP 48166's statistical twins
+
+We compared ZIP 48166 with 816 other Michigan ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 48048.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 48166 14,056 25.1%
+
+ZIP 48048 11,349 25.3%
+
+ZIP 48876 4,360 19.3%
+
+ZIP 49348 13,699 15.4%
+
+ZIP 49010 18,175 20.1%
+
+ZIP 48174 32,211 26.2%
+
+## What else is unusual about ZIP 48166
+
+Measure ZIP 48166 Against U.S. ZIP codes
+
+Share of homes heated with electricity 6.2% lower than about 95%
+
+## Highest and lowest in Monroe County
+
+ZIP code Share of homeowners spending 30% or more on housing
+
+ZIP 48166 25.1%
+
+ZIP 48159 24.3%
+
+ZIP 48161 23.1%
+
+ZIP 48157 21.0%
+
+ZIP 49267 20.4%
+
+ZIP 48140 15.9%
+
+ZIP 48182 15.3%
+
+ZIP 48133 14.2%
+
+ZIP 48179 13.7%
+
+ZIP 49270 10.1%
+
+16 ZIP codes in Monroe County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/48166](https://www.aptologia.com/us/studies/homeowner-cost-burden/48166)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
