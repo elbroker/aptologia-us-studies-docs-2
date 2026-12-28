@@ -1,0 +1,94 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 63132 (Saint Louis, MO)"
+description: "In ZIP Code 63132 (Saint Louis, MO), 21.6% of homeowners spend 30% or more of income on housing. That is about the same as the U.S. share (22.7%). ZIP"
+---
+
+# Homeowner Cost Burden in ZIP Code 63132 (Saint Louis, MO)
+
+In ZIP Code 63132 (Saint Louis, MO), 21.6% of homeowners spend 30% or more of income on housing. That is about the same as the U.S. share (22.7%). ZIP 6313
+
+In ZIP Code 63132 (Saint Louis, MO), 21.6% of homeowners spend 30% or more of income on housing. That is about the same as the U.S. share (22.7%). ZIP 63132…
+
+In ZIP Code 63132 (Saint Louis, MO), 21.6% of homeowners spend 30% or more of income on housing. That is about the same as the U.S. share (22.7%).
+
+ZIP 63132 has the 106th highest share of 491 Missouri ZIP codes.
+
+## How it compares
+
+ZIP 63132 21.6% St. Louis County 18.9% Missouri 18.0% United States 22.7%
+
+## The full picture in ZIP 63132
+
+The dark line marks the U.S. share.
+
+Under 20% of income 61.0% 20–29.9% 17.4% 30–49.9% 13.0% 50% or more 8.7% Group Owner-occupied homes Share Missouri U.S.
+
+Under 20% of income 2,008 61.0% 63.7% 58.1%
+
+20–29.9% 574 17.4% 18.3% 19.2%
+
+30–49.9% 427 13.0% 10.6% 13.0%
+
+50% or more 285 8.7% 7.4% 9.7%
+
+## Where ZIP 63132 falls among Missouri ZIP codes
+
+Each bar counts Missouri ZIP codes. The purple bar is where ZIP 63132 falls. The ends group the lowest and highest 1%.
+
+## ZIP 63132's statistical twins
+
+We compared ZIP 63132 with 620 other Missouri ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 63130.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 63132 14,283 21.6%
+
+ZIP 63130 28,910 19.7%
+
+ZIP 63117 9,261 23.3%
+
+ZIP 63119 34,181 16.8%
+
+ZIP 63146 30,678 19.6%
+
+ZIP 64114 24,229 20.3%
+
+## What else is unusual about ZIP 63132
+
+Measure ZIP 63132 Against U.S. ZIP codes
+
+Share of commuters who leave before 6 a.m. 4.9% lower than about 96%
+
+Share of adults with a bachelor's degree 62.3% higher than about 94%
+
+## Highest and lowest in St. Louis County
+
+ZIP code Share of homeowners spending 30% or more on housing
+
+ZIP 63134 29.8%
+
+ZIP 63124 28.0%
+
+ZIP 63121 27.8%
+
+ZIP 63133 26.4%
+
+ZIP 63105 25.8%
+
+ZIP 63123 16.1%
+
+ZIP 63040 16.1%
+
+ZIP 63126 16.0%
+
+ZIP 63144 13.3%
+
+ZIP 63129 13.1%
+
+41 ZIP codes in St. Louis County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/63132](https://www.aptologia.com/us/studies/homeowner-cost-burden/63132)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

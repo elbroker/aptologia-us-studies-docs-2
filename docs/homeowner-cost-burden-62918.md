@@ -1,0 +1,88 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 62918 (Carterville, IL)"
+description: "In ZIP Code 62918 (Carterville, IL), 14.7% of homeowners spend 30% or more of income on housing. That is 8.0 percentage points below the U.S. share (2"
+---
+
+# Homeowner Cost Burden in ZIP Code 62918 (Carterville, IL)
+
+In ZIP Code 62918 (Carterville, IL), 14.7% of homeowners spend 30% or more of income on housing. That is 8.0 percentage points below the U.S. share (22.7%)
+
+It also stands out on “20–29.9%”: 27.4%, against 19.2% nationwide.
+
+ZIP 62918 has the 159th lowest share of 750 Illinois ZIP codes.
+
+## How it compares
+
+ZIP 62918 14.7% Williamson County 17.4% Illinois 22.4% United States 22.7%
+
+## The full picture in ZIP 62918
+
+The dark line marks the U.S. share.
+
+Under 20% of income 57.9% 20–29.9% 27.4% 30–49.9% 6.8% 50% or more 8.0% Group Owner-occupied homes Share Illinois U.S.
+
+Under 20% of income 1,665 57.9% 57.8% 58.1%
+
+20–29.9% 787 27.4% 19.9% 19.2%
+
+30–49.9% 195 6.8% 12.7% 13.0%
+
+50% or more 229 8.0% 9.7% 9.7%
+
+## Where ZIP 62918 falls among Illinois ZIP codes
+
+Each bar counts Illinois ZIP codes. The purple bar is where ZIP 62918 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 743 Illinois ZIP codes with 1,000 or more residents, those with a higher median rent tend to have a higher share of homeowners spending 30% or more on housing (correlation 0.47). ZIP 62918's median rent is $963. Going by that alone, you would expect its share of homeowners spending 30% or more on housing to be about 18.9%. It is 14.7%.
+
+↑ Share of homeowners spending 30% or more on housing (7.5% to 37.6%) Median rent ($492 to $2,559) → Each dot is one of the Illinois ZIP codes; 248 of 743 are drawn. The purple dot is ZIP 62918. Two things moving together does not mean one causes the other.
+
+## ZIP 62918's statistical twins
+
+We compared ZIP 62918 with 916 other Illinois ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 62959.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 62918 10,658 14.7%
+
+ZIP 62959 27,793 20.3%
+
+ZIP 62221 29,875 18.0%
+
+ZIP 62948 12,758 11.5%
+
+ZIP 61802 20,293 22.1%
+
+ZIP 62254 6,710 16.1%
+
+## What else is unusual about ZIP 62918
+
+Measure ZIP 62918 Against U.S. ZIP codes
+
+Share of workers in education and health care 35.3% higher than about 96%
+
+## Highest and lowest in Williamson County
+
+ZIP code Share of homeowners spending 30% or more on housing
+
+ZIP 62922 21.8%
+
+ZIP 62959 20.3%
+
+ZIP 62951 18.1%
+
+ZIP 62918 14.7%
+
+ZIP 62902 13.9%
+
+ZIP 62948 11.5%
+
+6 ZIP codes in Williamson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/62918](https://www.aptologia.com/us/studies/homeowner-cost-burden/62918)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

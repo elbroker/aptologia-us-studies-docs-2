@@ -29021,3 +29021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Homeowner Cost Burden in ZIP Code 60475 (Steger, IL): 25.0% Spend 30% or More](homeowner-cost-burden-60475.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60475>
 - [Homeowner Cost Burden in ZIP Code 60477 (Tinley Park, IL)](homeowner-cost-burden-60477.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60477>
 - [Homeowner Cost Burden in ZIP Code 60480 (Willow Springs, IL)](homeowner-cost-burden-60480.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60480>
+- [Homeowner Cost Burden in ZIP Code 60484 (University Park, IL)](homeowner-cost-burden-60484.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60484>
+- [Homeowner Cost Burden in ZIP Code 60487 (Tinley Park, IL)](homeowner-cost-burden-60487.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60487>
+- [Homeowner Cost Burden in ZIP Code 60490 (Bolingbrook, IL)](homeowner-cost-burden-60490.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60490>
+- [Homeowner Cost Burden in ZIP Code 60501 (Summit Argo, IL)](homeowner-cost-burden-60501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60501>
+- [Homeowner Cost Burden in ZIP Code 60502 (Aurora, IL): 18.8% Spend 30% or More](homeowner-cost-burden-60502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60502>
+- [Homeowner Cost Burden in ZIP Code 60504 (Aurora, IL): 23.2% Spend 30% or More](homeowner-cost-burden-60504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60504>
+- [Homeowner Cost Burden in ZIP Code 60505 (Aurora, IL): 18.3% Spend 30% or More](homeowner-cost-burden-60505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60505>
+- [Homeowner Cost Burden in ZIP Code 60506 (Aurora, IL): 27.1% Spend 30% or More](homeowner-cost-burden-60506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60506>
+- [Homeowner Cost Burden in ZIP Code 60510 (Batavia, IL): 23.3% Spend 30% or More](homeowner-cost-burden-60510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60510>
+- [Homeowner Cost Burden in ZIP Code 60513 (Brookfield, IL)](homeowner-cost-burden-60513.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60513>
+- [Homeowner Cost Burden in ZIP Code 60516 (Downers Grove, IL)](homeowner-cost-burden-60516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60516>
+- [Homeowner Cost Burden in ZIP Code 60517 (Woodridge, IL)](homeowner-cost-burden-60517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60517>
+- [Homeowner Cost Burden in ZIP Code 60518 (Earlville, IL)](homeowner-cost-burden-60518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60518>
+- [Homeowner Cost Burden in ZIP Code 60521 (Hinsdale, IL)](homeowner-cost-burden-60521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60521>
+- [Homeowner Cost Burden in ZIP Code 60523 (Oak Brook, IL)](homeowner-cost-burden-60523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60523>
+- [Homeowner Cost Burden in ZIP Code 60526 (La Grange Park, IL)](homeowner-cost-burden-60526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60526>
+- [Homeowner Cost Burden in ZIP Code 60532 (Lisle, IL): 19.5% Spend 30% or More](homeowner-cost-burden-60532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60532>
+- [Homeowner Cost Burden in ZIP Code 60540 (Naperville, IL)](homeowner-cost-burden-60540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60540>
+- [Homeowner Cost Burden in ZIP Code 60541 (Newark, IL): 21.1% Spend 30% or More](homeowner-cost-burden-60541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60541>
+- [Homeowner Cost Burden in ZIP Code 60542 (North Aurora, IL)](homeowner-cost-burden-60542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60542>
+- [Homeowner Cost Burden in ZIP Code 60543 (Oswego, IL): 21.5% Spend 30% or More](homeowner-cost-burden-60543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60543>
+- [Homeowner Cost Burden in ZIP Code 60544 (Plainfield, IL)](homeowner-cost-burden-60544.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60544>
+- [Homeowner Cost Burden in ZIP Code 60546 (Riverside, IL)](homeowner-cost-burden-60546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60546>
+- [Homeowner Cost Burden in ZIP Code 60548 (Sandwich, IL)](homeowner-cost-burden-60548.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60548>
+- [Homeowner Cost Burden in ZIP Code 60552 (Somonauk, IL)](homeowner-cost-burden-60552.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60552>
+- [Homeowner Cost Burden in ZIP Code 60555 (Warrenville, IL)](homeowner-cost-burden-60555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60555>
+- [Homeowner Cost Burden in ZIP Code 60559 (Westmont, IL)](homeowner-cost-burden-60559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60559>
+- [Homeowner Cost Burden in ZIP Code 60560 (Yorkville, IL)](homeowner-cost-burden-60560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60560>
+- [Homeowner Cost Burden in ZIP Code 60561 (Darien, IL): 20.1% Spend 30% or More](homeowner-cost-burden-60561.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60561>
+- [Homeowner Cost Burden in ZIP Code 60564 (Naperville, IL)](homeowner-cost-burden-60564.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60564>
+- [Homeowner Cost Burden in ZIP Code 60565 (Naperville, IL)](homeowner-cost-burden-60565.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60565>
+- [Homeowner Cost Burden in ZIP Code 60601 (Chicago, IL): 39.4% Spend 30% or More](homeowner-cost-burden-60601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60601>
+- [Homeowner Cost Burden in ZIP Code 60605 (Chicago, IL): 35.1% Spend 30% or More](homeowner-cost-burden-60605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60605>
+- [Homeowner Cost Burden in ZIP Code 60607 (Chicago, IL): 24.9% Spend 30% or More](homeowner-cost-burden-60607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60607>
+- [Homeowner Cost Burden in ZIP Code 60609 (Chicago, IL): 25.9% Spend 30% or More](homeowner-cost-burden-60609.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60609>
+- [Homeowner Cost Burden in ZIP Code 60610 (Chicago, IL): 34.6% Spend 30% or More](homeowner-cost-burden-60610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60610>
+- [Homeowner Cost Burden in ZIP Code 60612 (Chicago, IL): 25.7% Spend 30% or More](homeowner-cost-burden-60612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60612>
+- [Homeowner Cost Burden in ZIP Code 60613 (Chicago, IL): 24.0% Spend 30% or More](homeowner-cost-burden-60613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60613>
+- [Homeowner Cost Burden in ZIP Code 60614 (Chicago, IL): 21.6% Spend 30% or More](homeowner-cost-burden-60614.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60614>
+- [Homeowner Cost Burden in ZIP Code 60615 (Chicago, IL): 28.4% Spend 30% or More](homeowner-cost-burden-60615.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60615>
+- [Homeowner Cost Burden in ZIP Code 60616 (Chicago, IL): 28.0% Spend 30% or More](homeowner-cost-burden-60616.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60616>
+- [Homeowner Cost Burden in ZIP Code 60619 (Chicago, IL): 32.7% Spend 30% or More](homeowner-cost-burden-60619.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60619>
+- [Homeowner Cost Burden in ZIP Code 60620 (Chicago, IL): 31.3% Spend 30% or More](homeowner-cost-burden-60620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60620>
+- [Homeowner Cost Burden in ZIP Code 60625 (Chicago, IL): 26.0% Spend 30% or More](homeowner-cost-burden-60625.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60625>
+- [Homeowner Cost Burden in ZIP Code 60626 (Chicago, IL): 23.6% Spend 30% or More](homeowner-cost-burden-60626.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60626>
+- [Homeowner Cost Burden in ZIP Code 60628 (Chicago, IL): 27.3% Spend 30% or More](homeowner-cost-burden-60628.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60628>
+- [Homeowner Cost Burden in ZIP Code 60629 (Chicago, IL): 30.4% Spend 30% or More](homeowner-cost-burden-60629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60629>
+- [Homeowner Cost Burden in ZIP Code 60630 (Chicago, IL): 27.4% Spend 30% or More](homeowner-cost-burden-60630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60630>
+- [Homeowner Cost Burden in ZIP Code 60631 (Chicago, IL): 21.6% Spend 30% or More](homeowner-cost-burden-60631.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60631>
+- [Homeowner Cost Burden in ZIP Code 60632 (Chicago, IL): 28.1% Spend 30% or More](homeowner-cost-burden-60632.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60632>
+- [Homeowner Cost Burden in ZIP Code 60633 (Chicago, IL): 26.5% Spend 30% or More](homeowner-cost-burden-60633.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60633>
+- [Homeowner Cost Burden in ZIP Code 60634 (Chicago, IL): 30.6% Spend 30% or More](homeowner-cost-burden-60634.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60634>
+- [Homeowner Cost Burden in ZIP Code 60636 (Chicago, IL): 36.1% Spend 30% or More](homeowner-cost-burden-60636.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60636>
+- [Homeowner Cost Burden in ZIP Code 60638 (Chicago, IL): 22.3% Spend 30% or More](homeowner-cost-burden-60638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60638>
+- [Homeowner Cost Burden in ZIP Code 60639 (Chicago, IL): 37.1% Spend 30% or More](homeowner-cost-burden-60639.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60639>
+- [Homeowner Cost Burden in ZIP Code 60644 (Chicago, IL): 39.4% Spend 30% or More](homeowner-cost-burden-60644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60644>
+- [Homeowner Cost Burden in ZIP Code 60645 (Chicago, IL): 30.0% Spend 30% or More](homeowner-cost-burden-60645.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60645>
+- [Homeowner Cost Burden in ZIP Code 60646 (Chicago, IL): 29.0% Spend 30% or More](homeowner-cost-burden-60646.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60646>
+- [Homeowner Cost Burden in ZIP Code 60647 (Chicago, IL): 27.4% Spend 30% or More](homeowner-cost-burden-60647.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60647>
+- [Homeowner Cost Burden in ZIP Code 60649 (Chicago, IL): 34.5% Spend 30% or More](homeowner-cost-burden-60649.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60649>
+- [Homeowner Cost Burden in ZIP Code 60651 (Chicago, IL): 35.5% Spend 30% or More](homeowner-cost-burden-60651.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60651>
+- [Homeowner Cost Burden in ZIP Code 60652 (Chicago, IL): 31.9% Spend 30% or More](homeowner-cost-burden-60652.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60652>
+- [Homeowner Cost Burden in ZIP Code 60653 (Chicago, IL): 31.2% Spend 30% or More](homeowner-cost-burden-60653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60653>
+- [Homeowner Cost Burden in ZIP Code 60655 (Chicago, IL): 18.5% Spend 30% or More](homeowner-cost-burden-60655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60655>
+- [Homeowner Cost Burden in ZIP Code 60659 (Chicago, IL): 35.6% Spend 30% or More](homeowner-cost-burden-60659.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60659>
+- [Homeowner Cost Burden in ZIP Code 60660 (Chicago, IL): 28.7% Spend 30% or More](homeowner-cost-burden-60660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60660>
+- [Homeowner Cost Burden in ZIP Code 60661 (Chicago, IL): 18.4% Spend 30% or More](homeowner-cost-burden-60661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60661>
+- [Homeowner Cost Burden in ZIP Code 60714 (Niles, IL): 28.4% Spend 30% or More](homeowner-cost-burden-60714.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60714>
+- [Homeowner Cost Burden in ZIP Code 60803 (Alsip, IL): 30.5% Spend 30% or More](homeowner-cost-burden-60803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60803>
+- [Homeowner Cost Burden in ZIP Code 60805 (Evergreen Park, IL)](homeowner-cost-burden-60805.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60805>
+- [Homeowner Cost Burden in ZIP Code 60901 (Kankakee, IL)](homeowner-cost-burden-60901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60901>
+- [Homeowner Cost Burden in ZIP Code 60913 (Bonfield, IL)](homeowner-cost-burden-60913.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60913>
+- [Homeowner Cost Burden in ZIP Code 60915 (Bradley, IL): 20.7% Spend 30% or More](homeowner-cost-burden-60915.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60915>
+- [Homeowner Cost Burden in ZIP Code 60924 (Cissna Park, IL)](homeowner-cost-burden-60924.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60924>
+- [Homeowner Cost Burden in ZIP Code 60938 (Gilman, IL): 12.0% Spend 30% or More](homeowner-cost-burden-60938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60938>
+- [Homeowner Cost Burden in ZIP Code 60940 (Grant Park, IL)](homeowner-cost-burden-60940.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60940>
+- [Homeowner Cost Burden in ZIP Code 60942 (Hoopeston, IL)](homeowner-cost-burden-60942.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60942>
+- [Homeowner Cost Burden in ZIP Code 60950 (Manteno, IL): 22.8% Spend 30% or More](homeowner-cost-burden-60950.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60950>
+- [Homeowner Cost Burden in ZIP Code 60953 (Milford, IL): 21.0% Spend 30% or More](homeowner-cost-burden-60953.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60953>
+- [Homeowner Cost Burden in ZIP Code 60955 (Onarga, IL): 13.8% Spend 30% or More](homeowner-cost-burden-60955.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60955>
+- [Homeowner Cost Burden in ZIP Code 60964 (Saint Anne, IL)](homeowner-cost-burden-60964.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60964>
+- [Homeowner Cost Burden in ZIP Code 61008 (Belvidere, IL)](homeowner-cost-burden-61008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61008>
+- [Homeowner Cost Burden in ZIP Code 61010 (Byron, IL): 20.9% Spend 30% or More](homeowner-cost-burden-61010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61010>
+- [Homeowner Cost Burden in ZIP Code 61011 (Caledonia, IL)](homeowner-cost-burden-61011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61011>
+- [Homeowner Cost Burden in ZIP Code 61016 (Cherry Valley, IL)](homeowner-cost-burden-61016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61016>
+- [Homeowner Cost Burden in ZIP Code 61019 (Davis, IL): 12.4% Spend 30% or More](homeowner-cost-burden-61019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61019>
+- [Homeowner Cost Burden in ZIP Code 61021 (Dixon, IL): 18.9% Spend 30% or More](homeowner-cost-burden-61021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61021>
+- [Homeowner Cost Burden in ZIP Code 61025 (East Dubuque, IL)](homeowner-cost-burden-61025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61025>
+- [Homeowner Cost Burden in ZIP Code 61032 (Freeport, IL)](homeowner-cost-burden-61032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61032>
+- [Homeowner Cost Burden in ZIP Code 61036 (Galena, IL): 17.9% Spend 30% or More](homeowner-cost-burden-61036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61036>
+- [Homeowner Cost Burden in ZIP Code 61046 (Lanark, IL): 19.1% Spend 30% or More](homeowner-cost-burden-61046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61046>
+- [Homeowner Cost Burden in ZIP Code 61048 (Lena, IL): 12.5% Spend 30% or More](homeowner-cost-burden-61048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61048>
+- [Homeowner Cost Burden in ZIP Code 61051 (Milledgeville, IL)](homeowner-cost-burden-61051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61051>
+- [Homeowner Cost Burden in ZIP Code 61054 (Mount Morris, IL)](homeowner-cost-burden-61054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61054>
+- [Homeowner Cost Burden in ZIP Code 61061 (Oregon, IL): 16.1% Spend 30% or More](homeowner-cost-burden-61061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61061>
+- [Homeowner Cost Burden in ZIP Code 61064 (Polo, IL): 14.2% Spend 30% or More](homeowner-cost-burden-61064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61064>
+- [Homeowner Cost Burden in ZIP Code 61065 (Poplar Grove, IL)](homeowner-cost-burden-61065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61065>
+- [Homeowner Cost Burden in ZIP Code 61068 (Rochelle, IL)](homeowner-cost-burden-61068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61068>
+- [Homeowner Cost Burden in ZIP Code 61072 (Rockton, IL): 13.3% Spend 30% or More](homeowner-cost-burden-61072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61072>
+- [Homeowner Cost Burden in ZIP Code 61073 (Roscoe, IL): 17.2% Spend 30% or More](homeowner-cost-burden-61073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61073>
+- [Homeowner Cost Burden in ZIP Code 61080 (South Beloit, IL)](homeowner-cost-burden-61080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61080>
+- [Homeowner Cost Burden in ZIP Code 61084 (Stillman Valley, IL)](homeowner-cost-burden-61084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61084>
+- [Homeowner Cost Burden in ZIP Code 61088 (Winnebago, IL)](homeowner-cost-burden-61088.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61088>
+- [Homeowner Cost Burden in ZIP Code 61101 (Rockford, IL)](homeowner-cost-burden-61101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61101>
+- [Homeowner Cost Burden in ZIP Code 61102 (Rockford, IL)](homeowner-cost-burden-61102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61102>
+- [Homeowner Cost Burden in ZIP Code 61104 (Rockford, IL)](homeowner-cost-burden-61104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61104>
+- [Homeowner Cost Burden in ZIP Code 61107 (Rockford, IL)](homeowner-cost-burden-61107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61107>
+- [Homeowner Cost Burden in ZIP Code 61109 (Rockford, IL)](homeowner-cost-burden-61109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61109>
+- [Homeowner Cost Burden in ZIP Code 61114 (Rockford, IL)](homeowner-cost-burden-61114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61114>
+- [Homeowner Cost Burden in ZIP Code 61231 (Aledo, IL): 17.9% Spend 30% or More](homeowner-cost-burden-61231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61231>
+- [Homeowner Cost Burden in ZIP Code 61232 (Andalusia, IL)](homeowner-cost-burden-61232.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61232>
+- [Homeowner Cost Burden in ZIP Code 61235 (Atkinson, IL)](homeowner-cost-burden-61235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61235>
+- [Homeowner Cost Burden in ZIP Code 61240 (Coal Valley, IL)](homeowner-cost-burden-61240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61240>
+- [Homeowner Cost Burden in ZIP Code 61241 (Colona, IL): 13.4% Spend 30% or More](homeowner-cost-burden-61241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61241>
+- [Homeowner Cost Burden in ZIP Code 61250 (Erie, IL): 8.0% Spend 30% or More](homeowner-cost-burden-61250.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61250>
+- [Homeowner Cost Burden in ZIP Code 61254 (Geneseo, IL): 14.1% Spend 30% or More](homeowner-cost-burden-61254.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61254>
+- [Homeowner Cost Burden in ZIP Code 61265 (Moline, IL): 18.2% Spend 30% or More](homeowner-cost-burden-61265.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61265>
+- [Homeowner Cost Burden in ZIP Code 61270 (Morrison, IL)](homeowner-cost-burden-61270.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61270>
+- [Homeowner Cost Burden in ZIP Code 61273 (Orion, IL): 12.1% Spend 30% or More](homeowner-cost-burden-61273.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61273>
+- [Homeowner Cost Burden in ZIP Code 61275 (Port Byron, IL)](homeowner-cost-burden-61275.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61275>
+- [Homeowner Cost Burden in ZIP Code 61281 (Sherrard, IL)](homeowner-cost-burden-61281.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61281>
+- [Homeowner Cost Burden in ZIP Code 61282 (Silvis, IL): 17.2% Spend 30% or More](homeowner-cost-burden-61282.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61282>
+- [Homeowner Cost Burden in ZIP Code 61301 (La Salle, IL)](homeowner-cost-burden-61301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61301>
+- [Homeowner Cost Burden in ZIP Code 61319 (Cornell, IL): 16.3% Spend 30% or More](homeowner-cost-burden-61319.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61319>
+- [Homeowner Cost Burden in ZIP Code 61342 (Mendota, IL): 13.1% Spend 30% or More](homeowner-cost-burden-61342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61342>
+- [Homeowner Cost Burden in ZIP Code 61348 (Oglesby, IL): 12.5% Spend 30% or More](homeowner-cost-burden-61348.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61348>
+- [Homeowner Cost Burden in ZIP Code 61350 (Ottawa, IL): 20.1% Spend 30% or More](homeowner-cost-burden-61350.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61350>
+- [Homeowner Cost Burden in ZIP Code 61356 (Princeton, IL)](homeowner-cost-burden-61356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61356>
+- [Homeowner Cost Burden in ZIP Code 61360 (Seneca, IL): 12.7% Spend 30% or More](homeowner-cost-burden-61360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61360>
+- [Homeowner Cost Burden in ZIP Code 61364 (Streator, IL)](homeowner-cost-burden-61364.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61364>
+- [Homeowner Cost Burden in ZIP Code 61376 (Walnut, IL): 15.6% Spend 30% or More](homeowner-cost-burden-61376.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61376>
+- [Homeowner Cost Burden in ZIP Code 61415 (Avon, IL): 13.8% Spend 30% or More](homeowner-cost-burden-61415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61415>
+- [Homeowner Cost Burden in ZIP Code 61422 (Bushnell, IL): 7.9% Spend 30% or More](homeowner-cost-burden-61422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61422>
+- [Homeowner Cost Burden in ZIP Code 61427 (Cuba, IL): 13.8% Spend 30% or More](homeowner-cost-burden-61427.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61427>
+- [Homeowner Cost Burden in ZIP Code 61434 (Galva, IL): 19.9% Spend 30% or More](homeowner-cost-burden-61434.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61434>
+- [Homeowner Cost Burden in ZIP Code 61443 (Kewanee, IL): 16.9% Spend 30% or More](homeowner-cost-burden-61443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61443>
+- [Homeowner Cost Burden in ZIP Code 61450 (La Harpe, IL)](homeowner-cost-burden-61450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61450>
+- [Homeowner Cost Burden in ZIP Code 61462 (Monmouth, IL)](homeowner-cost-burden-61462.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61462>
+- [Homeowner Cost Burden in ZIP Code 61486 (Viola, IL): 24.5% Spend 30% or More](homeowner-cost-burden-61486.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61486>
+- [Homeowner Cost Burden in ZIP Code 61491 (Wyoming, IL): 16.6% Spend 30% or More](homeowner-cost-burden-61491.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61491>
+- [Homeowner Cost Burden in ZIP Code 61501 (Astoria, IL): 11.6% Spend 30% or More](homeowner-cost-burden-61501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61501>
+- [Homeowner Cost Burden in ZIP Code 61520 (Canton, IL): 16.1% Spend 30% or More](homeowner-cost-burden-61520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61520>
+- [Homeowner Cost Burden in ZIP Code 61523 (Chillicothe, IL)](homeowner-cost-burden-61523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61523>
+- [Homeowner Cost Burden in ZIP Code 61528 (Edwards, IL): 9.5% Spend 30% or More](homeowner-cost-burden-61528.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61528>
+- [Homeowner Cost Burden in ZIP Code 61530 (Eureka, IL): 15.2% Spend 30% or More](homeowner-cost-burden-61530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61530>
+- [Homeowner Cost Burden in ZIP Code 61535 (Groveland, IL)](homeowner-cost-burden-61535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61535>
+- [Homeowner Cost Burden in ZIP Code 61536 (Hanna City, IL)](homeowner-cost-burden-61536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61536>
+- [Homeowner Cost Burden in ZIP Code 61537 (Henry, IL): 17.7% Spend 30% or More](homeowner-cost-burden-61537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61537>
+- [Homeowner Cost Burden in ZIP Code 61542 (Lewistown, IL)](homeowner-cost-burden-61542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61542>
+- [Homeowner Cost Burden in ZIP Code 61546 (Manito, IL): 13.4% Spend 30% or More](homeowner-cost-burden-61546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61546>
+- [Homeowner Cost Burden in ZIP Code 61548 (Metamora, IL): 9.1% Spend 30% or More](homeowner-cost-burden-61548.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61548>
+- [Homeowner Cost Burden in ZIP Code 61554 (Pekin, IL): 18.5% Spend 30% or More](homeowner-cost-burden-61554.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61554>
+- [Homeowner Cost Burden in ZIP Code 61559 (Princeville, IL)](homeowner-cost-burden-61559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61559>
+- [Homeowner Cost Burden in ZIP Code 61570 (Washburn, IL)](homeowner-cost-burden-61570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61570>
+- [Homeowner Cost Burden in ZIP Code 61571 (Washington, IL)](homeowner-cost-burden-61571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61571>
+- [Homeowner Cost Burden in ZIP Code 61603 (Peoria, IL): 35.4% Spend 30% or More](homeowner-cost-burden-61603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61603>
+- [Homeowner Cost Burden in ZIP Code 61605 (Peoria, IL): 30.5% Spend 30% or More](homeowner-cost-burden-61605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61605>
+- [Homeowner Cost Burden in ZIP Code 61606 (Peoria, IL): 33.0% Spend 30% or More](homeowner-cost-burden-61606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61606>
+- [Homeowner Cost Burden in ZIP Code 61610 (Creve Coeur, IL)](homeowner-cost-burden-61610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61610>
+- [Homeowner Cost Burden in ZIP Code 61614 (Peoria, IL): 21.8% Spend 30% or More](homeowner-cost-burden-61614.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61614>
+- [Homeowner Cost Burden in ZIP Code 61701 (Bloomington, IL)](homeowner-cost-burden-61701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61701>
+- [Homeowner Cost Burden in ZIP Code 61704 (Bloomington, IL)](homeowner-cost-burden-61704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61704>
+- [Homeowner Cost Burden in ZIP Code 61705 (Bloomington, IL)](homeowner-cost-burden-61705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61705>
+- [Homeowner Cost Burden in ZIP Code 61726 (Chenoa, IL): 15.7% Spend 30% or More](homeowner-cost-burden-61726.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61726>
+- [Homeowner Cost Burden in ZIP Code 61727 (Clinton, IL): 13.4% Spend 30% or More](homeowner-cost-burden-61727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61727>
+- [Homeowner Cost Burden in ZIP Code 61734 (Delavan, IL): 18.6% Spend 30% or More](homeowner-cost-burden-61734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61734>
+- [Homeowner Cost Burden in ZIP Code 61738 (El Paso, IL): 14.9% Spend 30% or More](homeowner-cost-burden-61738.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61738>
+- [Homeowner Cost Burden in ZIP Code 61741 (Forrest, IL): 8.2% Spend 30% or More](homeowner-cost-burden-61741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61741>
+- [Homeowner Cost Burden in ZIP Code 61742 (Goodfield, IL)](homeowner-cost-burden-61742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61742>
+- [Homeowner Cost Burden in ZIP Code 61744 (Gridley, IL): 21.3% Spend 30% or More](homeowner-cost-burden-61744.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61744>
+- [Homeowner Cost Burden in ZIP Code 61748 (Hudson, IL): 7.3% Spend 30% or More](homeowner-cost-burden-61748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61748>
+- [Homeowner Cost Burden in ZIP Code 61752 (Le Roy, IL): 17.5% Spend 30% or More](homeowner-cost-burden-61752.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61752>
+- [Homeowner Cost Burden in ZIP Code 61755 (Mackinaw, IL)](homeowner-cost-burden-61755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61755>
+- [Homeowner Cost Burden in ZIP Code 61760 (Minonk, IL): 13.1% Spend 30% or More](homeowner-cost-burden-61760.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61760>
+- [Homeowner Cost Burden in ZIP Code 61761 (Normal, IL): 14.3% Spend 30% or More](homeowner-cost-burden-61761.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61761>
+- [Homeowner Cost Burden in ZIP Code 61802 (Urbana, IL): 22.1% Spend 30% or More](homeowner-cost-burden-61802.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61802>
+- [Homeowner Cost Burden in ZIP Code 61813 (Bement, IL): 12.9% Spend 30% or More](homeowner-cost-burden-61813.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61813>
+- [Homeowner Cost Burden in ZIP Code 61817 (Catlin, IL): 16.1% Spend 30% or More](homeowner-cost-burden-61817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61817>
+- [Homeowner Cost Burden in ZIP Code 61820 (Champaign, IL)](homeowner-cost-burden-61820.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61820>
+- [Homeowner Cost Burden in ZIP Code 61821 (Champaign, IL)](homeowner-cost-burden-61821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61821>
+- [Homeowner Cost Burden in ZIP Code 61822 (Champaign, IL)](homeowner-cost-burden-61822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61822>
+- [Homeowner Cost Burden in ZIP Code 61833 (Tilton, IL): 19.7% Spend 30% or More](homeowner-cost-burden-61833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61833>
+- [Homeowner Cost Burden in ZIP Code 61842 (Farmer City, IL)](homeowner-cost-burden-61842.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61842>
+- [Homeowner Cost Burden in ZIP Code 61849 (Homer, IL): 16.4% Spend 30% or More](homeowner-cost-burden-61849.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61849>
+- [Homeowner Cost Burden in ZIP Code 61853 (Mahomet, IL): 12.8% Spend 30% or More](homeowner-cost-burden-61853.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61853>
+- [Homeowner Cost Burden in ZIP Code 61856 (Monticello, IL)](homeowner-cost-burden-61856.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61856>
+- [Homeowner Cost Burden in ZIP Code 61864 (Philo, IL): 11.6% Spend 30% or More](homeowner-cost-burden-61864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61864>
+- [Homeowner Cost Burden in ZIP Code 61866 (Rantoul, IL): 27.2% Spend 30% or More](homeowner-cost-burden-61866.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61866>
+- [Homeowner Cost Burden in ZIP Code 61874 (Savoy, IL): 11.3% Spend 30% or More](homeowner-cost-burden-61874.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61874>
+- [Homeowner Cost Burden in ZIP Code 61883 (Westville, IL)](homeowner-cost-burden-61883.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61883>
+- [Homeowner Cost Burden in ZIP Code 61914 (Bethany, IL): 27.6% Spend 30% or More](homeowner-cost-burden-61914.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61914>
+- [Homeowner Cost Burden in ZIP Code 61920 (Charleston, IL)](homeowner-cost-burden-61920.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61920>
+- [Homeowner Cost Burden in ZIP Code 61924 (Chrisman, IL): 9.7% Spend 30% or More](homeowner-cost-burden-61924.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61924>
+- [Homeowner Cost Burden in ZIP Code 61938 (Mattoon, IL): 16.2% Spend 30% or More](homeowner-cost-burden-61938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61938>
+- [Homeowner Cost Burden in ZIP Code 61943 (Oakland, IL): 12.4% Spend 30% or More](homeowner-cost-burden-61943.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61943>
+- [Homeowner Cost Burden in ZIP Code 61951 (Sullivan, IL)](homeowner-cost-burden-61951.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61951>
+- [Homeowner Cost Burden in ZIP Code 61956 (Villa Grove, IL)](homeowner-cost-burden-61956.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/61956>
+- [Homeowner Cost Burden in ZIP Code 62002 (Alton, IL): 23.8% Spend 30% or More](homeowner-cost-burden-62002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62002>
+- [Homeowner Cost Burden in ZIP Code 62009 (Benld, IL): 14.1% Spend 30% or More](homeowner-cost-burden-62009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62009>
+- [Homeowner Cost Burden in ZIP Code 62010 (Bethalto, IL)](homeowner-cost-burden-62010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62010>
+- [Homeowner Cost Burden in ZIP Code 62014 (Bunker Hill, IL)](homeowner-cost-burden-62014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62014>
+- [Homeowner Cost Burden in ZIP Code 62016 (Carrollton, IL)](homeowner-cost-burden-62016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62016>
+- [Homeowner Cost Burden in ZIP Code 62024 (East Alton, IL)](homeowner-cost-burden-62024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62024>
+- [Homeowner Cost Burden in ZIP Code 62033 (Gillespie, IL)](homeowner-cost-burden-62033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62033>
+- [Homeowner Cost Burden in ZIP Code 62037 (Grafton, IL): 20.4% Spend 30% or More](homeowner-cost-burden-62037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62037>
+- [Homeowner Cost Burden in ZIP Code 62040 (Granite City, IL)](homeowner-cost-burden-62040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62040>
+- [Homeowner Cost Burden in ZIP Code 62048 (Hartford, IL)](homeowner-cost-burden-62048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62048>
+- [Homeowner Cost Burden in ZIP Code 62049 (Hillsboro, IL)](homeowner-cost-burden-62049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62049>
+- [Homeowner Cost Burden in ZIP Code 62056 (Litchfield, IL)](homeowner-cost-burden-62056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62056>
+- [Homeowner Cost Burden in ZIP Code 62060 (Madison, IL): 22.0% Spend 30% or More](homeowner-cost-burden-62060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62060>
+- [Homeowner Cost Burden in ZIP Code 62067 (Moro, IL): 24.1% Spend 30% or More](homeowner-cost-burden-62067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62067>
+- [Homeowner Cost Burden in ZIP Code 62075 (Nokomis, IL): 14.2% Spend 30% or More](homeowner-cost-burden-62075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62075>
+- [Homeowner Cost Burden in ZIP Code 62084 (Roxana, IL): 11.1% Spend 30% or More](homeowner-cost-burden-62084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62084>
+- [Homeowner Cost Burden in ZIP Code 62087 (South Roxana, IL)](homeowner-cost-burden-62087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62087>
+- [Homeowner Cost Burden in ZIP Code 62088 (Staunton, IL)](homeowner-cost-burden-62088.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62088>
+- [Homeowner Cost Burden in ZIP Code 62095 (Wood River, IL)](homeowner-cost-burden-62095.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62095>
+- [Homeowner Cost Burden in ZIP Code 62097 (Worden, IL): 21.9% Spend 30% or More](homeowner-cost-burden-62097.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62097>
+- [Homeowner Cost Burden in ZIP Code 62203 (East Saint Louis, IL)](homeowner-cost-burden-62203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62203>
+- [Homeowner Cost Burden in ZIP Code 62205 (East Saint Louis, IL)](homeowner-cost-burden-62205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62205>
+- [Homeowner Cost Burden in ZIP Code 62208 (Fairview Heights, IL)](homeowner-cost-burden-62208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62208>
+- [Homeowner Cost Burden in ZIP Code 62215 (Albers, IL): 13.9% Spend 30% or More](homeowner-cost-burden-62215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62215>
+- [Homeowner Cost Burden in ZIP Code 62216 (Aviston, IL): 12.5% Spend 30% or More](homeowner-cost-burden-62216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62216>
+- [Homeowner Cost Burden in ZIP Code 62220 (Belleville, IL)](homeowner-cost-burden-62220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62220>
+- [Homeowner Cost Burden in ZIP Code 62221 (Belleville, IL)](homeowner-cost-burden-62221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62221>
+- [Homeowner Cost Burden in ZIP Code 62226 (Belleville, IL)](homeowner-cost-burden-62226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62226>
+- [Homeowner Cost Burden in ZIP Code 62231 (Carlyle, IL): 12.6% Spend 30% or More](homeowner-cost-burden-62231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62231>
+- [Homeowner Cost Burden in ZIP Code 62234 (Collinsville, IL)](homeowner-cost-burden-62234.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62234>
+- [Homeowner Cost Burden in ZIP Code 62236 (Columbia, IL)](homeowner-cost-burden-62236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62236>
+- [Homeowner Cost Burden in ZIP Code 62237 (Coulterville, IL)](homeowner-cost-burden-62237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62237>
+- [Homeowner Cost Burden in ZIP Code 62242 (Evansville, IL)](homeowner-cost-burden-62242.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62242>
+- [Homeowner Cost Burden in ZIP Code 62243 (Freeburg, IL)](homeowner-cost-burden-62243.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62243>
+- [Homeowner Cost Burden in ZIP Code 62246 (Greenville, IL)](homeowner-cost-burden-62246.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62246>
+- [Homeowner Cost Burden in ZIP Code 62254 (Lebanon, IL): 16.1% Spend 30% or More](homeowner-cost-burden-62254.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62254>
+- [Homeowner Cost Burden in ZIP Code 62260 (Millstadt, IL)](homeowner-cost-burden-62260.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62260>
+- [Homeowner Cost Burden in ZIP Code 62262 (Mulberry Grove, IL)](homeowner-cost-burden-62262.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62262>
+- [Homeowner Cost Burden in ZIP Code 62263 (Nashville, IL)](homeowner-cost-burden-62263.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62263>
+- [Homeowner Cost Burden in ZIP Code 62265 (New Baden, IL)](homeowner-cost-burden-62265.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62265>
+- [Homeowner Cost Burden in ZIP Code 62269 (O Fallon, IL)](homeowner-cost-burden-62269.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62269>
+- [Homeowner Cost Burden in ZIP Code 62274 (Pinckneyville, IL)](homeowner-cost-burden-62274.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62274>
+- [Homeowner Cost Burden in ZIP Code 62278 (Red Bud, IL): 9.2% Spend 30% or More](homeowner-cost-burden-62278.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62278>
+- [Homeowner Cost Burden in ZIP Code 62286 (Sparta, IL): 18.4% Spend 30% or More](homeowner-cost-burden-62286.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62286>
+- [Homeowner Cost Burden in ZIP Code 62288 (Steeleville, IL)](homeowner-cost-burden-62288.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62288>
+- [Homeowner Cost Burden in ZIP Code 62293 (Trenton, IL): 11.4% Spend 30% or More](homeowner-cost-burden-62293.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62293>
+- [Homeowner Cost Burden in ZIP Code 62298 (Waterloo, IL)](homeowner-cost-burden-62298.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62298>
+- [Homeowner Cost Burden in ZIP Code 62301 (Quincy, IL): 17.7% Spend 30% or More](homeowner-cost-burden-62301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62301>
+- [Homeowner Cost Burden in ZIP Code 62320 (Camp Point, IL)](homeowner-cost-burden-62320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62320>
+- [Homeowner Cost Burden in ZIP Code 62326 (Colchester, IL)](homeowner-cost-burden-62326.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62326>
+- [Homeowner Cost Burden in ZIP Code 62347 (Liberty, IL): 12.4% Spend 30% or More](homeowner-cost-burden-62347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62347>
+- [Homeowner Cost Burden in ZIP Code 62351 (Mendon, IL): 12.7% Spend 30% or More](homeowner-cost-burden-62351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62351>
+- [Homeowner Cost Burden in ZIP Code 62353 (Mount Sterling, IL)](homeowner-cost-burden-62353.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62353>
+- [Homeowner Cost Burden in ZIP Code 62363 (Pittsfield, IL)](homeowner-cost-burden-62363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62363>
+- [Homeowner Cost Burden in ZIP Code 62367 (Plymouth, IL): 9.1% Spend 30% or More](homeowner-cost-burden-62367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62367>
+- [Homeowner Cost Burden in ZIP Code 62379 (Warsaw, IL): 10.2% Spend 30% or More](homeowner-cost-burden-62379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62379>
+- [Homeowner Cost Burden in ZIP Code 62411 (Altamont, IL)](homeowner-cost-burden-62411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62411>
+- [Homeowner Cost Burden in ZIP Code 62418 (Brownstown, IL)](homeowner-cost-burden-62418.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62418>
+- [Homeowner Cost Burden in ZIP Code 62420 (Casey, IL): 19.0% Spend 30% or More](homeowner-cost-burden-62420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62420>
+- [Homeowner Cost Burden in ZIP Code 62424 (Dieterich, IL)](homeowner-cost-burden-62424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62424>
+- [Homeowner Cost Burden in ZIP Code 62428 (Greenup, IL): 9.5% Spend 30% or More](homeowner-cost-burden-62428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62428>
+- [Homeowner Cost Burden in ZIP Code 62439 (Lawrenceville, IL)](homeowner-cost-burden-62439.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62439>
+- [Homeowner Cost Burden in ZIP Code 62442 (Martinsville, IL)](homeowner-cost-burden-62442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62442>
+- [Homeowner Cost Burden in ZIP Code 62447 (Neoga, IL): 11.3% Spend 30% or More](homeowner-cost-burden-62447.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62447>
+- [Homeowner Cost Burden in ZIP Code 62450 (Olney, IL): 11.0% Spend 30% or More](homeowner-cost-burden-62450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62450>
+- [Homeowner Cost Burden in ZIP Code 62451 (Palestine, IL)](homeowner-cost-burden-62451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62451>
+- [Homeowner Cost Burden in ZIP Code 62454 (Robinson, IL): 9.8% Spend 30% or More](homeowner-cost-burden-62454.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62454>
+- [Homeowner Cost Burden in ZIP Code 62466 (Sumner, IL): 8.7% Spend 30% or More](homeowner-cost-burden-62466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62466>
+- [Homeowner Cost Burden in ZIP Code 62467 (Teutopolis, IL)](homeowner-cost-burden-62467.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62467>
+- [Homeowner Cost Burden in ZIP Code 62471 (Vandalia, IL)](homeowner-cost-burden-62471.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62471>
+- [Homeowner Cost Burden in ZIP Code 62513 (Blue Mound, IL)](homeowner-cost-burden-62513.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62513>
+- [Homeowner Cost Burden in ZIP Code 62522 (Decatur, IL): 19.6% Spend 30% or More](homeowner-cost-burden-62522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62522>
+- [Homeowner Cost Burden in ZIP Code 62526 (Decatur, IL): 17.6% Spend 30% or More](homeowner-cost-burden-62526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62526>
+- [Homeowner Cost Burden in ZIP Code 62530 (Divernon, IL)](homeowner-cost-burden-62530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62530>
+- [Homeowner Cost Burden in ZIP Code 62535 (Forsyth, IL): 13.7% Spend 30% or More](homeowner-cost-burden-62535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62535>
+- [Homeowner Cost Burden in ZIP Code 62544 (Macon, IL): 12.3% Spend 30% or More](homeowner-cost-burden-62544.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62544>
+- [Homeowner Cost Burden in ZIP Code 62548 (Mount Pulaski, IL)](homeowner-cost-burden-62548.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62548>
+- [Homeowner Cost Burden in ZIP Code 62550 (Moweaqua, IL)](homeowner-cost-burden-62550.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62550>
+- [Homeowner Cost Burden in ZIP Code 62558 (Pawnee, IL): 23.9% Spend 30% or More](homeowner-cost-burden-62558.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62558>
+- [Homeowner Cost Burden in ZIP Code 62561 (Riverton, IL)](homeowner-cost-burden-62561.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62561>
+- [Homeowner Cost Burden in ZIP Code 62563 (Rochester, IL)](homeowner-cost-burden-62563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62563>
+- [Homeowner Cost Burden in ZIP Code 62568 (Taylorville, IL)](homeowner-cost-burden-62568.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62568>
+- [Homeowner Cost Burden in ZIP Code 62613 (Athens, IL): 9.7% Spend 30% or More](homeowner-cost-burden-62613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62613>
+- [Homeowner Cost Burden in ZIP Code 62618 (Beardstown, IL)](homeowner-cost-burden-62618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62618>
+- [Homeowner Cost Burden in ZIP Code 62629 (Chatham, IL): 12.2% Spend 30% or More](homeowner-cost-burden-62629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62629>
+- [Homeowner Cost Burden in ZIP Code 62644 (Havana, IL): 20.2% Spend 30% or More](homeowner-cost-burden-62644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62644>
+- [Homeowner Cost Burden in ZIP Code 62650 (Jacksonville, IL)](homeowner-cost-burden-62650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62650>
+- [Homeowner Cost Burden in ZIP Code 62656 (Lincoln, IL): 11.3% Spend 30% or More](homeowner-cost-burden-62656.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62656>
+- [Homeowner Cost Burden in ZIP Code 62670 (New Berlin, IL)](homeowner-cost-burden-62670.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62670>
+- [Homeowner Cost Burden in ZIP Code 62675 (Petersburg, IL)](homeowner-cost-burden-62675.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62675>
+- [Homeowner Cost Burden in ZIP Code 62681 (Rushville, IL)](homeowner-cost-burden-62681.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62681>
+- [Homeowner Cost Burden in ZIP Code 62685 (Shipman, IL): 22.2% Spend 30% or More](homeowner-cost-burden-62685.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62685>
+- [Homeowner Cost Burden in ZIP Code 62692 (Waverly, IL): 23.2% Spend 30% or More](homeowner-cost-burden-62692.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62692>
+- [Homeowner Cost Burden in ZIP Code 62693 (Williamsville, IL)](homeowner-cost-burden-62693.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62693>
+- [Homeowner Cost Burden in ZIP Code 62694 (Winchester, IL)](homeowner-cost-burden-62694.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62694>
+- [Homeowner Cost Burden in ZIP Code 62703 (Springfield, IL)](homeowner-cost-burden-62703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62703>
+- [Homeowner Cost Burden in ZIP Code 62704 (Springfield, IL)](homeowner-cost-burden-62704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62704>
+- [Homeowner Cost Burden in ZIP Code 62707 (Springfield, IL)](homeowner-cost-burden-62707.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62707>
+- [Homeowner Cost Burden in ZIP Code 62712 (Springfield, IL)](homeowner-cost-burden-62712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62712>
+- [Homeowner Cost Burden in ZIP Code 62806 (Albion, IL): 13.0% Spend 30% or More](homeowner-cost-burden-62806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62806>
+- [Homeowner Cost Burden in ZIP Code 62821 (Carmi, IL): 19.8% Spend 30% or More](homeowner-cost-burden-62821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62821>
+- [Homeowner Cost Burden in ZIP Code 62822 (Christopher, IL)](homeowner-cost-burden-62822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62822>
+- [Homeowner Cost Burden in ZIP Code 62823 (Cisne, IL): 19.7% Spend 30% or More](homeowner-cost-burden-62823.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62823>
+- [Homeowner Cost Burden in ZIP Code 62828 (Dahlgren, IL)](homeowner-cost-burden-62828.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62828>
+- [Homeowner Cost Burden in ZIP Code 62832 (Du Quoin, IL)](homeowner-cost-burden-62832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62832>
+- [Homeowner Cost Burden in ZIP Code 62839 (Flora, IL): 32.4% Spend 30% or More](homeowner-cost-burden-62839.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62839>
+- [Homeowner Cost Burden in ZIP Code 62849 (Iuka, IL): 16.2% Spend 30% or More](homeowner-cost-burden-62849.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62849>
+- [Homeowner Cost Burden in ZIP Code 62859 (Mc Leansboro, IL)](homeowner-cost-burden-62859.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62859>
+- [Homeowner Cost Burden in ZIP Code 62863 (Mount Carmel, IL)](homeowner-cost-burden-62863.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62863>
+- [Homeowner Cost Burden in ZIP Code 62864 (Mount Vernon, IL)](homeowner-cost-burden-62864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62864>
+- [Homeowner Cost Burden in ZIP Code 62868 (Noble, IL): 28.6% Spend 30% or More](homeowner-cost-burden-62868.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62868>
+- [Homeowner Cost Burden in ZIP Code 62869 (Norris City, IL)](homeowner-cost-burden-62869.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62869>
+- [Homeowner Cost Burden in ZIP Code 62881 (Salem, IL): 13.0% Spend 30% or More](homeowner-cost-burden-62881.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62881>
+- [Homeowner Cost Burden in ZIP Code 62884 (Sesser, IL): 7.7% Spend 30% or More](homeowner-cost-burden-62884.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62884>
+- [Homeowner Cost Burden in ZIP Code 62895 (Wayne City, IL)](homeowner-cost-burden-62895.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62895>
+- [Homeowner Cost Burden in ZIP Code 62896 (West Frankfort, IL)](homeowner-cost-burden-62896.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62896>
+- [Homeowner Cost Burden in ZIP Code 62898 (Woodlawn, IL)](homeowner-cost-burden-62898.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62898>
+- [Homeowner Cost Burden in ZIP Code 62902 (Carbondale, IL)](homeowner-cost-burden-62902.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62902>
+- [Homeowner Cost Burden in ZIP Code 62906 (Anna, IL): 19.7% Spend 30% or More](homeowner-cost-burden-62906.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62906>
+- [Homeowner Cost Burden in ZIP Code 62910 (Brookport, IL)](homeowner-cost-burden-62910.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62910>
+- [Homeowner Cost Burden in ZIP Code 62918 (Carterville, IL)](homeowner-cost-burden-62918.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62918>
+- [Homeowner Cost Burden in ZIP Code 62924 (De Soto, IL): 12.7% Spend 30% or More](homeowner-cost-burden-62924.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62924>
+- [Homeowner Cost Burden in ZIP Code 62926 (Dongola, IL): 23.1% Spend 30% or More](homeowner-cost-burden-62926.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62926>
+- [Homeowner Cost Burden in ZIP Code 62930 (Eldorado, IL)](homeowner-cost-burden-62930.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62930>
+- [Homeowner Cost Burden in ZIP Code 62938 (Golconda, IL)](homeowner-cost-burden-62938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62938>
+- [Homeowner Cost Burden in ZIP Code 62939 (Goreville, IL)](homeowner-cost-burden-62939.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62939>
+- [Homeowner Cost Burden in ZIP Code 62948 (Herrin, IL): 11.5% Spend 30% or More](homeowner-cost-burden-62948.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62948>
+- [Homeowner Cost Burden in ZIP Code 62952 (Jonesboro, IL)](homeowner-cost-burden-62952.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62952>
+- [Homeowner Cost Burden in ZIP Code 62960 (Metropolis, IL)](homeowner-cost-burden-62960.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62960>
+- [Homeowner Cost Burden in ZIP Code 62966 (Murphysboro, IL)](homeowner-cost-burden-62966.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62966>
+- [Homeowner Cost Burden in ZIP Code 62983 (Royalton, IL)](homeowner-cost-burden-62983.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62983>
+- [Homeowner Cost Burden in ZIP Code 62995 (Vienna, IL): 17.1% Spend 30% or More](homeowner-cost-burden-62995.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/62995>
+- [Homeowner Cost Burden in ZIP Code 63005 (Chesterfield, MO)](homeowner-cost-burden-63005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63005>
+- [Homeowner Cost Burden in ZIP Code 63015 (Catawissa, MO)](homeowner-cost-burden-63015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63015>
+- [Homeowner Cost Burden in ZIP Code 63017 (Chesterfield, MO)](homeowner-cost-burden-63017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63017>
+- [Homeowner Cost Burden in ZIP Code 63019 (Crystal City, MO)](homeowner-cost-burden-63019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63019>
+- [Homeowner Cost Burden in ZIP Code 63021 (Ballwin, MO): 17.0% Spend 30% or More](homeowner-cost-burden-63021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63021>
+- [Homeowner Cost Burden in ZIP Code 63025 (Eureka, MO): 18.6% Spend 30% or More](homeowner-cost-burden-63025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63025>
+- [Homeowner Cost Burden in ZIP Code 63031 (Florissant, MO)](homeowner-cost-burden-63031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63031>
+- [Homeowner Cost Burden in ZIP Code 63033 (Florissant, MO)](homeowner-cost-burden-63033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63033>
+- [Homeowner Cost Burden in ZIP Code 63034 (Florissant, MO)](homeowner-cost-burden-63034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63034>
+- [Homeowner Cost Burden in ZIP Code 63037 (Gerald, MO): 26.3% Spend 30% or More](homeowner-cost-burden-63037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63037>
+- [Homeowner Cost Burden in ZIP Code 63040 (Grover, MO): 16.1% Spend 30% or More](homeowner-cost-burden-63040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63040>
+- [Homeowner Cost Burden in ZIP Code 63042 (Hazelwood, MO)](homeowner-cost-burden-63042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63042>
+- [Homeowner Cost Burden in ZIP Code 63044 (Bridgeton, MO)](homeowner-cost-burden-63044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63044>
+- [Homeowner Cost Burden in ZIP Code 63049 (High Ridge, MO)](homeowner-cost-burden-63049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63049>
+- [Homeowner Cost Burden in ZIP Code 63052 (Imperial, MO)](homeowner-cost-burden-63052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63052>
+- [Homeowner Cost Burden in ZIP Code 63055 (Labadie, MO): 17.0% Spend 30% or More](homeowner-cost-burden-63055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63055>
+- [Homeowner Cost Burden in ZIP Code 63056 (Leslie, MO): 21.3% Spend 30% or More](homeowner-cost-burden-63056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63056>
+- [Homeowner Cost Burden in ZIP Code 63060 (Lonedell, MO)](homeowner-cost-burden-63060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63060>
+- [Homeowner Cost Burden in ZIP Code 63069 (Pacific, MO): 18.7% Spend 30% or More](homeowner-cost-burden-63069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63069>
+- [Homeowner Cost Burden in ZIP Code 63070 (Pevely, MO): 23.9% Spend 30% or More](homeowner-cost-burden-63070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63070>
+- [Homeowner Cost Burden in ZIP Code 63074 (Saint Ann, MO)](homeowner-cost-burden-63074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63074>
+- [Homeowner Cost Burden in ZIP Code 63080 (Sullivan, MO)](homeowner-cost-burden-63080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63080>
+- [Homeowner Cost Burden in ZIP Code 63089 (Villa Ridge, MO)](homeowner-cost-burden-63089.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63089>
+- [Homeowner Cost Burden in ZIP Code 63090 (Washington, MO)](homeowner-cost-burden-63090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63090>
+- [Homeowner Cost Burden in ZIP Code 63091 (Rosebud, MO): 11.4% Spend 30% or More](homeowner-cost-burden-63091.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63091>
+- [Homeowner Cost Burden in ZIP Code 63101 (Saint Louis, MO)](homeowner-cost-burden-63101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63101>
+- [Homeowner Cost Burden in ZIP Code 63104 (Saint Louis, MO)](homeowner-cost-burden-63104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63104>
+- [Homeowner Cost Burden in ZIP Code 63105 (Saint Louis, MO)](homeowner-cost-burden-63105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63105>
+- [Homeowner Cost Burden in ZIP Code 63108 (Saint Louis, MO)](homeowner-cost-burden-63108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63108>
+- [Homeowner Cost Burden in ZIP Code 63109 (Saint Louis, MO)](homeowner-cost-burden-63109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63109>
+- [Homeowner Cost Burden in ZIP Code 63111 (Saint Louis, MO)](homeowner-cost-burden-63111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63111>
+- [Homeowner Cost Burden in ZIP Code 63114 (Saint Louis, MO)](homeowner-cost-burden-63114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63114>
+- [Homeowner Cost Burden in ZIP Code 63115 (Saint Louis, MO)](homeowner-cost-burden-63115.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63115>
+- [Homeowner Cost Burden in ZIP Code 63116 (Saint Louis, MO)](homeowner-cost-burden-63116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63116>
+- [Homeowner Cost Burden in ZIP Code 63117 (Saint Louis, MO)](homeowner-cost-burden-63117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63117>
+- [Homeowner Cost Burden in ZIP Code 63119 (Saint Louis, MO)](homeowner-cost-burden-63119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63119>
+- [Homeowner Cost Burden in ZIP Code 63120 (Saint Louis, MO)](homeowner-cost-burden-63120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63120>
+- [Homeowner Cost Burden in ZIP Code 63121 (Saint Louis, MO)](homeowner-cost-burden-63121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63121>
+- [Homeowner Cost Burden in ZIP Code 63126 (Saint Louis, MO)](homeowner-cost-burden-63126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63126>
+- [Homeowner Cost Burden in ZIP Code 63127 (Saint Louis, MO)](homeowner-cost-burden-63127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63127>
+- [Homeowner Cost Burden in ZIP Code 63128 (Saint Louis, MO)](homeowner-cost-burden-63128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63128>
+- [Homeowner Cost Burden in ZIP Code 63129 (Saint Louis, MO)](homeowner-cost-burden-63129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63129>
+- [Homeowner Cost Burden in ZIP Code 63130 (Saint Louis, MO)](homeowner-cost-burden-63130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63130>
+- [Homeowner Cost Burden in ZIP Code 63132 (Saint Louis, MO)](homeowner-cost-burden-63132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63132>
+- [Homeowner Cost Burden in ZIP Code 63134 (Saint Louis, MO)](homeowner-cost-burden-63134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63134>
+- [Homeowner Cost Burden in ZIP Code 63136 (Saint Louis, MO)](homeowner-cost-burden-63136.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63136>
+- [Homeowner Cost Burden in ZIP Code 63138 (Saint Louis, MO)](homeowner-cost-burden-63138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63138>
+- [Homeowner Cost Burden in ZIP Code 63139 (Saint Louis, MO)](homeowner-cost-burden-63139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63139>
+- [Homeowner Cost Burden in ZIP Code 63141 (Saint Louis, MO)](homeowner-cost-burden-63141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63141>
+- [Homeowner Cost Burden in ZIP Code 63144 (Saint Louis, MO)](homeowner-cost-burden-63144.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63144>
+- [Homeowner Cost Burden in ZIP Code 63146 (Saint Louis, MO)](homeowner-cost-burden-63146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63146>
+- [Homeowner Cost Burden in ZIP Code 63147 (Saint Louis, MO)](homeowner-cost-burden-63147.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63147>
+- [Homeowner Cost Burden in ZIP Code 63301 (Saint Charles, MO)](homeowner-cost-burden-63301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63301>
+- [Homeowner Cost Burden in ZIP Code 63304 (Saint Charles, MO)](homeowner-cost-burden-63304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63304>
+- [Homeowner Cost Burden in ZIP Code 63334 (Bowling Green, MO)](homeowner-cost-burden-63334.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63334>
+- [Homeowner Cost Burden in ZIP Code 63343 (Elsberry, MO)](homeowner-cost-burden-63343.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63343>
+- [Homeowner Cost Burden in ZIP Code 63349 (Hawk Point, MO)](homeowner-cost-burden-63349.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63349>
+- [Homeowner Cost Burden in ZIP Code 63353 (Louisiana, MO)](homeowner-cost-burden-63353.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63353>
+- [Homeowner Cost Burden in ZIP Code 63357 (Marthasville, MO)](homeowner-cost-burden-63357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63357>
+- [Homeowner Cost Burden in ZIP Code 63361 (Montgomery City, MO)](homeowner-cost-burden-63361.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63361>
+- [Homeowner Cost Burden in ZIP Code 63362 (Moscow Mills, MO)](homeowner-cost-burden-63362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63362>
+- [Homeowner Cost Burden in ZIP Code 63366 (O Fallon, MO)](homeowner-cost-burden-63366.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63366>
+- [Homeowner Cost Burden in ZIP Code 63376 (Saint Peters, MO)](homeowner-cost-burden-63376.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63376>
+- [Homeowner Cost Burden in ZIP Code 63377 (Silex, MO): 11.4% Spend 30% or More](homeowner-cost-burden-63377.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63377>
+- [Homeowner Cost Burden in ZIP Code 63379 (Troy, MO): 16.5% Spend 30% or More](homeowner-cost-burden-63379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63379>
+- [Homeowner Cost Burden in ZIP Code 63383 (Warrenton, MO)](homeowner-cost-burden-63383.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63383>
+- [Homeowner Cost Burden in ZIP Code 63385 (Wentzville, MO)](homeowner-cost-burden-63385.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63385>
+- [Homeowner Cost Burden in ZIP Code 63390 (Wright City, MO)](homeowner-cost-burden-63390.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63390>
+- [Homeowner Cost Burden in ZIP Code 63401 (Hannibal, MO)](homeowner-cost-burden-63401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63401>
+- [Homeowner Cost Burden in ZIP Code 63435 (Canton, MO): 22.2% Spend 30% or More](homeowner-cost-burden-63435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63435>
+- [Homeowner Cost Burden in ZIP Code 63456 (Monroe City, MO)](homeowner-cost-burden-63456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63456>
+- [Homeowner Cost Burden in ZIP Code 63459 (New London, MO)](homeowner-cost-burden-63459.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63459>
+- [Homeowner Cost Burden in ZIP Code 63468 (Shelbina, MO)](homeowner-cost-burden-63468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63468>
+- [Homeowner Cost Burden in ZIP Code 63537 (Edina, MO): 17.9% Spend 30% or More](homeowner-cost-burden-63537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63537>
+- [Homeowner Cost Burden in ZIP Code 63555 (Memphis, MO): 12.6% Spend 30% or More](homeowner-cost-burden-63555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63555>
+- [Homeowner Cost Burden in ZIP Code 63556 (Milan, MO): 18.0% Spend 30% or More](homeowner-cost-burden-63556.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63556>
+- [Homeowner Cost Burden in ZIP Code 63565 (Unionville, MO)](homeowner-cost-burden-63565.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63565>
+- [Homeowner Cost Burden in ZIP Code 63621 (Arcadia, MO): 8.7% Spend 30% or More](homeowner-cost-burden-63621.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63621>
+- [Homeowner Cost Burden in ZIP Code 63624 (Bismarck, MO)](homeowner-cost-burden-63624.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63624>
+- [Homeowner Cost Burden in ZIP Code 63628 (Bonne Terre, MO)](homeowner-cost-burden-63628.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63628>
+- [Homeowner Cost Burden in ZIP Code 63638 (Ellington, MO)](homeowner-cost-burden-63638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63638>
+- [Homeowner Cost Burden in ZIP Code 63640 (Farmington, MO)](homeowner-cost-burden-63640.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63640>
+- [Homeowner Cost Burden in ZIP Code 63650 (Ironton, MO): 19.5% Spend 30% or More](homeowner-cost-burden-63650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63650>
+- [Homeowner Cost Burden in ZIP Code 63660 (Mineral Point, MO)](homeowner-cost-burden-63660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63660>
+- [Homeowner Cost Burden in ZIP Code 63664 (Potosi, MO): 13.5% Spend 30% or More](homeowner-cost-burden-63664.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63664>
+- [Homeowner Cost Burden in ZIP Code 63673 (Saint Mary, MO)](homeowner-cost-burden-63673.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63673>
+- [Homeowner Cost Burden in ZIP Code 63701 (Cape Girardeau, MO)](homeowner-cost-burden-63701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63701>
+- [Homeowner Cost Burden in ZIP Code 63703 (Cape Girardeau, MO)](homeowner-cost-burden-63703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63703>
+- [Homeowner Cost Burden in ZIP Code 63736 (Benton, MO): 17.7% Spend 30% or More](homeowner-cost-burden-63736.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63736>
+- [Homeowner Cost Burden in ZIP Code 63755 (Jackson, MO): 17.6% Spend 30% or More](homeowner-cost-burden-63755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63755>
+- [Homeowner Cost Burden in ZIP Code 63764 (Marble Hill, MO)](homeowner-cost-burden-63764.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63764>
+- [Homeowner Cost Burden in ZIP Code 63775 (Perryville, MO)](homeowner-cost-burden-63775.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63775>
+- [Homeowner Cost Burden in ZIP Code 63780 (Scott City, MO)](homeowner-cost-burden-63780.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63780>
+- [Homeowner Cost Burden in ZIP Code 63781 (Sedgewickville, MO)](homeowner-cost-burden-63781.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63781>
+- [Homeowner Cost Burden in ZIP Code 63822 (Bernie, MO): 11.2% Spend 30% or More](homeowner-cost-burden-63822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63822>
+- [Homeowner Cost Burden in ZIP Code 63825 (Bloomfield, MO)](homeowner-cost-burden-63825.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63825>
+- [Homeowner Cost Burden in ZIP Code 63834 (Charleston, MO)](homeowner-cost-burden-63834.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63834>
+- [Homeowner Cost Burden in ZIP Code 63845 (East Prairie, MO)](homeowner-cost-burden-63845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63845>
+- [Homeowner Cost Burden in ZIP Code 63863 (Malden, MO): 9.0% Spend 30% or More](homeowner-cost-burden-63863.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63863>
+- [Homeowner Cost Burden in ZIP Code 63869 (New Madrid, MO)](homeowner-cost-burden-63869.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63869>
+- [Homeowner Cost Burden in ZIP Code 63873 (Portageville, MO)](homeowner-cost-burden-63873.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63873>
+- [Homeowner Cost Burden in ZIP Code 63933 (Campbell, MO)](homeowner-cost-burden-63933.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63933>
+- [Homeowner Cost Burden in ZIP Code 63935 (Doniphan, MO)](homeowner-cost-burden-63935.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63935>
+- [Homeowner Cost Burden in ZIP Code 63957 (Piedmont, MO)](homeowner-cost-burden-63957.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63957>
+- [Homeowner Cost Burden in ZIP Code 63965 (Van Buren, MO)](homeowner-cost-burden-63965.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63965>
+- [Homeowner Cost Burden in ZIP Code 64011 (Bates City, MO)](homeowner-cost-burden-64011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64011>
+- [Homeowner Cost Burden in ZIP Code 64014 (Blue Springs, MO)](homeowner-cost-burden-64014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64014>
+- [Homeowner Cost Burden in ZIP Code 64015 (Blue Springs, MO)](homeowner-cost-burden-64015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64015>
+- [Homeowner Cost Burden in ZIP Code 64016 (Buckner, MO): 16.3% Spend 30% or More](homeowner-cost-burden-64016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64016>
+- [Homeowner Cost Burden in ZIP Code 64019 (Centerview, MO)](homeowner-cost-burden-64019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64019>
+- [Homeowner Cost Burden in ZIP Code 64024 (Excelsior Springs, MO)](homeowner-cost-burden-64024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64024>
+- [Homeowner Cost Burden in ZIP Code 64029 (Grain Valley, MO)](homeowner-cost-burden-64029.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64029>
+- [Homeowner Cost Burden in ZIP Code 64037 (Higginsville, MO)](homeowner-cost-burden-64037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64037>
+- [Homeowner Cost Burden in ZIP Code 64048 (Holt, MO): 21.0% Spend 30% or More](homeowner-cost-burden-64048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64048>
+- [Homeowner Cost Burden in ZIP Code 64054 (Independence, MO)](homeowner-cost-burden-64054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64054>
+- [Homeowner Cost Burden in ZIP Code 64055 (Independence, MO)](homeowner-cost-burden-64055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64055>
+- [Homeowner Cost Burden in ZIP Code 64056 (Independence, MO)](homeowner-cost-burden-64056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64056>
+- [Homeowner Cost Burden in ZIP Code 64057 (Independence, MO)](homeowner-cost-burden-64057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64057>
+- [Homeowner Cost Burden in ZIP Code 64060 (Kearney, MO): 13.1% Spend 30% or More](homeowner-cost-burden-64060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64060>
+- [Homeowner Cost Burden in ZIP Code 64061 (Kingsville, MO)](homeowner-cost-burden-64061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64061>
+- [Homeowner Cost Burden in ZIP Code 64063 (Lees Summit, MO)](homeowner-cost-burden-64063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64063>
+- [Homeowner Cost Burden in ZIP Code 64067 (Lexington, MO)](homeowner-cost-burden-64067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64067>
+- [Homeowner Cost Burden in ZIP Code 64068 (Liberty, MO): 17.4% Spend 30% or More](homeowner-cost-burden-64068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64068>
+- [Homeowner Cost Burden in ZIP Code 64076 (Odessa, MO): 16.2% Spend 30% or More](homeowner-cost-burden-64076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64076>
+- [Homeowner Cost Burden in ZIP Code 64077 (Orrick, MO): 14.0% Spend 30% or More](homeowner-cost-burden-64077.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64077>
+- [Homeowner Cost Burden in ZIP Code 64078 (Peculiar, MO)](homeowner-cost-burden-64078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64078>
+- [Homeowner Cost Burden in ZIP Code 64080 (Pleasant Hill, MO)](homeowner-cost-burden-64080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64080>
+- [Homeowner Cost Burden in ZIP Code 64081 (Lees Summit, MO)](homeowner-cost-burden-64081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64081>
+- [Homeowner Cost Burden in ZIP Code 64082 (Lees Summit, MO)](homeowner-cost-burden-64082.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64082>
+- [Homeowner Cost Burden in ZIP Code 64083 (Raymore, MO): 12.8% Spend 30% or More](homeowner-cost-burden-64083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64083>
+- [Homeowner Cost Burden in ZIP Code 64085 (Richmond, MO)](homeowner-cost-burden-64085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64085>
+- [Homeowner Cost Burden in ZIP Code 64086 (Lees Summit, MO)](homeowner-cost-burden-64086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64086>
+- [Homeowner Cost Burden in ZIP Code 64093 (Warrensburg, MO)](homeowner-cost-burden-64093.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64093>
+- [Homeowner Cost Burden in ZIP Code 64098 (Weston, MO): 26.4% Spend 30% or More](homeowner-cost-burden-64098.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64098>
+- [Homeowner Cost Burden in ZIP Code 64108 (Kansas City, MO)](homeowner-cost-burden-64108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64108>
+- [Homeowner Cost Burden in ZIP Code 64109 (Kansas City, MO)](homeowner-cost-burden-64109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64109>
+- [Homeowner Cost Burden in ZIP Code 64110 (Kansas City, MO)](homeowner-cost-burden-64110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64110>
+- [Homeowner Cost Burden in ZIP Code 64112 (Kansas City, MO)](homeowner-cost-burden-64112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64112>
+- [Homeowner Cost Burden in ZIP Code 64113 (Kansas City, MO)](homeowner-cost-burden-64113.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64113>
+- [Homeowner Cost Burden in ZIP Code 64114 (Kansas City, MO)](homeowner-cost-burden-64114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64114>
+- [Homeowner Cost Burden in ZIP Code 64117 (Kansas City, MO)](homeowner-cost-burden-64117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64117>
+- [Homeowner Cost Burden in ZIP Code 64119 (Kansas City, MO)](homeowner-cost-burden-64119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64119>
+- [Homeowner Cost Burden in ZIP Code 64124 (Kansas City, MO)](homeowner-cost-burden-64124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64124>
+- [Homeowner Cost Burden in ZIP Code 64128 (Kansas City, MO)](homeowner-cost-burden-64128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64128>
+- [Homeowner Cost Burden in ZIP Code 64129 (Kansas City, MO)](homeowner-cost-burden-64129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64129>
+- [Homeowner Cost Burden in ZIP Code 64130 (Kansas City, MO)](homeowner-cost-burden-64130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64130>
+- [Homeowner Cost Burden in ZIP Code 64132 (Kansas City, MO)](homeowner-cost-burden-64132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64132>
+- [Homeowner Cost Burden in ZIP Code 64133 (Kansas City, MO)](homeowner-cost-burden-64133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64133>
+- [Homeowner Cost Burden in ZIP Code 64137 (Kansas City, MO)](homeowner-cost-burden-64137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64137>
+- [Homeowner Cost Burden in ZIP Code 64145 (Kansas City, MO)](homeowner-cost-burden-64145.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64145>
+- [Homeowner Cost Burden in ZIP Code 64150 (Riverside, MO)](homeowner-cost-burden-64150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64150>
+- [Homeowner Cost Burden in ZIP Code 64152 (Kansas City, MO)](homeowner-cost-burden-64152.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64152>
+- [Homeowner Cost Burden in ZIP Code 64155 (Kansas City, MO)](homeowner-cost-burden-64155.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64155>
+- [Homeowner Cost Burden in ZIP Code 64156 (Kansas City, MO)](homeowner-cost-burden-64156.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64156>
+- [Homeowner Cost Burden in ZIP Code 64157 (Kansas City, MO)](homeowner-cost-burden-64157.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64157>
+- [Homeowner Cost Burden in ZIP Code 64158 (Kansas City, MO)](homeowner-cost-burden-64158.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64158>
+- [Homeowner Cost Burden in ZIP Code 64401 (Agency, MO): 16.8% Spend 30% or More](homeowner-cost-burden-64401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64401>
+- [Homeowner Cost Burden in ZIP Code 64424 (Bethany, MO): 12.9% Spend 30% or More](homeowner-cost-burden-64424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64424>
+- [Homeowner Cost Burden in ZIP Code 64429 (Cameron, MO): 15.5% Spend 30% or More](homeowner-cost-burden-64429.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64429>
+- [Homeowner Cost Burden in ZIP Code 64454 (Gower, MO): 28.8% Spend 30% or More](homeowner-cost-burden-64454.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64454>
+- [Homeowner Cost Burden in ZIP Code 64468 (Maryville, MO)](homeowner-cost-burden-64468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64468>
+- [Homeowner Cost Burden in ZIP Code 64482 (Rock Port, MO)](homeowner-cost-burden-64482.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64482>
+- [Homeowner Cost Burden in ZIP Code 64485 (Savannah, MO)](homeowner-cost-burden-64485.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64485>
+- [Homeowner Cost Burden in ZIP Code 64489 (Stanberry, MO)](homeowner-cost-burden-64489.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64489>
+- [Homeowner Cost Burden in ZIP Code 64491 (Tarkio, MO): 13.9% Spend 30% or More](homeowner-cost-burden-64491.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64491>
+- [Homeowner Cost Burden in ZIP Code 64492 (Trimble, MO): 38.8% Spend 30% or More](homeowner-cost-burden-64492.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64492>
+- [Homeowner Cost Burden in ZIP Code 64503 (Saint Joseph, MO)](homeowner-cost-burden-64503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64503>
+- [Homeowner Cost Burden in ZIP Code 64505 (Saint Joseph, MO)](homeowner-cost-burden-64505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64505>
+- [Homeowner Cost Burden in ZIP Code 64601 (Chillicothe, MO)](homeowner-cost-burden-64601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64601>
+- [Homeowner Cost Burden in ZIP Code 64624 (Braymer, MO): 15.6% Spend 30% or More](homeowner-cost-burden-64624.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64624>
+- [Homeowner Cost Burden in ZIP Code 64628 (Brookfield, MO)](homeowner-cost-burden-64628.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64628>
+- [Homeowner Cost Burden in ZIP Code 64640 (Gallatin, MO)](homeowner-cost-burden-64640.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64640>
+- [Homeowner Cost Burden in ZIP Code 64644 (Hamilton, MO)](homeowner-cost-burden-64644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64644>
+- [Homeowner Cost Burden in ZIP Code 64658 (Marceline, MO)](homeowner-cost-burden-64658.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64658>
+- [Homeowner Cost Burden in ZIP Code 64673 (Princeton, MO)](homeowner-cost-burden-64673.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64673>
+- [Homeowner Cost Burden in ZIP Code 64720 (Adrian, MO): 19.0% Spend 30% or More](homeowner-cost-burden-64720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64720>
+- [Homeowner Cost Burden in ZIP Code 64724 (Appleton City, MO)](homeowner-cost-burden-64724.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64724>
+- [Homeowner Cost Burden in ZIP Code 64725 (Archie, MO): 17.1% Spend 30% or More](homeowner-cost-burden-64725.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64725>
+- [Homeowner Cost Burden in ZIP Code 64734 (Cleveland, MO)](homeowner-cost-burden-64734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64734>
+- [Homeowner Cost Burden in ZIP Code 64735 (Clinton, MO): 14.4% Spend 30% or More](homeowner-cost-burden-64735.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64735>
+- [Homeowner Cost Burden in ZIP Code 64742 (Drexel, MO): 19.9% Spend 30% or More](homeowner-cost-burden-64742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64742>
+- [Homeowner Cost Burden in ZIP Code 64746 (Freeman, MO): 18.3% Spend 30% or More](homeowner-cost-burden-64746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64746>
+- [Homeowner Cost Burden in ZIP Code 64759 (Lamar, MO): 11.5% Spend 30% or More](homeowner-cost-burden-64759.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64759>
+- [Homeowner Cost Burden in ZIP Code 64772 (Nevada, MO): 18.7% Spend 30% or More](homeowner-cost-burden-64772.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64772>
+- [Homeowner Cost Burden in ZIP Code 64776 (Osceola, MO): 21.3% Spend 30% or More](homeowner-cost-burden-64776.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64776>
+- [Homeowner Cost Burden in ZIP Code 64801 (Joplin, MO): 12.2% Spend 30% or More](homeowner-cost-burden-64801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64801>
+- [Homeowner Cost Burden in ZIP Code 64804 (Joplin, MO): 20.0% Spend 30% or More](homeowner-cost-burden-64804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64804>
+- [Homeowner Cost Burden in ZIP Code 64831 (Anderson, MO)](homeowner-cost-burden-64831.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64831>
+- [Homeowner Cost Burden in ZIP Code 64834 (Carl Junction, MO)](homeowner-cost-burden-64834.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64834>
+- [Homeowner Cost Burden in ZIP Code 64836 (Carthage, MO)](homeowner-cost-burden-64836.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64836>
+- [Homeowner Cost Burden in ZIP Code 64840 (Diamond, MO): 14.9% Spend 30% or More](homeowner-cost-burden-64840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64840>
+- [Homeowner Cost Burden in ZIP Code 64844 (Granby, MO): 16.0% Spend 30% or More](homeowner-cost-burden-64844.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64844>
+- [Homeowner Cost Burden in ZIP Code 64856 (Pineville, MO)](homeowner-cost-burden-64856.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64856>
+- [Homeowner Cost Burden in ZIP Code 64862 (Sarcoxie, MO)](homeowner-cost-burden-64862.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64862>
+- [Homeowner Cost Burden in ZIP Code 64865 (Seneca, MO): 19.1% Spend 30% or More](homeowner-cost-burden-64865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64865>
+- [Homeowner Cost Burden in ZIP Code 65010 (Ashland, MO): 13.1% Spend 30% or More](homeowner-cost-burden-65010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65010>
+- [Homeowner Cost Burden in ZIP Code 65011 (Barnett, MO): 29.7% Spend 30% or More](homeowner-cost-burden-65011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65011>
+- [Homeowner Cost Burden in ZIP Code 65014 (Bland, MO): 22.1% Spend 30% or More](homeowner-cost-burden-65014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65014>
+- [Homeowner Cost Burden in ZIP Code 65020 (Camdenton, MO)](homeowner-cost-burden-65020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65020>
+- [Homeowner Cost Burden in ZIP Code 65035 (Freeburg, MO): 9.7% Spend 30% or More](homeowner-cost-burden-65035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65035>
+- [Homeowner Cost Burden in ZIP Code 65037 (Gravois Mills, MO)](homeowner-cost-burden-65037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65037>
+- [Homeowner Cost Burden in ZIP Code 65039 (Hartsburg, MO)](homeowner-cost-burden-65039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65039>
+- [Homeowner Cost Burden in ZIP Code 65043 (Holts Summit, MO)](homeowner-cost-burden-65043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65043>
+- [Homeowner Cost Burden in ZIP Code 65049 (Lake Ozark, MO)](homeowner-cost-burden-65049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65049>
+- [Homeowner Cost Burden in ZIP Code 65052 (Linn Creek, MO)](homeowner-cost-burden-65052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65052>
+- [Homeowner Cost Burden in ZIP Code 65058 (Meta, MO): 10.4% Spend 30% or More](homeowner-cost-burden-65058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65058>
+- [Homeowner Cost Burden in ZIP Code 65066 (Owensville, MO)](homeowner-cost-burden-65066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65066>
+- [Homeowner Cost Burden in ZIP Code 65072 (Rocky Mount, MO)](homeowner-cost-burden-65072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65072>
+- [Homeowner Cost Burden in ZIP Code 65074 (Russellville, MO)](homeowner-cost-burden-65074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65074>
+- [Homeowner Cost Burden in ZIP Code 65079 (Sunrise Beach, MO)](homeowner-cost-burden-65079.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65079>
+- [Homeowner Cost Burden in ZIP Code 65081 (Tipton, MO): 20.5% Spend 30% or More](homeowner-cost-burden-65081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65081>
+- [Homeowner Cost Burden in ZIP Code 65101 (Jefferson City, MO)](homeowner-cost-burden-65101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65101>
+- [Homeowner Cost Burden in ZIP Code 65109 (Jefferson City, MO)](homeowner-cost-burden-65109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65109>
+- [Homeowner Cost Burden in ZIP Code 65203 (Columbia, MO)](homeowner-cost-burden-65203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65203>
+- [Homeowner Cost Burden in ZIP Code 65231 (Auxvasse, MO)](homeowner-cost-burden-65231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65231>
+- [Homeowner Cost Burden in ZIP Code 65239 (Cairo, MO): 17.1% Spend 30% or More](homeowner-cost-burden-65239.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65239>
+- [Homeowner Cost Burden in ZIP Code 65248 (Fayette, MO): 18.8% Spend 30% or More](homeowner-cost-burden-65248.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65248>
+- [Homeowner Cost Burden in ZIP Code 65251 (Fulton, MO): 16.4% Spend 30% or More](homeowner-cost-burden-65251.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65251>
+- [Homeowner Cost Burden in ZIP Code 65254 (Glasgow, MO): 15.0% Spend 30% or More](homeowner-cost-burden-65254.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65254>
+- [Homeowner Cost Burden in ZIP Code 65255 (Hallsville, MO)](homeowner-cost-burden-65255.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65255>
+- [Homeowner Cost Burden in ZIP Code 65259 (Huntsville, MO)](homeowner-cost-burden-65259.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65259>
+- [Homeowner Cost Burden in ZIP Code 65265 (Mexico, MO): 11.8% Spend 30% or More](homeowner-cost-burden-65265.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65265>
+- [Homeowner Cost Burden in ZIP Code 65274 (New Franklin, MO)](homeowner-cost-burden-65274.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65274>
+- [Homeowner Cost Burden in ZIP Code 65276 (Pilot Grove, MO)](homeowner-cost-burden-65276.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65276>
+- [Homeowner Cost Burden in ZIP Code 65284 (Sturgeon, MO): 7.7% Spend 30% or More](homeowner-cost-burden-65284.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65284>
+- [Homeowner Cost Burden in ZIP Code 65301 (Sedalia, MO): 16.6% Spend 30% or More](homeowner-cost-burden-65301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65301>
+- [Homeowner Cost Burden in ZIP Code 65325 (Cole Camp, MO)](homeowner-cost-burden-65325.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65325>
+- [Homeowner Cost Burden in ZIP Code 65326 (Edwards, MO): 27.2% Spend 30% or More](homeowner-cost-burden-65326.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65326>
+- [Homeowner Cost Burden in ZIP Code 65336 (Knob Noster, MO)](homeowner-cost-burden-65336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65336>
+- [Homeowner Cost Burden in ZIP Code 65337 (La Monte, MO)](homeowner-cost-burden-65337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65337>
+- [Homeowner Cost Burden in ZIP Code 65340 (Marshall, MO)](homeowner-cost-burden-65340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65340>
+- [Homeowner Cost Burden in ZIP Code 65351 (Sweet Springs, MO)](homeowner-cost-burden-65351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65351>
+- [Homeowner Cost Burden in ZIP Code 65401 (Rolla, MO): 11.7% Spend 30% or More](homeowner-cost-burden-65401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65401>
+- [Homeowner Cost Burden in ZIP Code 65438 (Birch Tree, MO)](homeowner-cost-burden-65438.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65438>
+- [Homeowner Cost Burden in ZIP Code 65441 (Bourbon, MO): 25.4% Spend 30% or More](homeowner-cost-burden-65441.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65441>
+- [Homeowner Cost Burden in ZIP Code 65452 (Crocker, MO): 20.3% Spend 30% or More](homeowner-cost-burden-65452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65452>
+- [Homeowner Cost Burden in ZIP Code 65459 (Dixon, MO): 17.4% Spend 30% or More](homeowner-cost-burden-65459.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65459>
+- [Homeowner Cost Burden in ZIP Code 65483 (Houston, MO): 26.4% Spend 30% or More](homeowner-cost-burden-65483.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65483>
+- [Homeowner Cost Burden in ZIP Code 65535 (Leasburg, MO)](homeowner-cost-burden-65535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65535>
+- [Homeowner Cost Burden in ZIP Code 65536 (Lebanon, MO): 17.2% Spend 30% or More](homeowner-cost-burden-65536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65536>
+- [Homeowner Cost Burden in ZIP Code 65548 (Mountain View, MO)](homeowner-cost-burden-65548.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65548>
+- [Homeowner Cost Burden in ZIP Code 65556 (Richland, MO)](homeowner-cost-burden-65556.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65556>
+- [Homeowner Cost Burden in ZIP Code 65559 (Saint James, MO)](homeowner-cost-burden-65559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65559>
+- [Homeowner Cost Burden in ZIP Code 65560 (Salem, MO): 12.7% Spend 30% or More](homeowner-cost-burden-65560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65560>
+- [Homeowner Cost Burden in ZIP Code 65583 (Waynesville, MO)](homeowner-cost-burden-65583.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65583>
+- [Homeowner Cost Burden in ZIP Code 65584 (Saint Robert, MO)](homeowner-cost-burden-65584.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65584>
+- [Homeowner Cost Burden in ZIP Code 65590 (Long Lane, MO)](homeowner-cost-burden-65590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65590>
+- [Homeowner Cost Burden in ZIP Code 65605 (Aurora, MO): 22.6% Spend 30% or More](homeowner-cost-burden-65605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65605>
+- [Homeowner Cost Burden in ZIP Code 65610 (Billings, MO)](homeowner-cost-burden-65610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65610>
+- [Homeowner Cost Burden in ZIP Code 65611 (Blue Eye, MO)](homeowner-cost-burden-65611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65611>
+- [Homeowner Cost Burden in ZIP Code 65612 (Bois D Arc, MO)](homeowner-cost-burden-65612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65612>
+- [Homeowner Cost Burden in ZIP Code 65616 (Branson, MO): 21.6% Spend 30% or More](homeowner-cost-burden-65616.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65616>
+- [Homeowner Cost Burden in ZIP Code 65617 (Brighton, MO): 5.0% Spend 30% or More](homeowner-cost-burden-65617.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65617>
+- [Homeowner Cost Burden in ZIP Code 65619 (Brookline, MO)](homeowner-cost-burden-65619.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65619>
+- [Homeowner Cost Burden in ZIP Code 65624 (Cape Fair, MO)](homeowner-cost-burden-65624.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65624>
+- [Homeowner Cost Burden in ZIP Code 65631 (Clever, MO): 10.6% Spend 30% or More](homeowner-cost-burden-65631.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65631>
+- [Homeowner Cost Burden in ZIP Code 65644 (Elkland, MO): 12.3% Spend 30% or More](homeowner-cost-burden-65644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65644>
+- [Homeowner Cost Burden in ZIP Code 65646 (Everton, MO): 21.3% Spend 30% or More](homeowner-cost-burden-65646.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65646>
+- [Homeowner Cost Burden in ZIP Code 65647 (Exeter, MO): 18.6% Spend 30% or More](homeowner-cost-burden-65647.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65647>
+- [Homeowner Cost Burden in ZIP Code 65649 (Fair Play, MO)](homeowner-cost-burden-65649.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65649>
+- [Homeowner Cost Burden in ZIP Code 65652 (Fordland, MO)](homeowner-cost-burden-65652.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65652>
+- [Homeowner Cost Burden in ZIP Code 65655 (Gainesville, MO)](homeowner-cost-burden-65655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65655>
+- [Homeowner Cost Burden in ZIP Code 65658 (Golden, MO): 24.2% Spend 30% or More](homeowner-cost-burden-65658.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65658>
+- [Homeowner Cost Burden in ZIP Code 65667 (Hartville, MO)](homeowner-cost-burden-65667.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65667>
+- [Homeowner Cost Burden in ZIP Code 65668 (Hermitage, MO)](homeowner-cost-burden-65668.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65668>
+- [Homeowner Cost Burden in ZIP Code 65669 (Highlandville, MO)](homeowner-cost-burden-65669.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65669>
+- [Homeowner Cost Burden in ZIP Code 65674 (Humansville, MO)](homeowner-cost-burden-65674.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65674>
+- [Homeowner Cost Burden in ZIP Code 65679 (Kirbyville, MO)](homeowner-cost-burden-65679.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65679>
+- [Homeowner Cost Burden in ZIP Code 65682 (Lockwood, MO)](homeowner-cost-burden-65682.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65682>
+- [Homeowner Cost Burden in ZIP Code 65689 (Cabool, MO): 28.8% Spend 30% or More](homeowner-cost-burden-65689.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65689>
+- [Homeowner Cost Burden in ZIP Code 65706 (Marshfield, MO)](homeowner-cost-burden-65706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65706>
+- [Homeowner Cost Burden in ZIP Code 65707 (Miller, MO): 13.7% Spend 30% or More](homeowner-cost-burden-65707.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65707>
+- [Homeowner Cost Burden in ZIP Code 65708 (Monett, MO): 16.7% Spend 30% or More](homeowner-cost-burden-65708.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65708>
+- [Homeowner Cost Burden in ZIP Code 65712 (Mount Vernon, MO)](homeowner-cost-burden-65712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65712>
+- [Homeowner Cost Burden in ZIP Code 65717 (Norwood, MO): 14.5% Spend 30% or More](homeowner-cost-burden-65717.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65717>
+- [Homeowner Cost Burden in ZIP Code 65724 (Pittsburg, MO)](homeowner-cost-burden-65724.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65724>
+- [Homeowner Cost Burden in ZIP Code 65734 (Purdy, MO): 20.7% Spend 30% or More](homeowner-cost-burden-65734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65734>
+- [Homeowner Cost Burden in ZIP Code 65740 (Rockaway Beach, MO)](homeowner-cost-burden-65740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65740>
+- [Homeowner Cost Burden in ZIP Code 65742 (Rogersville, MO)](homeowner-cost-burden-65742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65742>
+- [Homeowner Cost Burden in ZIP Code 65745 (Seligman, MO)](homeowner-cost-burden-65745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65745>
+- [Homeowner Cost Burden in ZIP Code 65747 (Shell Knob, MO)](homeowner-cost-burden-65747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65747>
+- [Homeowner Cost Burden in ZIP Code 65753 (Sparta, MO): 11.3% Spend 30% or More](homeowner-cost-burden-65753.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65753>
+- [Homeowner Cost Burden in ZIP Code 65761 (Theodosia, MO)](homeowner-cost-burden-65761.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65761>
+- [Homeowner Cost Burden in ZIP Code 65769 (Verona, MO): 22.8% Spend 30% or More](homeowner-cost-burden-65769.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65769>
+- [Homeowner Cost Burden in ZIP Code 65775 (West Plains, MO)](homeowner-cost-burden-65775.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65775>
+- [Homeowner Cost Burden in ZIP Code 65781 (Willard, MO): 23.0% Spend 30% or More](homeowner-cost-burden-65781.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65781>
+- [Homeowner Cost Burden in ZIP Code 65785 (Stockton, MO)](homeowner-cost-burden-65785.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65785>
+- [Homeowner Cost Burden in ZIP Code 65786 (Macks Creek, MO)](homeowner-cost-burden-65786.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65786>
+- [Homeowner Cost Burden in ZIP Code 65791 (Thayer, MO): 12.4% Spend 30% or More](homeowner-cost-burden-65791.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65791>
+- [Homeowner Cost Burden in ZIP Code 65793 (Willow Springs, MO)](homeowner-cost-burden-65793.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65793>
+- [Homeowner Cost Burden in ZIP Code 65802 (Springfield, MO)](homeowner-cost-burden-65802.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65802>
+- [Homeowner Cost Burden in ZIP Code 65807 (Springfield, MO)](homeowner-cost-burden-65807.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65807>
+- [Homeowner Cost Burden in ZIP Code 65809 (Springfield, MO)](homeowner-cost-burden-65809.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65809>
+- [Homeowner Cost Burden in ZIP Code 65810 (Springfield, MO)](homeowner-cost-burden-65810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/65810>
+- [Homeowner Cost Burden in ZIP Code 66002 (Atchison, KS)](homeowner-cost-burden-66002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66002>
+- [Homeowner Cost Burden in ZIP Code 66007 (Basehor, KS): 12.4% Spend 30% or More](homeowner-cost-burden-66007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66007>
+- [Homeowner Cost Burden in ZIP Code 66018 (De Soto, KS): 9.1% Spend 30% or More](homeowner-cost-burden-66018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66018>
+- [Homeowner Cost Burden in ZIP Code 66020 (Easton, KS): 17.3% Spend 30% or More](homeowner-cost-burden-66020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66020>
+- [Homeowner Cost Burden in ZIP Code 66021 (Edgerton, KS)](homeowner-cost-burden-66021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66021>
+- [Homeowner Cost Burden in ZIP Code 66030 (Gardner, KS): 22.1% Spend 30% or More](homeowner-cost-burden-66030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66030>
+- [Homeowner Cost Burden in ZIP Code 66032 (Garnett, KS): 19.4% Spend 30% or More](homeowner-cost-burden-66032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66032>
+- [Homeowner Cost Burden in ZIP Code 66040 (Lacygne, KS): 25.4% Spend 30% or More](homeowner-cost-burden-66040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66040>
+- [Homeowner Cost Burden in ZIP Code 66044 (Lawrence, KS)](homeowner-cost-burden-66044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66044>
+- [Homeowner Cost Burden in ZIP Code 66046 (Lawrence, KS)](homeowner-cost-burden-66046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66046>
+- [Homeowner Cost Burden in ZIP Code 66047 (Lawrence, KS)](homeowner-cost-burden-66047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66047>
+- [Homeowner Cost Burden in ZIP Code 66049 (Lawrence, KS)](homeowner-cost-burden-66049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66049>
+- [Homeowner Cost Burden in ZIP Code 66050 (Lecompton, KS)](homeowner-cost-burden-66050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66050>
+- [Homeowner Cost Burden in ZIP Code 66053 (Louisburg, KS)](homeowner-cost-burden-66053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66053>
+- [Homeowner Cost Burden in ZIP Code 66061 (Olathe, KS): 17.4% Spend 30% or More](homeowner-cost-burden-66061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66061>
+- [Homeowner Cost Burden in ZIP Code 66064 (Osawatomie, KS)](homeowner-cost-burden-66064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66064>
+- [Homeowner Cost Burden in ZIP Code 66066 (Oskaloosa, KS)](homeowner-cost-burden-66066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66066>
+- [Homeowner Cost Burden in ZIP Code 66070 (Ozawkie, KS): 18.6% Spend 30% or More](homeowner-cost-burden-66070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66070>
+- [Homeowner Cost Burden in ZIP Code 66075 (Pleasanton, KS)](homeowner-cost-burden-66075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66075>
+- [Homeowner Cost Burden in ZIP Code 66076 (Pomona, KS): 28.1% Spend 30% or More](homeowner-cost-burden-66076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66076>
+- [Homeowner Cost Burden in ZIP Code 66083 (Spring Hill, KS)](homeowner-cost-burden-66083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66083>
+- [Homeowner Cost Burden in ZIP Code 66086 (Tonganoxie, KS)](homeowner-cost-burden-66086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66086>
+- [Homeowner Cost Burden in ZIP Code 66088 (Valley Falls, KS)](homeowner-cost-burden-66088.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66088>
+- [Homeowner Cost Burden in ZIP Code 66101 (Kansas City, KS)](homeowner-cost-burden-66101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66101>
+- [Homeowner Cost Burden in ZIP Code 66102 (Kansas City, KS)](homeowner-cost-burden-66102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66102>
+- [Homeowner Cost Burden in ZIP Code 66103 (Kansas City, KS)](homeowner-cost-burden-66103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66103>
+- [Homeowner Cost Burden in ZIP Code 66104 (Kansas City, KS)](homeowner-cost-burden-66104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66104>
+- [Homeowner Cost Burden in ZIP Code 66105 (Kansas City, KS)](homeowner-cost-burden-66105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66105>
+- [Homeowner Cost Burden in ZIP Code 66106 (Kansas City, KS)](homeowner-cost-burden-66106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66106>
+- [Homeowner Cost Burden in ZIP Code 66111 (Kansas City, KS)](homeowner-cost-burden-66111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66111>
+- [Homeowner Cost Burden in ZIP Code 66112 (Kansas City, KS)](homeowner-cost-burden-66112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66112>
+- [Homeowner Cost Burden in ZIP Code 66202 (Mission, KS): 12.6% Spend 30% or More](homeowner-cost-burden-66202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66202>
+- [Homeowner Cost Burden in ZIP Code 66205 (Mission, KS): 24.3% Spend 30% or More](homeowner-cost-burden-66205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66205>
+- [Homeowner Cost Burden in ZIP Code 66206 (Leawood, KS): 16.5% Spend 30% or More](homeowner-cost-burden-66206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66206>
+- [Homeowner Cost Burden in ZIP Code 66207 (Overland Park, KS)](homeowner-cost-burden-66207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66207>
+- [Homeowner Cost Burden in ZIP Code 66208 (Prairie Village, KS)](homeowner-cost-burden-66208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66208>
+- [Homeowner Cost Burden in ZIP Code 66209 (Leawood, KS): 16.6% Spend 30% or More](homeowner-cost-burden-66209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66209>
+- [Homeowner Cost Burden in ZIP Code 66210 (Overland Park, KS)](homeowner-cost-burden-66210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66210>
+- [Homeowner Cost Burden in ZIP Code 66212 (Overland Park, KS)](homeowner-cost-burden-66212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66212>
+- [Homeowner Cost Burden in ZIP Code 66214 (Overland Park, KS)](homeowner-cost-burden-66214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66214>
+- [Homeowner Cost Burden in ZIP Code 66216 (Shawnee, KS): 18.1% Spend 30% or More](homeowner-cost-burden-66216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66216>
+- [Homeowner Cost Burden in ZIP Code 66217 (Shawnee, KS): 22.6% Spend 30% or More](homeowner-cost-burden-66217.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66217>
+- [Homeowner Cost Burden in ZIP Code 66219 (Lenexa, KS): 16.1% Spend 30% or More](homeowner-cost-burden-66219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66219>
+- [Homeowner Cost Burden in ZIP Code 66220 (Lenexa, KS): 16.7% Spend 30% or More](homeowner-cost-burden-66220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66220>
+- [Homeowner Cost Burden in ZIP Code 66224 (Overland Park, KS)](homeowner-cost-burden-66224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66224>
+- [Homeowner Cost Burden in ZIP Code 66226 (Shawnee, KS): 12.2% Spend 30% or More](homeowner-cost-burden-66226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66226>
+- [Homeowner Cost Burden in ZIP Code 66401 (Alma, KS): 19.9% Spend 30% or More](homeowner-cost-burden-66401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66401>
+- [Homeowner Cost Burden in ZIP Code 66413 (Burlingame, KS)](homeowner-cost-burden-66413.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66413>
+- [Homeowner Cost Burden in ZIP Code 66414 (Carbondale, KS)](homeowner-cost-burden-66414.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66414>
+- [Homeowner Cost Burden in ZIP Code 66434 (Hiawatha, KS)](homeowner-cost-burden-66434.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66434>
+- [Homeowner Cost Burden in ZIP Code 66439 (Horton, KS): 16.2% Spend 30% or More](homeowner-cost-burden-66439.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66439>
+- [Homeowner Cost Burden in ZIP Code 66440 (Hoyt, KS): 16.4% Spend 30% or More](homeowner-cost-burden-66440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66440>
+- [Homeowner Cost Burden in ZIP Code 66441 (Junction City, KS)](homeowner-cost-burden-66441.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66441>
+- [Homeowner Cost Burden in ZIP Code 66502 (Manhattan, KS)](homeowner-cost-burden-66502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66502>
+- [Homeowner Cost Burden in ZIP Code 66503 (Manhattan, KS)](homeowner-cost-burden-66503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66503>
+- [Homeowner Cost Burden in ZIP Code 66508 (Marysville, KS)](homeowner-cost-burden-66508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66508>
+- [Homeowner Cost Burden in ZIP Code 66512 (Meriden, KS): 13.9% Spend 30% or More](homeowner-cost-burden-66512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66512>
+- [Homeowner Cost Burden in ZIP Code 66534 (Sabetha, KS): 11.7% Spend 30% or More](homeowner-cost-burden-66534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66534>
+- [Homeowner Cost Burden in ZIP Code 66535 (Saint George, KS)](homeowner-cost-burden-66535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66535>
+- [Homeowner Cost Burden in ZIP Code 66536 (Saint Marys, KS)](homeowner-cost-burden-66536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66536>
+- [Homeowner Cost Burden in ZIP Code 66539 (Silver Lake, KS)](homeowner-cost-burden-66539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66539>
+- [Homeowner Cost Burden in ZIP Code 66542 (Tecumseh, KS)](homeowner-cost-burden-66542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66542>
+- [Homeowner Cost Burden in ZIP Code 66549 (Westmoreland, KS)](homeowner-cost-burden-66549.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66549>
+- [Homeowner Cost Burden in ZIP Code 66604 (Topeka, KS): 19.4% Spend 30% or More](homeowner-cost-burden-66604.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66604>
+- [Homeowner Cost Burden in ZIP Code 66605 (Topeka, KS): 22.2% Spend 30% or More](homeowner-cost-burden-66605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66605>
+- [Homeowner Cost Burden in ZIP Code 66607 (Topeka, KS): 28.4% Spend 30% or More](homeowner-cost-burden-66607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66607>
+- [Homeowner Cost Burden in ZIP Code 66610 (Topeka, KS): 14.7% Spend 30% or More](homeowner-cost-burden-66610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66610>
+- [Homeowner Cost Burden in ZIP Code 66611 (Topeka, KS): 12.9% Spend 30% or More](homeowner-cost-burden-66611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66611>
+- [Homeowner Cost Burden in ZIP Code 66615 (Topeka, KS): 9.0% Spend 30% or More](homeowner-cost-burden-66615.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66615>
+- [Homeowner Cost Burden in ZIP Code 66617 (Topeka, KS): 16.8% Spend 30% or More](homeowner-cost-burden-66617.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66617>
+- [Homeowner Cost Burden in ZIP Code 66618 (Topeka, KS): 18.4% Spend 30% or More](homeowner-cost-burden-66618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66618>
+- [Homeowner Cost Burden in ZIP Code 66712 (Arma, KS): 15.0% Spend 30% or More](homeowner-cost-burden-66712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66712>
+- [Homeowner Cost Burden in ZIP Code 66720 (Chanute, KS): 14.1% Spend 30% or More](homeowner-cost-burden-66720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66720>
+- [Homeowner Cost Burden in ZIP Code 66736 (Fredonia, KS)](homeowner-cost-burden-66736.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66736>
+- [Homeowner Cost Burden in ZIP Code 66739 (Galena, KS): 9.7% Spend 30% or More](homeowner-cost-burden-66739.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66739>
+- [Homeowner Cost Burden in ZIP Code 66743 (Girard, KS): 20.4% Spend 30% or More](homeowner-cost-burden-66743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66743>
+- [Homeowner Cost Burden in ZIP Code 66749 (Iola, KS): 16.8% Spend 30% or More](homeowner-cost-burden-66749.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66749>
+- [Homeowner Cost Burden in ZIP Code 66757 (Neodesha, KS): 9.9% Spend 30% or More](homeowner-cost-burden-66757.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66757>
+- [Homeowner Cost Burden in ZIP Code 66762 (Pittsburg, KS)](homeowner-cost-burden-66762.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66762>
+- [Homeowner Cost Burden in ZIP Code 66776 (Thayer, KS): 24.8% Spend 30% or More](homeowner-cost-burden-66776.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66776>
+- [Homeowner Cost Burden in ZIP Code 66801 (Emporia, KS): 16.3% Spend 30% or More](homeowner-cost-burden-66801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66801>
+- [Homeowner Cost Burden in ZIP Code 66839 (Burlington, KS)](homeowner-cost-burden-66839.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66839>
+- [Homeowner Cost Burden in ZIP Code 66861 (Marion, KS): 17.0% Spend 30% or More](homeowner-cost-burden-66861.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66861>
+- [Homeowner Cost Burden in ZIP Code 66901 (Concordia, KS)](homeowner-cost-burden-66901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66901>
+- [Homeowner Cost Burden in ZIP Code 66935 (Belleville, KS)](homeowner-cost-burden-66935.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66935>
+- [Homeowner Cost Burden in ZIP Code 66968 (Washington, KS)](homeowner-cost-burden-66968.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66968>
+- [Homeowner Cost Burden in ZIP Code 67001 (Andale, KS): 33.3% Spend 30% or More](homeowner-cost-burden-67001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67001>
+- [Homeowner Cost Burden in ZIP Code 67013 (Belle Plaine, KS)](homeowner-cost-burden-67013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67013>
+- [Homeowner Cost Burden in ZIP Code 67020 (Burrton, KS): 13.2% Spend 30% or More](homeowner-cost-burden-67020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67020>
+- [Homeowner Cost Burden in ZIP Code 67030 (Colwich, KS): 11.7% Spend 30% or More](homeowner-cost-burden-67030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67030>
+- [Homeowner Cost Burden in ZIP Code 67031 (Conway Springs, KS)](homeowner-cost-burden-67031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67031>
+- [Homeowner Cost Burden in ZIP Code 67037 (Derby, KS): 15.5% Spend 30% or More](homeowner-cost-burden-67037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67037>
+- [Homeowner Cost Burden in ZIP Code 67039 (Douglass, KS)](homeowner-cost-burden-67039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67039>
+- [Homeowner Cost Burden in ZIP Code 67042 (El Dorado, KS)](homeowner-cost-burden-67042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67042>
+- [Homeowner Cost Burden in ZIP Code 67050 (Garden Plain, KS)](homeowner-cost-burden-67050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67050>
+- [Homeowner Cost Burden in ZIP Code 67052 (Goddard, KS): 17.5% Spend 30% or More](homeowner-cost-burden-67052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67052>
+- [Homeowner Cost Burden in ZIP Code 67058 (Harper, KS): 24.9% Spend 30% or More](homeowner-cost-burden-67058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67058>
+- [Homeowner Cost Burden in ZIP Code 67060 (Haysville, KS)](homeowner-cost-burden-67060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67060>
+- [Homeowner Cost Burden in ZIP Code 67063 (Hillsboro, KS)](homeowner-cost-burden-67063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67063>
+- [Homeowner Cost Burden in ZIP Code 67074 (Leon, KS): 13.3% Spend 30% or More](homeowner-cost-burden-67074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67074>
+- [Homeowner Cost Burden in ZIP Code 67101 (Maize, KS): 12.3% Spend 30% or More](homeowner-cost-burden-67101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67101>
+- [Homeowner Cost Burden in ZIP Code 67104 (Medicine Lodge, KS)](homeowner-cost-burden-67104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67104>
+- [Homeowner Cost Burden in ZIP Code 67110 (Mulvane, KS): 10.3% Spend 30% or More](homeowner-cost-burden-67110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67110>
+- [Homeowner Cost Burden in ZIP Code 67114 (Newton, KS): 16.9% Spend 30% or More](homeowner-cost-burden-67114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67114>
+- [Homeowner Cost Burden in ZIP Code 67117 (North Newton, KS)](homeowner-cost-burden-67117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67117>
+- [Homeowner Cost Burden in ZIP Code 67133 (Rose Hill, KS)](homeowner-cost-burden-67133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67133>
+- [Homeowner Cost Burden in ZIP Code 67144 (Towanda, KS): 12.7% Spend 30% or More](homeowner-cost-burden-67144.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67144>
+- [Homeowner Cost Burden in ZIP Code 67152 (Wellington, KS)](homeowner-cost-burden-67152.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67152>
+- [Homeowner Cost Burden in ZIP Code 67156 (Winfield, KS)](homeowner-cost-burden-67156.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67156>
+- [Homeowner Cost Burden in ZIP Code 67203 (Wichita, KS): 21.1% Spend 30% or More](homeowner-cost-burden-67203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67203>
+- [Homeowner Cost Burden in ZIP Code 67205 (Wichita, KS): 13.8% Spend 30% or More](homeowner-cost-burden-67205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67205>
+- [Homeowner Cost Burden in ZIP Code 67206 (Wichita, KS): 23.8% Spend 30% or More](homeowner-cost-burden-67206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67206>
+- [Homeowner Cost Burden in ZIP Code 67209 (Wichita, KS): 14.7% Spend 30% or More](homeowner-cost-burden-67209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67209>
+- [Homeowner Cost Burden in ZIP Code 67210 (Wichita, KS): 19.9% Spend 30% or More](homeowner-cost-burden-67210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67210>
+- [Homeowner Cost Burden in ZIP Code 67211 (Wichita, KS): 22.9% Spend 30% or More](homeowner-cost-burden-67211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67211>
+- [Homeowner Cost Burden in ZIP Code 67212 (Wichita, KS): 17.9% Spend 30% or More](homeowner-cost-burden-67212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67212>
+- [Homeowner Cost Burden in ZIP Code 67213 (Wichita, KS): 17.2% Spend 30% or More](homeowner-cost-burden-67213.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67213>
+- [Homeowner Cost Burden in ZIP Code 67214 (Wichita, KS): 20.7% Spend 30% or More](homeowner-cost-burden-67214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67214>
+- [Homeowner Cost Burden in ZIP Code 67215 (Wichita, KS): 14.7% Spend 30% or More](homeowner-cost-burden-67215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67215>
+- [Homeowner Cost Burden in ZIP Code 67216 (Wichita, KS): 14.8% Spend 30% or More](homeowner-cost-burden-67216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67216>
+- [Homeowner Cost Burden in ZIP Code 67219 (Wichita, KS): 16.5% Spend 30% or More](homeowner-cost-burden-67219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67219>
+- [Homeowner Cost Burden in ZIP Code 67220 (Wichita, KS): 20.1% Spend 30% or More](homeowner-cost-burden-67220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67220>
+- [Homeowner Cost Burden in ZIP Code 67230 (Wichita, KS): 15.0% Spend 30% or More](homeowner-cost-burden-67230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67230>
+- [Homeowner Cost Burden in ZIP Code 67301 (Independence, KS)](homeowner-cost-burden-67301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67301>
+- [Homeowner Cost Burden in ZIP Code 67333 (Caney, KS): 18.3% Spend 30% or More](homeowner-cost-burden-67333.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67333>
+- [Homeowner Cost Burden in ZIP Code 67337 (Coffeyville, KS)](homeowner-cost-burden-67337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67337>
+- [Homeowner Cost Burden in ZIP Code 67357 (Parsons, KS): 19.6% Spend 30% or More](homeowner-cost-burden-67357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67357>
+- [Homeowner Cost Burden in ZIP Code 67401 (Salina, KS): 18.2% Spend 30% or More](homeowner-cost-burden-67401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67401>
+- [Homeowner Cost Burden in ZIP Code 67420 (Beloit, KS): 18.7% Spend 30% or More](homeowner-cost-burden-67420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67420>
+- [Homeowner Cost Burden in ZIP Code 67431 (Chapman, KS): 14.4% Spend 30% or More](homeowner-cost-burden-67431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67431>
+- [Homeowner Cost Burden in ZIP Code 67432 (Clay Center, KS)](homeowner-cost-burden-67432.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67432>
+- [Homeowner Cost Burden in ZIP Code 67443 (Galva, KS): 20.4% Spend 30% or More](homeowner-cost-burden-67443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67443>
+- [Homeowner Cost Burden in ZIP Code 67449 (Herington, KS)](homeowner-cost-burden-67449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67449>
+- [Homeowner Cost Burden in ZIP Code 67456 (Lindsborg, KS)](homeowner-cost-burden-67456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67456>
+- [Homeowner Cost Burden in ZIP Code 67460 (Mcpherson, KS)](homeowner-cost-burden-67460.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67460>
+- [Homeowner Cost Burden in ZIP Code 67473 (Osborne, KS): 9.6% Spend 30% or More](homeowner-cost-burden-67473.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67473>
+- [Homeowner Cost Burden in ZIP Code 67501 (Hutchinson, KS)](homeowner-cost-burden-67501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67501>
+- [Homeowner Cost Burden in ZIP Code 67502 (Hutchinson, KS)](homeowner-cost-burden-67502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67502>
+- [Homeowner Cost Burden in ZIP Code 67522 (Buhler, KS): 2.8% Spend 30% or More](homeowner-cost-burden-67522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67522>
+- [Homeowner Cost Burden in ZIP Code 67526 (Ellinwood, KS)](homeowner-cost-burden-67526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67526>
+- [Homeowner Cost Burden in ZIP Code 67530 (Great Bend, KS)](homeowner-cost-burden-67530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67530>
+- [Homeowner Cost Burden in ZIP Code 67543 (Haven, KS): 19.4% Spend 30% or More](homeowner-cost-burden-67543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67543>
+- [Homeowner Cost Burden in ZIP Code 67546 (Inman, KS): 16.7% Spend 30% or More](homeowner-cost-burden-67546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67546>
+- [Homeowner Cost Burden in ZIP Code 67547 (Kinsley, KS): 21.6% Spend 30% or More](homeowner-cost-burden-67547.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67547>
+- [Homeowner Cost Burden in ZIP Code 67554 (Lyons, KS): 10.8% Spend 30% or More](homeowner-cost-burden-67554.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67554>
+- [Homeowner Cost Burden in ZIP Code 67576 (St John, KS): 12.0% Spend 30% or More](homeowner-cost-burden-67576.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67576>
+- [Homeowner Cost Burden in ZIP Code 67601 (Hays, KS): 23.1% Spend 30% or More](homeowner-cost-burden-67601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67601>
+- [Homeowner Cost Burden in ZIP Code 67642 (Hill City, KS)](homeowner-cost-burden-67642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67642>
+- [Homeowner Cost Burden in ZIP Code 67654 (Norton, KS): 20.1% Spend 30% or More](homeowner-cost-burden-67654.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67654>
+- [Homeowner Cost Burden in ZIP Code 67661 (Phillipsburg, KS)](homeowner-cost-burden-67661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67661>
+- [Homeowner Cost Burden in ZIP Code 67665 (Russell, KS): 31.5% Spend 30% or More](homeowner-cost-burden-67665.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67665>
+- [Homeowner Cost Burden in ZIP Code 67669 (Stockton, KS)](homeowner-cost-burden-67669.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67669>
+- [Homeowner Cost Burden in ZIP Code 67701 (Colby, KS): 16.0% Spend 30% or More](homeowner-cost-burden-67701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67701>
+- [Homeowner Cost Burden in ZIP Code 67735 (Goodland, KS)](homeowner-cost-burden-67735.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67735>
+- [Homeowner Cost Burden in ZIP Code 67756 (Saint Francis, KS)](homeowner-cost-burden-67756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67756>
+- [Homeowner Cost Burden in ZIP Code 67835 (Cimarron, KS)](homeowner-cost-burden-67835.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67835>
+- [Homeowner Cost Burden in ZIP Code 67846 (Garden City, KS)](homeowner-cost-burden-67846.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67846>
+- [Homeowner Cost Burden in ZIP Code 67851 (Holcomb, KS): 17.6% Spend 30% or More](homeowner-cost-burden-67851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67851>
+- [Homeowner Cost Burden in ZIP Code 67860 (Lakin, KS): 12.4% Spend 30% or More](homeowner-cost-burden-67860.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67860>
+- [Homeowner Cost Burden in ZIP Code 67861 (Leoti, KS): 24.8% Spend 30% or More](homeowner-cost-burden-67861.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67861>
+- [Homeowner Cost Burden in ZIP Code 67871 (Scott City, KS)](homeowner-cost-burden-67871.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67871>
+- [Homeowner Cost Burden in ZIP Code 67878 (Syracuse, KS)](homeowner-cost-burden-67878.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67878>
+- [Homeowner Cost Burden in ZIP Code 67901 (Liberal, KS): 15.3% Spend 30% or More](homeowner-cost-burden-67901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67901>
+- [Homeowner Cost Burden in ZIP Code 67951 (Hugoton, KS): 22.3% Spend 30% or More](homeowner-cost-burden-67951.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67951>
+- [Homeowner Cost Burden in ZIP Code 68002 (Arlington, NE)](homeowner-cost-burden-68002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68002>
+- [Homeowner Cost Burden in ZIP Code 68003 (Ashland, NE): 14.7% Spend 30% or More](homeowner-cost-burden-68003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68003>
+- [Homeowner Cost Burden in ZIP Code 68022 (Elkhorn, NE): 15.9% Spend 30% or More](homeowner-cost-burden-68022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68022>
+- [Homeowner Cost Burden in ZIP Code 68023 (Fort Calhoun, NE)](homeowner-cost-burden-68023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68023>
+- [Homeowner Cost Burden in ZIP Code 68025 (Fremont, NE): 15.4% Spend 30% or More](homeowner-cost-burden-68025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68025>
+- [Homeowner Cost Burden in ZIP Code 68028 (Gretna, NE): 17.0% Spend 30% or More](homeowner-cost-burden-68028.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68028>
+- [Homeowner Cost Burden in ZIP Code 68037 (Louisville, NE)](homeowner-cost-burden-68037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68037>
+- [Homeowner Cost Burden in ZIP Code 68046 (Papillion, NE)](homeowner-cost-burden-68046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68046>
+- [Homeowner Cost Burden in ZIP Code 68047 (Pender, NE): 13.4% Spend 30% or More](homeowner-cost-burden-68047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68047>
+- [Homeowner Cost Burden in ZIP Code 68048 (Plattsmouth, NE)](homeowner-cost-burden-68048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68048>
+- [Homeowner Cost Burden in ZIP Code 68061 (Tekamah, NE): 21.9% Spend 30% or More](homeowner-cost-burden-68061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68061>
+- [Homeowner Cost Burden in ZIP Code 68066 (Wahoo, NE): 15.7% Spend 30% or More](homeowner-cost-burden-68066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68066>
+- [Homeowner Cost Burden in ZIP Code 68069 (Waterloo, NE)](homeowner-cost-burden-68069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68069>
+- [Homeowner Cost Burden in ZIP Code 68073 (Yutan, NE): 12.6% Spend 30% or More](homeowner-cost-burden-68073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68073>
+- [Homeowner Cost Burden in ZIP Code 68104 (Omaha, NE): 22.4% Spend 30% or More](homeowner-cost-burden-68104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68104>
+- [Homeowner Cost Burden in ZIP Code 68105 (Omaha, NE): 24.2% Spend 30% or More](homeowner-cost-burden-68105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68105>
+- [Homeowner Cost Burden in ZIP Code 68108 (Omaha, NE): 20.3% Spend 30% or More](homeowner-cost-burden-68108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68108>
+- [Homeowner Cost Burden in ZIP Code 68110 (Omaha, NE): 35.2% Spend 30% or More](homeowner-cost-burden-68110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68110>
+- [Homeowner Cost Burden in ZIP Code 68111 (Omaha, NE): 28.9% Spend 30% or More](homeowner-cost-burden-68111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68111>
+- [Homeowner Cost Burden in ZIP Code 68112 (Omaha, NE): 28.3% Spend 30% or More](homeowner-cost-burden-68112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68112>
+- [Homeowner Cost Burden in ZIP Code 68114 (Omaha, NE): 23.0% Spend 30% or More](homeowner-cost-burden-68114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68114>
+- [Homeowner Cost Burden in ZIP Code 68116 (Omaha, NE): 17.4% Spend 30% or More](homeowner-cost-burden-68116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68116>
+- [Homeowner Cost Burden in ZIP Code 68122 (Omaha, NE): 18.8% Spend 30% or More](homeowner-cost-burden-68122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68122>
+- [Homeowner Cost Burden in ZIP Code 68123 (Bellevue, NE)](homeowner-cost-burden-68123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68123>
+- [Homeowner Cost Burden in ZIP Code 68128 (La Vista, NE)](homeowner-cost-burden-68128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68128>
+- [Homeowner Cost Burden in ZIP Code 68130 (Omaha, NE): 17.5% Spend 30% or More](homeowner-cost-burden-68130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68130>
+- [Homeowner Cost Burden in ZIP Code 68131 (Omaha, NE): 30.2% Spend 30% or More](homeowner-cost-burden-68131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68131>
+- [Homeowner Cost Burden in ZIP Code 68132 (Omaha, NE): 16.5% Spend 30% or More](homeowner-cost-burden-68132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68132>
+- [Homeowner Cost Burden in ZIP Code 68133 (Papillion, NE)](homeowner-cost-burden-68133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68133>
+- [Homeowner Cost Burden in ZIP Code 68134 (Omaha, NE): 23.1% Spend 30% or More](homeowner-cost-burden-68134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68134>
+- [Homeowner Cost Burden in ZIP Code 68135 (Omaha, NE): 17.2% Spend 30% or More](homeowner-cost-burden-68135.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68135>
+- [Homeowner Cost Burden in ZIP Code 68137 (Omaha, NE): 20.8% Spend 30% or More](homeowner-cost-burden-68137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68137>
+- [Homeowner Cost Burden in ZIP Code 68138 (Omaha, NE): 14.4% Spend 30% or More](homeowner-cost-burden-68138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68138>
+- [Homeowner Cost Burden in ZIP Code 68142 (Omaha, NE): 25.6% Spend 30% or More](homeowner-cost-burden-68142.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68142>
+- [Homeowner Cost Burden in ZIP Code 68154 (Omaha, NE): 18.0% Spend 30% or More](homeowner-cost-burden-68154.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68154>
+- [Homeowner Cost Burden in ZIP Code 68164 (Omaha, NE): 19.9% Spend 30% or More](homeowner-cost-burden-68164.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68164>
+- [Homeowner Cost Burden in ZIP Code 68301 (Adams, NE): 11.2% Spend 30% or More](homeowner-cost-burden-68301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68301>
+- [Homeowner Cost Burden in ZIP Code 68305 (Auburn, NE): 15.2% Spend 30% or More](homeowner-cost-burden-68305.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68305>
+- [Homeowner Cost Burden in ZIP Code 68310 (Beatrice, NE)](homeowner-cost-burden-68310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68310>
+- [Homeowner Cost Burden in ZIP Code 68333 (Crete, NE): 11.4% Spend 30% or More](homeowner-cost-burden-68333.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68333>
+- [Homeowner Cost Burden in ZIP Code 68347 (Eagle, NE): 25.4% Spend 30% or More](homeowner-cost-burden-68347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68347>
+- [Homeowner Cost Burden in ZIP Code 68355 (Falls City, NE)](homeowner-cost-burden-68355.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68355>
+- [Homeowner Cost Burden in ZIP Code 68370 (Hebron, NE): 13.7% Spend 30% or More](homeowner-cost-burden-68370.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68370>
+- [Homeowner Cost Burden in ZIP Code 68372 (Hickman, NE): 12.1% Spend 30% or More](homeowner-cost-burden-68372.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68372>
+- [Homeowner Cost Burden in ZIP Code 68405 (Milford, NE): 9.3% Spend 30% or More](homeowner-cost-burden-68405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68405>
+- [Homeowner Cost Burden in ZIP Code 68410 (Nebraska City, NE)](homeowner-cost-burden-68410.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68410>
+- [Homeowner Cost Burden in ZIP Code 68434 (Seward, NE): 7.1% Spend 30% or More](homeowner-cost-burden-68434.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68434>
+- [Homeowner Cost Burden in ZIP Code 68446 (Syracuse, NE)](homeowner-cost-burden-68446.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68446>
+- [Homeowner Cost Burden in ZIP Code 68450 (Tecumseh, NE)](homeowner-cost-burden-68450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68450>
+- [Homeowner Cost Burden in ZIP Code 68465 (Wilber, NE): 14.1% Spend 30% or More](homeowner-cost-burden-68465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68465>
+- [Homeowner Cost Burden in ZIP Code 68502 (Lincoln, NE): 16.9% Spend 30% or More](homeowner-cost-burden-68502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68502>
+- [Homeowner Cost Burden in ZIP Code 68503 (Lincoln, NE): 21.6% Spend 30% or More](homeowner-cost-burden-68503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68503>
+- [Homeowner Cost Burden in ZIP Code 68506 (Lincoln, NE): 18.4% Spend 30% or More](homeowner-cost-burden-68506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68506>
+- [Homeowner Cost Burden in ZIP Code 68507 (Lincoln, NE): 15.8% Spend 30% or More](homeowner-cost-burden-68507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68507>
+- [Homeowner Cost Burden in ZIP Code 68508 (Lincoln, NE): 8.1% Spend 30% or More](homeowner-cost-burden-68508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68508>
+- [Homeowner Cost Burden in ZIP Code 68510 (Lincoln, NE): 16.5% Spend 30% or More](homeowner-cost-burden-68510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68510>
+- [Homeowner Cost Burden in ZIP Code 68512 (Lincoln, NE): 12.2% Spend 30% or More](homeowner-cost-burden-68512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68512>
+- [Homeowner Cost Burden in ZIP Code 68516 (Lincoln, NE): 16.4% Spend 30% or More](homeowner-cost-burden-68516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68516>
+- [Homeowner Cost Burden in ZIP Code 68520 (Lincoln, NE): 29.7% Spend 30% or More](homeowner-cost-burden-68520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68520>
+- [Homeowner Cost Burden in ZIP Code 68524 (Lincoln, NE): 19.3% Spend 30% or More](homeowner-cost-burden-68524.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68524>
+- [Homeowner Cost Burden in ZIP Code 68526 (Lincoln, NE): 17.5% Spend 30% or More](homeowner-cost-burden-68526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68526>
+- [Homeowner Cost Burden in ZIP Code 68620 (Albion, NE): 13.2% Spend 30% or More](homeowner-cost-burden-68620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68620>
+- [Homeowner Cost Burden in ZIP Code 68632 (David City, NE)](homeowner-cost-burden-68632.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68632>
+- [Homeowner Cost Burden in ZIP Code 68642 (Humphrey, NE)](homeowner-cost-burden-68642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68642>
+- [Homeowner Cost Burden in ZIP Code 68661 (Schuyler, NE): 8.9% Spend 30% or More](homeowner-cost-burden-68661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68661>
+- [Homeowner Cost Burden in ZIP Code 68701 (Norfolk, NE): 21.2% Spend 30% or More](homeowner-cost-burden-68701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68701>
+- [Homeowner Cost Burden in ZIP Code 68713 (Atkinson, NE)](homeowner-cost-burden-68713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68713>
+- [Homeowner Cost Burden in ZIP Code 68715 (Battle Creek, NE)](homeowner-cost-burden-68715.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68715>
+- [Homeowner Cost Burden in ZIP Code 68729 (Creighton, NE)](homeowner-cost-burden-68729.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68729>
+- [Homeowner Cost Burden in ZIP Code 68731 (Dakota City, NE)](homeowner-cost-burden-68731.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68731>
+- [Homeowner Cost Burden in ZIP Code 68748 (Madison, NE): 17.9% Spend 30% or More](homeowner-cost-burden-68748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68748>
+- [Homeowner Cost Burden in ZIP Code 68756 (Neligh, NE): 14.5% Spend 30% or More](homeowner-cost-burden-68756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68756>
+- [Homeowner Cost Burden in ZIP Code 68763 (Oneill, NE): 17.0% Spend 30% or More](homeowner-cost-burden-68763.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68763>
+- [Homeowner Cost Burden in ZIP Code 68776 (South Sioux City, NE)](homeowner-cost-burden-68776.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68776>
+- [Homeowner Cost Burden in ZIP Code 68779 (Stanton, NE): 17.1% Spend 30% or More](homeowner-cost-burden-68779.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68779>
+- [Homeowner Cost Burden in ZIP Code 68787 (Wayne, NE): 15.4% Spend 30% or More](homeowner-cost-burden-68787.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68787>
+- [Homeowner Cost Burden in ZIP Code 68788 (West Point, NE)](homeowner-cost-burden-68788.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68788>
+- [Homeowner Cost Burden in ZIP Code 68801 (Grand Island, NE)](homeowner-cost-burden-68801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68801>
+- [Homeowner Cost Burden in ZIP Code 68803 (Grand Island, NE)](homeowner-cost-burden-68803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68803>
+- [Homeowner Cost Burden in ZIP Code 68818 (Aurora, NE): 18.7% Spend 30% or More](homeowner-cost-burden-68818.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68818>
+- [Homeowner Cost Burden in ZIP Code 68823 (Burwell, NE): 22.0% Spend 30% or More](homeowner-cost-burden-68823.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68823>
+- [Homeowner Cost Burden in ZIP Code 68836 (Elm Creek, NE)](homeowner-cost-burden-68836.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68836>
+- [Homeowner Cost Burden in ZIP Code 68840 (Gibbon, NE): 16.0% Spend 30% or More](homeowner-cost-burden-68840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68840>
+- [Homeowner Cost Burden in ZIP Code 68845 (Kearney, NE): 18.2% Spend 30% or More](homeowner-cost-burden-68845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68845>
+- [Homeowner Cost Burden in ZIP Code 68850 (Lexington, NE)](homeowner-cost-burden-68850.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68850>
+- [Homeowner Cost Burden in ZIP Code 68862 (Ord, NE): 17.0% Spend 30% or More](homeowner-cost-burden-68862.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68862>
+- [Homeowner Cost Burden in ZIP Code 68873 (Saint Paul, NE)](homeowner-cost-burden-68873.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68873>
+- [Homeowner Cost Burden in ZIP Code 68876 (Shelton, NE): 17.4% Spend 30% or More](homeowner-cost-burden-68876.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68876>
+- [Homeowner Cost Burden in ZIP Code 68901 (Hastings, NE)](homeowner-cost-burden-68901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68901>
+- [Homeowner Cost Burden in ZIP Code 68920 (Alma, NE): 20.4% Spend 30% or More](homeowner-cost-burden-68920.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68920>
+- [Homeowner Cost Burden in ZIP Code 68955 (Juniata, NE): 14.2% Spend 30% or More](homeowner-cost-burden-68955.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68955>
+- [Homeowner Cost Burden in ZIP Code 68979 (Sutton, NE): 9.1% Spend 30% or More](homeowner-cost-burden-68979.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68979>
+- [Homeowner Cost Burden in ZIP Code 69022 (Cambridge, NE)](homeowner-cost-burden-69022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69022>
+- [Homeowner Cost Burden in ZIP Code 69033 (Imperial, NE)](homeowner-cost-burden-69033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69033>
+- [Homeowner Cost Burden in ZIP Code 69138 (Gothenburg, NE)](homeowner-cost-burden-69138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69138>
+- [Homeowner Cost Burden in ZIP Code 69140 (Grant, NE): 25.1% Spend 30% or More](homeowner-cost-burden-69140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69140>
+- [Homeowner Cost Burden in ZIP Code 69145 (Kimball, NE): 19.9% Spend 30% or More](homeowner-cost-burden-69145.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69145>
+- [Homeowner Cost Burden in ZIP Code 69162 (Sidney, NE): 21.4% Spend 30% or More](homeowner-cost-burden-69162.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69162>
+- [Homeowner Cost Burden in ZIP Code 69165 (Sutherland, NE)](homeowner-cost-burden-69165.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69165>
+- [Homeowner Cost Burden in ZIP Code 69301 (Alliance, NE)](homeowner-cost-burden-69301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69301>
+- [Homeowner Cost Burden in ZIP Code 69334 (Bayard, NE): 18.7% Spend 30% or More](homeowner-cost-burden-69334.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69334>
+- [Homeowner Cost Burden in ZIP Code 69336 (Bridgeport, NE)](homeowner-cost-burden-69336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69336>
+- [Homeowner Cost Burden in ZIP Code 69337 (Chadron, NE): 18.8% Spend 30% or More](homeowner-cost-burden-69337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69337>
+- [Homeowner Cost Burden in ZIP Code 69339 (Crawford, NE)](homeowner-cost-burden-69339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69339>
+- [Homeowner Cost Burden in ZIP Code 69341 (Gering, NE): 15.8% Spend 30% or More](homeowner-cost-burden-69341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69341>
+- [Homeowner Cost Burden in ZIP Code 69356 (Minatare, NE)](homeowner-cost-burden-69356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69356>
+- [Homeowner Cost Burden in ZIP Code 69357 (Mitchell, NE)](homeowner-cost-burden-69357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69357>
+- [Homeowner Cost Burden in ZIP Code 69361 (Scottsbluff, NE)](homeowner-cost-burden-69361.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/69361>
+- [Homeowner Cost Burden in ZIP Code 70001 (Metairie, LA)](homeowner-cost-burden-70001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70001>
+- [Homeowner Cost Burden in ZIP Code 70002 (Metairie, LA)](homeowner-cost-burden-70002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70002>
+- [Homeowner Cost Burden in ZIP Code 70005 (Metairie, LA)](homeowner-cost-burden-70005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70005>
+- [Homeowner Cost Burden in ZIP Code 70030 (Des Allemands, LA)](homeowner-cost-burden-70030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70030>
+- [Homeowner Cost Burden in ZIP Code 70039 (Boutte, LA): 44.7% Spend 30% or More](homeowner-cost-burden-70039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70039>
+- [Homeowner Cost Burden in ZIP Code 70041 (Buras, LA): 16.8% Spend 30% or More](homeowner-cost-burden-70041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70041>
+- [Homeowner Cost Burden in ZIP Code 70043 (Chalmette, LA)](homeowner-cost-burden-70043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70043>
+- [Homeowner Cost Burden in ZIP Code 70047 (Destrehan, LA)](homeowner-cost-burden-70047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70047>
+- [Homeowner Cost Burden in ZIP Code 70051 (Garyville, LA)](homeowner-cost-burden-70051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70051>
+- [Homeowner Cost Burden in ZIP Code 70052 (Gramercy, LA)](homeowner-cost-burden-70052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70052>
+- [Homeowner Cost Burden in ZIP Code 70057 (Hahnville, LA)](homeowner-cost-burden-70057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70057>
+- [Homeowner Cost Burden in ZIP Code 70065 (Kenner, LA): 24.8% Spend 30% or More](homeowner-cost-burden-70065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70065>
+- [Homeowner Cost Burden in ZIP Code 70067 (Lafitte, LA): 20.8% Spend 30% or More](homeowner-cost-burden-70067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70067>
+- [Homeowner Cost Burden in ZIP Code 70068 (La Place, LA)](homeowner-cost-burden-70068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70068>
+- [Homeowner Cost Burden in ZIP Code 70072 (Marrero, LA): 25.6% Spend 30% or More](homeowner-cost-burden-70072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70072>
+- [Homeowner Cost Burden in ZIP Code 70075 (Meraux, LA): 24.0% Spend 30% or More](homeowner-cost-burden-70075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70075>
+- [Homeowner Cost Burden in ZIP Code 70079 (Norco, LA): 31.2% Spend 30% or More](homeowner-cost-burden-70079.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70079>
+- [Homeowner Cost Burden in ZIP Code 70083 (Port Sulphur, LA)](homeowner-cost-burden-70083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70083>
+- [Homeowner Cost Burden in ZIP Code 70085 (Saint Bernard, LA)](homeowner-cost-burden-70085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70085>
+- [Homeowner Cost Burden in ZIP Code 70087 (Saint Rose, LA)](homeowner-cost-burden-70087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70087>
+- [Homeowner Cost Burden in ZIP Code 70092 (Violet, LA): 15.5% Spend 30% or More](homeowner-cost-burden-70092.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70092>
+- [Homeowner Cost Burden in ZIP Code 70094 (Westwego, LA)](homeowner-cost-burden-70094.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70094>
+- [Homeowner Cost Burden in ZIP Code 70114 (New Orleans, LA)](homeowner-cost-burden-70114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70114>
+- [Homeowner Cost Burden in ZIP Code 70115 (New Orleans, LA)](homeowner-cost-burden-70115.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70115>
+- [Homeowner Cost Burden in ZIP Code 70116 (New Orleans, LA)](homeowner-cost-burden-70116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70116>
+- [Homeowner Cost Burden in ZIP Code 70119 (New Orleans, LA)](homeowner-cost-burden-70119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70119>
+- [Homeowner Cost Burden in ZIP Code 70122 (New Orleans, LA)](homeowner-cost-burden-70122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70122>
+- [Homeowner Cost Burden in ZIP Code 70126 (New Orleans, LA)](homeowner-cost-burden-70126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70126>
+- [Homeowner Cost Burden in ZIP Code 70127 (New Orleans, LA)](homeowner-cost-burden-70127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70127>
+- [Homeowner Cost Burden in ZIP Code 70128 (New Orleans, LA)](homeowner-cost-burden-70128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70128>
+- [Homeowner Cost Burden in ZIP Code 70129 (New Orleans, LA)](homeowner-cost-burden-70129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70129>
+- [Homeowner Cost Burden in ZIP Code 70130 (New Orleans, LA)](homeowner-cost-burden-70130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70130>
+- [Homeowner Cost Burden in ZIP Code 70131 (New Orleans, LA)](homeowner-cost-burden-70131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70131>
+- [Homeowner Cost Burden in ZIP Code 70301 (Thibodaux, LA)](homeowner-cost-burden-70301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70301>
+- [Homeowner Cost Burden in ZIP Code 70339 (Pierre Part, LA)](homeowner-cost-burden-70339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70339>
+- [Homeowner Cost Burden in ZIP Code 70342 (Berwick, LA): 13.0% Spend 30% or More](homeowner-cost-burden-70342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70342>
+- [Homeowner Cost Burden in ZIP Code 70343 (Bourg, LA): 13.8% Spend 30% or More](homeowner-cost-burden-70343.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70343>
+- [Homeowner Cost Burden in ZIP Code 70345 (Cut Off, LA): 17.5% Spend 30% or More](homeowner-cost-burden-70345.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70345>
+- [Homeowner Cost Burden in ZIP Code 70354 (Galliano, LA)](homeowner-cost-burden-70354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70354>
+- [Homeowner Cost Burden in ZIP Code 70359 (Gray, LA): 17.2% Spend 30% or More](homeowner-cost-burden-70359.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70359>
+- [Homeowner Cost Burden in ZIP Code 70360 (Houma, LA): 20.0% Spend 30% or More](homeowner-cost-burden-70360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70360>
+- [Homeowner Cost Burden in ZIP Code 70363 (Houma, LA): 18.0% Spend 30% or More](homeowner-cost-burden-70363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70363>
+- [Homeowner Cost Burden in ZIP Code 70372 (Labadieville, LA)](homeowner-cost-burden-70372.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70372>
+- [Homeowner Cost Burden in ZIP Code 70373 (Larose, LA): 12.5% Spend 30% or More](homeowner-cost-burden-70373.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70373>
+- [Homeowner Cost Burden in ZIP Code 70377 (Montegut, LA)](homeowner-cost-burden-70377.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70377>
+- [Homeowner Cost Burden in ZIP Code 70380 (Morgan City, LA)](homeowner-cost-burden-70380.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70380>
+- [Homeowner Cost Burden in ZIP Code 70392 (Patterson, LA)](homeowner-cost-burden-70392.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70392>
+- [Homeowner Cost Burden in ZIP Code 70395 (Schriever, LA)](homeowner-cost-burden-70395.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70395>
+- [Homeowner Cost Burden in ZIP Code 70403 (Hammond, LA): 24.9% Spend 30% or More](homeowner-cost-burden-70403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70403>
+- [Homeowner Cost Burden in ZIP Code 70422 (Amite, LA): 14.9% Spend 30% or More](homeowner-cost-burden-70422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70422>
+- [Homeowner Cost Burden in ZIP Code 70426 (Angie, LA): 12.9% Spend 30% or More](homeowner-cost-burden-70426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70426>
+- [Homeowner Cost Burden in ZIP Code 70427 (Bogalusa, LA)](homeowner-cost-burden-70427.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70427>
+- [Homeowner Cost Burden in ZIP Code 70433 (Covington, LA)](homeowner-cost-burden-70433.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70433>
+- [Homeowner Cost Burden in ZIP Code 70437 (Folsom, LA): 25.8% Spend 30% or More](homeowner-cost-burden-70437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70437>
+- [Homeowner Cost Burden in ZIP Code 70438 (Franklinton, LA)](homeowner-cost-burden-70438.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70438>
+- [Homeowner Cost Burden in ZIP Code 70443 (Independence, LA)](homeowner-cost-burden-70443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70443>
+- [Homeowner Cost Burden in ZIP Code 70445 (Lacombe, LA): 18.2% Spend 30% or More](homeowner-cost-burden-70445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70445>
+- [Homeowner Cost Burden in ZIP Code 70449 (Maurepas, LA)](homeowner-cost-burden-70449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70449>
+- [Homeowner Cost Burden in ZIP Code 70450 (Mount Hermon, LA)](homeowner-cost-burden-70450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70450>
+- [Homeowner Cost Burden in ZIP Code 70452 (Pearl River, LA)](homeowner-cost-burden-70452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70452>
+- [Homeowner Cost Burden in ZIP Code 70456 (Roseland, LA): 4.5% Spend 30% or More](homeowner-cost-burden-70456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70456>
+- [Homeowner Cost Burden in ZIP Code 70458 (Slidell, LA): 31.5% Spend 30% or More](homeowner-cost-burden-70458.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70458>
+- [Homeowner Cost Burden in ZIP Code 70460 (Slidell, LA): 24.2% Spend 30% or More](homeowner-cost-burden-70460.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70460>
+- [Homeowner Cost Burden in ZIP Code 70461 (Slidell, LA): 22.8% Spend 30% or More](homeowner-cost-burden-70461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70461>
+- [Homeowner Cost Burden in ZIP Code 70462 (Springfield, LA)](homeowner-cost-burden-70462.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70462>
+- [Homeowner Cost Burden in ZIP Code 70471 (Mandeville, LA)](homeowner-cost-burden-70471.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70471>
+- [Homeowner Cost Burden in ZIP Code 70501 (Lafayette, LA)](homeowner-cost-burden-70501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70501>
+- [Homeowner Cost Burden in ZIP Code 70503 (Lafayette, LA)](homeowner-cost-burden-70503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70503>
+- [Homeowner Cost Burden in ZIP Code 70507 (Lafayette, LA)](homeowner-cost-burden-70507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70507>
+- [Homeowner Cost Burden in ZIP Code 70508 (Lafayette, LA)](homeowner-cost-burden-70508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70508>
+- [Homeowner Cost Burden in ZIP Code 70510 (Abbeville, LA)](homeowner-cost-burden-70510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70510>
+- [Homeowner Cost Burden in ZIP Code 70515 (Basile, LA): 18.1% Spend 30% or More](homeowner-cost-burden-70515.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70515>
+- [Homeowner Cost Burden in ZIP Code 70525 (Church Point, LA)](homeowner-cost-burden-70525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70525>
+- [Homeowner Cost Burden in ZIP Code 70526 (Crowley, LA): 24.9% Spend 30% or More](homeowner-cost-burden-70526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70526>
+- [Homeowner Cost Burden in ZIP Code 70528 (Delcambre, LA)](homeowner-cost-burden-70528.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70528>
+- [Homeowner Cost Burden in ZIP Code 70531 (Egan, LA): 20.5% Spend 30% or More](homeowner-cost-burden-70531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70531>
+- [Homeowner Cost Burden in ZIP Code 70532 (Elton, LA): 4.9% Spend 30% or More](homeowner-cost-burden-70532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70532>
+- [Homeowner Cost Burden in ZIP Code 70535 (Eunice, LA): 24.4% Spend 30% or More](homeowner-cost-burden-70535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70535>
+- [Homeowner Cost Burden in ZIP Code 70542 (Gueydan, LA): 19.4% Spend 30% or More](homeowner-cost-burden-70542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70542>
+- [Homeowner Cost Burden in ZIP Code 70546 (Jennings, LA)](homeowner-cost-burden-70546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70546>
+- [Homeowner Cost Burden in ZIP Code 70548 (Kaplan, LA): 14.4% Spend 30% or More](homeowner-cost-burden-70548.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70548>
+- [Homeowner Cost Burden in ZIP Code 70549 (Lake Arthur, LA)](homeowner-cost-burden-70549.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70549>
+- [Homeowner Cost Burden in ZIP Code 70555 (Maurice, LA): 13.4% Spend 30% or More](homeowner-cost-burden-70555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70555>
+- [Homeowner Cost Burden in ZIP Code 70559 (Morse, LA): 12.8% Spend 30% or More](homeowner-cost-burden-70559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70559>
+- [Homeowner Cost Burden in ZIP Code 70570 (Opelousas, LA)](homeowner-cost-burden-70570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70570>
+- [Homeowner Cost Burden in ZIP Code 70577 (Port Barre, LA)](homeowner-cost-burden-70577.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70577>
+- [Homeowner Cost Burden in ZIP Code 70582 (Saint Martinville, LA)](homeowner-cost-burden-70582.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70582>
+- [Homeowner Cost Burden in ZIP Code 70586 (Ville Platte, LA)](homeowner-cost-burden-70586.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70586>
+- [Homeowner Cost Burden in ZIP Code 70589 (Washington, LA)](homeowner-cost-burden-70589.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70589>
+- [Homeowner Cost Burden in ZIP Code 70591 (Welsh, LA): 11.8% Spend 30% or More](homeowner-cost-burden-70591.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70591>
+- [Homeowner Cost Burden in ZIP Code 70592 (Youngsville, LA)](homeowner-cost-burden-70592.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70592>
+- [Homeowner Cost Burden in ZIP Code 70601 (Lake Charles, LA)](homeowner-cost-burden-70601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70601>
+- [Homeowner Cost Burden in ZIP Code 70605 (Lake Charles, LA)](homeowner-cost-burden-70605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70605>
+- [Homeowner Cost Burden in ZIP Code 70607 (Lake Charles, LA)](homeowner-cost-burden-70607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70607>
+- [Homeowner Cost Burden in ZIP Code 70611 (Lake Charles, LA)](homeowner-cost-burden-70611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70611>
+- [Homeowner Cost Burden in ZIP Code 70633 (Dequincy, LA)](homeowner-cost-burden-70633.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70633>
+- [Homeowner Cost Burden in ZIP Code 70647 (Iowa, LA): 27.4% Spend 30% or More](homeowner-cost-burden-70647.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70647>
+- [Homeowner Cost Burden in ZIP Code 70652 (Longville, LA)](homeowner-cost-burden-70652.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70652>
+- [Homeowner Cost Burden in ZIP Code 70655 (Oberlin, LA): 13.7% Spend 30% or More](homeowner-cost-burden-70655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70655>
+- [Homeowner Cost Burden in ZIP Code 70660 (Singer, LA): 15.4% Spend 30% or More](homeowner-cost-burden-70660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70660>
+- [Homeowner Cost Burden in ZIP Code 70661 (Starks, LA): 26.4% Spend 30% or More](homeowner-cost-burden-70661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70661>
+- [Homeowner Cost Burden in ZIP Code 70665 (Sulphur, LA): 11.2% Spend 30% or More](homeowner-cost-burden-70665.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70665>
+- [Homeowner Cost Burden in ZIP Code 70669 (Westlake, LA)](homeowner-cost-burden-70669.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70669>
+- [Homeowner Cost Burden in ZIP Code 70706 (Denham Springs, LA)](homeowner-cost-burden-70706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70706>
+- [Homeowner Cost Burden in ZIP Code 70710 (Addis, LA): 8.1% Spend 30% or More](homeowner-cost-burden-70710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70710>
