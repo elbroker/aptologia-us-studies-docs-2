@@ -1,0 +1,96 @@
+---
+title: "Home Value Distribution in Wetzel County, WV: 0.4% Worth $1 Million or More"
+description: "In Wetzel County, WV, 0.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on “"
+---
+
+# Home Value Distribution in Wetzel County, WV: 0.4% Worth $1 Million or More
+
+In Wetzel County, WV, 0.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on “Under
+
+## Home Value Distribution in Wetzel County, WV
+
+In Wetzel County, WV, 0.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “Under $100,000”: 47.1%, against 11.4% nationwide.
+
+Wetzel County has the 21st lowest share of 55 West Virginia counties.
+
+## How it compares
+
+Wetzel County 0.4% West Virginia 0.8% United States 7.1%
+
+## The full picture in Wetzel County
+
+The dark line marks the U.S. share.
+
+Under $100,000 47.1% $100,000–$199,999 29.7% $200,000–$299,999 15.5% $300,000–$399,999 3.5% $400,000–$499,999 2.8% $500,000–$749,999 1.0% $750,000–$999,999 0.0% $1 million or more 0.4% Group Owner-occupied homes Share West Virginia U.S.
+
+Under $100,000 2,393 47.1% 30.4% 11.4%
+
+$100,000–$199,999 1,512 29.7% 30.2% 15.8%
+
+$200,000–$299,999 789 15.5% 20.2% 17.8%
+
+$300,000–$399,999 176 3.5% 9.6% 15.2%
+
+$400,000–$499,999 143 2.8% 4.6% 11.7%
+
+$500,000–$749,999 49 1.0% 3.5% 14.2%
+
+$750,000–$999,999 0 0.0% 0.8% 6.8%
+
+$1 million or more 21 0.4% 0.8% 7.1%
+
+## Where Wetzel County falls among West Virginia counties
+
+Each bar counts West Virginia counties. The purple bar is where Wetzel County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 55 West Virginia counties with 1,000 or more residents, those with a higher share of residents who came from another state tend to have a higher share of homes worth $1 million or more (correlation 0.40). Wetzel County's share of residents who came from another state is 0.6%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 0.5%. It is 0.4%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 1.9%) Share of residents who came from another state (0.2% to 6.6%) → Each dot is one of the West Virginia counties. The purple dot is Wetzel County. Two things moving together does not mean one causes the other.
+
+## Wetzel County's statistical twins
+
+We compared Wetzel County with 54 other West Virginia counties across up to 35 measures of housing, income, work and daily life. The closest match is Lewis County.
+
+County Residents Share of homes worth $1 million or more
+
+Wetzel County 14,078 0.4%
+
+Lewis County 16,740 0.6%
+
+Marshall County 29,865 0.4%
+
+Boone County 21,026 0.3%
+
+Barbour County 15,424 0.2%
+
+Nicholas County 24,277 0.5%
+
+## What else is unusual about Wetzel County
+
+Measure Wetzel County Against U.S. counties
+
+Share of homeowners spending 30% or more on housing 12.2% lower than about 97%
+
+Share of residents without health insurance 3.7% lower than about 94%
+
+## Cities and towns in Wetzel County
+
+City or town Residents Share of homes worth $1 million or more
+
+New Martinsville 5,133 0.3%
+
+Paden City 2,415 0.0%
+
+Hundred 371 0.0%
+
+Reader 193 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/wetzel-county-wv](https://www.aptologia.com/us/studies/home-value-distribution/wetzel-county-wv)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

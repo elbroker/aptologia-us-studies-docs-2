@@ -1,0 +1,112 @@
+---
+title: "Home Value Distribution in Tuscola County, MI: 0.6% Worth $1 Million or More"
+description: "In Tuscola County, MI, 0.6% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on…"
+---
+
+# Home Value Distribution in Tuscola County, MI: 0.6% Worth $1 Million or More
+
+In Tuscola County, MI, 0.6% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on…
+
+## Home Value Distribution in Tuscola County, MI
+
+In Tuscola County, MI, 0.6% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$100,000–$199,999”: 40.1%, against 15.8% nationwide.
+
+Tuscola County has the 21st lowest share of 83 Michigan counties.
+
+## How it compares
+
+Tuscola County 0.6% Michigan 1.6% United States 7.1%
+
+## The full picture in Tuscola County
+
+The dark line marks the U.S. share.
+
+Under $100,000 28.4% $100,000–$199,999 40.1% $200,000–$299,999 20.3% $300,000–$399,999 7.0% $400,000–$499,999 1.9% $500,000–$749,999 1.1% $750,000–$999,999 0.6% $1 million or more 0.6% Group Owner-occupied homes Share Michigan U.S.
+
+Under $100,000 5,274 28.4% 16.8% 11.4%
+
+$100,000–$199,999 7,449 40.1% 24.8% 15.8%
+
+$200,000–$299,999 3,768 20.3% 23.4% 17.8%
+
+$300,000–$399,999 1,299 7.0% 15.2% 15.2%
+
+$400,000–$499,999 358 1.9% 8.9% 11.7%
+
+$500,000–$749,999 206 1.1% 7.2% 14.2%
+
+$750,000–$999,999 119 0.6% 2.1% 6.8%
+
+$1 million or more 104 0.6% 1.6% 7.1%
+
+## Where Tuscola County falls among Michigan counties
+
+Each bar counts Michigan counties. The purple bar is where Tuscola County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 83 Michigan counties with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of homes worth $1 million or more (correlation 0.60). Tuscola County's share of adults with a bachelor's degree is 16.3%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 0.4%. It is 0.6%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.1% to 13.9%) Share of adults with a bachelor's degree (12.7% to 58.7%) → Each dot is one of the Michigan counties. The purple dot is Tuscola County. Two things moving together does not mean one causes the other.
+
+## Tuscola County's statistical twins
+
+We compared Tuscola County with 82 other Michigan counties across up to 35 measures of housing, income, work and daily life. The closest match is Sanilac County.
+
+County Residents Share of homes worth $1 million or more
+
+Tuscola County 52,980 0.6%
+
+Sanilac County 40,462 0.9%
+
+Shiawassee County 67,991 0.8%
+
+Arenac County 15,077 0.7%
+
+Wexford County 34,077 0.3%
+
+Newaygo County 50,792 0.8%
+
+## What else is unusual about Tuscola County
+
+Measure Tuscola County Against U.S. counties
+
+Share of homes built since 2010 2.4% lower than about 98%
+
+Share of households that rent 13.6% lower than about 98%
+
+Share of homes heated with electricity 8.4% lower than about 96%
+
+## Cities and towns in Tuscola County
+
+City or town Residents Share of homes worth $1 million or more
+
+Caro 4,290 0.0%
+
+Vassar 2,707 0.0%
+
+Cass City 2,210 1.4%
+
+Reese 1,274 0.0%
+
+Millington 1,122 0.0%
+
+Fostoria 1,050 0.0%
+
+Mayville 1,045 1.6%
+
+Unionville 569 0.0%
+
+Fairgrove 547 0.0%
+
+Akron 336 0.0%
+
+Gagetown 311 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/tuscola-county-mi](https://www.aptologia.com/us/studies/home-value-distribution/tuscola-county-mi)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
