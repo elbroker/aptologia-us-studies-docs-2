@@ -21021,3 +21021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Homeowner Cost Burden in ZIP Code 19362 (Nottingham, PA)](homeowner-cost-burden-19362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19362>
 - [Homeowner Cost Burden in ZIP Code 19363 (Oxford, PA): 18.5% Spend 30% or More](homeowner-cost-burden-19363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19363>
 - [Homeowner Cost Burden in ZIP Code 19365 (Parkesburg, PA)](homeowner-cost-burden-19365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19365>
+- [Homeowner Cost Burden in ZIP Code 19373 (Thornton, PA)](homeowner-cost-burden-19373.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19373>
+- [Homeowner Cost Burden in ZIP Code 19380 (West Chester, PA)](homeowner-cost-burden-19380.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19380>
+- [Homeowner Cost Burden in ZIP Code 19390 (West Grove, PA)](homeowner-cost-burden-19390.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19390>
+- [Homeowner Cost Burden in ZIP Code 19403 (Norristown, PA)](homeowner-cost-burden-19403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19403>
+- [Homeowner Cost Burden in ZIP Code 19405 (Bridgeport, PA)](homeowner-cost-burden-19405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19405>
+- [Homeowner Cost Burden in ZIP Code 19406 (King Of Prussia, PA)](homeowner-cost-burden-19406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19406>
+- [Homeowner Cost Burden in ZIP Code 19422 (Blue Bell, PA)](homeowner-cost-burden-19422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19422>
+- [Homeowner Cost Burden in ZIP Code 19425 (Chester Springs, PA)](homeowner-cost-burden-19425.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19425>
+- [Homeowner Cost Burden in ZIP Code 19426 (Collegeville, PA)](homeowner-cost-burden-19426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19426>
+- [Homeowner Cost Burden in ZIP Code 19428 (Conshohocken, PA)](homeowner-cost-burden-19428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19428>
+- [Homeowner Cost Burden in ZIP Code 19438 (Harleysville, PA)](homeowner-cost-burden-19438.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19438>
+- [Homeowner Cost Burden in ZIP Code 19440 (Hatfield, PA)](homeowner-cost-burden-19440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19440>
+- [Homeowner Cost Burden in ZIP Code 19444 (Lafayette Hill, PA)](homeowner-cost-burden-19444.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19444>
+- [Homeowner Cost Burden in ZIP Code 19446 (Lansdale, PA)](homeowner-cost-burden-19446.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19446>
+- [Homeowner Cost Burden in ZIP Code 19454 (North Wales, PA)](homeowner-cost-burden-19454.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19454>
+- [Homeowner Cost Burden in ZIP Code 19460 (Phoenixville, PA)](homeowner-cost-burden-19460.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19460>
+- [Homeowner Cost Burden in ZIP Code 19462 (Plymouth Meeting, PA)](homeowner-cost-burden-19462.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19462>
+- [Homeowner Cost Burden in ZIP Code 19464 (Pottstown, PA)](homeowner-cost-burden-19464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19464>
+- [Homeowner Cost Burden in ZIP Code 19465 (Pottstown, PA)](homeowner-cost-burden-19465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19465>
+- [Homeowner Cost Burden in ZIP Code 19468 (Royersford, PA)](homeowner-cost-burden-19468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19468>
+- [Homeowner Cost Burden in ZIP Code 19473 (Schwenksville, PA)](homeowner-cost-burden-19473.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19473>
+- [Homeowner Cost Burden in ZIP Code 19475 (Spring City, PA)](homeowner-cost-burden-19475.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19475>
+- [Homeowner Cost Burden in ZIP Code 19504 (Barto, PA): 20.6% Spend 30% or More](homeowner-cost-burden-19504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19504>
+- [Homeowner Cost Burden in ZIP Code 19505 (Bechtelsville, PA)](homeowner-cost-burden-19505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19505>
+- [Homeowner Cost Burden in ZIP Code 19506 (Bernville, PA)](homeowner-cost-burden-19506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19506>
+- [Homeowner Cost Burden in ZIP Code 19507 (Bethel, PA): 35.8% Spend 30% or More](homeowner-cost-burden-19507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19507>
+- [Homeowner Cost Burden in ZIP Code 19508 (Birdsboro, PA)](homeowner-cost-burden-19508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19508>
+- [Homeowner Cost Burden in ZIP Code 19510 (Blandon, PA): 17.5% Spend 30% or More](homeowner-cost-burden-19510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19510>
+- [Homeowner Cost Burden in ZIP Code 19512 (Boyertown, PA)](homeowner-cost-burden-19512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19512>
+- [Homeowner Cost Burden in ZIP Code 19518 (Douglassville, PA)](homeowner-cost-burden-19518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19518>
+- [Homeowner Cost Burden in ZIP Code 19520 (Elverson, PA)](homeowner-cost-burden-19520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19520>
+- [Homeowner Cost Burden in ZIP Code 19522 (Fleetwood, PA)](homeowner-cost-burden-19522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19522>
+- [Homeowner Cost Burden in ZIP Code 19525 (Gilbertsville, PA)](homeowner-cost-burden-19525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19525>
+- [Homeowner Cost Burden in ZIP Code 19526 (Hamburg, PA): 22.8% Spend 30% or More](homeowner-cost-burden-19526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19526>
+- [Homeowner Cost Burden in ZIP Code 19529 (Kempton, PA): 22.6% Spend 30% or More](homeowner-cost-burden-19529.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19529>
+- [Homeowner Cost Burden in ZIP Code 19530 (Kutztown, PA)](homeowner-cost-burden-19530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19530>
+- [Homeowner Cost Burden in ZIP Code 19533 (Leesport, PA)](homeowner-cost-burden-19533.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19533>
+- [Homeowner Cost Burden in ZIP Code 19534 (Lenhartsville, PA)](homeowner-cost-burden-19534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19534>
+- [Homeowner Cost Burden in ZIP Code 19539 (Mertztown, PA)](homeowner-cost-burden-19539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19539>
+- [Homeowner Cost Burden in ZIP Code 19540 (Mohnton, PA): 19.0% Spend 30% or More](homeowner-cost-burden-19540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19540>
+- [Homeowner Cost Burden in ZIP Code 19541 (Mohrsville, PA)](homeowner-cost-burden-19541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19541>
+- [Homeowner Cost Burden in ZIP Code 19543 (Morgantown, PA)](homeowner-cost-burden-19543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19543>
+- [Homeowner Cost Burden in ZIP Code 19547 (Oley, PA): 26.9% Spend 30% or More](homeowner-cost-burden-19547.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19547>
+- [Homeowner Cost Burden in ZIP Code 19551 (Robesonia, PA)](homeowner-cost-burden-19551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19551>
+- [Homeowner Cost Burden in ZIP Code 19555 (Shoemakersville, PA)](homeowner-cost-burden-19555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19555>
+- [Homeowner Cost Burden in ZIP Code 19560 (Temple, PA): 14.7% Spend 30% or More](homeowner-cost-burden-19560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19560>
+- [Homeowner Cost Burden in ZIP Code 19562 (Topton, PA): 20.7% Spend 30% or More](homeowner-cost-burden-19562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19562>
+- [Homeowner Cost Burden in ZIP Code 19565 (Wernersville, PA)](homeowner-cost-burden-19565.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19565>
+- [Homeowner Cost Burden in ZIP Code 19567 (Womelsdorf, PA)](homeowner-cost-burden-19567.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19567>
+- [Homeowner Cost Burden in ZIP Code 19601 (Reading, PA): 27.4% Spend 30% or More](homeowner-cost-burden-19601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19601>
+- [Homeowner Cost Burden in ZIP Code 19602 (Reading, PA): 23.8% Spend 30% or More](homeowner-cost-burden-19602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19602>
+- [Homeowner Cost Burden in ZIP Code 19604 (Reading, PA): 26.1% Spend 30% or More](homeowner-cost-burden-19604.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19604>
+- [Homeowner Cost Burden in ZIP Code 19605 (Reading, PA): 23.1% Spend 30% or More](homeowner-cost-burden-19605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19605>
+- [Homeowner Cost Burden in ZIP Code 19607 (Reading, PA): 16.8% Spend 30% or More](homeowner-cost-burden-19607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19607>
+- [Homeowner Cost Burden in ZIP Code 19608 (Reading, PA): 13.8% Spend 30% or More](homeowner-cost-burden-19608.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19608>
+- [Homeowner Cost Burden in ZIP Code 19609 (Reading, PA): 20.2% Spend 30% or More](homeowner-cost-burden-19609.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19609>
+- [Homeowner Cost Burden in ZIP Code 19610 (Reading, PA): 21.5% Spend 30% or More](homeowner-cost-burden-19610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19610>
+- [Homeowner Cost Burden in ZIP Code 19611 (Reading, PA): 21.6% Spend 30% or More](homeowner-cost-burden-19611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19611>
+- [Homeowner Cost Burden in ZIP Code 19702 (Newark, DE): 23.5% Spend 30% or More](homeowner-cost-burden-19702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19702>
+- [Homeowner Cost Burden in ZIP Code 19703 (Claymont, DE)](homeowner-cost-burden-19703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19703>
+- [Homeowner Cost Burden in ZIP Code 19709 (Middletown, DE)](homeowner-cost-burden-19709.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19709>
+- [Homeowner Cost Burden in ZIP Code 19711 (Newark, DE): 15.3% Spend 30% or More](homeowner-cost-burden-19711.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19711>
+- [Homeowner Cost Burden in ZIP Code 19713 (Newark, DE): 22.2% Spend 30% or More](homeowner-cost-burden-19713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19713>
+- [Homeowner Cost Burden in ZIP Code 19720 (New Castle, DE)](homeowner-cost-burden-19720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19720>
+- [Homeowner Cost Burden in ZIP Code 19734 (Townsend, DE)](homeowner-cost-burden-19734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19734>
+- [Homeowner Cost Burden in ZIP Code 19801 (Wilmington, DE)](homeowner-cost-burden-19801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19801>
+- [Homeowner Cost Burden in ZIP Code 19802 (Wilmington, DE)](homeowner-cost-burden-19802.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19802>
+- [Homeowner Cost Burden in ZIP Code 19804 (Wilmington, DE)](homeowner-cost-burden-19804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19804>
+- [Homeowner Cost Burden in ZIP Code 19805 (Wilmington, DE)](homeowner-cost-burden-19805.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19805>
+- [Homeowner Cost Burden in ZIP Code 19809 (Wilmington, DE)](homeowner-cost-burden-19809.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19809>
+- [Homeowner Cost Burden in ZIP Code 19810 (Wilmington, DE)](homeowner-cost-burden-19810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19810>
+- [Homeowner Cost Burden in ZIP Code 19901 (Dover, DE): 23.7% Spend 30% or More](homeowner-cost-burden-19901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19901>
+- [Homeowner Cost Burden in ZIP Code 19904 (Dover, DE): 30.5% Spend 30% or More](homeowner-cost-burden-19904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19904>
+- [Homeowner Cost Burden in ZIP Code 19930 (Bethany Beach, DE)](homeowner-cost-burden-19930.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19930>
+- [Homeowner Cost Burden in ZIP Code 19933 (Bridgeville, DE)](homeowner-cost-burden-19933.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19933>
+- [Homeowner Cost Burden in ZIP Code 19938 (Clayton, DE): 19.9% Spend 30% or More](homeowner-cost-burden-19938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19938>
+- [Homeowner Cost Burden in ZIP Code 19939 (Dagsboro, DE)](homeowner-cost-burden-19939.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19939>
+- [Homeowner Cost Burden in ZIP Code 19943 (Felton, DE): 22.6% Spend 30% or More](homeowner-cost-burden-19943.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19943>
+- [Homeowner Cost Burden in ZIP Code 19945 (Frankford, DE)](homeowner-cost-burden-19945.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19945>
+- [Homeowner Cost Burden in ZIP Code 19946 (Frederica, DE)](homeowner-cost-burden-19946.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19946>
+- [Homeowner Cost Burden in ZIP Code 19947 (Georgetown, DE)](homeowner-cost-burden-19947.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19947>
+- [Homeowner Cost Burden in ZIP Code 19950 (Greenwood, DE)](homeowner-cost-burden-19950.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19950>
+- [Homeowner Cost Burden in ZIP Code 19951 (Harbeson, DE)](homeowner-cost-burden-19951.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19951>
+- [Homeowner Cost Burden in ZIP Code 19954 (Houston, DE): 30.6% Spend 30% or More](homeowner-cost-burden-19954.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19954>
+- [Homeowner Cost Burden in ZIP Code 19956 (Laurel, DE): 17.5% Spend 30% or More](homeowner-cost-burden-19956.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19956>
+- [Homeowner Cost Burden in ZIP Code 19962 (Magnolia, DE)](homeowner-cost-burden-19962.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19962>
+- [Homeowner Cost Burden in ZIP Code 19963 (Milford, DE): 16.1% Spend 30% or More](homeowner-cost-burden-19963.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19963>
+- [Homeowner Cost Burden in ZIP Code 19964 (Marydel, DE): 5.8% Spend 30% or More](homeowner-cost-burden-19964.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19964>
+- [Homeowner Cost Burden in ZIP Code 19966 (Millsboro, DE)](homeowner-cost-burden-19966.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19966>
+- [Homeowner Cost Burden in ZIP Code 19967 (Millville, DE)](homeowner-cost-burden-19967.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19967>
+- [Homeowner Cost Burden in ZIP Code 19968 (Milton, DE): 22.1% Spend 30% or More](homeowner-cost-burden-19968.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19968>
+- [Homeowner Cost Burden in ZIP Code 19970 (Ocean View, DE)](homeowner-cost-burden-19970.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19970>
+- [Homeowner Cost Burden in ZIP Code 19973 (Seaford, DE): 21.1% Spend 30% or More](homeowner-cost-burden-19973.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19973>
+- [Homeowner Cost Burden in ZIP Code 19975 (Selbyville, DE)](homeowner-cost-burden-19975.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19975>
+- [Homeowner Cost Burden in ZIP Code 20003 (Washington, DC)](homeowner-cost-burden-20003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20003>
+- [Homeowner Cost Burden in ZIP Code 20004 (Washington, DC)](homeowner-cost-burden-20004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20004>
+- [Homeowner Cost Burden in ZIP Code 20005 (Washington, DC)](homeowner-cost-burden-20005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20005>
+- [Homeowner Cost Burden in ZIP Code 20007 (Washington, DC)](homeowner-cost-burden-20007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20007>
+- [Homeowner Cost Burden in ZIP Code 20008 (Washington, DC)](homeowner-cost-burden-20008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20008>
+- [Homeowner Cost Burden in ZIP Code 20009 (Washington, DC)](homeowner-cost-burden-20009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20009>
+- [Homeowner Cost Burden in ZIP Code 20011 (Washington, DC)](homeowner-cost-burden-20011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20011>
+- [Homeowner Cost Burden in ZIP Code 20012 (Washington, DC)](homeowner-cost-burden-20012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20012>
+- [Homeowner Cost Burden in ZIP Code 20017 (Washington, DC)](homeowner-cost-burden-20017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20017>
+- [Homeowner Cost Burden in ZIP Code 20018 (Washington, DC)](homeowner-cost-burden-20018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20018>
+- [Homeowner Cost Burden in ZIP Code 20019 (Washington, DC)](homeowner-cost-burden-20019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20019>
+- [Homeowner Cost Burden in ZIP Code 20020 (Washington, DC)](homeowner-cost-burden-20020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20020>
+- [Homeowner Cost Burden in ZIP Code 20024 (Washington, DC)](homeowner-cost-burden-20024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20024>
+- [Homeowner Cost Burden in ZIP Code 20032 (Washington, DC)](homeowner-cost-burden-20032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20032>
+- [Homeowner Cost Burden in ZIP Code 20105 (Aldie, VA): 17.2% Spend 30% or More](homeowner-cost-burden-20105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20105>
+- [Homeowner Cost Burden in ZIP Code 20106 (Amissville, VA)](homeowner-cost-burden-20106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20106>
+- [Homeowner Cost Burden in ZIP Code 20109 (Manassas, VA)](homeowner-cost-burden-20109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20109>
+- [Homeowner Cost Burden in ZIP Code 20112 (Manassas, VA)](homeowner-cost-burden-20112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20112>
+- [Homeowner Cost Burden in ZIP Code 20115 (Marshall, VA)](homeowner-cost-burden-20115.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20115>
+- [Homeowner Cost Burden in ZIP Code 20117 (Middleburg, VA)](homeowner-cost-burden-20117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20117>
+- [Homeowner Cost Burden in ZIP Code 20119 (Catlett, VA): 19.3% Spend 30% or More](homeowner-cost-burden-20119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20119>
+- [Homeowner Cost Burden in ZIP Code 20120 (Centreville, VA)](homeowner-cost-burden-20120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20120>
+- [Homeowner Cost Burden in ZIP Code 20121 (Centreville, VA)](homeowner-cost-burden-20121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20121>
+- [Homeowner Cost Burden in ZIP Code 20124 (Clifton, VA): 17.5% Spend 30% or More](homeowner-cost-burden-20124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20124>
+- [Homeowner Cost Burden in ZIP Code 20132 (Purcellville, VA)](homeowner-cost-burden-20132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20132>
+- [Homeowner Cost Burden in ZIP Code 20135 (Bluemont, VA)](homeowner-cost-burden-20135.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20135>
+- [Homeowner Cost Burden in ZIP Code 20136 (Bristow, VA): 16.1% Spend 30% or More](homeowner-cost-burden-20136.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20136>
+- [Homeowner Cost Burden in ZIP Code 20137 (Broad Run, VA)](homeowner-cost-burden-20137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20137>
+- [Homeowner Cost Burden in ZIP Code 20141 (Round Hill, VA)](homeowner-cost-burden-20141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20141>
+- [Homeowner Cost Burden in ZIP Code 20147 (Ashburn, VA): 14.4% Spend 30% or More](homeowner-cost-burden-20147.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20147>
+- [Homeowner Cost Burden in ZIP Code 20148 (Ashburn, VA): 16.7% Spend 30% or More](homeowner-cost-burden-20148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20148>
+- [Homeowner Cost Burden in ZIP Code 20151 (Chantilly, VA)](homeowner-cost-burden-20151.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20151>
+- [Homeowner Cost Burden in ZIP Code 20152 (Chantilly, VA)](homeowner-cost-burden-20152.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20152>
+- [Homeowner Cost Burden in ZIP Code 20155 (Gainesville, VA)](homeowner-cost-burden-20155.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20155>
+- [Homeowner Cost Burden in ZIP Code 20158 (Hamilton, VA)](homeowner-cost-burden-20158.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20158>
+- [Homeowner Cost Burden in ZIP Code 20164 (Sterling, VA)](homeowner-cost-burden-20164.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20164>
+- [Homeowner Cost Burden in ZIP Code 20165 (Sterling, VA)](homeowner-cost-burden-20165.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20165>
+- [Homeowner Cost Burden in ZIP Code 20166 (Sterling, VA)](homeowner-cost-burden-20166.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20166>
+- [Homeowner Cost Burden in ZIP Code 20169 (Haymarket, VA)](homeowner-cost-burden-20169.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20169>
+- [Homeowner Cost Burden in ZIP Code 20171 (Herndon, VA): 13.8% Spend 30% or More](homeowner-cost-burden-20171.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20171>
+- [Homeowner Cost Burden in ZIP Code 20175 (Leesburg, VA)](homeowner-cost-burden-20175.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20175>
+- [Homeowner Cost Burden in ZIP Code 20180 (Lovettsville, VA)](homeowner-cost-burden-20180.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20180>
+- [Homeowner Cost Burden in ZIP Code 20181 (Nokesville, VA)](homeowner-cost-burden-20181.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20181>
+- [Homeowner Cost Burden in ZIP Code 20186 (Warrenton, VA)](homeowner-cost-burden-20186.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20186>
+- [Homeowner Cost Burden in ZIP Code 20187 (Warrenton, VA)](homeowner-cost-burden-20187.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20187>
+- [Homeowner Cost Burden in ZIP Code 20190 (Reston, VA): 24.0% Spend 30% or More](homeowner-cost-burden-20190.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20190>
+- [Homeowner Cost Burden in ZIP Code 20191 (Reston, VA): 16.7% Spend 30% or More](homeowner-cost-burden-20191.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20191>
+- [Homeowner Cost Burden in ZIP Code 20194 (Reston, VA): 18.9% Spend 30% or More](homeowner-cost-burden-20194.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20194>
+- [Homeowner Cost Burden in ZIP Code 20197 (Waterford, VA)](homeowner-cost-burden-20197.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20197>
+- [Homeowner Cost Burden in ZIP Code 20198 (The Plains, VA)](homeowner-cost-burden-20198.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20198>
+- [Homeowner Cost Burden in ZIP Code 20601 (Waldorf, MD): 29.7% Spend 30% or More](homeowner-cost-burden-20601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20601>
+- [Homeowner Cost Burden in ZIP Code 20602 (Waldorf, MD): 26.5% Spend 30% or More](homeowner-cost-burden-20602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20602>
+- [Homeowner Cost Burden in ZIP Code 20607 (Accokeek, MD)](homeowner-cost-burden-20607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20607>
+- [Homeowner Cost Burden in ZIP Code 20613 (Brandywine, MD)](homeowner-cost-burden-20613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20613>
+- [Homeowner Cost Burden in ZIP Code 20616 (Bryans Road, MD)](homeowner-cost-burden-20616.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20616>
+- [Homeowner Cost Burden in ZIP Code 20618 (Bushwood, MD): 6.0% Spend 30% or More](homeowner-cost-burden-20618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20618>
+- [Homeowner Cost Burden in ZIP Code 20619 (California, MD)](homeowner-cost-burden-20619.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20619>
+- [Homeowner Cost Burden in ZIP Code 20621 (Chaptico, MD)](homeowner-cost-burden-20621.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20621>
+- [Homeowner Cost Burden in ZIP Code 20622 (Charlotte Hall, MD)](homeowner-cost-burden-20622.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20622>
+- [Homeowner Cost Burden in ZIP Code 20623 (Cheltenham, MD)](homeowner-cost-burden-20623.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20623>
+- [Homeowner Cost Burden in ZIP Code 20629 (Dowell, MD): 30.8% Spend 30% or More](homeowner-cost-burden-20629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20629>
+- [Homeowner Cost Burden in ZIP Code 20634 (Great Mills, MD)](homeowner-cost-burden-20634.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20634>
+- [Homeowner Cost Burden in ZIP Code 20636 (Hollywood, MD)](homeowner-cost-burden-20636.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20636>
+- [Homeowner Cost Burden in ZIP Code 20637 (Hughesville, MD)](homeowner-cost-burden-20637.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20637>
+- [Homeowner Cost Burden in ZIP Code 20639 (Huntingtown, MD)](homeowner-cost-burden-20639.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20639>
+- [Homeowner Cost Burden in ZIP Code 20640 (Indian Head, MD)](homeowner-cost-burden-20640.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20640>
+- [Homeowner Cost Burden in ZIP Code 20646 (La Plata, MD)](homeowner-cost-burden-20646.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20646>
+- [Homeowner Cost Burden in ZIP Code 20650 (Leonardtown, MD)](homeowner-cost-burden-20650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20650>
+- [Homeowner Cost Burden in ZIP Code 20653 (Lexington Park, MD)](homeowner-cost-burden-20653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20653>
+- [Homeowner Cost Burden in ZIP Code 20657 (Lusby, MD): 24.3% Spend 30% or More](homeowner-cost-burden-20657.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20657>
+- [Homeowner Cost Burden in ZIP Code 20659 (Mechanicsville, MD)](homeowner-cost-burden-20659.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20659>
+- [Homeowner Cost Burden in ZIP Code 20662 (Nanjemoy, MD)](homeowner-cost-burden-20662.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20662>
+- [Homeowner Cost Burden in ZIP Code 20664 (Newburg, MD): 34.7% Spend 30% or More](homeowner-cost-burden-20664.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20664>
+- [Homeowner Cost Burden in ZIP Code 20675 (Pomfret, MD): 28.1% Spend 30% or More](homeowner-cost-burden-20675.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20675>
+- [Homeowner Cost Burden in ZIP Code 20676 (Port Republic, MD)](homeowner-cost-burden-20676.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20676>
+- [Homeowner Cost Burden in ZIP Code 20677 (Port Tobacco, MD)](homeowner-cost-burden-20677.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20677>
+- [Homeowner Cost Burden in ZIP Code 20678 (Prince Frederick, MD)](homeowner-cost-burden-20678.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20678>
+- [Homeowner Cost Burden in ZIP Code 20685 (Saint Leonard, MD)](homeowner-cost-burden-20685.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20685>
+- [Homeowner Cost Burden in ZIP Code 20689 (Sunderland, MD)](homeowner-cost-burden-20689.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20689>
+- [Homeowner Cost Burden in ZIP Code 20695 (White Plains, MD)](homeowner-cost-burden-20695.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20695>
+- [Homeowner Cost Burden in ZIP Code 20705 (Beltsville, MD)](homeowner-cost-burden-20705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20705>
+- [Homeowner Cost Burden in ZIP Code 20707 (Laurel, MD): 27.7% Spend 30% or More](homeowner-cost-burden-20707.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20707>
+- [Homeowner Cost Burden in ZIP Code 20708 (Laurel, MD): 25.5% Spend 30% or More](homeowner-cost-burden-20708.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20708>
+- [Homeowner Cost Burden in ZIP Code 20710 (Bladensburg, MD)](homeowner-cost-burden-20710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20710>
+- [Homeowner Cost Burden in ZIP Code 20711 (Lothian, MD): 23.6% Spend 30% or More](homeowner-cost-burden-20711.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20711>
+- [Homeowner Cost Burden in ZIP Code 20712 (Mount Rainier, MD)](homeowner-cost-burden-20712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20712>
+- [Homeowner Cost Burden in ZIP Code 20714 (North Beach, MD)](homeowner-cost-burden-20714.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20714>
+- [Homeowner Cost Burden in ZIP Code 20715 (Bowie, MD): 22.0% Spend 30% or More](homeowner-cost-burden-20715.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20715>
+- [Homeowner Cost Burden in ZIP Code 20716 (Bowie, MD): 27.1% Spend 30% or More](homeowner-cost-burden-20716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20716>
+- [Homeowner Cost Burden in ZIP Code 20720 (Bowie, MD): 23.1% Spend 30% or More](homeowner-cost-burden-20720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20720>
+- [Homeowner Cost Burden in ZIP Code 20721 (Bowie, MD): 30.1% Spend 30% or More](homeowner-cost-burden-20721.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20721>
+- [Homeowner Cost Burden in ZIP Code 20722 (Brentwood, MD)](homeowner-cost-burden-20722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20722>
+- [Homeowner Cost Burden in ZIP Code 20723 (Laurel, MD): 16.5% Spend 30% or More](homeowner-cost-burden-20723.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20723>
+- [Homeowner Cost Burden in ZIP Code 20724 (Laurel, MD): 21.5% Spend 30% or More](homeowner-cost-burden-20724.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20724>
+- [Homeowner Cost Burden in ZIP Code 20732 (Chesapeake Beach, MD)](homeowner-cost-burden-20732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20732>
+- [Homeowner Cost Burden in ZIP Code 20733 (Churchton, MD)](homeowner-cost-burden-20733.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20733>
+- [Homeowner Cost Burden in ZIP Code 20735 (Clinton, MD): 27.5% Spend 30% or More](homeowner-cost-burden-20735.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20735>
+- [Homeowner Cost Burden in ZIP Code 20736 (Owings, MD): 10.8% Spend 30% or More](homeowner-cost-burden-20736.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20736>
+- [Homeowner Cost Burden in ZIP Code 20737 (Riverdale, MD)](homeowner-cost-burden-20737.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20737>
+- [Homeowner Cost Burden in ZIP Code 20740 (College Park, MD)](homeowner-cost-burden-20740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20740>
+- [Homeowner Cost Burden in ZIP Code 20743 (Capitol Heights, MD)](homeowner-cost-burden-20743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20743>
+- [Homeowner Cost Burden in ZIP Code 20745 (Oxon Hill, MD)](homeowner-cost-burden-20745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20745>
+- [Homeowner Cost Burden in ZIP Code 20746 (Suitland, MD)](homeowner-cost-burden-20746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20746>
+- [Homeowner Cost Burden in ZIP Code 20747 (District Heights, MD)](homeowner-cost-burden-20747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20747>
+- [Homeowner Cost Burden in ZIP Code 20748 (Temple Hills, MD)](homeowner-cost-burden-20748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20748>
+- [Homeowner Cost Burden in ZIP Code 20751 (Deale, MD): 24.5% Spend 30% or More](homeowner-cost-burden-20751.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20751>
+- [Homeowner Cost Burden in ZIP Code 20754 (Dunkirk, MD): 14.0% Spend 30% or More](homeowner-cost-burden-20754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20754>
+- [Homeowner Cost Burden in ZIP Code 20759 (Fulton, MD): 12.1% Spend 30% or More](homeowner-cost-burden-20759.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20759>
+- [Homeowner Cost Burden in ZIP Code 20764 (Shady Side, MD)](homeowner-cost-burden-20764.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20764>
+- [Homeowner Cost Burden in ZIP Code 20769 (Glenn Dale, MD)](homeowner-cost-burden-20769.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20769>
+- [Homeowner Cost Burden in ZIP Code 20770 (Greenbelt, MD)](homeowner-cost-burden-20770.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20770>
+- [Homeowner Cost Burden in ZIP Code 20776 (Harwood, MD): 20.4% Spend 30% or More](homeowner-cost-burden-20776.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20776>
+- [Homeowner Cost Burden in ZIP Code 20777 (Highland, MD)](homeowner-cost-burden-20777.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20777>
+- [Homeowner Cost Burden in ZIP Code 20778 (West River, MD)](homeowner-cost-burden-20778.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20778>
+- [Homeowner Cost Burden in ZIP Code 20781 (Hyattsville, MD)](homeowner-cost-burden-20781.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20781>
+- [Homeowner Cost Burden in ZIP Code 20782 (Hyattsville, MD)](homeowner-cost-burden-20782.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20782>
+- [Homeowner Cost Burden in ZIP Code 20783 (Hyattsville, MD)](homeowner-cost-burden-20783.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20783>
+- [Homeowner Cost Burden in ZIP Code 20784 (Hyattsville, MD)](homeowner-cost-burden-20784.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20784>
+- [Homeowner Cost Burden in ZIP Code 20785 (Hyattsville, MD)](homeowner-cost-burden-20785.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20785>
+- [Homeowner Cost Burden in ZIP Code 20794 (Jessup, MD): 19.8% Spend 30% or More](homeowner-cost-burden-20794.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20794>
+- [Homeowner Cost Burden in ZIP Code 20814 (Bethesda, MD)](homeowner-cost-burden-20814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20814>
+- [Homeowner Cost Burden in ZIP Code 20815 (Chevy Chase, MD)](homeowner-cost-burden-20815.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20815>
+- [Homeowner Cost Burden in ZIP Code 20816 (Bethesda, MD)](homeowner-cost-burden-20816.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20816>
+- [Homeowner Cost Burden in ZIP Code 20817 (Bethesda, MD)](homeowner-cost-burden-20817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20817>
+- [Homeowner Cost Burden in ZIP Code 20818 (Cabin John, MD)](homeowner-cost-burden-20818.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20818>
+- [Homeowner Cost Burden in ZIP Code 20832 (Olney, MD): 18.7% Spend 30% or More](homeowner-cost-burden-20832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20832>
+- [Homeowner Cost Burden in ZIP Code 20833 (Brookeville, MD)](homeowner-cost-burden-20833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20833>
+- [Homeowner Cost Burden in ZIP Code 20837 (Poolesville, MD)](homeowner-cost-burden-20837.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20837>
+- [Homeowner Cost Burden in ZIP Code 20841 (Boyds, MD): 30.5% Spend 30% or More](homeowner-cost-burden-20841.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20841>
+- [Homeowner Cost Burden in ZIP Code 20842 (Dickerson, MD)](homeowner-cost-burden-20842.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20842>
+- [Homeowner Cost Burden in ZIP Code 20851 (Rockville, MD)](homeowner-cost-burden-20851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20851>
+- [Homeowner Cost Burden in ZIP Code 20853 (Rockville, MD)](homeowner-cost-burden-20853.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20853>
+- [Homeowner Cost Burden in ZIP Code 20854 (Potomac, MD): 19.9% Spend 30% or More](homeowner-cost-burden-20854.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20854>
+- [Homeowner Cost Burden in ZIP Code 20855 (Derwood, MD): 23.8% Spend 30% or More](homeowner-cost-burden-20855.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20855>
+- [Homeowner Cost Burden in ZIP Code 20860 (Sandy Spring, MD)](homeowner-cost-burden-20860.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20860>
+- [Homeowner Cost Burden in ZIP Code 20861 (Ashton, MD): 25.4% Spend 30% or More](homeowner-cost-burden-20861.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20861>
+- [Homeowner Cost Burden in ZIP Code 20866 (Burtonsville, MD)](homeowner-cost-burden-20866.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20866>
+- [Homeowner Cost Burden in ZIP Code 20871 (Clarksburg, MD)](homeowner-cost-burden-20871.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20871>
+- [Homeowner Cost Burden in ZIP Code 20872 (Damascus, MD)](homeowner-cost-burden-20872.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20872>
+- [Homeowner Cost Burden in ZIP Code 20876 (Germantown, MD)](homeowner-cost-burden-20876.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20876>
+- [Homeowner Cost Burden in ZIP Code 20878 (Gaithersburg, MD)](homeowner-cost-burden-20878.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20878>
+- [Homeowner Cost Burden in ZIP Code 20879 (Gaithersburg, MD)](homeowner-cost-burden-20879.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20879>
+- [Homeowner Cost Burden in ZIP Code 20882 (Gaithersburg, MD)](homeowner-cost-burden-20882.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20882>
+- [Homeowner Cost Burden in ZIP Code 20886 (Montgomery Village, MD)](homeowner-cost-burden-20886.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20886>
+- [Homeowner Cost Burden in ZIP Code 20895 (Kensington, MD)](homeowner-cost-burden-20895.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20895>
+- [Homeowner Cost Burden in ZIP Code 20901 (Silver Spring, MD)](homeowner-cost-burden-20901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20901>
+- [Homeowner Cost Burden in ZIP Code 20902 (Silver Spring, MD)](homeowner-cost-burden-20902.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20902>
+- [Homeowner Cost Burden in ZIP Code 20903 (Silver Spring, MD)](homeowner-cost-burden-20903.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20903>
+- [Homeowner Cost Burden in ZIP Code 20904 (Silver Spring, MD)](homeowner-cost-burden-20904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20904>
+- [Homeowner Cost Burden in ZIP Code 20905 (Silver Spring, MD)](homeowner-cost-burden-20905.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20905>
+- [Homeowner Cost Burden in ZIP Code 20906 (Silver Spring, MD)](homeowner-cost-burden-20906.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20906>
+- [Homeowner Cost Burden in ZIP Code 20910 (Silver Spring, MD)](homeowner-cost-burden-20910.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20910>
+- [Homeowner Cost Burden in ZIP Code 20912 (Takoma Park, MD)](homeowner-cost-burden-20912.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20912>
+- [Homeowner Cost Burden in ZIP Code 21001 (Aberdeen, MD)](homeowner-cost-burden-21001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21001>
+- [Homeowner Cost Burden in ZIP Code 21012 (Arnold, MD): 17.9% Spend 30% or More](homeowner-cost-burden-21012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21012>
+- [Homeowner Cost Burden in ZIP Code 21013 (Baldwin, MD): 11.8% Spend 30% or More](homeowner-cost-burden-21013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21013>
+- [Homeowner Cost Burden in ZIP Code 21014 (Bel Air, MD): 17.1% Spend 30% or More](homeowner-cost-burden-21014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21014>
+- [Homeowner Cost Burden in ZIP Code 21015 (Bel Air, MD): 19.4% Spend 30% or More](homeowner-cost-burden-21015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21015>
+- [Homeowner Cost Burden in ZIP Code 21017 (Belcamp, MD): 14.6% Spend 30% or More](homeowner-cost-burden-21017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21017>
+- [Homeowner Cost Burden in ZIP Code 21028 (Churchville, MD)](homeowner-cost-burden-21028.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21028>
+- [Homeowner Cost Burden in ZIP Code 21029 (Clarksville, MD)](homeowner-cost-burden-21029.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21029>
+- [Homeowner Cost Burden in ZIP Code 21030 (Cockeysville, MD)](homeowner-cost-burden-21030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21030>
+- [Homeowner Cost Burden in ZIP Code 21032 (Crownsville, MD)](homeowner-cost-burden-21032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21032>
+- [Homeowner Cost Burden in ZIP Code 21034 (Darlington, MD)](homeowner-cost-burden-21034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21034>
+- [Homeowner Cost Burden in ZIP Code 21035 (Davidsonville, MD)](homeowner-cost-burden-21035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21035>
+- [Homeowner Cost Burden in ZIP Code 21036 (Dayton, MD): 26.6% Spend 30% or More](homeowner-cost-burden-21036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21036>
+- [Homeowner Cost Burden in ZIP Code 21037 (Edgewater, MD)](homeowner-cost-burden-21037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21037>
+- [Homeowner Cost Burden in ZIP Code 21040 (Edgewood, MD)](homeowner-cost-burden-21040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21040>
+- [Homeowner Cost Burden in ZIP Code 21042 (Ellicott City, MD)](homeowner-cost-burden-21042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21042>
+- [Homeowner Cost Burden in ZIP Code 21046 (Columbia, MD)](homeowner-cost-burden-21046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21046>
+- [Homeowner Cost Burden in ZIP Code 21047 (Fallston, MD)](homeowner-cost-burden-21047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21047>
+- [Homeowner Cost Burden in ZIP Code 21048 (Finksburg, MD)](homeowner-cost-burden-21048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21048>
+- [Homeowner Cost Burden in ZIP Code 21050 (Forest Hill, MD)](homeowner-cost-burden-21050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21050>
+- [Homeowner Cost Burden in ZIP Code 21053 (Freeland, MD)](homeowner-cost-burden-21053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21053>
+- [Homeowner Cost Burden in ZIP Code 21054 (Gambrills, MD)](homeowner-cost-burden-21054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21054>
+- [Homeowner Cost Burden in ZIP Code 21057 (Glen Arm, MD)](homeowner-cost-burden-21057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21057>
+- [Homeowner Cost Burden in ZIP Code 21060 (Glen Burnie, MD)](homeowner-cost-burden-21060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21060>
+- [Homeowner Cost Burden in ZIP Code 21061 (Glen Burnie, MD)](homeowner-cost-burden-21061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21061>
+- [Homeowner Cost Burden in ZIP Code 21074 (Hampstead, MD)](homeowner-cost-burden-21074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21074>
+- [Homeowner Cost Burden in ZIP Code 21075 (Elkridge, MD)](homeowner-cost-burden-21075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21075>
+- [Homeowner Cost Burden in ZIP Code 21076 (Hanover, MD): 19.1% Spend 30% or More](homeowner-cost-burden-21076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21076>
+- [Homeowner Cost Burden in ZIP Code 21078 (Havre De Grace, MD)](homeowner-cost-burden-21078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21078>
+- [Homeowner Cost Burden in ZIP Code 21084 (Jarrettsville, MD)](homeowner-cost-burden-21084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21084>
+- [Homeowner Cost Burden in ZIP Code 21085 (Joppa, MD): 18.1% Spend 30% or More](homeowner-cost-burden-21085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21085>
+- [Homeowner Cost Burden in ZIP Code 21087 (Kingsville, MD)](homeowner-cost-burden-21087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21087>
+- [Homeowner Cost Burden in ZIP Code 21090 (Linthicum Heights, MD)](homeowner-cost-burden-21090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21090>
+- [Homeowner Cost Burden in ZIP Code 21093 (Lutherville Timonium, MD)](homeowner-cost-burden-21093.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21093>
+- [Homeowner Cost Burden in ZIP Code 21102 (Manchester, MD)](homeowner-cost-burden-21102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21102>
+- [Homeowner Cost Burden in ZIP Code 21104 (Marriottsville, MD)](homeowner-cost-burden-21104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21104>
+- [Homeowner Cost Burden in ZIP Code 21108 (Millersville, MD)](homeowner-cost-burden-21108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21108>
+- [Homeowner Cost Burden in ZIP Code 21111 (Monkton, MD): 20.7% Spend 30% or More](homeowner-cost-burden-21111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21111>
+- [Homeowner Cost Burden in ZIP Code 21113 (Odenton, MD): 24.6% Spend 30% or More](homeowner-cost-burden-21113.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21113>
+- [Homeowner Cost Burden in ZIP Code 21114 (Crofton, MD): 20.8% Spend 30% or More](homeowner-cost-burden-21114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21114>
+- [Homeowner Cost Burden in ZIP Code 21117 (Owings Mills, MD)](homeowner-cost-burden-21117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21117>
+- [Homeowner Cost Burden in ZIP Code 21120 (Parkton, MD): 11.7% Spend 30% or More](homeowner-cost-burden-21120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21120>
+- [Homeowner Cost Burden in ZIP Code 21128 (Perry Hall, MD)](homeowner-cost-burden-21128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21128>
+- [Homeowner Cost Burden in ZIP Code 21131 (Phoenix, MD): 17.9% Spend 30% or More](homeowner-cost-burden-21131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21131>
+- [Homeowner Cost Burden in ZIP Code 21132 (Pylesville, MD)](homeowner-cost-burden-21132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21132>
+- [Homeowner Cost Burden in ZIP Code 21133 (Randallstown, MD)](homeowner-cost-burden-21133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21133>
+- [Homeowner Cost Burden in ZIP Code 21136 (Reisterstown, MD)](homeowner-cost-burden-21136.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21136>
+- [Homeowner Cost Burden in ZIP Code 21140 (Riva, MD): 22.6% Spend 30% or More](homeowner-cost-burden-21140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21140>
+- [Homeowner Cost Burden in ZIP Code 21146 (Severna Park, MD)](homeowner-cost-burden-21146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21146>
+- [Homeowner Cost Burden in ZIP Code 21152 (Sparks Glencoe, MD)](homeowner-cost-burden-21152.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21152>
+- [Homeowner Cost Burden in ZIP Code 21154 (Street, MD): 25.3% Spend 30% or More](homeowner-cost-burden-21154.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21154>
+- [Homeowner Cost Burden in ZIP Code 21155 (Upperco, MD): 15.3% Spend 30% or More](homeowner-cost-burden-21155.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21155>
+- [Homeowner Cost Burden in ZIP Code 21158 (Westminster, MD)](homeowner-cost-burden-21158.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21158>
+- [Homeowner Cost Burden in ZIP Code 21160 (Whiteford, MD)](homeowner-cost-burden-21160.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21160>
+- [Homeowner Cost Burden in ZIP Code 21161 (White Hall, MD)](homeowner-cost-burden-21161.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21161>
+- [Homeowner Cost Burden in ZIP Code 21162 (White Marsh, MD)](homeowner-cost-burden-21162.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21162>
+- [Homeowner Cost Burden in ZIP Code 21163 (Woodstock, MD)](homeowner-cost-burden-21163.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21163>
+- [Homeowner Cost Burden in ZIP Code 21201 (Baltimore, MD)](homeowner-cost-burden-21201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21201>
+- [Homeowner Cost Burden in ZIP Code 21202 (Baltimore, MD)](homeowner-cost-burden-21202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21202>
+- [Homeowner Cost Burden in ZIP Code 21204 (Towson, MD): 20.5% Spend 30% or More](homeowner-cost-burden-21204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21204>
+- [Homeowner Cost Burden in ZIP Code 21205 (Baltimore, MD)](homeowner-cost-burden-21205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21205>
+- [Homeowner Cost Burden in ZIP Code 21206 (Baltimore, MD)](homeowner-cost-burden-21206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21206>
+- [Homeowner Cost Burden in ZIP Code 21207 (Gwynn Oak, MD)](homeowner-cost-burden-21207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21207>
+- [Homeowner Cost Burden in ZIP Code 21208 (Pikesville, MD)](homeowner-cost-burden-21208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21208>
+- [Homeowner Cost Burden in ZIP Code 21209 (Baltimore, MD)](homeowner-cost-burden-21209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21209>
+- [Homeowner Cost Burden in ZIP Code 21210 (Baltimore, MD)](homeowner-cost-burden-21210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21210>
+- [Homeowner Cost Burden in ZIP Code 21211 (Baltimore, MD)](homeowner-cost-burden-21211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21211>
+- [Homeowner Cost Burden in ZIP Code 21212 (Baltimore, MD)](homeowner-cost-burden-21212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21212>
+- [Homeowner Cost Burden in ZIP Code 21213 (Baltimore, MD)](homeowner-cost-burden-21213.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21213>
+- [Homeowner Cost Burden in ZIP Code 21214 (Baltimore, MD)](homeowner-cost-burden-21214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21214>
+- [Homeowner Cost Burden in ZIP Code 21215 (Baltimore, MD)](homeowner-cost-burden-21215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21215>
+- [Homeowner Cost Burden in ZIP Code 21216 (Baltimore, MD)](homeowner-cost-burden-21216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21216>
+- [Homeowner Cost Burden in ZIP Code 21217 (Baltimore, MD)](homeowner-cost-burden-21217.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21217>
+- [Homeowner Cost Burden in ZIP Code 21218 (Baltimore, MD)](homeowner-cost-burden-21218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21218>
+- [Homeowner Cost Burden in ZIP Code 21219 (Sparrows Point, MD)](homeowner-cost-burden-21219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21219>
+- [Homeowner Cost Burden in ZIP Code 21222 (Dundalk, MD): 27.1% Spend 30% or More](homeowner-cost-burden-21222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21222>
+- [Homeowner Cost Burden in ZIP Code 21223 (Baltimore, MD)](homeowner-cost-burden-21223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21223>
+- [Homeowner Cost Burden in ZIP Code 21224 (Baltimore, MD)](homeowner-cost-burden-21224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21224>
+- [Homeowner Cost Burden in ZIP Code 21226 (Curtis Bay, MD)](homeowner-cost-burden-21226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21226>
+- [Homeowner Cost Burden in ZIP Code 21228 (Catonsville, MD)](homeowner-cost-burden-21228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21228>
+- [Homeowner Cost Burden in ZIP Code 21229 (Baltimore, MD)](homeowner-cost-burden-21229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21229>
+- [Homeowner Cost Burden in ZIP Code 21230 (Baltimore, MD)](homeowner-cost-burden-21230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21230>
+- [Homeowner Cost Burden in ZIP Code 21231 (Baltimore, MD)](homeowner-cost-burden-21231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21231>
+- [Homeowner Cost Burden in ZIP Code 21234 (Parkville, MD)](homeowner-cost-burden-21234.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21234>
+- [Homeowner Cost Burden in ZIP Code 21236 (Nottingham, MD)](homeowner-cost-burden-21236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21236>
+- [Homeowner Cost Burden in ZIP Code 21237 (Rosedale, MD)](homeowner-cost-burden-21237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21237>
+- [Homeowner Cost Burden in ZIP Code 21239 (Baltimore, MD)](homeowner-cost-burden-21239.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21239>
+- [Homeowner Cost Burden in ZIP Code 21244 (Windsor Mill, MD)](homeowner-cost-burden-21244.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21244>
+- [Homeowner Cost Burden in ZIP Code 21286 (Towson, MD): 16.9% Spend 30% or More](homeowner-cost-burden-21286.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21286>
+- [Homeowner Cost Burden in ZIP Code 21403 (Annapolis, MD)](homeowner-cost-burden-21403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21403>
+- [Homeowner Cost Burden in ZIP Code 21409 (Annapolis, MD)](homeowner-cost-burden-21409.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21409>
+- [Homeowner Cost Burden in ZIP Code 21502 (Cumberland, MD)](homeowner-cost-burden-21502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21502>
+- [Homeowner Cost Burden in ZIP Code 21520 (Accident, MD)](homeowner-cost-burden-21520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21520>
+- [Homeowner Cost Burden in ZIP Code 21521 (Barton, MD): 5.3% Spend 30% or More](homeowner-cost-burden-21521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21521>
+- [Homeowner Cost Burden in ZIP Code 21530 (Flintstone, MD)](homeowner-cost-burden-21530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21530>
+- [Homeowner Cost Burden in ZIP Code 21531 (Friendsville, MD)](homeowner-cost-burden-21531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21531>
+- [Homeowner Cost Burden in ZIP Code 21532 (Frostburg, MD)](homeowner-cost-burden-21532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21532>
+- [Homeowner Cost Burden in ZIP Code 21536 (Grantsville, MD)](homeowner-cost-burden-21536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21536>
+- [Homeowner Cost Burden in ZIP Code 21539 (Lonaconing, MD)](homeowner-cost-burden-21539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21539>
+- [Homeowner Cost Burden in ZIP Code 21545 (Mount Savage, MD)](homeowner-cost-burden-21545.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21545>
+- [Homeowner Cost Burden in ZIP Code 21550 (Oakland, MD): 19.4% Spend 30% or More](homeowner-cost-burden-21550.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21550>
+- [Homeowner Cost Burden in ZIP Code 21557 (Rawlings, MD)](homeowner-cost-burden-21557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21557>
+- [Homeowner Cost Burden in ZIP Code 21561 (Swanton, MD): 20.9% Spend 30% or More](homeowner-cost-burden-21561.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21561>
+- [Homeowner Cost Burden in ZIP Code 21562 (Westernport, MD)](homeowner-cost-burden-21562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21562>
+- [Homeowner Cost Burden in ZIP Code 21601 (Easton, MD): 25.1% Spend 30% or More](homeowner-cost-burden-21601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21601>
+- [Homeowner Cost Burden in ZIP Code 21613 (Cambridge, MD)](homeowner-cost-burden-21613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21613>
+- [Homeowner Cost Burden in ZIP Code 21617 (Centreville, MD)](homeowner-cost-burden-21617.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21617>
+- [Homeowner Cost Burden in ZIP Code 21619 (Chester, MD): 25.2% Spend 30% or More](homeowner-cost-burden-21619.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21619>
+- [Homeowner Cost Burden in ZIP Code 21620 (Chestertown, MD)](homeowner-cost-burden-21620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21620>
+- [Homeowner Cost Burden in ZIP Code 21623 (Church Hill, MD)](homeowner-cost-burden-21623.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21623>
+- [Homeowner Cost Burden in ZIP Code 21625 (Cordova, MD): 25.7% Spend 30% or More](homeowner-cost-burden-21625.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21625>
+- [Homeowner Cost Burden in ZIP Code 21629 (Denton, MD): 24.5% Spend 30% or More](homeowner-cost-burden-21629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21629>
+- [Homeowner Cost Burden in ZIP Code 21631 (East New Market, MD)](homeowner-cost-burden-21631.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21631>
+- [Homeowner Cost Burden in ZIP Code 21632 (Federalsburg, MD)](homeowner-cost-burden-21632.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21632>
+- [Homeowner Cost Burden in ZIP Code 21635 (Galena, MD): 22.0% Spend 30% or More](homeowner-cost-burden-21635.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21635>
+- [Homeowner Cost Burden in ZIP Code 21638 (Grasonville, MD)](homeowner-cost-burden-21638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21638>
+- [Homeowner Cost Burden in ZIP Code 21639 (Greensboro, MD)](homeowner-cost-burden-21639.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21639>
+- [Homeowner Cost Burden in ZIP Code 21643 (Hurlock, MD): 34.2% Spend 30% or More](homeowner-cost-burden-21643.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21643>
+- [Homeowner Cost Burden in ZIP Code 21651 (Millington, MD)](homeowner-cost-burden-21651.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21651>
+- [Homeowner Cost Burden in ZIP Code 21654 (Oxford, MD): 52.7% Spend 30% or More](homeowner-cost-burden-21654.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21654>
+- [Homeowner Cost Burden in ZIP Code 21655 (Preston, MD): 23.8% Spend 30% or More](homeowner-cost-burden-21655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21655>
+- [Homeowner Cost Burden in ZIP Code 21658 (Queenstown, MD)](homeowner-cost-burden-21658.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21658>
+- [Homeowner Cost Burden in ZIP Code 21660 (Ridgely, MD): 31.1% Spend 30% or More](homeowner-cost-burden-21660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21660>
+- [Homeowner Cost Burden in ZIP Code 21661 (Rock Hall, MD)](homeowner-cost-burden-21661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21661>
+- [Homeowner Cost Burden in ZIP Code 21663 (Saint Michaels, MD)](homeowner-cost-burden-21663.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21663>
+- [Homeowner Cost Burden in ZIP Code 21666 (Stevensville, MD)](homeowner-cost-burden-21666.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21666>
+- [Homeowner Cost Burden in ZIP Code 21668 (Sudlersville, MD)](homeowner-cost-burden-21668.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21668>
+- [Homeowner Cost Burden in ZIP Code 21673 (Trappe, MD): 32.0% Spend 30% or More](homeowner-cost-burden-21673.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21673>
+- [Homeowner Cost Burden in ZIP Code 21678 (Worton, MD): 36.1% Spend 30% or More](homeowner-cost-burden-21678.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21678>
+- [Homeowner Cost Burden in ZIP Code 21704 (Frederick, MD)](homeowner-cost-burden-21704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21704>
+- [Homeowner Cost Burden in ZIP Code 21710 (Adamstown, MD)](homeowner-cost-burden-21710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21710>
+- [Homeowner Cost Burden in ZIP Code 21713 (Boonsboro, MD)](homeowner-cost-burden-21713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21713>
+- [Homeowner Cost Burden in ZIP Code 21716 (Brunswick, MD)](homeowner-cost-burden-21716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21716>
+- [Homeowner Cost Burden in ZIP Code 21722 (Clear Spring, MD)](homeowner-cost-burden-21722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21722>
+- [Homeowner Cost Burden in ZIP Code 21727 (Emmitsburg, MD)](homeowner-cost-burden-21727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21727>
+- [Homeowner Cost Burden in ZIP Code 21737 (Glenelg, MD): 4.5% Spend 30% or More](homeowner-cost-burden-21737.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21737>
+- [Homeowner Cost Burden in ZIP Code 21738 (Glenwood, MD)](homeowner-cost-burden-21738.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21738>
+- [Homeowner Cost Burden in ZIP Code 21740 (Hagerstown, MD)](homeowner-cost-burden-21740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21740>
+- [Homeowner Cost Burden in ZIP Code 21742 (Hagerstown, MD)](homeowner-cost-burden-21742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21742>
+- [Homeowner Cost Burden in ZIP Code 21750 (Hancock, MD): 22.4% Spend 30% or More](homeowner-cost-burden-21750.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21750>
+- [Homeowner Cost Burden in ZIP Code 21754 (Ijamsville, MD)](homeowner-cost-burden-21754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21754>
+- [Homeowner Cost Burden in ZIP Code 21755 (Jefferson, MD)](homeowner-cost-burden-21755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21755>
+- [Homeowner Cost Burden in ZIP Code 21756 (Keedysville, MD)](homeowner-cost-burden-21756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21756>
+- [Homeowner Cost Burden in ZIP Code 21757 (Keymar, MD): 28.3% Spend 30% or More](homeowner-cost-burden-21757.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21757>
+- [Homeowner Cost Burden in ZIP Code 21758 (Knoxville, MD)](homeowner-cost-burden-21758.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21758>
+- [Homeowner Cost Burden in ZIP Code 21769 (Middletown, MD)](homeowner-cost-burden-21769.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21769>
+- [Homeowner Cost Burden in ZIP Code 21770 (Monrovia, MD)](homeowner-cost-burden-21770.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21770>
+- [Homeowner Cost Burden in ZIP Code 21771 (Mount Airy, MD)](homeowner-cost-burden-21771.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21771>
+- [Homeowner Cost Burden in ZIP Code 21773 (Myersville, MD)](homeowner-cost-burden-21773.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21773>
+- [Homeowner Cost Burden in ZIP Code 21774 (New Market, MD)](homeowner-cost-burden-21774.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21774>
+- [Homeowner Cost Burden in ZIP Code 21776 (New Windsor, MD)](homeowner-cost-burden-21776.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21776>
+- [Homeowner Cost Burden in ZIP Code 21777 (Point Of Rocks, MD)](homeowner-cost-burden-21777.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21777>
+- [Homeowner Cost Burden in ZIP Code 21780 (Sabillasville, MD)](homeowner-cost-burden-21780.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21780>
+- [Homeowner Cost Burden in ZIP Code 21782 (Sharpsburg, MD)](homeowner-cost-burden-21782.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21782>
+- [Homeowner Cost Burden in ZIP Code 21783 (Smithsburg, MD)](homeowner-cost-burden-21783.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21783>
+- [Homeowner Cost Burden in ZIP Code 21784 (Sykesville, MD)](homeowner-cost-burden-21784.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21784>
+- [Homeowner Cost Burden in ZIP Code 21787 (Taneytown, MD)](homeowner-cost-burden-21787.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21787>
+- [Homeowner Cost Burden in ZIP Code 21788 (Thurmont, MD)](homeowner-cost-burden-21788.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21788>
+- [Homeowner Cost Burden in ZIP Code 21791 (Union Bridge, MD)](homeowner-cost-burden-21791.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21791>
+- [Homeowner Cost Burden in ZIP Code 21793 (Walkersville, MD)](homeowner-cost-burden-21793.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21793>
+- [Homeowner Cost Burden in ZIP Code 21794 (West Friendship, MD)](homeowner-cost-burden-21794.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21794>
+- [Homeowner Cost Burden in ZIP Code 21795 (Williamsport, MD)](homeowner-cost-burden-21795.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21795>
+- [Homeowner Cost Burden in ZIP Code 21797 (Woodbine, MD)](homeowner-cost-burden-21797.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21797>
+- [Homeowner Cost Burden in ZIP Code 21798 (Woodsboro, MD)](homeowner-cost-burden-21798.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21798>
+- [Homeowner Cost Burden in ZIP Code 21801 (Salisbury, MD)](homeowner-cost-burden-21801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21801>
+- [Homeowner Cost Burden in ZIP Code 21804 (Salisbury, MD)](homeowner-cost-burden-21804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21804>
+- [Homeowner Cost Burden in ZIP Code 21811 (Berlin, MD): 23.3% Spend 30% or More](homeowner-cost-burden-21811.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21811>
+- [Homeowner Cost Burden in ZIP Code 21813 (Bishopville, MD)](homeowner-cost-burden-21813.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21813>
+- [Homeowner Cost Burden in ZIP Code 21817 (Crisfield, MD)](homeowner-cost-burden-21817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21817>
+- [Homeowner Cost Burden in ZIP Code 21822 (Eden, MD): 36.5% Spend 30% or More](homeowner-cost-burden-21822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21822>
+- [Homeowner Cost Burden in ZIP Code 21826 (Fruitland, MD)](homeowner-cost-burden-21826.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21826>
+- [Homeowner Cost Burden in ZIP Code 21830 (Hebron, MD): 19.8% Spend 30% or More](homeowner-cost-burden-21830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21830>
+- [Homeowner Cost Burden in ZIP Code 21837 (Mardela Springs, MD)](homeowner-cost-burden-21837.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21837>
+- [Homeowner Cost Burden in ZIP Code 21838 (Marion Station, MD)](homeowner-cost-burden-21838.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21838>
+- [Homeowner Cost Burden in ZIP Code 21842 (Ocean City, MD)](homeowner-cost-burden-21842.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21842>
+- [Homeowner Cost Burden in ZIP Code 21849 (Parsonsburg, MD)](homeowner-cost-burden-21849.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21849>
+- [Homeowner Cost Burden in ZIP Code 21850 (Pittsville, MD)](homeowner-cost-burden-21850.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21850>
+- [Homeowner Cost Burden in ZIP Code 21851 (Pocomoke City, MD)](homeowner-cost-burden-21851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21851>
+- [Homeowner Cost Burden in ZIP Code 21853 (Princess Anne, MD)](homeowner-cost-burden-21853.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21853>
+- [Homeowner Cost Burden in ZIP Code 21863 (Snow Hill, MD)](homeowner-cost-burden-21863.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21863>
+- [Homeowner Cost Burden in ZIP Code 21871 (Westover, MD)](homeowner-cost-burden-21871.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21871>
+- [Homeowner Cost Burden in ZIP Code 21874 (Willards, MD)](homeowner-cost-burden-21874.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21874>
+- [Homeowner Cost Burden in ZIP Code 21875 (Delmar, MD): 15.7% Spend 30% or More](homeowner-cost-burden-21875.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21875>
+- [Homeowner Cost Burden in ZIP Code 21901 (North East, MD)](homeowner-cost-burden-21901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21901>
+- [Homeowner Cost Burden in ZIP Code 21903 (Perryville, MD)](homeowner-cost-burden-21903.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21903>
+- [Homeowner Cost Burden in ZIP Code 21904 (Port Deposit, MD)](homeowner-cost-burden-21904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21904>
+- [Homeowner Cost Burden in ZIP Code 21911 (Rising Sun, MD)](homeowner-cost-burden-21911.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21911>
+- [Homeowner Cost Burden in ZIP Code 21912 (Warwick, MD): 23.8% Spend 30% or More](homeowner-cost-burden-21912.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21912>
+- [Homeowner Cost Burden in ZIP Code 21915 (Chesapeake City, MD)](homeowner-cost-burden-21915.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21915>
+- [Homeowner Cost Burden in ZIP Code 21917 (Colora, MD): 34.1% Spend 30% or More](homeowner-cost-burden-21917.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21917>
+- [Homeowner Cost Burden in ZIP Code 21918 (Conowingo, MD)](homeowner-cost-burden-21918.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21918>
+- [Homeowner Cost Burden in ZIP Code 21919 (Earleville, MD)](homeowner-cost-burden-21919.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21919>
+- [Homeowner Cost Burden in ZIP Code 21921 (Elkton, MD): 22.4% Spend 30% or More](homeowner-cost-burden-21921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21921>
+- [Homeowner Cost Burden in ZIP Code 22015 (Burke, VA): 18.9% Spend 30% or More](homeowner-cost-burden-22015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22015>
+- [Homeowner Cost Burden in ZIP Code 22025 (Dumfries, VA)](homeowner-cost-burden-22025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22025>
+- [Homeowner Cost Burden in ZIP Code 22026 (Dumfries, VA)](homeowner-cost-burden-22026.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22026>
+- [Homeowner Cost Burden in ZIP Code 22027 (Dunn Loring, VA)](homeowner-cost-burden-22027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22027>
+- [Homeowner Cost Burden in ZIP Code 22030 (Fairfax, VA): 19.9% Spend 30% or More](homeowner-cost-burden-22030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22030>
+- [Homeowner Cost Burden in ZIP Code 22032 (Fairfax, VA): 16.8% Spend 30% or More](homeowner-cost-burden-22032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22032>
+- [Homeowner Cost Burden in ZIP Code 22039 (Fairfax Station, VA)](homeowner-cost-burden-22039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22039>
+- [Homeowner Cost Burden in ZIP Code 22041 (Falls Church, VA)](homeowner-cost-burden-22041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22041>
+- [Homeowner Cost Burden in ZIP Code 22042 (Falls Church, VA)](homeowner-cost-burden-22042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22042>
+- [Homeowner Cost Burden in ZIP Code 22043 (Falls Church, VA)](homeowner-cost-burden-22043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22043>
+- [Homeowner Cost Burden in ZIP Code 22044 (Falls Church, VA)](homeowner-cost-burden-22044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22044>
+- [Homeowner Cost Burden in ZIP Code 22046 (Falls Church, VA)](homeowner-cost-burden-22046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22046>
+- [Homeowner Cost Burden in ZIP Code 22066 (Great Falls, VA)](homeowner-cost-burden-22066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22066>
+- [Homeowner Cost Burden in ZIP Code 22079 (Lorton, VA): 22.5% Spend 30% or More](homeowner-cost-burden-22079.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22079>
+- [Homeowner Cost Burden in ZIP Code 22101 (Mc Lean, VA): 21.4% Spend 30% or More](homeowner-cost-burden-22101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22101>
+- [Homeowner Cost Burden in ZIP Code 22102 (Mc Lean, VA): 26.2% Spend 30% or More](homeowner-cost-burden-22102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22102>
+- [Homeowner Cost Burden in ZIP Code 22124 (Oakton, VA): 15.7% Spend 30% or More](homeowner-cost-burden-22124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22124>
+- [Homeowner Cost Burden in ZIP Code 22150 (Springfield, VA)](homeowner-cost-burden-22150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22150>
+- [Homeowner Cost Burden in ZIP Code 22151 (Springfield, VA)](homeowner-cost-burden-22151.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22151>
+- [Homeowner Cost Burden in ZIP Code 22152 (Springfield, VA)](homeowner-cost-burden-22152.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22152>
+- [Homeowner Cost Burden in ZIP Code 22153 (Springfield, VA)](homeowner-cost-burden-22153.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22153>
+- [Homeowner Cost Burden in ZIP Code 22172 (Triangle, VA)](homeowner-cost-burden-22172.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22172>
+- [Homeowner Cost Burden in ZIP Code 22180 (Vienna, VA): 19.8% Spend 30% or More](homeowner-cost-burden-22180.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22180>
+- [Homeowner Cost Burden in ZIP Code 22181 (Vienna, VA): 14.6% Spend 30% or More](homeowner-cost-burden-22181.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22181>
+- [Homeowner Cost Burden in ZIP Code 22182 (Vienna, VA): 20.2% Spend 30% or More](homeowner-cost-burden-22182.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22182>
+- [Homeowner Cost Burden in ZIP Code 22191 (Woodbridge, VA)](homeowner-cost-burden-22191.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22191>
+- [Homeowner Cost Burden in ZIP Code 22192 (Woodbridge, VA)](homeowner-cost-burden-22192.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22192>
+- [Homeowner Cost Burden in ZIP Code 22193 (Woodbridge, VA)](homeowner-cost-burden-22193.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22193>
+- [Homeowner Cost Burden in ZIP Code 22201 (Arlington, VA)](homeowner-cost-burden-22201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22201>
+- [Homeowner Cost Burden in ZIP Code 22202 (Arlington, VA)](homeowner-cost-burden-22202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22202>
+- [Homeowner Cost Burden in ZIP Code 22203 (Arlington, VA)](homeowner-cost-burden-22203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22203>
+- [Homeowner Cost Burden in ZIP Code 22205 (Arlington, VA)](homeowner-cost-burden-22205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22205>
+- [Homeowner Cost Burden in ZIP Code 22206 (Arlington, VA)](homeowner-cost-burden-22206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22206>
+- [Homeowner Cost Burden in ZIP Code 22209 (Arlington, VA)](homeowner-cost-burden-22209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22209>
+- [Homeowner Cost Burden in ZIP Code 22213 (Arlington, VA)](homeowner-cost-burden-22213.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22213>
+- [Homeowner Cost Burden in ZIP Code 22301 (Alexandria, VA)](homeowner-cost-burden-22301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22301>
+- [Homeowner Cost Burden in ZIP Code 22302 (Alexandria, VA)](homeowner-cost-burden-22302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22302>
+- [Homeowner Cost Burden in ZIP Code 22303 (Alexandria, VA)](homeowner-cost-burden-22303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22303>
+- [Homeowner Cost Burden in ZIP Code 22304 (Alexandria, VA)](homeowner-cost-burden-22304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22304>
+- [Homeowner Cost Burden in ZIP Code 22305 (Alexandria, VA)](homeowner-cost-burden-22305.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22305>
+- [Homeowner Cost Burden in ZIP Code 22306 (Alexandria, VA)](homeowner-cost-burden-22306.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22306>
+- [Homeowner Cost Burden in ZIP Code 22307 (Alexandria, VA)](homeowner-cost-burden-22307.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22307>
+- [Homeowner Cost Burden in ZIP Code 22308 (Alexandria, VA)](homeowner-cost-burden-22308.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22308>
+- [Homeowner Cost Burden in ZIP Code 22309 (Alexandria, VA)](homeowner-cost-burden-22309.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22309>
+- [Homeowner Cost Burden in ZIP Code 22310 (Alexandria, VA)](homeowner-cost-burden-22310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22310>
+- [Homeowner Cost Burden in ZIP Code 22311 (Alexandria, VA)](homeowner-cost-burden-22311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22311>
+- [Homeowner Cost Burden in ZIP Code 22312 (Alexandria, VA)](homeowner-cost-burden-22312.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22312>
+- [Homeowner Cost Burden in ZIP Code 22315 (Alexandria, VA)](homeowner-cost-burden-22315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22315>
+- [Homeowner Cost Burden in ZIP Code 22401 (Fredericksburg, VA)](homeowner-cost-burden-22401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22401>
+- [Homeowner Cost Burden in ZIP Code 22406 (Fredericksburg, VA)](homeowner-cost-burden-22406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22406>
+- [Homeowner Cost Burden in ZIP Code 22407 (Fredericksburg, VA)](homeowner-cost-burden-22407.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22407>
+- [Homeowner Cost Burden in ZIP Code 22408 (Fredericksburg, VA)](homeowner-cost-burden-22408.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22408>
+- [Homeowner Cost Burden in ZIP Code 22427 (Bowling Green, VA)](homeowner-cost-burden-22427.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22427>
+- [Homeowner Cost Burden in ZIP Code 22435 (Callao, VA): 34.6% Spend 30% or More](homeowner-cost-burden-22435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22435>
+- [Homeowner Cost Burden in ZIP Code 22443 (Colonial Beach, VA)](homeowner-cost-burden-22443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22443>
+- [Homeowner Cost Burden in ZIP Code 22454 (Dunnsville, VA)](homeowner-cost-burden-22454.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22454>
+- [Homeowner Cost Burden in ZIP Code 22460 (Farnham, VA): 24.5% Spend 30% or More](homeowner-cost-burden-22460.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22460>
+- [Homeowner Cost Burden in ZIP Code 22469 (Hague, VA): 1.9% Spend 30% or More](homeowner-cost-burden-22469.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22469>
+- [Homeowner Cost Burden in ZIP Code 22473 (Heathsville, VA)](homeowner-cost-burden-22473.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22473>
+- [Homeowner Cost Burden in ZIP Code 22482 (Kilmarnock, VA)](homeowner-cost-burden-22482.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22482>
+- [Homeowner Cost Burden in ZIP Code 22485 (King George, VA)](homeowner-cost-burden-22485.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22485>
+- [Homeowner Cost Burden in ZIP Code 22503 (Lancaster, VA)](homeowner-cost-burden-22503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22503>
+- [Homeowner Cost Burden in ZIP Code 22508 (Locust Grove, VA)](homeowner-cost-burden-22508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22508>
+- [Homeowner Cost Burden in ZIP Code 22514 (Milford, VA): 24.4% Spend 30% or More](homeowner-cost-burden-22514.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22514>
+- [Homeowner Cost Burden in ZIP Code 22520 (Montross, VA)](homeowner-cost-burden-22520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22520>
+- [Homeowner Cost Burden in ZIP Code 22534 (Partlow, VA): 12.7% Spend 30% or More](homeowner-cost-burden-22534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22534>
+- [Homeowner Cost Burden in ZIP Code 22539 (Reedville, VA)](homeowner-cost-burden-22539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22539>
+- [Homeowner Cost Burden in ZIP Code 22542 (Rhoadesville, VA)](homeowner-cost-burden-22542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22542>
+- [Homeowner Cost Burden in ZIP Code 22546 (Ruther Glen, VA)](homeowner-cost-burden-22546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22546>
+- [Homeowner Cost Burden in ZIP Code 22551 (Spotsylvania, VA)](homeowner-cost-burden-22551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22551>
+- [Homeowner Cost Burden in ZIP Code 22553 (Spotsylvania, VA)](homeowner-cost-burden-22553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22553>
+- [Homeowner Cost Burden in ZIP Code 22554 (Stafford, VA)](homeowner-cost-burden-22554.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22554>
+- [Homeowner Cost Burden in ZIP Code 22556 (Stafford, VA)](homeowner-cost-burden-22556.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22556>
+- [Homeowner Cost Burden in ZIP Code 22560 (Tappahannock, VA)](homeowner-cost-burden-22560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22560>
+- [Homeowner Cost Burden in ZIP Code 22567 (Unionville, VA)](homeowner-cost-burden-22567.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22567>
+- [Homeowner Cost Burden in ZIP Code 22572 (Warsaw, VA): 13.1% Spend 30% or More](homeowner-cost-burden-22572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22572>
+- [Homeowner Cost Burden in ZIP Code 22576 (Weems, VA): 24.7% Spend 30% or More](homeowner-cost-burden-22576.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22576>
+- [Homeowner Cost Burden in ZIP Code 22578 (White Stone, VA)](homeowner-cost-burden-22578.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22578>
+- [Homeowner Cost Burden in ZIP Code 22580 (Woodford, VA)](homeowner-cost-burden-22580.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22580>
+- [Homeowner Cost Burden in ZIP Code 22601 (Winchester, VA)](homeowner-cost-burden-22601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22601>
+- [Homeowner Cost Burden in ZIP Code 22602 (Winchester, VA)](homeowner-cost-burden-22602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22602>
+- [Homeowner Cost Burden in ZIP Code 22603 (Winchester, VA)](homeowner-cost-burden-22603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22603>
+- [Homeowner Cost Burden in ZIP Code 22610 (Bentonville, VA)](homeowner-cost-burden-22610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22610>
+- [Homeowner Cost Burden in ZIP Code 22611 (Berryville, VA)](homeowner-cost-burden-22611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22611>
+- [Homeowner Cost Burden in ZIP Code 22620 (Boyce, VA): 23.3% Spend 30% or More](homeowner-cost-burden-22620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22620>
+- [Homeowner Cost Burden in ZIP Code 22624 (Clear Brook, VA)](homeowner-cost-burden-22624.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22624>
+- [Homeowner Cost Burden in ZIP Code 22625 (Cross Junction, VA)](homeowner-cost-burden-22625.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22625>
+- [Homeowner Cost Burden in ZIP Code 22630 (Front Royal, VA)](homeowner-cost-burden-22630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22630>
+- [Homeowner Cost Burden in ZIP Code 22637 (Gore, VA): 17.8% Spend 30% or More](homeowner-cost-burden-22637.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22637>
+- [Homeowner Cost Burden in ZIP Code 22642 (Linden, VA): 17.9% Spend 30% or More](homeowner-cost-burden-22642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22642>
+- [Homeowner Cost Burden in ZIP Code 22644 (Maurertown, VA)](homeowner-cost-burden-22644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22644>
+- [Homeowner Cost Burden in ZIP Code 22645 (Middletown, VA)](homeowner-cost-burden-22645.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22645>
+- [Homeowner Cost Burden in ZIP Code 22655 (Stephens City, VA)](homeowner-cost-burden-22655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22655>
+- [Homeowner Cost Burden in ZIP Code 22656 (Stephenson, VA)](homeowner-cost-burden-22656.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22656>
+- [Homeowner Cost Burden in ZIP Code 22657 (Strasburg, VA)](homeowner-cost-burden-22657.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22657>
+- [Homeowner Cost Burden in ZIP Code 22664 (Woodstock, VA)](homeowner-cost-burden-22664.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22664>
+- [Homeowner Cost Burden in ZIP Code 22701 (Culpeper, VA)](homeowner-cost-burden-22701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22701>
+- [Homeowner Cost Burden in ZIP Code 22712 (Bealeton, VA)](homeowner-cost-burden-22712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22712>
+- [Homeowner Cost Burden in ZIP Code 22713 (Boston, VA): 41.0% Spend 30% or More](homeowner-cost-burden-22713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22713>
+- [Homeowner Cost Burden in ZIP Code 22715 (Brightwood, VA)](homeowner-cost-burden-22715.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22715>
+- [Homeowner Cost Burden in ZIP Code 22716 (Castleton, VA)](homeowner-cost-burden-22716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22716>
+- [Homeowner Cost Burden in ZIP Code 22724 (Jeffersonton, VA)](homeowner-cost-burden-22724.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22724>
+- [Homeowner Cost Burden in ZIP Code 22727 (Madison, VA): 17.7% Spend 30% or More](homeowner-cost-burden-22727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22727>
+- [Homeowner Cost Burden in ZIP Code 22728 (Midland, VA): 22.9% Spend 30% or More](homeowner-cost-burden-22728.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22728>
+- [Homeowner Cost Burden in ZIP Code 22734 (Remington, VA)](homeowner-cost-burden-22734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22734>
+- [Homeowner Cost Burden in ZIP Code 22735 (Reva, VA): 18.7% Spend 30% or More](homeowner-cost-burden-22735.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22735>
+- [Homeowner Cost Burden in ZIP Code 22737 (Rixeyville, VA)](homeowner-cost-burden-22737.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22737>
+- [Homeowner Cost Burden in ZIP Code 22801 (Harrisonburg, VA)](homeowner-cost-burden-22801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22801>
+- [Homeowner Cost Burden in ZIP Code 22802 (Harrisonburg, VA)](homeowner-cost-burden-22802.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22802>
+- [Homeowner Cost Burden in ZIP Code 22812 (Bridgewater, VA)](homeowner-cost-burden-22812.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22812>
+- [Homeowner Cost Burden in ZIP Code 22815 (Broadway, VA)](homeowner-cost-burden-22815.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22815>
+- [Homeowner Cost Burden in ZIP Code 22821 (Dayton, VA): 16.3% Spend 30% or More](homeowner-cost-burden-22821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22821>
+- [Homeowner Cost Burden in ZIP Code 22824 (Edinburg, VA)](homeowner-cost-burden-22824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22824>
+- [Homeowner Cost Burden in ZIP Code 22827 (Elkton, VA): 17.1% Spend 30% or More](homeowner-cost-burden-22827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22827>
+- [Homeowner Cost Burden in ZIP Code 22830 (Fulks Run, VA)](homeowner-cost-burden-22830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22830>
+- [Homeowner Cost Burden in ZIP Code 22835 (Luray, VA): 24.3% Spend 30% or More](homeowner-cost-burden-22835.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22835>
+- [Homeowner Cost Burden in ZIP Code 22840 (Mc Gaheysville, VA)](homeowner-cost-burden-22840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22840>
+- [Homeowner Cost Burden in ZIP Code 22841 (Mount Crawford, VA)](homeowner-cost-burden-22841.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22841>
+- [Homeowner Cost Burden in ZIP Code 22842 (Mount Jackson, VA)](homeowner-cost-burden-22842.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22842>
+- [Homeowner Cost Burden in ZIP Code 22843 (Mount Solon, VA)](homeowner-cost-burden-22843.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22843>
+- [Homeowner Cost Burden in ZIP Code 22844 (New Market, VA)](homeowner-cost-burden-22844.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22844>
+- [Homeowner Cost Burden in ZIP Code 22849 (Shenandoah, VA)](homeowner-cost-burden-22849.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22849>
+- [Homeowner Cost Burden in ZIP Code 22851 (Stanley, VA): 27.8% Spend 30% or More](homeowner-cost-burden-22851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22851>
+- [Homeowner Cost Burden in ZIP Code 22853 (Timberville, VA)](homeowner-cost-burden-22853.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22853>
+- [Homeowner Cost Burden in ZIP Code 22901 (Charlottesville, VA)](homeowner-cost-burden-22901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22901>
+- [Homeowner Cost Burden in ZIP Code 22902 (Charlottesville, VA)](homeowner-cost-burden-22902.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22902>
+- [Homeowner Cost Burden in ZIP Code 22903 (Charlottesville, VA)](homeowner-cost-burden-22903.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22903>
+- [Homeowner Cost Burden in ZIP Code 22911 (Charlottesville, VA)](homeowner-cost-burden-22911.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22911>
+- [Homeowner Cost Burden in ZIP Code 22920 (Afton, VA): 31.5% Spend 30% or More](homeowner-cost-burden-22920.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22920>
+- [Homeowner Cost Burden in ZIP Code 22922 (Arrington, VA)](homeowner-cost-burden-22922.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22922>
+- [Homeowner Cost Burden in ZIP Code 22923 (Barboursville, VA)](homeowner-cost-burden-22923.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22923>
+- [Homeowner Cost Burden in ZIP Code 22932 (Crozet, VA): 19.1% Spend 30% or More](homeowner-cost-burden-22932.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22932>
+- [Homeowner Cost Burden in ZIP Code 22936 (Earlysville, VA)](homeowner-cost-burden-22936.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22936>
+- [Homeowner Cost Burden in ZIP Code 22939 (Fishersville, VA)](homeowner-cost-burden-22939.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22939>
+- [Homeowner Cost Burden in ZIP Code 22942 (Gordonsville, VA)](homeowner-cost-burden-22942.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22942>
+- [Homeowner Cost Burden in ZIP Code 22947 (Keswick, VA): 17.3% Spend 30% or More](homeowner-cost-burden-22947.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22947>
+- [Homeowner Cost Burden in ZIP Code 22952 (Lyndhurst, VA)](homeowner-cost-burden-22952.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22952>
+- [Homeowner Cost Burden in ZIP Code 22958 (Nellysford, VA)](homeowner-cost-burden-22958.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22958>
+- [Homeowner Cost Burden in ZIP Code 22959 (North Garden, VA)](homeowner-cost-burden-22959.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22959>
+- [Homeowner Cost Burden in ZIP Code 22960 (Orange, VA): 17.2% Spend 30% or More](homeowner-cost-burden-22960.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22960>
+- [Homeowner Cost Burden in ZIP Code 22963 (Palmyra, VA): 18.7% Spend 30% or More](homeowner-cost-burden-22963.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22963>
+- [Homeowner Cost Burden in ZIP Code 22967 (Roseland, VA)](homeowner-cost-burden-22967.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22967>
+- [Homeowner Cost Burden in ZIP Code 22968 (Ruckersville, VA)](homeowner-cost-burden-22968.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22968>
+- [Homeowner Cost Burden in ZIP Code 22971 (Shipman, VA): 18.9% Spend 30% or More](homeowner-cost-burden-22971.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22971>
+- [Homeowner Cost Burden in ZIP Code 22973 (Stanardsville, VA)](homeowner-cost-burden-22973.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22973>
+- [Homeowner Cost Burden in ZIP Code 22974 (Troy, VA): 23.3% Spend 30% or More](homeowner-cost-burden-22974.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22974>
+- [Homeowner Cost Burden in ZIP Code 22980 (Waynesboro, VA)](homeowner-cost-burden-22980.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/22980>
+- [Homeowner Cost Burden in ZIP Code 23002 (Amelia Court House, VA)](homeowner-cost-burden-23002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23002>
+- [Homeowner Cost Burden in ZIP Code 23005 (Ashland, VA): 21.6% Spend 30% or More](homeowner-cost-burden-23005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23005>
+- [Homeowner Cost Burden in ZIP Code 23009 (Aylett, VA): 18.1% Spend 30% or More](homeowner-cost-burden-23009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23009>
+- [Homeowner Cost Burden in ZIP Code 23015 (Beaverdam, VA)](homeowner-cost-burden-23015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23015>
+- [Homeowner Cost Burden in ZIP Code 23024 (Bumpass, VA): 20.6% Spend 30% or More](homeowner-cost-burden-23024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23024>
+- [Homeowner Cost Burden in ZIP Code 23030 (Charles City, VA)](homeowner-cost-burden-23030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23030>
+- [Homeowner Cost Burden in ZIP Code 23035 (Cobbs Creek, VA)](homeowner-cost-burden-23035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23035>
+- [Homeowner Cost Burden in ZIP Code 23038 (Columbia, VA)](homeowner-cost-burden-23038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23038>
+- [Homeowner Cost Burden in ZIP Code 23040 (Cumberland, VA)](homeowner-cost-burden-23040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23040>
+- [Homeowner Cost Burden in ZIP Code 23043 (Deltaville, VA)](homeowner-cost-burden-23043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23043>
+- [Homeowner Cost Burden in ZIP Code 23047 (Doswell, VA): 16.8% Spend 30% or More](homeowner-cost-burden-23047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23047>
+- [Homeowner Cost Burden in ZIP Code 23060 (Glen Allen, VA)](homeowner-cost-burden-23060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23060>
+- [Homeowner Cost Burden in ZIP Code 23061 (Gloucester, VA)](homeowner-cost-burden-23061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23061>
+- [Homeowner Cost Burden in ZIP Code 23063 (Goochland, VA)](homeowner-cost-burden-23063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23063>
+- [Homeowner Cost Burden in ZIP Code 23069 (Hanover, VA): 18.3% Spend 30% or More](homeowner-cost-burden-23069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23069>
+- [Homeowner Cost Burden in ZIP Code 23071 (Hartfield, VA)](homeowner-cost-burden-23071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23071>
+- [Homeowner Cost Burden in ZIP Code 23072 (Hayes, VA): 22.0% Spend 30% or More](homeowner-cost-burden-23072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23072>
+- [Homeowner Cost Burden in ZIP Code 23075 (Henrico, VA): 37.0% Spend 30% or More](homeowner-cost-burden-23075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23075>
+- [Homeowner Cost Burden in ZIP Code 23083 (Jetersville, VA)](homeowner-cost-burden-23083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23083>
+- [Homeowner Cost Burden in ZIP Code 23084 (Kents Store, VA)](homeowner-cost-burden-23084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23084>
+- [Homeowner Cost Burden in ZIP Code 23086 (King William, VA)](homeowner-cost-burden-23086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23086>
+- [Homeowner Cost Burden in ZIP Code 23089 (Lanexa, VA): 10.1% Spend 30% or More](homeowner-cost-burden-23089.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23089>
+- [Homeowner Cost Burden in ZIP Code 23093 (Louisa, VA): 16.1% Spend 30% or More](homeowner-cost-burden-23093.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23093>
+- [Homeowner Cost Burden in ZIP Code 23102 (Maidens, VA): 16.7% Spend 30% or More](homeowner-cost-burden-23102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23102>
+- [Homeowner Cost Burden in ZIP Code 23103 (Manakin Sabot, VA)](homeowner-cost-burden-23103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23103>
+- [Homeowner Cost Burden in ZIP Code 23109 (Mathews, VA): 5.4% Spend 30% or More](homeowner-cost-burden-23109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23109>
+- [Homeowner Cost Burden in ZIP Code 23111 (Mechanicsville, VA)](homeowner-cost-burden-23111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23111>
+- [Homeowner Cost Burden in ZIP Code 23113 (Midlothian, VA)](homeowner-cost-burden-23113.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23113>
+- [Homeowner Cost Burden in ZIP Code 23114 (Midlothian, VA)](homeowner-cost-burden-23114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23114>
+- [Homeowner Cost Burden in ZIP Code 23117 (Mineral, VA): 18.1% Spend 30% or More](homeowner-cost-burden-23117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23117>
+- [Homeowner Cost Burden in ZIP Code 23120 (Moseley, VA): 20.6% Spend 30% or More](homeowner-cost-burden-23120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23120>
+- [Homeowner Cost Burden in ZIP Code 23124 (New Kent, VA)](homeowner-cost-burden-23124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23124>
+- [Homeowner Cost Burden in ZIP Code 23139 (Powhatan, VA)](homeowner-cost-burden-23139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23139>
+- [Homeowner Cost Burden in ZIP Code 23140 (Providence Forge, VA)](homeowner-cost-burden-23140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23140>
+- [Homeowner Cost Burden in ZIP Code 23141 (Quinton, VA): 17.8% Spend 30% or More](homeowner-cost-burden-23141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23141>
+- [Homeowner Cost Burden in ZIP Code 23146 (Rockville, VA)](homeowner-cost-burden-23146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23146>
+- [Homeowner Cost Burden in ZIP Code 23149 (Saluda, VA): 19.6% Spend 30% or More](homeowner-cost-burden-23149.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23149>
+- [Homeowner Cost Burden in ZIP Code 23150 (Sandston, VA)](homeowner-cost-burden-23150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23150>
+- [Homeowner Cost Burden in ZIP Code 23168 (Toano, VA): 17.7% Spend 30% or More](homeowner-cost-burden-23168.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23168>
+- [Homeowner Cost Burden in ZIP Code 23175 (Urbanna, VA): 20.8% Spend 30% or More](homeowner-cost-burden-23175.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23175>
+- [Homeowner Cost Burden in ZIP Code 23181 (West Point, VA)](homeowner-cost-burden-23181.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23181>
+- [Homeowner Cost Burden in ZIP Code 23188 (Williamsburg, VA)](homeowner-cost-burden-23188.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23188>
+- [Homeowner Cost Burden in ZIP Code 23192 (Montpelier, VA)](homeowner-cost-burden-23192.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23192>
+- [Homeowner Cost Burden in ZIP Code 23220 (Richmond, VA)](homeowner-cost-burden-23220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23220>
+- [Homeowner Cost Burden in ZIP Code 23221 (Richmond, VA)](homeowner-cost-burden-23221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23221>
+- [Homeowner Cost Burden in ZIP Code 23222 (Richmond, VA)](homeowner-cost-burden-23222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23222>
+- [Homeowner Cost Burden in ZIP Code 23223 (Richmond, VA)](homeowner-cost-burden-23223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23223>
+- [Homeowner Cost Burden in ZIP Code 23224 (Richmond, VA)](homeowner-cost-burden-23224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23224>
+- [Homeowner Cost Burden in ZIP Code 23225 (Richmond, VA)](homeowner-cost-burden-23225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23225>
+- [Homeowner Cost Burden in ZIP Code 23226 (Richmond, VA)](homeowner-cost-burden-23226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23226>
+- [Homeowner Cost Burden in ZIP Code 23227 (Richmond, VA)](homeowner-cost-burden-23227.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23227>
+- [Homeowner Cost Burden in ZIP Code 23228 (Henrico, VA): 18.1% Spend 30% or More](homeowner-cost-burden-23228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23228>
+- [Homeowner Cost Burden in ZIP Code 23230 (Richmond, VA)](homeowner-cost-burden-23230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23230>
+- [Homeowner Cost Burden in ZIP Code 23231 (Henrico, VA): 24.9% Spend 30% or More](homeowner-cost-burden-23231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23231>
+- [Homeowner Cost Burden in ZIP Code 23233 (Henrico, VA): 12.2% Spend 30% or More](homeowner-cost-burden-23233.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23233>
+- [Homeowner Cost Burden in ZIP Code 23234 (Richmond, VA)](homeowner-cost-burden-23234.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23234>
+- [Homeowner Cost Burden in ZIP Code 23235 (Richmond, VA)](homeowner-cost-burden-23235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23235>
+- [Homeowner Cost Burden in ZIP Code 23236 (Richmond, VA)](homeowner-cost-burden-23236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23236>
+- [Homeowner Cost Burden in ZIP Code 23237 (Richmond, VA)](homeowner-cost-burden-23237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23237>
+- [Homeowner Cost Burden in ZIP Code 23238 (Henrico, VA): 10.7% Spend 30% or More](homeowner-cost-burden-23238.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23238>
+- [Homeowner Cost Burden in ZIP Code 23294 (Henrico, VA): 16.8% Spend 30% or More](homeowner-cost-burden-23294.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23294>
+- [Homeowner Cost Burden in ZIP Code 23308 (Bloxom, VA): 14.6% Spend 30% or More](homeowner-cost-burden-23308.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23308>
+- [Homeowner Cost Burden in ZIP Code 23310 (Cape Charles, VA)](homeowner-cost-burden-23310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23310>
+- [Homeowner Cost Burden in ZIP Code 23314 (Carrollton, VA)](homeowner-cost-burden-23314.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23314>
+- [Homeowner Cost Burden in ZIP Code 23315 (Carrsville, VA)](homeowner-cost-burden-23315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23315>
+- [Homeowner Cost Burden in ZIP Code 23322 (Chesapeake, VA)](homeowner-cost-burden-23322.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23322>
+- [Homeowner Cost Burden in ZIP Code 23323 (Chesapeake, VA)](homeowner-cost-burden-23323.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23323>
+- [Homeowner Cost Burden in ZIP Code 23324 (Chesapeake, VA)](homeowner-cost-burden-23324.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23324>
+- [Homeowner Cost Burden in ZIP Code 23325 (Chesapeake, VA)](homeowner-cost-burden-23325.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23325>
+- [Homeowner Cost Burden in ZIP Code 23336 (Chincoteague Island, VA)](homeowner-cost-burden-23336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23336>
+- [Homeowner Cost Burden in ZIP Code 23350 (Exmore, VA): 22.8% Spend 30% or More](homeowner-cost-burden-23350.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23350>
+- [Homeowner Cost Burden in ZIP Code 23356 (Greenbackville, VA)](homeowner-cost-burden-23356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23356>
+- [Homeowner Cost Burden in ZIP Code 23410 (Melfa, VA): 17.0% Spend 30% or More](homeowner-cost-burden-23410.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23410>
+- [Homeowner Cost Burden in ZIP Code 23417 (Onancock, VA)](homeowner-cost-burden-23417.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23417>
+- [Homeowner Cost Burden in ZIP Code 23420 (Painter, VA): 19.2% Spend 30% or More](homeowner-cost-burden-23420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23420>
+- [Homeowner Cost Burden in ZIP Code 23421 (Parksley, VA)](homeowner-cost-burden-23421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23421>
+- [Homeowner Cost Burden in ZIP Code 23430 (Smithfield, VA)](homeowner-cost-burden-23430.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23430>
+- [Homeowner Cost Burden in ZIP Code 23434 (Suffolk, VA): 28.9% Spend 30% or More](homeowner-cost-burden-23434.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23434>
+- [Homeowner Cost Burden in ZIP Code 23435 (Suffolk, VA): 18.3% Spend 30% or More](homeowner-cost-burden-23435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23435>
+- [Homeowner Cost Burden in ZIP Code 23437 (Suffolk, VA): 34.1% Spend 30% or More](homeowner-cost-burden-23437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23437>
+- [Homeowner Cost Burden in ZIP Code 23438 (Suffolk, VA): 20.7% Spend 30% or More](homeowner-cost-burden-23438.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23438>
+- [Homeowner Cost Burden in ZIP Code 23451 (Virginia Beach, VA)](homeowner-cost-burden-23451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23451>
+- [Homeowner Cost Burden in ZIP Code 23452 (Virginia Beach, VA)](homeowner-cost-burden-23452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23452>
+- [Homeowner Cost Burden in ZIP Code 23455 (Virginia Beach, VA)](homeowner-cost-burden-23455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23455>
+- [Homeowner Cost Burden in ZIP Code 23456 (Virginia Beach, VA)](homeowner-cost-burden-23456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23456>
+- [Homeowner Cost Burden in ZIP Code 23457 (Virginia Beach, VA)](homeowner-cost-burden-23457.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23457>
+- [Homeowner Cost Burden in ZIP Code 23487 (Windsor, VA): 23.6% Spend 30% or More](homeowner-cost-burden-23487.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23487>
+- [Homeowner Cost Burden in ZIP Code 23502 (Norfolk, VA): 25.8% Spend 30% or More](homeowner-cost-burden-23502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23502>
+- [Homeowner Cost Burden in ZIP Code 23503 (Norfolk, VA): 30.4% Spend 30% or More](homeowner-cost-burden-23503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23503>
+- [Homeowner Cost Burden in ZIP Code 23504 (Norfolk, VA): 32.2% Spend 30% or More](homeowner-cost-burden-23504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23504>
+- [Homeowner Cost Burden in ZIP Code 23505 (Norfolk, VA): 29.1% Spend 30% or More](homeowner-cost-burden-23505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23505>
+- [Homeowner Cost Burden in ZIP Code 23507 (Norfolk, VA): 11.4% Spend 30% or More](homeowner-cost-burden-23507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23507>
+- [Homeowner Cost Burden in ZIP Code 23508 (Norfolk, VA): 21.0% Spend 30% or More](homeowner-cost-burden-23508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23508>
+- [Homeowner Cost Burden in ZIP Code 23509 (Norfolk, VA): 22.3% Spend 30% or More](homeowner-cost-burden-23509.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23509>
+- [Homeowner Cost Burden in ZIP Code 23510 (Norfolk, VA): 22.0% Spend 30% or More](homeowner-cost-burden-23510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23510>
+- [Homeowner Cost Burden in ZIP Code 23513 (Norfolk, VA): 23.0% Spend 30% or More](homeowner-cost-burden-23513.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23513>
+- [Homeowner Cost Burden in ZIP Code 23517 (Norfolk, VA): 23.5% Spend 30% or More](homeowner-cost-burden-23517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23517>
+- [Homeowner Cost Burden in ZIP Code 23518 (Norfolk, VA): 24.7% Spend 30% or More](homeowner-cost-burden-23518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23518>
+- [Homeowner Cost Burden in ZIP Code 23523 (Norfolk, VA): 42.2% Spend 30% or More](homeowner-cost-burden-23523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23523>
+- [Homeowner Cost Burden in ZIP Code 23601 (Newport News, VA)](homeowner-cost-burden-23601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23601>
+- [Homeowner Cost Burden in ZIP Code 23602 (Newport News, VA)](homeowner-cost-burden-23602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23602>
+- [Homeowner Cost Burden in ZIP Code 23603 (Newport News, VA)](homeowner-cost-burden-23603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23603>
+- [Homeowner Cost Burden in ZIP Code 23605 (Newport News, VA)](homeowner-cost-burden-23605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23605>
+- [Homeowner Cost Burden in ZIP Code 23606 (Newport News, VA)](homeowner-cost-burden-23606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23606>
+- [Homeowner Cost Burden in ZIP Code 23607 (Newport News, VA)](homeowner-cost-burden-23607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23607>
+- [Homeowner Cost Burden in ZIP Code 23608 (Newport News, VA)](homeowner-cost-burden-23608.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23608>
+- [Homeowner Cost Burden in ZIP Code 23661 (Hampton, VA): 26.3% Spend 30% or More](homeowner-cost-burden-23661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23661>
+- [Homeowner Cost Burden in ZIP Code 23662 (Poquoson, VA)](homeowner-cost-burden-23662.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23662>
+- [Homeowner Cost Burden in ZIP Code 23663 (Hampton, VA): 32.1% Spend 30% or More](homeowner-cost-burden-23663.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23663>
+- [Homeowner Cost Burden in ZIP Code 23664 (Hampton, VA): 28.4% Spend 30% or More](homeowner-cost-burden-23664.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23664>
+- [Homeowner Cost Burden in ZIP Code 23666 (Hampton, VA): 30.5% Spend 30% or More](homeowner-cost-burden-23666.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23666>
+- [Homeowner Cost Burden in ZIP Code 23669 (Hampton, VA): 24.8% Spend 30% or More](homeowner-cost-burden-23669.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23669>
+- [Homeowner Cost Burden in ZIP Code 23690 (Yorktown, VA)](homeowner-cost-burden-23690.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23690>
+- [Homeowner Cost Burden in ZIP Code 23692 (Yorktown, VA)](homeowner-cost-burden-23692.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23692>
+- [Homeowner Cost Burden in ZIP Code 23693 (Yorktown, VA)](homeowner-cost-burden-23693.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23693>
+- [Homeowner Cost Burden in ZIP Code 23696 (Seaford, VA): 19.3% Spend 30% or More](homeowner-cost-burden-23696.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23696>
+- [Homeowner Cost Burden in ZIP Code 23701 (Portsmouth, VA)](homeowner-cost-burden-23701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23701>
+- [Homeowner Cost Burden in ZIP Code 23702 (Portsmouth, VA)](homeowner-cost-burden-23702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23702>
+- [Homeowner Cost Burden in ZIP Code 23703 (Portsmouth, VA)](homeowner-cost-burden-23703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23703>
+- [Homeowner Cost Burden in ZIP Code 23704 (Portsmouth, VA)](homeowner-cost-burden-23704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23704>
+- [Homeowner Cost Burden in ZIP Code 23707 (Portsmouth, VA)](homeowner-cost-burden-23707.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23707>
+- [Homeowner Cost Burden in ZIP Code 23803 (Petersburg, VA)](homeowner-cost-burden-23803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23803>
+- [Homeowner Cost Burden in ZIP Code 23805 (Petersburg, VA)](homeowner-cost-burden-23805.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23805>
+- [Homeowner Cost Burden in ZIP Code 23821 (Alberta, VA): 22.9% Spend 30% or More](homeowner-cost-burden-23821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23821>
+- [Homeowner Cost Burden in ZIP Code 23824 (Blackstone, VA)](homeowner-cost-burden-23824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23824>
+- [Homeowner Cost Burden in ZIP Code 23830 (Carson, VA): 4.9% Spend 30% or More](homeowner-cost-burden-23830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23830>
+- [Homeowner Cost Burden in ZIP Code 23831 (Chester, VA): 21.6% Spend 30% or More](homeowner-cost-burden-23831.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23831>
+- [Homeowner Cost Burden in ZIP Code 23832 (Chesterfield, VA)](homeowner-cost-burden-23832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23832>
+- [Homeowner Cost Burden in ZIP Code 23833 (Church Road, VA)](homeowner-cost-burden-23833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23833>
+- [Homeowner Cost Burden in ZIP Code 23834 (Colonial Heights, VA)](homeowner-cost-burden-23834.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23834>
+- [Homeowner Cost Burden in ZIP Code 23836 (Chester, VA): 18.2% Spend 30% or More](homeowner-cost-burden-23836.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23836>
+- [Homeowner Cost Burden in ZIP Code 23837 (Courtland, VA)](homeowner-cost-burden-23837.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23837>
+- [Homeowner Cost Burden in ZIP Code 23838 (Chesterfield, VA)](homeowner-cost-burden-23838.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23838>
+- [Homeowner Cost Burden in ZIP Code 23841 (Dinwiddie, VA)](homeowner-cost-burden-23841.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23841>
+- [Homeowner Cost Burden in ZIP Code 23842 (Disputanta, VA)](homeowner-cost-burden-23842.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23842>
+- [Homeowner Cost Burden in ZIP Code 23847 (Emporia, VA): 14.6% Spend 30% or More](homeowner-cost-burden-23847.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23847>
+- [Homeowner Cost Burden in ZIP Code 23851 (Franklin, VA)](homeowner-cost-burden-23851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23851>
+- [Homeowner Cost Burden in ZIP Code 23860 (Hopewell, VA)](homeowner-cost-burden-23860.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23860>
+- [Homeowner Cost Burden in ZIP Code 23866 (Ivor, VA): 26.7% Spend 30% or More](homeowner-cost-burden-23866.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23866>
+- [Homeowner Cost Burden in ZIP Code 23867 (Jarratt, VA): 27.9% Spend 30% or More](homeowner-cost-burden-23867.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23867>
+- [Homeowner Cost Burden in ZIP Code 23868 (Lawrenceville, VA)](homeowner-cost-burden-23868.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23868>
+- [Homeowner Cost Burden in ZIP Code 23872 (Mc Kenney, VA)](homeowner-cost-burden-23872.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23872>
+- [Homeowner Cost Burden in ZIP Code 23875 (Prince George, VA)](homeowner-cost-burden-23875.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23875>
+- [Homeowner Cost Burden in ZIP Code 23881 (Spring Grove, VA)](homeowner-cost-burden-23881.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23881>
+- [Homeowner Cost Burden in ZIP Code 23882 (Stony Creek, VA)](homeowner-cost-burden-23882.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23882>
+- [Homeowner Cost Burden in ZIP Code 23883 (Surry, VA): 21.5% Spend 30% or More](homeowner-cost-burden-23883.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23883>
+- [Homeowner Cost Burden in ZIP Code 23885 (Sutherland, VA)](homeowner-cost-burden-23885.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23885>
+- [Homeowner Cost Burden in ZIP Code 23888 (Wakefield, VA)](homeowner-cost-burden-23888.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23888>
+- [Homeowner Cost Burden in ZIP Code 23890 (Waverly, VA): 16.5% Spend 30% or More](homeowner-cost-burden-23890.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23890>
+- [Homeowner Cost Burden in ZIP Code 23898 (Zuni, VA): 15.4% Spend 30% or More](homeowner-cost-burden-23898.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23898>
+- [Homeowner Cost Burden in ZIP Code 23901 (Farmville, VA)](homeowner-cost-burden-23901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23901>
+- [Homeowner Cost Burden in ZIP Code 23917 (Boydton, VA): 18.7% Spend 30% or More](homeowner-cost-burden-23917.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23917>
+- [Homeowner Cost Burden in ZIP Code 23919 (Bracey, VA): 15.1% Spend 30% or More](homeowner-cost-burden-23919.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23919>
+- [Homeowner Cost Burden in ZIP Code 23920 (Brodnax, VA): 9.9% Spend 30% or More](homeowner-cost-burden-23920.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23920>
+- [Homeowner Cost Burden in ZIP Code 23921 (Buckingham, VA)](homeowner-cost-burden-23921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23921>
+- [Homeowner Cost Burden in ZIP Code 23922 (Burkeville, VA)](homeowner-cost-burden-23922.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23922>
+- [Homeowner Cost Burden in ZIP Code 23923 (Charlotte Court House, VA)](homeowner-cost-burden-23923.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23923>
+- [Homeowner Cost Burden in ZIP Code 23924 (Chase City, VA)](homeowner-cost-burden-23924.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23924>
+- [Homeowner Cost Burden in ZIP Code 23927 (Clarksville, VA)](homeowner-cost-burden-23927.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23927>
+- [Homeowner Cost Burden in ZIP Code 23930 (Crewe, VA): 22.9% Spend 30% or More](homeowner-cost-burden-23930.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23930>
+- [Homeowner Cost Burden in ZIP Code 23936 (Dillwyn, VA): 19.6% Spend 30% or More](homeowner-cost-burden-23936.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23936>
+- [Homeowner Cost Burden in ZIP Code 23937 (Drakes Branch, VA)](homeowner-cost-burden-23937.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23937>
+- [Homeowner Cost Burden in ZIP Code 23944 (Kenbridge, VA)](homeowner-cost-burden-23944.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23944>
+- [Homeowner Cost Burden in ZIP Code 23947 (Keysville, VA)](homeowner-cost-burden-23947.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23947>
+- [Homeowner Cost Burden in ZIP Code 23950 (La Crosse, VA)](homeowner-cost-burden-23950.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23950>
+- [Homeowner Cost Burden in ZIP Code 23954 (Meherrin, VA)](homeowner-cost-burden-23954.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23954>
+- [Homeowner Cost Burden in ZIP Code 23958 (Pamplin, VA): 27.0% Spend 30% or More](homeowner-cost-burden-23958.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23958>
+- [Homeowner Cost Burden in ZIP Code 23960 (Prospect, VA)](homeowner-cost-burden-23960.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23960>
+- [Homeowner Cost Burden in ZIP Code 23966 (Rice, VA): 33.1% Spend 30% or More](homeowner-cost-burden-23966.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23966>
+- [Homeowner Cost Burden in ZIP Code 23970 (South Hill, VA)](homeowner-cost-burden-23970.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23970>
+- [Homeowner Cost Burden in ZIP Code 23974 (Victoria, VA)](homeowner-cost-burden-23974.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23974>
+- [Homeowner Cost Burden in ZIP Code 24012 (Roanoke, VA): 30.4% Spend 30% or More](homeowner-cost-burden-24012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24012>
+- [Homeowner Cost Burden in ZIP Code 24013 (Roanoke, VA): 23.3% Spend 30% or More](homeowner-cost-burden-24013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24013>
+- [Homeowner Cost Burden in ZIP Code 24014 (Roanoke, VA): 19.0% Spend 30% or More](homeowner-cost-burden-24014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24014>
+- [Homeowner Cost Burden in ZIP Code 24015 (Roanoke, VA): 17.9% Spend 30% or More](homeowner-cost-burden-24015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24015>
+- [Homeowner Cost Burden in ZIP Code 24016 (Roanoke, VA): 22.4% Spend 30% or More](homeowner-cost-burden-24016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24016>
+- [Homeowner Cost Burden in ZIP Code 24017 (Roanoke, VA): 23.6% Spend 30% or More](homeowner-cost-burden-24017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24017>
+- [Homeowner Cost Burden in ZIP Code 24019 (Roanoke, VA): 20.3% Spend 30% or More](homeowner-cost-burden-24019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24019>
+- [Homeowner Cost Burden in ZIP Code 24053 (Ararat, VA): 6.0% Spend 30% or More](homeowner-cost-burden-24053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24053>
+- [Homeowner Cost Burden in ZIP Code 24054 (Axton, VA): 16.5% Spend 30% or More](homeowner-cost-burden-24054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24054>
+- [Homeowner Cost Burden in ZIP Code 24055 (Bassett, VA): 12.7% Spend 30% or More](homeowner-cost-burden-24055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24055>
+- [Homeowner Cost Burden in ZIP Code 24060 (Blacksburg, VA)](homeowner-cost-burden-24060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24060>
+- [Homeowner Cost Burden in ZIP Code 24064 (Blue Ridge, VA)](homeowner-cost-burden-24064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24064>
+- [Homeowner Cost Burden in ZIP Code 24065 (Boones Mill, VA)](homeowner-cost-burden-24065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24065>
+- [Homeowner Cost Burden in ZIP Code 24066 (Buchanan, VA)](homeowner-cost-burden-24066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24066>
+- [Homeowner Cost Burden in ZIP Code 24067 (Callaway, VA)](homeowner-cost-burden-24067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24067>
+- [Homeowner Cost Burden in ZIP Code 24072 (Check, VA): 1.9% Spend 30% or More](homeowner-cost-burden-24072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24072>
+- [Homeowner Cost Burden in ZIP Code 24073 (Christiansburg, VA)](homeowner-cost-burden-24073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24073>
+- [Homeowner Cost Burden in ZIP Code 24078 (Collinsville, VA)](homeowner-cost-burden-24078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24078>
+- [Homeowner Cost Burden in ZIP Code 24083 (Daleville, VA)](homeowner-cost-burden-24083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24083>
+- [Homeowner Cost Burden in ZIP Code 24084 (Dublin, VA): 19.1% Spend 30% or More](homeowner-cost-burden-24084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24084>
+- [Homeowner Cost Burden in ZIP Code 24085 (Eagle Rock, VA)](homeowner-cost-burden-24085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24085>
+- [Homeowner Cost Burden in ZIP Code 24087 (Elliston, VA)](homeowner-cost-burden-24087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24087>
+- [Homeowner Cost Burden in ZIP Code 24088 (Ferrum, VA): 21.8% Spend 30% or More](homeowner-cost-burden-24088.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24088>
+- [Homeowner Cost Burden in ZIP Code 24089 (Fieldale, VA)](homeowner-cost-burden-24089.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24089>
+- [Homeowner Cost Burden in ZIP Code 24090 (Fincastle, VA)](homeowner-cost-burden-24090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24090>
+- [Homeowner Cost Burden in ZIP Code 24091 (Floyd, VA): 21.4% Spend 30% or More](homeowner-cost-burden-24091.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24091>
+- [Homeowner Cost Burden in ZIP Code 24092 (Glade Hill, VA)](homeowner-cost-burden-24092.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24092>
+- [Homeowner Cost Burden in ZIP Code 24095 (Goodview, VA)](homeowner-cost-burden-24095.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24095>
+- [Homeowner Cost Burden in ZIP Code 24101 (Hardy, VA): 14.8% Spend 30% or More](homeowner-cost-burden-24101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24101>
+- [Homeowner Cost Burden in ZIP Code 24102 (Henry, VA): 28.7% Spend 30% or More](homeowner-cost-burden-24102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24102>
+- [Homeowner Cost Burden in ZIP Code 24104 (Huddleston, VA)](homeowner-cost-burden-24104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24104>
+- [Homeowner Cost Burden in ZIP Code 24112 (Martinsville, VA)](homeowner-cost-burden-24112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24112>
+- [Homeowner Cost Burden in ZIP Code 24120 (Meadows Of Dan, VA)](homeowner-cost-burden-24120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24120>
+- [Homeowner Cost Burden in ZIP Code 24121 (Moneta, VA): 18.7% Spend 30% or More](homeowner-cost-burden-24121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24121>
+- [Homeowner Cost Burden in ZIP Code 24122 (Montvale, VA): 7.1% Spend 30% or More](homeowner-cost-burden-24122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24122>
+- [Homeowner Cost Burden in ZIP Code 24124 (Narrows, VA): 12.1% Spend 30% or More](homeowner-cost-burden-24124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24124>
+- [Homeowner Cost Burden in ZIP Code 24127 (New Castle, VA)](homeowner-cost-burden-24127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24127>
+- [Homeowner Cost Burden in ZIP Code 24128 (Newport, VA): 13.0% Spend 30% or More](homeowner-cost-burden-24128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24128>
+- [Homeowner Cost Burden in ZIP Code 24133 (Patrick Springs, VA)](homeowner-cost-burden-24133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24133>
+- [Homeowner Cost Burden in ZIP Code 24134 (Pearisburg, VA)](homeowner-cost-burden-24134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24134>
+- [Homeowner Cost Burden in ZIP Code 24136 (Pembroke, VA): 7.7% Spend 30% or More](homeowner-cost-burden-24136.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24136>
+- [Homeowner Cost Burden in ZIP Code 24137 (Penhook, VA): 18.7% Spend 30% or More](homeowner-cost-burden-24137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24137>
+- [Homeowner Cost Burden in ZIP Code 24141 (Radford, VA): 12.8% Spend 30% or More](homeowner-cost-burden-24141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24141>
+- [Homeowner Cost Burden in ZIP Code 24148 (Ridgeway, VA)](homeowner-cost-burden-24148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24148>
+- [Homeowner Cost Burden in ZIP Code 24149 (Riner, VA): 16.7% Spend 30% or More](homeowner-cost-burden-24149.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24149>
+- [Homeowner Cost Burden in ZIP Code 24151 (Rocky Mount, VA)](homeowner-cost-burden-24151.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24151>
+- [Homeowner Cost Burden in ZIP Code 24153 (Salem, VA): 17.0% Spend 30% or More](homeowner-cost-burden-24153.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24153>
+- [Homeowner Cost Burden in ZIP Code 24162 (Shawsville, VA)](homeowner-cost-burden-24162.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24162>
+- [Homeowner Cost Burden in ZIP Code 24165 (Spencer, VA): 16.6% Spend 30% or More](homeowner-cost-burden-24165.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24165>
+- [Homeowner Cost Burden in ZIP Code 24171 (Stuart, VA): 13.3% Spend 30% or More](homeowner-cost-burden-24171.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24171>
+- [Homeowner Cost Burden in ZIP Code 24174 (Thaxton, VA): 15.0% Spend 30% or More](homeowner-cost-burden-24174.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24174>
+- [Homeowner Cost Burden in ZIP Code 24175 (Troutville, VA)](homeowner-cost-burden-24175.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24175>
+- [Homeowner Cost Burden in ZIP Code 24176 (Union Hall, VA)](homeowner-cost-burden-24176.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24176>
+- [Homeowner Cost Burden in ZIP Code 24179 (Vinton, VA): 22.9% Spend 30% or More](homeowner-cost-burden-24179.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24179>
+- [Homeowner Cost Burden in ZIP Code 24184 (Wirtz, VA): 14.9% Spend 30% or More](homeowner-cost-burden-24184.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24184>
+- [Homeowner Cost Burden in ZIP Code 24201 (Bristol, VA): 19.4% Spend 30% or More](homeowner-cost-burden-24201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24201>
+- [Homeowner Cost Burden in ZIP Code 24202 (Bristol, VA): 15.6% Spend 30% or More](homeowner-cost-burden-24202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24202>
+- [Homeowner Cost Burden in ZIP Code 24210 (Abingdon, VA)](homeowner-cost-burden-24210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24210>
+- [Homeowner Cost Burden in ZIP Code 24211 (Abingdon, VA)](homeowner-cost-burden-24211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24211>
+- [Homeowner Cost Burden in ZIP Code 24216 (Appalachia, VA)](homeowner-cost-burden-24216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24216>
+- [Homeowner Cost Burden in ZIP Code 24219 (Big Stone Gap, VA)](homeowner-cost-burden-24219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24219>
+- [Homeowner Cost Burden in ZIP Code 24224 (Castlewood, VA)](homeowner-cost-burden-24224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24224>
+- [Homeowner Cost Burden in ZIP Code 24225 (Cleveland, VA)](homeowner-cost-burden-24225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24225>
+- [Homeowner Cost Burden in ZIP Code 24226 (Clinchco, VA)](homeowner-cost-burden-24226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24226>
+- [Homeowner Cost Burden in ZIP Code 24228 (Clintwood, VA)](homeowner-cost-burden-24228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24228>
+- [Homeowner Cost Burden in ZIP Code 24230 (Coeburn, VA): 23.2% Spend 30% or More](homeowner-cost-burden-24230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24230>
+- [Homeowner Cost Burden in ZIP Code 24236 (Damascus, VA)](homeowner-cost-burden-24236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24236>
+- [Homeowner Cost Burden in ZIP Code 24243 (Dryden, VA): 16.0% Spend 30% or More](homeowner-cost-burden-24243.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24243>
+- [Homeowner Cost Burden in ZIP Code 24244 (Duffield, VA)](homeowner-cost-burden-24244.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24244>
+- [Homeowner Cost Burden in ZIP Code 24248 (Ewing, VA): 5.6% Spend 30% or More](homeowner-cost-burden-24248.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24248>
+- [Homeowner Cost Burden in ZIP Code 24250 (Fort Blackmore, VA)](homeowner-cost-burden-24250.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24250>
+- [Homeowner Cost Burden in ZIP Code 24251 (Gate City, VA)](homeowner-cost-burden-24251.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24251>
+- [Homeowner Cost Burden in ZIP Code 24256 (Haysi, VA): 15.8% Spend 30% or More](homeowner-cost-burden-24256.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24256>
+- [Homeowner Cost Burden in ZIP Code 24258 (Hiltons, VA): 19.8% Spend 30% or More](homeowner-cost-burden-24258.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24258>
+- [Homeowner Cost Burden in ZIP Code 24260 (Honaker, VA): 14.2% Spend 30% or More](homeowner-cost-burden-24260.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24260>
+- [Homeowner Cost Burden in ZIP Code 24263 (Jonesville, VA)](homeowner-cost-burden-24263.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24263>
+- [Homeowner Cost Burden in ZIP Code 24266 (Lebanon, VA): 12.0% Spend 30% or More](homeowner-cost-burden-24266.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24266>
+- [Homeowner Cost Burden in ZIP Code 24271 (Nickelsville, VA)](homeowner-cost-burden-24271.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24271>
+- [Homeowner Cost Burden in ZIP Code 24273 (Norton, VA): 23.9% Spend 30% or More](homeowner-cost-burden-24273.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24273>
+- [Homeowner Cost Burden in ZIP Code 24277 (Pennington Gap, VA)](homeowner-cost-burden-24277.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24277>
+- [Homeowner Cost Burden in ZIP Code 24279 (Pound, VA): 23.5% Spend 30% or More](homeowner-cost-burden-24279.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24279>
+- [Homeowner Cost Burden in ZIP Code 24281 (Rose Hill, VA)](homeowner-cost-burden-24281.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24281>
+- [Homeowner Cost Burden in ZIP Code 24283 (Saint Paul, VA)](homeowner-cost-burden-24283.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24283>
+- [Homeowner Cost Burden in ZIP Code 24290 (Weber City, VA)](homeowner-cost-burden-24290.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24290>
+- [Homeowner Cost Burden in ZIP Code 24293 (Wise, VA): 10.2% Spend 30% or More](homeowner-cost-burden-24293.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24293>
+- [Homeowner Cost Burden in ZIP Code 24301 (Pulaski, VA): 20.7% Spend 30% or More](homeowner-cost-burden-24301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24301>
+- [Homeowner Cost Burden in ZIP Code 24311 (Atkins, VA): 9.7% Spend 30% or More](homeowner-cost-burden-24311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24311>
+- [Homeowner Cost Burden in ZIP Code 24314 (Bastian, VA): 3.0% Spend 30% or More](homeowner-cost-burden-24314.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24314>
+- [Homeowner Cost Burden in ZIP Code 24315 (Bland, VA): 12.7% Spend 30% or More](homeowner-cost-burden-24315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24315>
+- [Homeowner Cost Burden in ZIP Code 24317 (Cana, VA): 27.4% Spend 30% or More](homeowner-cost-burden-24317.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24317>
+- [Homeowner Cost Burden in ZIP Code 24319 (Chilhowie, VA)](homeowner-cost-burden-24319.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24319>
+- [Homeowner Cost Burden in ZIP Code 24324 (Draper, VA): 11.0% Spend 30% or More](homeowner-cost-burden-24324.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24324>
+- [Homeowner Cost Burden in ZIP Code 24328 (Fancy Gap, VA)](homeowner-cost-burden-24328.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24328>
+- [Homeowner Cost Burden in ZIP Code 24330 (Fries, VA): 18.4% Spend 30% or More](homeowner-cost-burden-24330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24330>
+- [Homeowner Cost Burden in ZIP Code 24333 (Galax, VA): 21.5% Spend 30% or More](homeowner-cost-burden-24333.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24333>
+- [Homeowner Cost Burden in ZIP Code 24340 (Glade Spring, VA)](homeowner-cost-burden-24340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24340>
+- [Homeowner Cost Burden in ZIP Code 24343 (Hillsville, VA)](homeowner-cost-burden-24343.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24343>
+- [Homeowner Cost Burden in ZIP Code 24347 (Hiwassee, VA)](homeowner-cost-burden-24347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24347>
+- [Homeowner Cost Burden in ZIP Code 24348 (Independence, VA)](homeowner-cost-burden-24348.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24348>
+- [Homeowner Cost Burden in ZIP Code 24354 (Marion, VA): 15.9% Spend 30% or More](homeowner-cost-burden-24354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24354>
+- [Homeowner Cost Burden in ZIP Code 24360 (Max Meadows, VA)](homeowner-cost-burden-24360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24360>
+- [Homeowner Cost Burden in ZIP Code 24361 (Meadowview, VA)](homeowner-cost-burden-24361.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24361>
+- [Homeowner Cost Burden in ZIP Code 24368 (Rural Retreat, VA)](homeowner-cost-burden-24368.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24368>
+- [Homeowner Cost Burden in ZIP Code 24370 (Saltville, VA)](homeowner-cost-burden-24370.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24370>
+- [Homeowner Cost Burden in ZIP Code 24375 (Sugar Grove, VA)](homeowner-cost-burden-24375.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24375>
+- [Homeowner Cost Burden in ZIP Code 24380 (Willis, VA): 21.8% Spend 30% or More](homeowner-cost-burden-24380.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24380>
+- [Homeowner Cost Burden in ZIP Code 24381 (Woodlawn, VA)](homeowner-cost-burden-24381.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24381>
+- [Homeowner Cost Burden in ZIP Code 24382 (Wytheville, VA)](homeowner-cost-burden-24382.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24382>
+- [Homeowner Cost Burden in ZIP Code 24416 (Buena Vista, VA)](homeowner-cost-burden-24416.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24416>
+- [Homeowner Cost Burden in ZIP Code 24421 (Churchville, VA)](homeowner-cost-burden-24421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24421>
+- [Homeowner Cost Burden in ZIP Code 24422 (Clifton Forge, VA)](homeowner-cost-burden-24422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24422>
+- [Homeowner Cost Burden in ZIP Code 24426 (Covington, VA)](homeowner-cost-burden-24426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24426>
+- [Homeowner Cost Burden in ZIP Code 24431 (Crimora, VA): 18.5% Spend 30% or More](homeowner-cost-burden-24431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24431>
+- [Homeowner Cost Burden in ZIP Code 24435 (Fairfield, VA)](homeowner-cost-burden-24435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24435>
+- [Homeowner Cost Burden in ZIP Code 24437 (Fort Defiance, VA)](homeowner-cost-burden-24437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24437>
+- [Homeowner Cost Burden in ZIP Code 24440 (Greenville, VA)](homeowner-cost-burden-24440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24440>
+- [Homeowner Cost Burden in ZIP Code 24441 (Grottoes, VA)](homeowner-cost-burden-24441.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24441>
+- [Homeowner Cost Burden in ZIP Code 24445 (Hot Springs, VA)](homeowner-cost-burden-24445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24445>
+- [Homeowner Cost Burden in ZIP Code 24450 (Lexington, VA)](homeowner-cost-burden-24450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24450>
+- [Homeowner Cost Burden in ZIP Code 24465 (Monterey, VA)](homeowner-cost-burden-24465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24465>
+- [Homeowner Cost Burden in ZIP Code 24467 (Mount Sidney, VA)](homeowner-cost-burden-24467.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24467>
+- [Homeowner Cost Burden in ZIP Code 24471 (Port Republic, VA)](homeowner-cost-burden-24471.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24471>
+- [Homeowner Cost Burden in ZIP Code 24472 (Raphine, VA): 17.4% Spend 30% or More](homeowner-cost-burden-24472.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24472>
+- [Homeowner Cost Burden in ZIP Code 24477 (Stuarts Draft, VA)](homeowner-cost-burden-24477.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24477>
+- [Homeowner Cost Burden in ZIP Code 24479 (Swoope, VA): 12.1% Spend 30% or More](homeowner-cost-burden-24479.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24479>
+- [Homeowner Cost Burden in ZIP Code 24482 (Verona, VA): 11.3% Spend 30% or More](homeowner-cost-burden-24482.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24482>
+- [Homeowner Cost Burden in ZIP Code 24486 (Weyers Cave, VA)](homeowner-cost-burden-24486.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24486>
+- [Homeowner Cost Burden in ZIP Code 24501 (Lynchburg, VA)](homeowner-cost-burden-24501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24501>
+- [Homeowner Cost Burden in ZIP Code 24503 (Lynchburg, VA)](homeowner-cost-burden-24503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24503>
+- [Homeowner Cost Burden in ZIP Code 24504 (Lynchburg, VA)](homeowner-cost-burden-24504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24504>
+- [Homeowner Cost Burden in ZIP Code 24517 (Altavista, VA)](homeowner-cost-burden-24517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24517>
+- [Homeowner Cost Burden in ZIP Code 24520 (Alton, VA): 32.8% Spend 30% or More](homeowner-cost-burden-24520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24520>
+- [Homeowner Cost Burden in ZIP Code 24521 (Amherst, VA): 16.7% Spend 30% or More](homeowner-cost-burden-24521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24521>
+- [Homeowner Cost Burden in ZIP Code 24522 (Appomattox, VA)](homeowner-cost-burden-24522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24522>
+- [Homeowner Cost Burden in ZIP Code 24523 (Bedford, VA): 15.0% Spend 30% or More](homeowner-cost-burden-24523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24523>
+- [Homeowner Cost Burden in ZIP Code 24527 (Blairs, VA): 17.5% Spend 30% or More](homeowner-cost-burden-24527.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24527>
+- [Homeowner Cost Burden in ZIP Code 24528 (Brookneal, VA)](homeowner-cost-burden-24528.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24528>
+- [Homeowner Cost Burden in ZIP Code 24531 (Chatham, VA): 19.0% Spend 30% or More](homeowner-cost-burden-24531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24531>
+- [Homeowner Cost Burden in ZIP Code 24534 (Clover, VA): 16.3% Spend 30% or More](homeowner-cost-burden-24534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24534>
+- [Homeowner Cost Burden in ZIP Code 24538 (Concord, VA): 12.5% Spend 30% or More](homeowner-cost-burden-24538.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24538>
+- [Homeowner Cost Burden in ZIP Code 24540 (Danville, VA)](homeowner-cost-burden-24540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24540>
+- [Homeowner Cost Burden in ZIP Code 24541 (Danville, VA)](homeowner-cost-burden-24541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24541>
+- [Homeowner Cost Burden in ZIP Code 24549 (Dry Fork, VA)](homeowner-cost-burden-24549.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24549>
+- [Homeowner Cost Burden in ZIP Code 24550 (Evington, VA)](homeowner-cost-burden-24550.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24550>
+- [Homeowner Cost Burden in ZIP Code 24551 (Forest, VA): 17.1% Spend 30% or More](homeowner-cost-burden-24551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24551>
+- [Homeowner Cost Burden in ZIP Code 24553 (Gladstone, VA)](homeowner-cost-burden-24553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24553>
+- [Homeowner Cost Burden in ZIP Code 24554 (Gladys, VA): 25.1% Spend 30% or More](homeowner-cost-burden-24554.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24554>
+- [Homeowner Cost Burden in ZIP Code 24555 (Glasgow, VA): 19.4% Spend 30% or More](homeowner-cost-burden-24555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24555>
+- [Homeowner Cost Burden in ZIP Code 24556 (Goode, VA): 13.1% Spend 30% or More](homeowner-cost-burden-24556.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24556>
+- [Homeowner Cost Burden in ZIP Code 24557 (Gretna, VA): 21.7% Spend 30% or More](homeowner-cost-burden-24557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24557>
+- [Homeowner Cost Burden in ZIP Code 24558 (Halifax, VA): 20.2% Spend 30% or More](homeowner-cost-burden-24558.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24558>
+- [Homeowner Cost Burden in ZIP Code 24563 (Hurt, VA): 14.1% Spend 30% or More](homeowner-cost-burden-24563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24563>
+- [Homeowner Cost Burden in ZIP Code 24571 (Lynch Station, VA)](homeowner-cost-burden-24571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24571>
+- [Homeowner Cost Burden in ZIP Code 24572 (Madison Heights, VA)](homeowner-cost-burden-24572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24572>
+- [Homeowner Cost Burden in ZIP Code 24574 (Monroe, VA): 17.0% Spend 30% or More](homeowner-cost-burden-24574.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24574>
+- [Homeowner Cost Burden in ZIP Code 24577 (Nathalie, VA)](homeowner-cost-burden-24577.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24577>
+- [Homeowner Cost Burden in ZIP Code 24586 (Ringgold, VA)](homeowner-cost-burden-24586.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24586>
+- [Homeowner Cost Burden in ZIP Code 24588 (Rustburg, VA)](homeowner-cost-burden-24588.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24588>
+- [Homeowner Cost Burden in ZIP Code 24589 (Scottsburg, VA)](homeowner-cost-burden-24589.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24589>
+- [Homeowner Cost Burden in ZIP Code 24590 (Scottsville, VA)](homeowner-cost-burden-24590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24590>
+- [Homeowner Cost Burden in ZIP Code 24592 (South Boston, VA)](homeowner-cost-burden-24592.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24592>
+- [Homeowner Cost Burden in ZIP Code 24593 (Spout Spring, VA)](homeowner-cost-burden-24593.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24593>
+- [Homeowner Cost Burden in ZIP Code 24605 (Bluefield, VA)](homeowner-cost-burden-24605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24605>
+- [Homeowner Cost Burden in ZIP Code 24609 (Cedar Bluff, VA)](homeowner-cost-burden-24609.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24609>
+- [Homeowner Cost Burden in ZIP Code 24614 (Grundy, VA): 21.6% Spend 30% or More](homeowner-cost-burden-24614.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24614>
+- [Homeowner Cost Burden in ZIP Code 24620 (Hurley, VA): 15.9% Spend 30% or More](homeowner-cost-burden-24620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24620>
+- [Homeowner Cost Burden in ZIP Code 24630 (North Tazewell, VA)](homeowner-cost-burden-24630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24630>
+- [Homeowner Cost Burden in ZIP Code 24637 (Pounding Mill, VA)](homeowner-cost-burden-24637.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24637>
+- [Homeowner Cost Burden in ZIP Code 24639 (Raven, VA): 14.5% Spend 30% or More](homeowner-cost-burden-24639.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24639>
+- [Homeowner Cost Burden in ZIP Code 24641 (Richlands, VA)](homeowner-cost-burden-24641.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24641>
+- [Homeowner Cost Burden in ZIP Code 24649 (Swords Creek, VA)](homeowner-cost-burden-24649.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24649>
+- [Homeowner Cost Burden in ZIP Code 24651 (Tazewell, VA)](homeowner-cost-burden-24651.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24651>
+- [Homeowner Cost Burden in ZIP Code 24656 (Vansant, VA): 23.2% Spend 30% or More](homeowner-cost-burden-24656.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24656>
+- [Homeowner Cost Burden in ZIP Code 24712 (Athens, WV): 16.2% Spend 30% or More](homeowner-cost-burden-24712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24712>
+- [Homeowner Cost Burden in ZIP Code 24739 (Princeton, WV)](homeowner-cost-burden-24739.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24739>
+- [Homeowner Cost Burden in ZIP Code 24740 (Princeton, WV)](homeowner-cost-burden-24740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24740>
+- [Homeowner Cost Burden in ZIP Code 24747 (Rock, WV): 13.1% Spend 30% or More](homeowner-cost-burden-24747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24747>
+- [Homeowner Cost Burden in ZIP Code 24801 (Welch, WV): 17.0% Spend 30% or More](homeowner-cost-burden-24801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24801>
+- [Homeowner Cost Burden in ZIP Code 24817 (Bradshaw, WV)](homeowner-cost-burden-24817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24817>
+- [Homeowner Cost Burden in ZIP Code 24870 (Oceana, WV): 23.8% Spend 30% or More](homeowner-cost-burden-24870.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24870>
+- [Homeowner Cost Burden in ZIP Code 24901 (Lewisburg, WV)](homeowner-cost-burden-24901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24901>
+- [Homeowner Cost Burden in ZIP Code 24910 (Alderson, WV)](homeowner-cost-burden-24910.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24910>
+- [Homeowner Cost Burden in ZIP Code 24951 (Lindside, WV): 3.8% Spend 30% or More](homeowner-cost-burden-24951.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24951>
+- [Homeowner Cost Burden in ZIP Code 24954 (Marlinton, WV)](homeowner-cost-burden-24954.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24954>
+- [Homeowner Cost Burden in ZIP Code 24963 (Peterstown, WV)](homeowner-cost-burden-24963.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24963>
+- [Homeowner Cost Burden in ZIP Code 24970 (Ronceverte, WV)](homeowner-cost-burden-24970.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24970>
+- [Homeowner Cost Burden in ZIP Code 24983 (Union, WV): 17.1% Spend 30% or More](homeowner-cost-burden-24983.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24983>
+- [Homeowner Cost Burden in ZIP Code 24986 (White Sulphur Springs, WV)](homeowner-cost-burden-24986.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/24986>
+- [Homeowner Cost Burden in ZIP Code 25003 (Alum Creek, WV)](homeowner-cost-burden-25003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25003>
+- [Homeowner Cost Burden in ZIP Code 25015 (Belle, WV): 11.2% Spend 30% or More](homeowner-cost-burden-25015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25015>
+- [Homeowner Cost Burden in ZIP Code 25033 (Buffalo, WV): 15.7% Spend 30% or More](homeowner-cost-burden-25033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25033>
+- [Homeowner Cost Burden in ZIP Code 25045 (Clendenin, WV)](homeowner-cost-burden-25045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25045>
+- [Homeowner Cost Burden in ZIP Code 25053 (Danville, WV)](homeowner-cost-burden-25053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25053>
+- [Homeowner Cost Burden in ZIP Code 25064 (Dunbar, WV): 13.4% Spend 30% or More](homeowner-cost-burden-25064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25064>
+- [Homeowner Cost Burden in ZIP Code 25070 (Eleanor, WV): 26.2% Spend 30% or More](homeowner-cost-burden-25070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25070>
+- [Homeowner Cost Burden in ZIP Code 25071 (Elkview, WV): 14.7% Spend 30% or More](homeowner-cost-burden-25071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25071>
+- [Homeowner Cost Burden in ZIP Code 25082 (Fraziers Bottom, WV)](homeowner-cost-burden-25082.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25082>
+- [Homeowner Cost Burden in ZIP Code 25123 (Leon, WV): 11.7% Spend 30% or More](homeowner-cost-burden-25123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25123>
+- [Homeowner Cost Burden in ZIP Code 25124 (Liberty, WV): 4.9% Spend 30% or More](homeowner-cost-burden-25124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25124>
+- [Homeowner Cost Burden in ZIP Code 25130 (Madison, WV): 5.9% Spend 30% or More](homeowner-cost-burden-25130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25130>
+- [Homeowner Cost Burden in ZIP Code 25143 (Nitro, WV): 15.4% Spend 30% or More](homeowner-cost-burden-25143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25143>
+- [Homeowner Cost Burden in ZIP Code 25159 (Poca, WV): 11.5% Spend 30% or More](homeowner-cost-burden-25159.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25159>
+- [Homeowner Cost Burden in ZIP Code 25168 (Red House, WV)](homeowner-cost-burden-25168.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25168>
+- [Homeowner Cost Burden in ZIP Code 25181 (Seth, WV): 25.6% Spend 30% or More](homeowner-cost-burden-25181.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25181>
+- [Homeowner Cost Burden in ZIP Code 25213 (Winfield, WV)](homeowner-cost-burden-25213.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25213>
+- [Homeowner Cost Burden in ZIP Code 25239 (Cottageville, WV)](homeowner-cost-burden-25239.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25239>
+- [Homeowner Cost Burden in ZIP Code 25241 (Evans, WV): 17.0% Spend 30% or More](homeowner-cost-burden-25241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25241>
+- [Homeowner Cost Burden in ZIP Code 25248 (Kenna, WV): 23.4% Spend 30% or More](homeowner-cost-burden-25248.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25248>
+- [Homeowner Cost Burden in ZIP Code 25253 (Letart, WV): 30.5% Spend 30% or More](homeowner-cost-burden-25253.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25253>
+- [Homeowner Cost Burden in ZIP Code 25271 (Ripley, WV): 14.8% Spend 30% or More](homeowner-cost-burden-25271.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25271>
+- [Homeowner Cost Burden in ZIP Code 25275 (Sandyville, WV)](homeowner-cost-burden-25275.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25275>
+- [Homeowner Cost Burden in ZIP Code 25286 (Walton, WV): 7.6% Spend 30% or More](homeowner-cost-burden-25286.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25286>
+- [Homeowner Cost Burden in ZIP Code 25303 (South Charleston, WV)](homeowner-cost-burden-25303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25303>
+- [Homeowner Cost Burden in ZIP Code 25304 (Charleston, WV)](homeowner-cost-burden-25304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25304>
+- [Homeowner Cost Burden in ZIP Code 25306 (Charleston, WV)](homeowner-cost-burden-25306.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25306>
+- [Homeowner Cost Burden in ZIP Code 25309 (South Charleston, WV)](homeowner-cost-burden-25309.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25309>
+- [Homeowner Cost Burden in ZIP Code 25311 (Charleston, WV)](homeowner-cost-burden-25311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25311>
+- [Homeowner Cost Burden in ZIP Code 25312 (Charleston, WV)](homeowner-cost-burden-25312.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25312>
+- [Homeowner Cost Burden in ZIP Code 25315 (Charleston, WV)](homeowner-cost-burden-25315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25315>
+- [Homeowner Cost Burden in ZIP Code 25320 (Charleston, WV)](homeowner-cost-burden-25320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25320>
+- [Homeowner Cost Burden in ZIP Code 25387 (Charleston, WV)](homeowner-cost-burden-25387.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25387>
+- [Homeowner Cost Burden in ZIP Code 25401 (Martinsburg, WV)](homeowner-cost-burden-25401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25401>
+- [Homeowner Cost Burden in ZIP Code 25403 (Martinsburg, WV)](homeowner-cost-burden-25403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25403>
+- [Homeowner Cost Burden in ZIP Code 25411 (Berkeley Springs, WV)](homeowner-cost-burden-25411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25411>
+- [Homeowner Cost Burden in ZIP Code 25413 (Bunker Hill, WV)](homeowner-cost-burden-25413.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25413>
+- [Homeowner Cost Burden in ZIP Code 25414 (Charles Town, WV)](homeowner-cost-burden-25414.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25414>
+- [Homeowner Cost Burden in ZIP Code 25419 (Falling Waters, WV)](homeowner-cost-burden-25419.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25419>
+- [Homeowner Cost Burden in ZIP Code 25420 (Gerrardstown, WV)](homeowner-cost-burden-25420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25420>
+- [Homeowner Cost Burden in ZIP Code 25422 (Great Cacapon, WV)](homeowner-cost-burden-25422.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25422>
+- [Homeowner Cost Burden in ZIP Code 25425 (Harpers Ferry, WV)](homeowner-cost-burden-25425.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25425>
+- [Homeowner Cost Burden in ZIP Code 25427 (Hedgesville, WV)](homeowner-cost-burden-25427.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25427>
+- [Homeowner Cost Burden in ZIP Code 25428 (Inwood, WV): 9.6% Spend 30% or More](homeowner-cost-burden-25428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25428>
+- [Homeowner Cost Burden in ZIP Code 25434 (Paw Paw, WV): 11.9% Spend 30% or More](homeowner-cost-burden-25434.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25434>
+- [Homeowner Cost Burden in ZIP Code 25438 (Ranson, WV): 22.6% Spend 30% or More](homeowner-cost-burden-25438.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25438>
+- [Homeowner Cost Burden in ZIP Code 25442 (Shenandoah Junction, WV)](homeowner-cost-burden-25442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25442>
+- [Homeowner Cost Burden in ZIP Code 25443 (Shepherdstown, WV)](homeowner-cost-burden-25443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25443>
+- [Homeowner Cost Burden in ZIP Code 25501 (Alkol, WV): 28.9% Spend 30% or More](homeowner-cost-burden-25501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25501>
+- [Homeowner Cost Burden in ZIP Code 25506 (Branchland, WV)](homeowner-cost-burden-25506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25506>
+- [Homeowner Cost Burden in ZIP Code 25510 (Culloden, WV)](homeowner-cost-burden-25510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25510>
+- [Homeowner Cost Burden in ZIP Code 25514 (Fort Gay, WV)](homeowner-cost-burden-25514.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25514>
+- [Homeowner Cost Burden in ZIP Code 25515 (Gallipolis Ferry, WV)](homeowner-cost-burden-25515.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25515>
+- [Homeowner Cost Burden in ZIP Code 25517 (Genoa, WV): 3.0% Spend 30% or More](homeowner-cost-burden-25517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25517>
