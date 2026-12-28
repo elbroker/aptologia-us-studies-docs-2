@@ -1,0 +1,96 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 04953 (Newport, ME): 25.4% Spend 30% or More"
+description: "In ZIP Code 04953 (Newport, ME), 25.4% of homeowners spend 30% or more of income on housing. That is 2.7 percentage points above the U.S. share (22.7%"
+---
+
+# Homeowner Cost Burden in ZIP Code 04953 (Newport, ME): 25.4% Spend 30% or More
+
+In ZIP Code 04953 (Newport, ME), 25.4% of homeowners spend 30% or more of income on housing. That is 2.7 percentage points above the U.S. share (22.7%). It
+
+## Homeowner Cost Burden in ZIP Code 04953 (Newport, ME)
+
+In ZIP Code 04953 (Newport, ME), 25.4% of homeowners spend 30% or more of income on housing. That is 2.7 percentage points above the U.S. share (22.7%).
+
+It also stands out on “Under 20% of income”: 53.8%, against 58.1% nationwide.
+
+ZIP 04953 has the 59th highest share of 222 Maine ZIP codes.
+
+## How it compares
+
+ZIP 04953 25.4% Penobscot County 19.8% Maine 21.9% United States 22.7%
+
+## The full picture in ZIP 04953
+
+The dark line marks the U.S. share.
+
+Under 20% of income 53.8% 20–29.9% 20.7% 30–49.9% 12.3% 50% or more 13.1% Group Owner-occupied homes Share Maine U.S.
+
+Under 20% of income 582 53.8% 58.6% 58.1%
+
+20–29.9% 224 20.7% 19.5% 19.2%
+
+30–49.9% 133 12.3% 12.8% 13.0%
+
+50% or more 142 13.1% 9.2% 9.7%
+
+## Where ZIP 04953 falls among Maine ZIP codes
+
+Each bar counts Maine ZIP codes. The purple bar is where ZIP 04953 falls. The ends group the lowest and highest 1%.
+
+## ZIP 04953's statistical twins
+
+We compared ZIP 04953 with 269 other Maine ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 04976.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 04953 3,143 25.4%
+
+ZIP 04976 10,072 26.3%
+
+ZIP 04430 1,495 14.9%
+
+ZIP 04769 8,736 19.9%
+
+ZIP 04974 2,655 9.7%
+
+ZIP 04901 27,870 18.0%
+
+## What else is unusual about ZIP 04953
+
+Measure ZIP 04953 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 17.6% lower than about 99%
+
+Share of households without internet 20.8% higher than about 96%
+
+## Highest and lowest in Penobscot County
+
+ZIP code Share of homeowners spending 30% or more on housing
+
+ZIP 04930 35.6%
+
+ZIP 04953 25.4%
+
+ZIP 04474 22.1%
+
+ZIP 04461 21.7%
+
+ZIP 04493 21.5%
+
+ZIP 04765 16.1%
+
+ZIP 04430 14.9%
+
+ZIP 04444 14.8%
+
+ZIP 04428 13.7%
+
+ZIP 04473 12.4%
+
+20 ZIP codes in Penobscot County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/04953](https://www.aptologia.com/us/studies/homeowner-cost-burden/04953)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
