@@ -1,0 +1,82 @@
+---
+title: "Home Value Distribution in Enterprise, OR: 0.0% Worth $1 Million or More"
+description: "In Enterprise, OR, 0.0% of owner-occupied homes are worth $1 million or more, against 7.1% for the U.S. share. It also stands out on “$300,000–$399,99"
+---
+
+# Home Value Distribution in Enterprise, OR: 0.0% Worth $1 Million or More
+
+In Enterprise, OR, 0.0% of owner-occupied homes are worth $1 million or more, against 7.1% for the U.S. share. It also stands out on “$300,000–$399,999”…
+
+## Home Value Distribution in Enterprise, OR
+
+In Enterprise, OR, 0.0% of owner-occupied homes are worth $1 million or more, against 7.1% for the U.S. share.
+
+It also stands out on “$300,000–$399,999”: 26.3%, against 15.2% nationwide.
+
+## How it compares
+
+Enterprise 0.0% Wallowa County 9.5% Oregon 6.8% United States 7.1%
+
+## The full picture in Enterprise
+
+The dark line marks the U.S. share.
+
+Under $100,000 12.3% $100,000–$199,999 6.0% $200,000–$299,999 26.5% $300,000–$399,999 26.3% $400,000–$499,999 19.6% $500,000–$749,999 8.4% $750,000–$999,999 0.8% $1 million or more 0.0% Group Owner-occupied homes Share Oregon U.S.
+
+Under $100,000 76 12.3% 6.4% 11.4%
+
+$100,000–$199,999 37 6.0% 4.5% 15.8%
+
+$200,000–$299,999 163 26.5% 8.8% 17.8%
+
+$300,000–$399,999 162 26.3% 15.0% 15.2%
+
+$400,000–$499,999 121 19.6% 19.8% 11.7%
+
+$500,000–$749,999 52 8.4% 27.4% 14.2%
+
+$750,000–$999,999 5 0.8% 11.4% 6.8%
+
+$1 million or more 0 0.0% 6.8% 7.1%
+
+## Where Enterprise falls among Oregon cities and towns
+
+Each bar counts Oregon cities and towns. The purple bar is where Enterprise falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 227 Oregon cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.71). Enterprise's share of households earning $200,000 or more is 9.8%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 3.8%. It is 0.0%.
+
+↑ Share of homes worth $1 million or more (0.0% to 42.8%) Share of households earning $200,000 or more (0.0% to 38.1%) → Each dot is one of the Oregon cities and towns. The purple dot is Enterprise. Two things moving together does not mean one causes the other.
+
+## Enterprise's statistical twins
+
+We compared Enterprise with 226 other Oregon cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Pendleton.
+
+City or town Residents Share of homes worth $1 million or more
+
+Enterprise 2,131 0.0%
+
+Pendleton 16,950 0.1%
+
+Klamath Falls 22,115 1.9%
+
+La Grande 13,058 0.8%
+
+Baker City 10,210 1.2%
+
+Altamont 19,927 0.0%
+
+## What else is unusual about Enterprise
+
+Measure Enterprise Against U.S. cities and towns
+
+Income gap between owners and renters 3.81 times higher than about 97%
+
+Share of commuters traveling an hour or more 0.5% lower than about 97%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/enterprise-or](https://www.aptologia.com/us/studies/home-value-distribution/enterprise-or)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

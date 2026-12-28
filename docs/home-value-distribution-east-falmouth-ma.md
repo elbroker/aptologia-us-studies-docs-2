@@ -1,0 +1,114 @@
+---
+title: "Home Value Distribution in East Falmouth, MA: 13.1% Worth $1 Million or More"
+description: "In East Falmouth, MA, 13.1% of owner-occupied homes are worth $1 million or more. That is 6.0 percentage points above the U.S. share (7.1%). It also s"
+---
+
+# Home Value Distribution in East Falmouth, MA: 13.1% Worth $1 Million or More
+
+In East Falmouth, MA, 13.1% of owner-occupied homes are worth $1 million or more. That is 6.0 percentage points above the U.S. share (7.1%). It also stands
+
+## Home Value Distribution in East Falmouth, MA
+
+In East Falmouth, MA, 13.1% of owner-occupied homes are worth $1 million or more. That is 6.0 percentage points above the U.S. share (7.1%).
+
+It also stands out on “$500,000–$749,999”: 37.7%, against 14.2% nationwide.
+
+East Falmouth has the 62nd highest share of 204 Massachusetts cities and towns.
+
+## How it compares
+
+East Falmouth 13.1% Barnstable County 17.0% Massachusetts 13.7% United States 7.1%
+
+## The full picture in East Falmouth
+
+The dark line marks the U.S. share.
+
+Under $100,000 2.1% $100,000–$199,999 2.1% $200,000–$299,999 4.8% $300,000–$399,999 11.4% $400,000–$499,999 15.6% $500,000–$749,999 37.7% $750,000–$999,999 13.2% $1 million or more 13.1% Group Owner-occupied homes Share Massachusetts U.S.
+
+Under $100,000 54 2.1% 2.9% 11.4%
+
+$100,000–$199,999 54 2.1% 3.0% 15.8%
+
+$200,000–$299,999 124 4.8% 8.5% 17.8%
+
+$300,000–$399,999 296 11.4% 13.0% 15.2%
+
+$400,000–$499,999 406 15.6% 15.7% 11.7%
+
+$500,000–$749,999 979 37.7% 27.7% 14.2%
+
+$750,000–$999,999 343 13.2% 15.5% 6.8%
+
+$1 million or more 340 13.1% 13.7% 7.1%
+
+## Where East Falmouth falls among Massachusetts cities and towns
+
+Each bar counts Massachusetts cities and towns. The purple bar is where East Falmouth falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 224 Massachusetts cities and towns with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of homes worth $1 million or more (correlation 0.68). East Falmouth's share of adults with a bachelor's degree is 49.5%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 14.9%. It is 13.1%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 73.7%) Share of adults with a bachelor's degree (15.3% to 84.3%) → Each dot is one of the Massachusetts cities and towns. The purple dot is East Falmouth. Two things moving together does not mean one causes the other.
+
+## East Falmouth's statistical twins
+
+We compared East Falmouth with 224 other Massachusetts cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is North Eastham.
+
+City or town Residents Share of homes worth $1 million or more
+
+East Falmouth 6,245 13.1%
+
+North Eastham 2,085 22.3%
+
+Northwest Harwich 3,932 12.2%
+
+Rockport 4,704 20.5%
+
+Ocean Bluff-Brant Rock 4,540 7.6%
+
+Barnstable Town 49,568 13.7%
+
+## What else is unusual about East Falmouth
+
+Measure East Falmouth Against U.S. cities and towns
+
+Share of remote workers aged 25 to 44 7.1% lower than about 99%
+
+Share of renters spending 30% or more on rent 71.7% higher than about 98%
+
+Median age 61.1 years higher than about 98%
+
+Share of homes heated with electricity 5.8% lower than about 96%
+
+## Highest and lowest in Barnstable County
+
+City or town Share of homes worth $1 million or more
+
+Chatham 73.7%
+
+Provincetown 47.8%
+
+Dennis 44.9%
+
+Brewster 40.8%
+
+Harwich Port 39.6%
+
+Harwich Center 5.3%
+
+South Dennis 4.9%
+
+Buzzards Bay 2.9%
+
+Forestdale 1.4%
+
+Monument Beach 0.0%
+
+31 cities and towns in Barnstable County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/east-falmouth-ma](https://www.aptologia.com/us/studies/home-value-distribution/east-falmouth-ma)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

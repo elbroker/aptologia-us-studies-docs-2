@@ -1,0 +1,98 @@
+---
+title: "Home Value Distribution in Dyer, TN: 0.0% Worth $1 Million or More"
+description: "In Dyer, TN, 0.0% of owner-occupied homes are worth $1 million or more, against 7.1% for the U.S. share. It also stands out on “Under $100,000”: 43.3%"
+---
+
+# Home Value Distribution in Dyer, TN: 0.0% Worth $1 Million or More
+
+In Dyer, TN, 0.0% of owner-occupied homes are worth $1 million or more, against 7.1% for the U.S. share. It also stands out on “Under $100,000”: 43.3%…
+
+## Home Value Distribution in Dyer, TN
+
+In Dyer, TN, 0.0% of owner-occupied homes are worth $1 million or more, against 7.1% for the U.S. share.
+
+It also stands out on “Under $100,000”: 43.3%, against 11.4% nationwide.
+
+## How it compares
+
+Dyer 0.0% Gibson County 0.8% Tennessee 3.8% United States 7.1%
+
+## The full picture in Dyer
+
+The dark line marks the U.S. share.
+
+Under $100,000 43.3% $100,000–$199,999 45.3% $200,000–$299,999 5.4% $300,000–$399,999 2.1% $400,000–$499,999 1.4% $500,000–$749,999 0.3% $750,000–$999,999 2.2% $1 million or more 0.0% Group Owner-occupied homes Share Tennessee U.S.
+
+Under $100,000 250 43.3% 13.0% 11.4%
+
+$100,000–$199,999 262 45.3% 18.5% 15.8%
+
+$200,000–$299,999 31 5.4% 21.0% 17.8%
+
+$300,000–$399,999 12 2.1% 17.0% 15.2%
+
+$400,000–$499,999 8 1.4% 11.3% 11.7%
+
+$500,000–$749,999 2 0.3% 11.0% 14.2%
+
+$750,000–$999,999 13 2.2% 4.3% 6.8%
+
+$1 million or more 0 0.0% 3.8% 7.1%
+
+## Where Dyer falls among Tennessee cities and towns
+
+Each bar counts Tennessee cities and towns. The purple bar is where Dyer falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 305 Tennessee cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.77). Dyer's share of households earning $200,000 or more is 0.1%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 0.0%. It is 0.0%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 52.6%) Share of households earning $200,000 or more (0.0% to 51.0%) → Each dot is one of the Tennessee cities and towns; 153 of 305 are drawn. The purple dot is Dyer. Two things moving together does not mean one causes the other.
+
+## Dyer's statistical twins
+
+We compared Dyer with 304 other Tennessee cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Alamo.
+
+City or town Residents Share of homes worth $1 million or more
+
+Dyer 2,217 0.0%
+
+Alamo 2,311 0.7%
+
+Athens 14,471 1.6%
+
+Monterey 2,768 0.0%
+
+Bradford 1,385 0.0%
+
+Adamsville 2,278 0.0%
+
+## What else is unusual about Dyer
+
+Measure Dyer Against U.S. cities and towns
+
+Share of households earning $200,000 or more 0.1% lower than about 96%
+
+Median age 29.9 years lower than about 94%
+
+## Highest and lowest in Gibson County
+
+City or town Share of homes worth $1 million or more
+
+Humboldt 0.7%
+
+Dyer 0.0%
+
+Medina 0.0%
+
+Milan 0.0%
+
+Trenton 0.0%
+
+5 cities and towns in Gibson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/dyer-tn](https://www.aptologia.com/us/studies/home-value-distribution/dyer-tn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
