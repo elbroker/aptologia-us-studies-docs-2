@@ -67021,3 +67021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Household Size in ZIP Code 06062 (Plainville, CT): 40.1% Live Alone](household-size-06062.md) — source: <https://www.aptologia.com/us/studies/household-size/06062>
 - [Household Size in ZIP Code 06063 (Barkhamsted, CT): 19.3% Live Alone](household-size-06063.md) — source: <https://www.aptologia.com/us/studies/household-size/06063>
 - [Household Size in ZIP Code 06066 (Vernon Rockville, CT): 34.6% Live Alone](household-size-06066.md) — source: <https://www.aptologia.com/us/studies/household-size/06066>
+- [Household Size in ZIP Code 06067 (Rocky Hill, CT): 33.5% Live Alone](household-size-06067.md) — source: <https://www.aptologia.com/us/studies/household-size/06067>
+- [Household Size in ZIP Code 06068 (Salisbury, CT): 40.9% Live Alone](household-size-06068.md) — source: <https://www.aptologia.com/us/studies/household-size/06068>
+- [Household Size in ZIP Code 06069 (Sharon, CT): 41.4% Live Alone](household-size-06069.md) — source: <https://www.aptologia.com/us/studies/household-size/06069>
+- [Household Size in ZIP Code 06071 (Somers, CT): 18.7% Live Alone](household-size-06071.md) — source: <https://www.aptologia.com/us/studies/household-size/06071>
+- [Household Size in ZIP Code 06073 (South Glastonbury, CT): 19.6% Live Alone](household-size-06073.md) — source: <https://www.aptologia.com/us/studies/household-size/06073>
+- [Household Size in ZIP Code 06074 (South Windsor, CT): 20.5% Live Alone](household-size-06074.md) — source: <https://www.aptologia.com/us/studies/household-size/06074>
+- [Household Size in ZIP Code 06078 (Suffield, CT): 23.8% Live Alone](household-size-06078.md) — source: <https://www.aptologia.com/us/studies/household-size/06078>
+- [Household Size in ZIP Code 06082 (Enfield, CT): 29.3% Live Alone](household-size-06082.md) — source: <https://www.aptologia.com/us/studies/household-size/06082>
+- [Household Size in ZIP Code 06084 (Tolland, CT): 16.1% Live Alone](household-size-06084.md) — source: <https://www.aptologia.com/us/studies/household-size/06084>
+- [Household Size in ZIP Code 06089 (Weatogue, CT): 30.1% Live Alone](household-size-06089.md) — source: <https://www.aptologia.com/us/studies/household-size/06089>
+- [Household Size in ZIP Code 06092 (West Simsbury, CT): 5.1% Live Alone](household-size-06092.md) — source: <https://www.aptologia.com/us/studies/household-size/06092>
+- [Household Size in ZIP Code 06093 (West Suffield, CT): 17.2% Live Alone](household-size-06093.md) — source: <https://www.aptologia.com/us/studies/household-size/06093>
+- [Household Size in ZIP Code 06095 (Windsor, CT): 25.2% Live Alone](household-size-06095.md) — source: <https://www.aptologia.com/us/studies/household-size/06095>
+- [Household Size in ZIP Code 06098 (Winsted, CT): 38.2% Live Alone](household-size-06098.md) — source: <https://www.aptologia.com/us/studies/household-size/06098>
+- [Household Size in ZIP Code 06103 (Hartford, CT): 74.3% Live Alone](household-size-06103.md) — source: <https://www.aptologia.com/us/studies/household-size/06103>
+- [Household Size in ZIP Code 06106 (Hartford, CT): 37.7% Live Alone](household-size-06106.md) — source: <https://www.aptologia.com/us/studies/household-size/06106>
+- [Household Size in ZIP Code 06107 (West Hartford, CT): 22.4% Live Alone](household-size-06107.md) — source: <https://www.aptologia.com/us/studies/household-size/06107>
+- [Household Size in ZIP Code 06111 (Newington, CT): 28.2% Live Alone](household-size-06111.md) — source: <https://www.aptologia.com/us/studies/household-size/06111>
+- [Household Size in ZIP Code 06112 (Hartford, CT): 33.5% Live Alone](household-size-06112.md) — source: <https://www.aptologia.com/us/studies/household-size/06112>
+- [Household Size in ZIP Code 06114 (Hartford, CT): 30.0% Live Alone](household-size-06114.md) — source: <https://www.aptologia.com/us/studies/household-size/06114>
+- [Household Size in ZIP Code 06117 (West Hartford, CT): 24.3% Live Alone](household-size-06117.md) — source: <https://www.aptologia.com/us/studies/household-size/06117>
+- [Household Size in ZIP Code 06118 (East Hartford, CT): 28.6% Live Alone](household-size-06118.md) — source: <https://www.aptologia.com/us/studies/household-size/06118>
+- [Household Size in ZIP Code 06120 (Hartford, CT): 30.9% Live Alone](household-size-06120.md) — source: <https://www.aptologia.com/us/studies/household-size/06120>
+- [Household Size in ZIP Code 06226 (Willimantic, CT): 33.6% Live Alone](household-size-06226.md) — source: <https://www.aptologia.com/us/studies/household-size/06226>
+- [Household Size in ZIP Code 06234 (Brooklyn, CT): 18.9% Live Alone](household-size-06234.md) — source: <https://www.aptologia.com/us/studies/household-size/06234>
+- [Household Size in ZIP Code 06235 (Chaplin, CT): 29.0% Live Alone](household-size-06235.md) — source: <https://www.aptologia.com/us/studies/household-size/06235>
+- [Household Size in ZIP Code 06237 (Columbia, CT): 12.1% Live Alone](household-size-06237.md) — source: <https://www.aptologia.com/us/studies/household-size/06237>
+- [Household Size in ZIP Code 06239 (Danielson, CT): 27.8% Live Alone](household-size-06239.md) — source: <https://www.aptologia.com/us/studies/household-size/06239>
+- [Household Size in ZIP Code 06241 (Dayville, CT): 29.5% Live Alone](household-size-06241.md) — source: <https://www.aptologia.com/us/studies/household-size/06241>
+- [Household Size in ZIP Code 06247 (Hampton, CT): 20.4% Live Alone](household-size-06247.md) — source: <https://www.aptologia.com/us/studies/household-size/06247>
+- [Household Size in ZIP Code 06249 (Lebanon, CT): 19.2% Live Alone](household-size-06249.md) — source: <https://www.aptologia.com/us/studies/household-size/06249>
+- [Household Size in ZIP Code 06255 (North Grosvenordale, CT): 26.6% Live Alone](household-size-06255.md) — source: <https://www.aptologia.com/us/studies/household-size/06255>
+- [Household Size in ZIP Code 06256 (North Windham, CT): 34.2% Live Alone](household-size-06256.md) — source: <https://www.aptologia.com/us/studies/household-size/06256>
+- [Household Size in ZIP Code 06259 (Pomfret Center, CT): 27.3% Live Alone](household-size-06259.md) — source: <https://www.aptologia.com/us/studies/household-size/06259>
+- [Household Size in ZIP Code 06268 (Storrs Mansfield, CT): 35.3% Live Alone](household-size-06268.md) — source: <https://www.aptologia.com/us/studies/household-size/06268>
+- [Household Size in ZIP Code 06277 (Thompson, CT): 24.5% Live Alone](household-size-06277.md) — source: <https://www.aptologia.com/us/studies/household-size/06277>
+- [Household Size in ZIP Code 06279 (Willington, CT): 26.8% Live Alone](household-size-06279.md) — source: <https://www.aptologia.com/us/studies/household-size/06279>
+- [Household Size in ZIP Code 06281 (Woodstock, CT): 20.2% Live Alone](household-size-06281.md) — source: <https://www.aptologia.com/us/studies/household-size/06281>
+- [Household Size in ZIP Code 06320 (New London, CT): 43.3% Live Alone](household-size-06320.md) — source: <https://www.aptologia.com/us/studies/household-size/06320>
+- [Household Size in ZIP Code 06331 (Canterbury, CT): 22.4% Live Alone](household-size-06331.md) — source: <https://www.aptologia.com/us/studies/household-size/06331>
+- [Household Size in ZIP Code 06333 (East Lyme, CT): 27.9% Live Alone](household-size-06333.md) — source: <https://www.aptologia.com/us/studies/household-size/06333>
+- [Household Size in ZIP Code 06334 (Bozrah, CT): 23.2% Live Alone](household-size-06334.md) — source: <https://www.aptologia.com/us/studies/household-size/06334>
+- [Household Size in ZIP Code 06339 (Ledyard, CT): 27.0% Live Alone](household-size-06339.md) — source: <https://www.aptologia.com/us/studies/household-size/06339>
+- [Household Size in ZIP Code 06351 (Jewett City, CT): 22.7% Live Alone](household-size-06351.md) — source: <https://www.aptologia.com/us/studies/household-size/06351>
+- [Household Size in ZIP Code 06355 (Mystic, CT): 29.3% Live Alone](household-size-06355.md) — source: <https://www.aptologia.com/us/studies/household-size/06355>
+- [Household Size in ZIP Code 06359 (North Stonington, CT): 21.7% Live Alone](household-size-06359.md) — source: <https://www.aptologia.com/us/studies/household-size/06359>
+- [Household Size in ZIP Code 06371 (Old Lyme, CT): 25.2% Live Alone](household-size-06371.md) — source: <https://www.aptologia.com/us/studies/household-size/06371>
+- [Household Size in ZIP Code 06374 (Plainfield, CT): 26.8% Live Alone](household-size-06374.md) — source: <https://www.aptologia.com/us/studies/household-size/06374>
+- [Household Size in ZIP Code 06375 (Quaker Hill, CT): 27.1% Live Alone](household-size-06375.md) — source: <https://www.aptologia.com/us/studies/household-size/06375>
+- [Household Size in ZIP Code 06378 (Stonington, CT): 27.8% Live Alone](household-size-06378.md) — source: <https://www.aptologia.com/us/studies/household-size/06378>
+- [Household Size in ZIP Code 06379 (Pawcatuck, CT): 31.7% Live Alone](household-size-06379.md) — source: <https://www.aptologia.com/us/studies/household-size/06379>
+- [Household Size in ZIP Code 06382 (Uncasville, CT): 22.8% Live Alone](household-size-06382.md) — source: <https://www.aptologia.com/us/studies/household-size/06382>
+- [Household Size in ZIP Code 06385 (Waterford, CT): 26.9% Live Alone](household-size-06385.md) — source: <https://www.aptologia.com/us/studies/household-size/06385>
+- [Household Size in ZIP Code 06401 (Ansonia, CT): 27.8% Live Alone](household-size-06401.md) — source: <https://www.aptologia.com/us/studies/household-size/06401>
+- [Household Size in ZIP Code 06405 (Branford, CT): 32.9% Live Alone](household-size-06405.md) — source: <https://www.aptologia.com/us/studies/household-size/06405>
+- [Household Size in ZIP Code 06413 (Clinton, CT): 26.7% Live Alone](household-size-06413.md) — source: <https://www.aptologia.com/us/studies/household-size/06413>
+- [Household Size in ZIP Code 06415 (Colchester, CT): 23.0% Live Alone](household-size-06415.md) — source: <https://www.aptologia.com/us/studies/household-size/06415>
+- [Household Size in ZIP Code 06416 (Cromwell, CT): 30.6% Live Alone](household-size-06416.md) — source: <https://www.aptologia.com/us/studies/household-size/06416>
+- [Household Size in ZIP Code 06418 (Derby, CT): 36.2% Live Alone](household-size-06418.md) — source: <https://www.aptologia.com/us/studies/household-size/06418>
+- [Household Size in ZIP Code 06419 (Killingworth, CT): 18.2% Live Alone](household-size-06419.md) — source: <https://www.aptologia.com/us/studies/household-size/06419>
+- [Household Size in ZIP Code 06422 (Durham, CT): 19.0% Live Alone](household-size-06422.md) — source: <https://www.aptologia.com/us/studies/household-size/06422>
+- [Household Size in ZIP Code 06424 (East Hampton, CT): 29.5% Live Alone](household-size-06424.md) — source: <https://www.aptologia.com/us/studies/household-size/06424>
+- [Household Size in ZIP Code 06441 (Higganum, CT): 22.2% Live Alone](household-size-06441.md) — source: <https://www.aptologia.com/us/studies/household-size/06441>
+- [Household Size in ZIP Code 06442 (Ivoryton, CT): 21.8% Live Alone](household-size-06442.md) — source: <https://www.aptologia.com/us/studies/household-size/06442>
+- [Household Size in ZIP Code 06443 (Madison, CT): 19.6% Live Alone](household-size-06443.md) — source: <https://www.aptologia.com/us/studies/household-size/06443>
+- [Household Size in ZIP Code 06447 (Marlborough, CT): 10.9% Live Alone](household-size-06447.md) — source: <https://www.aptologia.com/us/studies/household-size/06447>
+- [Household Size in ZIP Code 06450 (Meriden, CT): 30.7% Live Alone](household-size-06450.md) — source: <https://www.aptologia.com/us/studies/household-size/06450>
+- [Household Size in ZIP Code 06451 (Meriden, CT): 30.8% Live Alone](household-size-06451.md) — source: <https://www.aptologia.com/us/studies/household-size/06451>
+- [Household Size in ZIP Code 06457 (Middletown, CT): 37.9% Live Alone](household-size-06457.md) — source: <https://www.aptologia.com/us/studies/household-size/06457>
+- [Household Size in ZIP Code 06460 (Milford, CT): 33.9% Live Alone](household-size-06460.md) — source: <https://www.aptologia.com/us/studies/household-size/06460>
+- [Household Size in ZIP Code 06461 (Milford, CT): 23.8% Live Alone](household-size-06461.md) — source: <https://www.aptologia.com/us/studies/household-size/06461>
+- [Household Size in ZIP Code 06468 (Monroe, CT): 17.8% Live Alone](household-size-06468.md) — source: <https://www.aptologia.com/us/studies/household-size/06468>
+- [Household Size in ZIP Code 06469 (Moodus, CT): 16.7% Live Alone](household-size-06469.md) — source: <https://www.aptologia.com/us/studies/household-size/06469>
+- [Household Size in ZIP Code 06471 (North Branford, CT): 24.3% Live Alone](household-size-06471.md) — source: <https://www.aptologia.com/us/studies/household-size/06471>
+- [Household Size in ZIP Code 06473 (North Haven, CT): 19.6% Live Alone](household-size-06473.md) — source: <https://www.aptologia.com/us/studies/household-size/06473>
+- [Household Size in ZIP Code 06475 (Old Saybrook, CT): 31.4% Live Alone](household-size-06475.md) — source: <https://www.aptologia.com/us/studies/household-size/06475>
+- [Household Size in ZIP Code 06479 (Plantsville, CT): 24.5% Live Alone](household-size-06479.md) — source: <https://www.aptologia.com/us/studies/household-size/06479>
+- [Household Size in ZIP Code 06480 (Portland, CT): 26.4% Live Alone](household-size-06480.md) — source: <https://www.aptologia.com/us/studies/household-size/06480>
+- [Household Size in ZIP Code 06481 (Rockfall, CT): 6.3% Live Alone](household-size-06481.md) — source: <https://www.aptologia.com/us/studies/household-size/06481>
+- [Household Size in ZIP Code 06483 (Seymour, CT): 23.6% Live Alone](household-size-06483.md) — source: <https://www.aptologia.com/us/studies/household-size/06483>
+- [Household Size in ZIP Code 06488 (Southbury, CT): 32.5% Live Alone](household-size-06488.md) — source: <https://www.aptologia.com/us/studies/household-size/06488>
+- [Household Size in ZIP Code 06489 (Southington, CT): 20.9% Live Alone](household-size-06489.md) — source: <https://www.aptologia.com/us/studies/household-size/06489>
+- [Household Size in ZIP Code 06498 (Westbrook, CT): 39.7% Live Alone](household-size-06498.md) — source: <https://www.aptologia.com/us/studies/household-size/06498>
+- [Household Size in ZIP Code 06513 (New Haven, CT): 33.7% Live Alone](household-size-06513.md) — source: <https://www.aptologia.com/us/studies/household-size/06513>
+- [Household Size in ZIP Code 06514 (Hamden, CT): 31.8% Live Alone](household-size-06514.md) — source: <https://www.aptologia.com/us/studies/household-size/06514>
+- [Household Size in ZIP Code 06515 (New Haven, CT): 31.1% Live Alone](household-size-06515.md) — source: <https://www.aptologia.com/us/studies/household-size/06515>
+- [Household Size in ZIP Code 06516 (West Haven, CT): 31.3% Live Alone](household-size-06516.md) — source: <https://www.aptologia.com/us/studies/household-size/06516>
+- [Household Size in ZIP Code 06517 (Hamden, CT): 33.5% Live Alone](household-size-06517.md) — source: <https://www.aptologia.com/us/studies/household-size/06517>
+- [Household Size in ZIP Code 06518 (Hamden, CT): 31.9% Live Alone](household-size-06518.md) — source: <https://www.aptologia.com/us/studies/household-size/06518>
+- [Household Size in ZIP Code 06524 (Bethany, CT): 12.2% Live Alone](household-size-06524.md) — source: <https://www.aptologia.com/us/studies/household-size/06524>
+- [Household Size in ZIP Code 06604 (Bridgeport, CT): 38.3% Live Alone](household-size-06604.md) — source: <https://www.aptologia.com/us/studies/household-size/06604>
+- [Household Size in ZIP Code 06606 (Bridgeport, CT): 29.2% Live Alone](household-size-06606.md) — source: <https://www.aptologia.com/us/studies/household-size/06606>
+- [Household Size in ZIP Code 06608 (Bridgeport, CT): 32.4% Live Alone](household-size-06608.md) — source: <https://www.aptologia.com/us/studies/household-size/06608>
+- [Household Size in ZIP Code 06610 (Bridgeport, CT): 39.3% Live Alone](household-size-06610.md) — source: <https://www.aptologia.com/us/studies/household-size/06610>
+- [Household Size in ZIP Code 06612 (Easton, CT): 9.3% Live Alone](household-size-06612.md) — source: <https://www.aptologia.com/us/studies/household-size/06612>
+- [Household Size in ZIP Code 06615 (Stratford, CT): 31.3% Live Alone](household-size-06615.md) — source: <https://www.aptologia.com/us/studies/household-size/06615>
+- [Household Size in ZIP Code 06704 (Waterbury, CT): 27.3% Live Alone](household-size-06704.md) — source: <https://www.aptologia.com/us/studies/household-size/06704>
+- [Household Size in ZIP Code 06705 (Waterbury, CT): 38.4% Live Alone](household-size-06705.md) — source: <https://www.aptologia.com/us/studies/household-size/06705>
+- [Household Size in ZIP Code 06706 (Waterbury, CT): 28.7% Live Alone](household-size-06706.md) — source: <https://www.aptologia.com/us/studies/household-size/06706>
+- [Household Size in ZIP Code 06708 (Waterbury, CT): 31.7% Live Alone](household-size-06708.md) — source: <https://www.aptologia.com/us/studies/household-size/06708>
+- [Household Size in ZIP Code 06710 (Waterbury, CT): 39.4% Live Alone](household-size-06710.md) — source: <https://www.aptologia.com/us/studies/household-size/06710>
+- [Household Size in ZIP Code 06716 (Wolcott, CT): 20.4% Live Alone](household-size-06716.md) — source: <https://www.aptologia.com/us/studies/household-size/06716>
+- [Household Size in ZIP Code 06751 (Bethlehem, CT): 26.5% Live Alone](household-size-06751.md) — source: <https://www.aptologia.com/us/studies/household-size/06751>
+- [Household Size in ZIP Code 06756 (Goshen, CT): 23.1% Live Alone](household-size-06756.md) — source: <https://www.aptologia.com/us/studies/household-size/06756>
+- [Household Size in ZIP Code 06757 (Kent, CT): 44.8% Live Alone](household-size-06757.md) — source: <https://www.aptologia.com/us/studies/household-size/06757>
+- [Household Size in ZIP Code 06759 (Litchfield, CT): 28.4% Live Alone](household-size-06759.md) — source: <https://www.aptologia.com/us/studies/household-size/06759>
+- [Household Size in ZIP Code 06763 (Morris, CT): 30.1% Live Alone](household-size-06763.md) — source: <https://www.aptologia.com/us/studies/household-size/06763>
+- [Household Size in ZIP Code 06770 (Naugatuck, CT): 30.7% Live Alone](household-size-06770.md) — source: <https://www.aptologia.com/us/studies/household-size/06770>
+- [Household Size in ZIP Code 06776 (New Milford, CT): 24.1% Live Alone](household-size-06776.md) — source: <https://www.aptologia.com/us/studies/household-size/06776>
+- [Household Size in ZIP Code 06777 (New Preston Marble Dale, CT)](household-size-06777.md) — source: <https://www.aptologia.com/us/studies/household-size/06777>
+- [Household Size in ZIP Code 06779 (Oakville, CT): 31.2% Live Alone](household-size-06779.md) — source: <https://www.aptologia.com/us/studies/household-size/06779>
+- [Household Size in ZIP Code 06783 (Roxbury, CT): 32.0% Live Alone](household-size-06783.md) — source: <https://www.aptologia.com/us/studies/household-size/06783>
+- [Household Size in ZIP Code 06787 (Thomaston, CT): 28.2% Live Alone](household-size-06787.md) — source: <https://www.aptologia.com/us/studies/household-size/06787>
+- [Household Size in ZIP Code 06790 (Torrington, CT): 31.7% Live Alone](household-size-06790.md) — source: <https://www.aptologia.com/us/studies/household-size/06790>
+- [Household Size in ZIP Code 06791 (Harwinton, CT): 18.1% Live Alone](household-size-06791.md) — source: <https://www.aptologia.com/us/studies/household-size/06791>
+- [Household Size in ZIP Code 06795 (Watertown, CT): 20.5% Live Alone](household-size-06795.md) — source: <https://www.aptologia.com/us/studies/household-size/06795>
+- [Household Size in ZIP Code 06807 (Cos Cob, CT): 21.5% Live Alone](household-size-06807.md) — source: <https://www.aptologia.com/us/studies/household-size/06807>
+- [Household Size in ZIP Code 06810 (Danbury, CT): 31.7% Live Alone](household-size-06810.md) — source: <https://www.aptologia.com/us/studies/household-size/06810>
+- [Household Size in ZIP Code 06811 (Danbury, CT): 26.7% Live Alone](household-size-06811.md) — source: <https://www.aptologia.com/us/studies/household-size/06811>
+- [Household Size in ZIP Code 06812 (New Fairfield, CT): 15.5% Live Alone](household-size-06812.md) — source: <https://www.aptologia.com/us/studies/household-size/06812>
+- [Household Size in ZIP Code 06825 (Fairfield, CT): 23.0% Live Alone](household-size-06825.md) — source: <https://www.aptologia.com/us/studies/household-size/06825>
+- [Household Size in ZIP Code 06830 (Greenwich, CT): 27.0% Live Alone](household-size-06830.md) — source: <https://www.aptologia.com/us/studies/household-size/06830>
+- [Household Size in ZIP Code 06840 (New Canaan, CT): 16.4% Live Alone](household-size-06840.md) — source: <https://www.aptologia.com/us/studies/household-size/06840>
+- [Household Size in ZIP Code 06850 (Norwalk, CT): 31.8% Live Alone](household-size-06850.md) — source: <https://www.aptologia.com/us/studies/household-size/06850>
+- [Household Size in ZIP Code 06851 (Norwalk, CT): 32.0% Live Alone](household-size-06851.md) — source: <https://www.aptologia.com/us/studies/household-size/06851>
+- [Household Size in ZIP Code 06853 (Norwalk, CT): 23.9% Live Alone](household-size-06853.md) — source: <https://www.aptologia.com/us/studies/household-size/06853>
+- [Household Size in ZIP Code 06854 (Norwalk, CT): 24.3% Live Alone](household-size-06854.md) — source: <https://www.aptologia.com/us/studies/household-size/06854>
+- [Household Size in ZIP Code 06870 (Old Greenwich, CT): 21.1% Live Alone](household-size-06870.md) — source: <https://www.aptologia.com/us/studies/household-size/06870>
+- [Household Size in ZIP Code 06877 (Ridgefield, CT): 19.8% Live Alone](household-size-06877.md) — source: <https://www.aptologia.com/us/studies/household-size/06877>
+- [Household Size in ZIP Code 06890 (Southport, CT): 23.9% Live Alone](household-size-06890.md) — source: <https://www.aptologia.com/us/studies/household-size/06890>
+- [Household Size in ZIP Code 06896 (Redding, CT): 19.5% Live Alone](household-size-06896.md) — source: <https://www.aptologia.com/us/studies/household-size/06896>
+- [Household Size in ZIP Code 06897 (Wilton, CT): 16.8% Live Alone](household-size-06897.md) — source: <https://www.aptologia.com/us/studies/household-size/06897>
+- [Household Size in ZIP Code 06901 (Stamford, CT): 53.1% Live Alone](household-size-06901.md) — source: <https://www.aptologia.com/us/studies/household-size/06901>
+- [Household Size in ZIP Code 06902 (Stamford, CT): 33.4% Live Alone](household-size-06902.md) — source: <https://www.aptologia.com/us/studies/household-size/06902>
+- [Household Size in ZIP Code 06906 (Stamford, CT): 21.1% Live Alone](household-size-06906.md) — source: <https://www.aptologia.com/us/studies/household-size/06906>
+- [Household Size in ZIP Code 06907 (Stamford, CT): 25.3% Live Alone](household-size-06907.md) — source: <https://www.aptologia.com/us/studies/household-size/06907>
+- [Household Size in ZIP Code 07004 (Fairfield, NJ): 23.7% Live Alone](household-size-07004.md) — source: <https://www.aptologia.com/us/studies/household-size/07004>
+- [Household Size in ZIP Code 07006 (Caldwell, NJ): 24.8% Live Alone](household-size-07006.md) — source: <https://www.aptologia.com/us/studies/household-size/07006>
+- [Household Size in ZIP Code 07010 (Cliffside Park, NJ): 32.3% Live Alone](household-size-07010.md) — source: <https://www.aptologia.com/us/studies/household-size/07010>
+- [Household Size in ZIP Code 07011 (Clifton, NJ): 25.4% Live Alone](household-size-07011.md) — source: <https://www.aptologia.com/us/studies/household-size/07011>
+- [Household Size in ZIP Code 07012 (Clifton, NJ): 31.7% Live Alone](household-size-07012.md) — source: <https://www.aptologia.com/us/studies/household-size/07012>
+- [Household Size in ZIP Code 07013 (Clifton, NJ): 25.3% Live Alone](household-size-07013.md) — source: <https://www.aptologia.com/us/studies/household-size/07013>
+- [Household Size in ZIP Code 07016 (Cranford, NJ): 26.4% Live Alone](household-size-07016.md) — source: <https://www.aptologia.com/us/studies/household-size/07016>
+- [Household Size in ZIP Code 07017 (East Orange, NJ): 39.8% Live Alone](household-size-07017.md) — source: <https://www.aptologia.com/us/studies/household-size/07017>
+- [Household Size in ZIP Code 07018 (East Orange, NJ): 41.2% Live Alone](household-size-07018.md) — source: <https://www.aptologia.com/us/studies/household-size/07018>
+- [Household Size in ZIP Code 07021 (Essex Fells, NJ): 11.7% Live Alone](household-size-07021.md) — source: <https://www.aptologia.com/us/studies/household-size/07021>
+- [Household Size in ZIP Code 07023 (Fanwood, NJ): 12.8% Live Alone](household-size-07023.md) — source: <https://www.aptologia.com/us/studies/household-size/07023>
+- [Household Size in ZIP Code 07024 (Fort Lee, NJ): 37.4% Live Alone](household-size-07024.md) — source: <https://www.aptologia.com/us/studies/household-size/07024>
+- [Household Size in ZIP Code 07026 (Garfield, NJ): 18.6% Live Alone](household-size-07026.md) — source: <https://www.aptologia.com/us/studies/household-size/07026>
+- [Household Size in ZIP Code 07029 (Harrison, NJ): 32.5% Live Alone](household-size-07029.md) — source: <https://www.aptologia.com/us/studies/household-size/07029>
+- [Household Size in ZIP Code 07030 (Hoboken, NJ): 33.5% Live Alone](household-size-07030.md) — source: <https://www.aptologia.com/us/studies/household-size/07030>
+- [Household Size in ZIP Code 07031 (North Arlington, NJ): 25.9% Live Alone](household-size-07031.md) — source: <https://www.aptologia.com/us/studies/household-size/07031>
+- [Household Size in ZIP Code 07032 (Kearny, NJ): 21.4% Live Alone](household-size-07032.md) — source: <https://www.aptologia.com/us/studies/household-size/07032>
+- [Household Size in ZIP Code 07033 (Kenilworth, NJ): 20.2% Live Alone](household-size-07033.md) — source: <https://www.aptologia.com/us/studies/household-size/07033>
+- [Household Size in ZIP Code 07035 (Lincoln Park, NJ): 25.3% Live Alone](household-size-07035.md) — source: <https://www.aptologia.com/us/studies/household-size/07035>
+- [Household Size in ZIP Code 07039 (Livingston, NJ): 13.9% Live Alone](household-size-07039.md) — source: <https://www.aptologia.com/us/studies/household-size/07039>
+- [Household Size in ZIP Code 07041 (Millburn, NJ): 14.0% Live Alone](household-size-07041.md) — source: <https://www.aptologia.com/us/studies/household-size/07041>
+- [Household Size in ZIP Code 07043 (Montclair, NJ): 13.3% Live Alone](household-size-07043.md) — source: <https://www.aptologia.com/us/studies/household-size/07043>
+- [Household Size in ZIP Code 07046 (Mountain Lakes, NJ): 9.4% Live Alone](household-size-07046.md) — source: <https://www.aptologia.com/us/studies/household-size/07046>
+- [Household Size in ZIP Code 07047 (North Bergen, NJ): 28.2% Live Alone](household-size-07047.md) — source: <https://www.aptologia.com/us/studies/household-size/07047>
+- [Household Size in ZIP Code 07050 (Orange, NJ): 28.5% Live Alone](household-size-07050.md) — source: <https://www.aptologia.com/us/studies/household-size/07050>
+- [Household Size in ZIP Code 07054 (Parsippany, NJ): 30.8% Live Alone](household-size-07054.md) — source: <https://www.aptologia.com/us/studies/household-size/07054>
+- [Household Size in ZIP Code 07057 (Wallington, NJ): 27.5% Live Alone](household-size-07057.md) — source: <https://www.aptologia.com/us/studies/household-size/07057>
+- [Household Size in ZIP Code 07059 (Warren, NJ): 10.6% Live Alone](household-size-07059.md) — source: <https://www.aptologia.com/us/studies/household-size/07059>
+- [Household Size in ZIP Code 07060 (Plainfield, NJ): 22.7% Live Alone](household-size-07060.md) — source: <https://www.aptologia.com/us/studies/household-size/07060>
+- [Household Size in ZIP Code 07062 (Plainfield, NJ): 16.7% Live Alone](household-size-07062.md) — source: <https://www.aptologia.com/us/studies/household-size/07062>
+- [Household Size in ZIP Code 07064 (Port Reading, NJ): 16.1% Live Alone](household-size-07064.md) — source: <https://www.aptologia.com/us/studies/household-size/07064>
+- [Household Size in ZIP Code 07066 (Clark, NJ): 26.9% Live Alone](household-size-07066.md) — source: <https://www.aptologia.com/us/studies/household-size/07066>
+- [Household Size in ZIP Code 07069 (Watchung, NJ): 23.1% Live Alone](household-size-07069.md) — source: <https://www.aptologia.com/us/studies/household-size/07069>
+- [Household Size in ZIP Code 07070 (Rutherford, NJ): 22.4% Live Alone](household-size-07070.md) — source: <https://www.aptologia.com/us/studies/household-size/07070>
+- [Household Size in ZIP Code 07071 (Lyndhurst, NJ): 26.7% Live Alone](household-size-07071.md) — source: <https://www.aptologia.com/us/studies/household-size/07071>
+- [Household Size in ZIP Code 07073 (East Rutherford, NJ): 31.1% Live Alone](household-size-07073.md) — source: <https://www.aptologia.com/us/studies/household-size/07073>
+- [Household Size in ZIP Code 07074 (Moonachie, NJ): 25.4% Live Alone](household-size-07074.md) — source: <https://www.aptologia.com/us/studies/household-size/07074>
+- [Household Size in ZIP Code 07076 (Scotch Plains, NJ): 17.2% Live Alone](household-size-07076.md) — source: <https://www.aptologia.com/us/studies/household-size/07076>
+- [Household Size in ZIP Code 07078 (Short Hills, NJ): 8.6% Live Alone](household-size-07078.md) — source: <https://www.aptologia.com/us/studies/household-size/07078>
+- [Household Size in ZIP Code 07081 (Springfield, NJ): 25.7% Live Alone](household-size-07081.md) — source: <https://www.aptologia.com/us/studies/household-size/07081>
+- [Household Size in ZIP Code 07082 (Towaco, NJ): 23.8% Live Alone](household-size-07082.md) — source: <https://www.aptologia.com/us/studies/household-size/07082>
+- [Household Size in ZIP Code 07083 (Union, NJ): 23.2% Live Alone](household-size-07083.md) — source: <https://www.aptologia.com/us/studies/household-size/07083>
+- [Household Size in ZIP Code 07086 (Weehawken, NJ): 32.7% Live Alone](household-size-07086.md) — source: <https://www.aptologia.com/us/studies/household-size/07086>
+- [Household Size in ZIP Code 07087 (Union City, NJ): 26.7% Live Alone](household-size-07087.md) — source: <https://www.aptologia.com/us/studies/household-size/07087>
+- [Household Size in ZIP Code 07090 (Westfield, NJ): 18.2% Live Alone](household-size-07090.md) — source: <https://www.aptologia.com/us/studies/household-size/07090>
+- [Household Size in ZIP Code 07092 (Mountainside, NJ): 12.2% Live Alone](household-size-07092.md) — source: <https://www.aptologia.com/us/studies/household-size/07092>
+- [Household Size in ZIP Code 07093 (West New York, NJ): 29.9% Live Alone](household-size-07093.md) — source: <https://www.aptologia.com/us/studies/household-size/07093>
+- [Household Size in ZIP Code 07095 (Woodbridge, NJ): 25.5% Live Alone](household-size-07095.md) — source: <https://www.aptologia.com/us/studies/household-size/07095>
+- [Household Size in ZIP Code 07103 (Newark, NJ): 37.1% Live Alone](household-size-07103.md) — source: <https://www.aptologia.com/us/studies/household-size/07103>
+- [Household Size in ZIP Code 07104 (Newark, NJ): 33.7% Live Alone](household-size-07104.md) — source: <https://www.aptologia.com/us/studies/household-size/07104>
+- [Household Size in ZIP Code 07107 (Newark, NJ): 28.7% Live Alone](household-size-07107.md) — source: <https://www.aptologia.com/us/studies/household-size/07107>
+- [Household Size in ZIP Code 07108 (Newark, NJ): 39.2% Live Alone](household-size-07108.md) — source: <https://www.aptologia.com/us/studies/household-size/07108>
+- [Household Size in ZIP Code 07109 (Belleville, NJ): 29.1% Live Alone](household-size-07109.md) — source: <https://www.aptologia.com/us/studies/household-size/07109>
+- [Household Size in ZIP Code 07114 (Newark, NJ): 38.9% Live Alone](household-size-07114.md) — source: <https://www.aptologia.com/us/studies/household-size/07114>
+- [Household Size in ZIP Code 07201 (Elizabeth, NJ): 21.0% Live Alone](household-size-07201.md) — source: <https://www.aptologia.com/us/studies/household-size/07201>
+- [Household Size in ZIP Code 07203 (Roselle, NJ): 31.4% Live Alone](household-size-07203.md) — source: <https://www.aptologia.com/us/studies/household-size/07203>
+- [Household Size in ZIP Code 07205 (Hillside, NJ): 17.9% Live Alone](household-size-07205.md) — source: <https://www.aptologia.com/us/studies/household-size/07205>
+- [Household Size in ZIP Code 07206 (Elizabethport, NJ): 14.4% Live Alone](household-size-07206.md) — source: <https://www.aptologia.com/us/studies/household-size/07206>
+- [Household Size in ZIP Code 07302 (Jersey City, NJ): 37.7% Live Alone](household-size-07302.md) — source: <https://www.aptologia.com/us/studies/household-size/07302>
+- [Household Size in ZIP Code 07304 (Jersey City, NJ): 34.1% Live Alone](household-size-07304.md) — source: <https://www.aptologia.com/us/studies/household-size/07304>
+- [Household Size in ZIP Code 07305 (Jersey City, NJ): 29.8% Live Alone](household-size-07305.md) — source: <https://www.aptologia.com/us/studies/household-size/07305>
+- [Household Size in ZIP Code 07306 (Jersey City, NJ): 34.3% Live Alone](household-size-07306.md) — source: <https://www.aptologia.com/us/studies/household-size/07306>
+- [Household Size in ZIP Code 07307 (Jersey City, NJ): 30.3% Live Alone](household-size-07307.md) — source: <https://www.aptologia.com/us/studies/household-size/07307>
+- [Household Size in ZIP Code 07310 (Jersey City, NJ): 33.2% Live Alone](household-size-07310.md) — source: <https://www.aptologia.com/us/studies/household-size/07310>
+- [Household Size in ZIP Code 07401 (Allendale, NJ): 20.4% Live Alone](household-size-07401.md) — source: <https://www.aptologia.com/us/studies/household-size/07401>
+- [Household Size in ZIP Code 07407 (Elmwood Park, NJ): 19.7% Live Alone](household-size-07407.md) — source: <https://www.aptologia.com/us/studies/household-size/07407>
+- [Household Size in ZIP Code 07410 (Fair Lawn, NJ): 20.1% Live Alone](household-size-07410.md) — source: <https://www.aptologia.com/us/studies/household-size/07410>
+- [Household Size in ZIP Code 07416 (Franklin, NJ): 37.6% Live Alone](household-size-07416.md) — source: <https://www.aptologia.com/us/studies/household-size/07416>
+- [Household Size in ZIP Code 07417 (Franklin Lakes, NJ): 13.3% Live Alone](household-size-07417.md) — source: <https://www.aptologia.com/us/studies/household-size/07417>
+- [Household Size in ZIP Code 07419 (Hamburg, NJ): 27.2% Live Alone](household-size-07419.md) — source: <https://www.aptologia.com/us/studies/household-size/07419>
+- [Household Size in ZIP Code 07420 (Haskell, NJ): 30.2% Live Alone](household-size-07420.md) — source: <https://www.aptologia.com/us/studies/household-size/07420>
+- [Household Size in ZIP Code 07422 (Highland Lakes, NJ): 25.8% Live Alone](household-size-07422.md) — source: <https://www.aptologia.com/us/studies/household-size/07422>
+- [Household Size in ZIP Code 07424 (Little Falls, NJ): 30.9% Live Alone](household-size-07424.md) — source: <https://www.aptologia.com/us/studies/household-size/07424>
+- [Household Size in ZIP Code 07435 (Newfoundland, NJ): 17.4% Live Alone](household-size-07435.md) — source: <https://www.aptologia.com/us/studies/household-size/07435>
+- [Household Size in ZIP Code 07436 (Oakland, NJ): 21.0% Live Alone](household-size-07436.md) — source: <https://www.aptologia.com/us/studies/household-size/07436>
+- [Household Size in ZIP Code 07438 (Oak Ridge, NJ): 33.0% Live Alone](household-size-07438.md) — source: <https://www.aptologia.com/us/studies/household-size/07438>
+- [Household Size in ZIP Code 07440 (Pequannock, NJ): 21.8% Live Alone](household-size-07440.md) — source: <https://www.aptologia.com/us/studies/household-size/07440>
+- [Household Size in ZIP Code 07442 (Pompton Lakes, NJ): 24.0% Live Alone](household-size-07442.md) — source: <https://www.aptologia.com/us/studies/household-size/07442>
+- [Household Size in ZIP Code 07446 (Ramsey, NJ): 26.8% Live Alone](household-size-07446.md) — source: <https://www.aptologia.com/us/studies/household-size/07446>
+- [Household Size in ZIP Code 07452 (Glen Rock, NJ): 7.3% Live Alone](household-size-07452.md) — source: <https://www.aptologia.com/us/studies/household-size/07452>
+- [Household Size in ZIP Code 07458 (Saddle River, NJ): 11.9% Live Alone](household-size-07458.md) — source: <https://www.aptologia.com/us/studies/household-size/07458>
+- [Household Size in ZIP Code 07460 (Stockholm, NJ): 12.7% Live Alone](household-size-07460.md) — source: <https://www.aptologia.com/us/studies/household-size/07460>
+- [Household Size in ZIP Code 07461 (Sussex, NJ): 23.8% Live Alone](household-size-07461.md) — source: <https://www.aptologia.com/us/studies/household-size/07461>
+- [Household Size in ZIP Code 07463 (Waldwick, NJ): 16.3% Live Alone](household-size-07463.md) — source: <https://www.aptologia.com/us/studies/household-size/07463>
+- [Household Size in ZIP Code 07465 (Wanaque, NJ): 26.1% Live Alone](household-size-07465.md) — source: <https://www.aptologia.com/us/studies/household-size/07465>
+- [Household Size in ZIP Code 07470 (Wayne, NJ): 22.1% Live Alone](household-size-07470.md) — source: <https://www.aptologia.com/us/studies/household-size/07470>
+- [Household Size in ZIP Code 07481 (Wyckoff, NJ): 16.9% Live Alone](household-size-07481.md) — source: <https://www.aptologia.com/us/studies/household-size/07481>
+- [Household Size in ZIP Code 07503 (Paterson, NJ): 23.6% Live Alone](household-size-07503.md) — source: <https://www.aptologia.com/us/studies/household-size/07503>
+- [Household Size in ZIP Code 07506 (Hawthorne, NJ): 23.7% Live Alone](household-size-07506.md) — source: <https://www.aptologia.com/us/studies/household-size/07506>
+- [Household Size in ZIP Code 07508 (Haledon, NJ): 19.2% Live Alone](household-size-07508.md) — source: <https://www.aptologia.com/us/studies/household-size/07508>
+- [Household Size in ZIP Code 07512 (Totowa, NJ): 18.1% Live Alone](household-size-07512.md) — source: <https://www.aptologia.com/us/studies/household-size/07512>
+- [Household Size in ZIP Code 07514 (Paterson, NJ): 23.0% Live Alone](household-size-07514.md) — source: <https://www.aptologia.com/us/studies/household-size/07514>
+- [Household Size in ZIP Code 07522 (Paterson, NJ): 16.5% Live Alone](household-size-07522.md) — source: <https://www.aptologia.com/us/studies/household-size/07522>
+- [Household Size in ZIP Code 07601 (Hackensack, NJ): 41.0% Live Alone](household-size-07601.md) — source: <https://www.aptologia.com/us/studies/household-size/07601>
+- [Household Size in ZIP Code 07603 (Bogota, NJ): 24.8% Live Alone](household-size-07603.md) — source: <https://www.aptologia.com/us/studies/household-size/07603>
+- [Household Size in ZIP Code 07605 (Leonia, NJ): 22.7% Live Alone](household-size-07605.md) — source: <https://www.aptologia.com/us/studies/household-size/07605>
+- [Household Size in ZIP Code 07620 (Alpine, NJ): 11.9% Live Alone](household-size-07620.md) — source: <https://www.aptologia.com/us/studies/household-size/07620>
+- [Household Size in ZIP Code 07621 (Bergenfield, NJ): 17.3% Live Alone](household-size-07621.md) — source: <https://www.aptologia.com/us/studies/household-size/07621>
+- [Household Size in ZIP Code 07624 (Closter, NJ): 12.0% Live Alone](household-size-07624.md) — source: <https://www.aptologia.com/us/studies/household-size/07624>
+- [Household Size in ZIP Code 07627 (Demarest, NJ): 9.4% Live Alone](household-size-07627.md) — source: <https://www.aptologia.com/us/studies/household-size/07627>
+- [Household Size in ZIP Code 07628 (Dumont, NJ): 25.3% Live Alone](household-size-07628.md) — source: <https://www.aptologia.com/us/studies/household-size/07628>
+- [Household Size in ZIP Code 07631 (Englewood, NJ): 23.1% Live Alone](household-size-07631.md) — source: <https://www.aptologia.com/us/studies/household-size/07631>
+- [Household Size in ZIP Code 07640 (Harrington Park, NJ): 18.0% Live Alone](household-size-07640.md) — source: <https://www.aptologia.com/us/studies/household-size/07640>
+- [Household Size in ZIP Code 07643 (Little Ferry, NJ): 29.1% Live Alone](household-size-07643.md) — source: <https://www.aptologia.com/us/studies/household-size/07643>
+- [Household Size in ZIP Code 07644 (Lodi, NJ): 27.9% Live Alone](household-size-07644.md) — source: <https://www.aptologia.com/us/studies/household-size/07644>
+- [Household Size in ZIP Code 07645 (Montvale, NJ): 16.4% Live Alone](household-size-07645.md) — source: <https://www.aptologia.com/us/studies/household-size/07645>
+- [Household Size in ZIP Code 07647 (Northvale, NJ): 11.8% Live Alone](household-size-07647.md) — source: <https://www.aptologia.com/us/studies/household-size/07647>
+- [Household Size in ZIP Code 07648 (Norwood, NJ): 19.5% Live Alone](household-size-07648.md) — source: <https://www.aptologia.com/us/studies/household-size/07648>
+- [Household Size in ZIP Code 07650 (Palisades Park, NJ): 21.0% Live Alone](household-size-07650.md) — source: <https://www.aptologia.com/us/studies/household-size/07650>
+- [Household Size in ZIP Code 07656 (Park Ridge, NJ): 21.6% Live Alone](household-size-07656.md) — source: <https://www.aptologia.com/us/studies/household-size/07656>
+- [Household Size in ZIP Code 07661 (River Edge, NJ): 19.2% Live Alone](household-size-07661.md) — source: <https://www.aptologia.com/us/studies/household-size/07661>
+- [Household Size in ZIP Code 07662 (Rochelle Park, NJ): 37.6% Live Alone](household-size-07662.md) — source: <https://www.aptologia.com/us/studies/household-size/07662>
+- [Household Size in ZIP Code 07663 (Saddle Brook, NJ): 24.5% Live Alone](household-size-07663.md) — source: <https://www.aptologia.com/us/studies/household-size/07663>
+- [Household Size in ZIP Code 07666 (Teaneck, NJ): 19.3% Live Alone](household-size-07666.md) — source: <https://www.aptologia.com/us/studies/household-size/07666>
+- [Household Size in ZIP Code 07675 (Westwood, NJ): 14.0% Live Alone](household-size-07675.md) — source: <https://www.aptologia.com/us/studies/household-size/07675>
+- [Household Size in ZIP Code 07676 (Township Of Washington, NJ)](household-size-07676.md) — source: <https://www.aptologia.com/us/studies/household-size/07676>
+- [Household Size in ZIP Code 07701 (Red Bank, NJ): 36.7% Live Alone](household-size-07701.md) — source: <https://www.aptologia.com/us/studies/household-size/07701>
+- [Household Size in ZIP Code 07704 (Fair Haven, NJ): 13.5% Live Alone](household-size-07704.md) — source: <https://www.aptologia.com/us/studies/household-size/07704>
+- [Household Size in ZIP Code 07717 (Avon By The Sea, NJ): 31.9% Live Alone](household-size-07717.md) — source: <https://www.aptologia.com/us/studies/household-size/07717>
+- [Household Size in ZIP Code 07718 (Belford, NJ): 18.7% Live Alone](household-size-07718.md) — source: <https://www.aptologia.com/us/studies/household-size/07718>
+- [Household Size in ZIP Code 07719 (Belmar, NJ): 32.0% Live Alone](household-size-07719.md) — source: <https://www.aptologia.com/us/studies/household-size/07719>
+- [Household Size in ZIP Code 07721 (Cliffwood, NJ): 12.2% Live Alone](household-size-07721.md) — source: <https://www.aptologia.com/us/studies/household-size/07721>
+- [Household Size in ZIP Code 07722 (Colts Neck, NJ): 13.2% Live Alone](household-size-07722.md) — source: <https://www.aptologia.com/us/studies/household-size/07722>
+- [Household Size in ZIP Code 07727 (Farmingdale, NJ): 25.2% Live Alone](household-size-07727.md) — source: <https://www.aptologia.com/us/studies/household-size/07727>
+- [Household Size in ZIP Code 07731 (Howell, NJ): 17.1% Live Alone](household-size-07731.md) — source: <https://www.aptologia.com/us/studies/household-size/07731>
+- [Household Size in ZIP Code 07732 (Highlands, NJ): 46.2% Live Alone](household-size-07732.md) — source: <https://www.aptologia.com/us/studies/household-size/07732>
+- [Household Size in ZIP Code 07735 (Keyport, NJ): 30.7% Live Alone](household-size-07735.md) — source: <https://www.aptologia.com/us/studies/household-size/07735>
+- [Household Size in ZIP Code 07737 (Leonardo, NJ): 20.6% Live Alone](household-size-07737.md) — source: <https://www.aptologia.com/us/studies/household-size/07737>
+- [Household Size in ZIP Code 07738 (Lincroft, NJ): 22.8% Live Alone](household-size-07738.md) — source: <https://www.aptologia.com/us/studies/household-size/07738>
+- [Household Size in ZIP Code 07740 (Long Branch, NJ): 30.2% Live Alone](household-size-07740.md) — source: <https://www.aptologia.com/us/studies/household-size/07740>
+- [Household Size in ZIP Code 07746 (Marlboro, NJ): 12.6% Live Alone](household-size-07746.md) — source: <https://www.aptologia.com/us/studies/household-size/07746>
+- [Household Size in ZIP Code 07747 (Matawan, NJ): 28.1% Live Alone](household-size-07747.md) — source: <https://www.aptologia.com/us/studies/household-size/07747>
+- [Household Size in ZIP Code 07748 (Middletown, NJ): 18.7% Live Alone](household-size-07748.md) — source: <https://www.aptologia.com/us/studies/household-size/07748>
+- [Household Size in ZIP Code 07751 (Morganville, NJ): 15.6% Live Alone](household-size-07751.md) — source: <https://www.aptologia.com/us/studies/household-size/07751>
+- [Household Size in ZIP Code 07753 (Neptune, NJ): 37.8% Live Alone](household-size-07753.md) — source: <https://www.aptologia.com/us/studies/household-size/07753>
+- [Household Size in ZIP Code 07756 (Ocean Grove, NJ): 49.3% Live Alone](household-size-07756.md) — source: <https://www.aptologia.com/us/studies/household-size/07756>
+- [Household Size in ZIP Code 07760 (Rumson, NJ): 18.9% Live Alone](household-size-07760.md) — source: <https://www.aptologia.com/us/studies/household-size/07760>
+- [Household Size in ZIP Code 07762 (Spring Lake, NJ): 44.2% Live Alone](household-size-07762.md) — source: <https://www.aptologia.com/us/studies/household-size/07762>
+- [Household Size in ZIP Code 07764 (West Long Branch, NJ): 29.0% Live Alone](household-size-07764.md) — source: <https://www.aptologia.com/us/studies/household-size/07764>
+- [Household Size in ZIP Code 07803 (Mine Hill, NJ): 11.2% Live Alone](household-size-07803.md) — source: <https://www.aptologia.com/us/studies/household-size/07803>
+- [Household Size in ZIP Code 07821 (Andover, NJ): 21.2% Live Alone](household-size-07821.md) — source: <https://www.aptologia.com/us/studies/household-size/07821>
+- [Household Size in ZIP Code 07825 (Blairstown, NJ): 19.5% Live Alone](household-size-07825.md) — source: <https://www.aptologia.com/us/studies/household-size/07825>
+- [Household Size in ZIP Code 07827 (Montague, NJ): 28.4% Live Alone](household-size-07827.md) — source: <https://www.aptologia.com/us/studies/household-size/07827>
+- [Household Size in ZIP Code 07832 (Columbia, NJ): 18.3% Live Alone](household-size-07832.md) — source: <https://www.aptologia.com/us/studies/household-size/07832>
+- [Household Size in ZIP Code 07834 (Denville, NJ): 17.9% Live Alone](household-size-07834.md) — source: <https://www.aptologia.com/us/studies/household-size/07834>
+- [Household Size in ZIP Code 07836 (Flanders, NJ): 21.9% Live Alone](household-size-07836.md) — source: <https://www.aptologia.com/us/studies/household-size/07836>
+- [Household Size in ZIP Code 07840 (Hackettstown, NJ): 29.2% Live Alone](household-size-07840.md) — source: <https://www.aptologia.com/us/studies/household-size/07840>
+- [Household Size in ZIP Code 07843 (Hopatcong, NJ): 25.6% Live Alone](household-size-07843.md) — source: <https://www.aptologia.com/us/studies/household-size/07843>
+- [Household Size in ZIP Code 07848 (Lafayette, NJ): 19.6% Live Alone](household-size-07848.md) — source: <https://www.aptologia.com/us/studies/household-size/07848>
+- [Household Size in ZIP Code 07850 (Landing, NJ): 17.7% Live Alone](household-size-07850.md) — source: <https://www.aptologia.com/us/studies/household-size/07850>
+- [Household Size in ZIP Code 07856 (Mount Arlington, NJ): 41.6% Live Alone](household-size-07856.md) — source: <https://www.aptologia.com/us/studies/household-size/07856>
+- [Household Size in ZIP Code 07857 (Netcong, NJ): 42.0% Live Alone](household-size-07857.md) — source: <https://www.aptologia.com/us/studies/household-size/07857>
+- [Household Size in ZIP Code 07860 (Newton, NJ): 23.4% Live Alone](household-size-07860.md) — source: <https://www.aptologia.com/us/studies/household-size/07860>
+- [Household Size in ZIP Code 07865 (Port Murray, NJ): 14.8% Live Alone](household-size-07865.md) — source: <https://www.aptologia.com/us/studies/household-size/07865>
+- [Household Size in ZIP Code 07866 (Rockaway, NJ): 24.3% Live Alone](household-size-07866.md) — source: <https://www.aptologia.com/us/studies/household-size/07866>
+- [Household Size in ZIP Code 07871 (Sparta, NJ): 21.5% Live Alone](household-size-07871.md) — source: <https://www.aptologia.com/us/studies/household-size/07871>
+- [Household Size in ZIP Code 07876 (Succasunna, NJ): 11.6% Live Alone](household-size-07876.md) — source: <https://www.aptologia.com/us/studies/household-size/07876>
+- [Household Size in ZIP Code 07901 (Summit, NJ): 21.1% Live Alone](household-size-07901.md) — source: <https://www.aptologia.com/us/studies/household-size/07901>
+- [Household Size in ZIP Code 07920 (Basking Ridge, NJ): 26.3% Live Alone](household-size-07920.md) — source: <https://www.aptologia.com/us/studies/household-size/07920>
+- [Household Size in ZIP Code 07921 (Bedminster, NJ): 46.2% Live Alone](household-size-07921.md) — source: <https://www.aptologia.com/us/studies/household-size/07921>
+- [Household Size in ZIP Code 07924 (Bernardsville, NJ): 11.1% Live Alone](household-size-07924.md) — source: <https://www.aptologia.com/us/studies/household-size/07924>
+- [Household Size in ZIP Code 07927 (Cedar Knolls, NJ): 21.0% Live Alone](household-size-07927.md) — source: <https://www.aptologia.com/us/studies/household-size/07927>
+- [Household Size in ZIP Code 07930 (Chester, NJ): 14.4% Live Alone](household-size-07930.md) — source: <https://www.aptologia.com/us/studies/household-size/07930>
+- [Household Size in ZIP Code 07932 (Florham Park, NJ): 27.3% Live Alone](household-size-07932.md) — source: <https://www.aptologia.com/us/studies/household-size/07932>
+- [Household Size in ZIP Code 07936 (East Hanover, NJ): 19.4% Live Alone](household-size-07936.md) — source: <https://www.aptologia.com/us/studies/household-size/07936>
+- [Household Size in ZIP Code 07940 (Madison, NJ): 25.7% Live Alone](household-size-07940.md) — source: <https://www.aptologia.com/us/studies/household-size/07940>
+- [Household Size in ZIP Code 07945 (Mendham, NJ): 22.7% Live Alone](household-size-07945.md) — source: <https://www.aptologia.com/us/studies/household-size/07945>
+- [Household Size in ZIP Code 07950 (Morris Plains, NJ): 29.6% Live Alone](household-size-07950.md) — source: <https://www.aptologia.com/us/studies/household-size/07950>
+- [Household Size in ZIP Code 07960 (Morristown, NJ): 28.6% Live Alone](household-size-07960.md) — source: <https://www.aptologia.com/us/studies/household-size/07960>
+- [Household Size in ZIP Code 07974 (New Providence, NJ): 24.8% Live Alone](household-size-07974.md) — source: <https://www.aptologia.com/us/studies/household-size/07974>
+- [Household Size in ZIP Code 07981 (Whippany, NJ): 32.1% Live Alone](household-size-07981.md) — source: <https://www.aptologia.com/us/studies/household-size/07981>
+- [Household Size in ZIP Code 08003 (Cherry Hill, NJ): 18.0% Live Alone](household-size-08003.md) — source: <https://www.aptologia.com/us/studies/household-size/08003>
+- [Household Size in ZIP Code 08007 (Barrington, NJ): 40.9% Live Alone](household-size-08007.md) — source: <https://www.aptologia.com/us/studies/household-size/08007>
+- [Household Size in ZIP Code 08008 (Beach Haven, NJ): 29.5% Live Alone](household-size-08008.md) — source: <https://www.aptologia.com/us/studies/household-size/08008>
+- [Household Size in ZIP Code 08009 (Berlin, NJ): 21.6% Live Alone](household-size-08009.md) — source: <https://www.aptologia.com/us/studies/household-size/08009>
+- [Household Size in ZIP Code 08012 (Blackwood, NJ): 27.2% Live Alone](household-size-08012.md) — source: <https://www.aptologia.com/us/studies/household-size/08012>
+- [Household Size in ZIP Code 08015 (Browns Mills, NJ): 23.7% Live Alone](household-size-08015.md) — source: <https://www.aptologia.com/us/studies/household-size/08015>
+- [Household Size in ZIP Code 08020 (Clarksboro, NJ): 18.6% Live Alone](household-size-08020.md) — source: <https://www.aptologia.com/us/studies/household-size/08020>
+- [Household Size in ZIP Code 08021 (Clementon, NJ): 36.5% Live Alone](household-size-08021.md) — source: <https://www.aptologia.com/us/studies/household-size/08021>
+- [Household Size in ZIP Code 08026 (Gibbsboro, NJ): 15.0% Live Alone](household-size-08026.md) — source: <https://www.aptologia.com/us/studies/household-size/08026>
+- [Household Size in ZIP Code 08028 (Glassboro, NJ): 24.4% Live Alone](household-size-08028.md) — source: <https://www.aptologia.com/us/studies/household-size/08028>
+- [Household Size in ZIP Code 08031 (Bellmawr, NJ): 33.6% Live Alone](household-size-08031.md) — source: <https://www.aptologia.com/us/studies/household-size/08031>
+- [Household Size in ZIP Code 08033 (Haddonfield, NJ): 26.5% Live Alone](household-size-08033.md) — source: <https://www.aptologia.com/us/studies/household-size/08033>
+- [Household Size in ZIP Code 08034 (Cherry Hill, NJ): 25.9% Live Alone](household-size-08034.md) — source: <https://www.aptologia.com/us/studies/household-size/08034>
+- [Household Size in ZIP Code 08036 (Hainesport, NJ): 16.2% Live Alone](household-size-08036.md) — source: <https://www.aptologia.com/us/studies/household-size/08036>
+- [Household Size in ZIP Code 08037 (Hammonton, NJ): 26.9% Live Alone](household-size-08037.md) — source: <https://www.aptologia.com/us/studies/household-size/08037>
+- [Household Size in ZIP Code 08045 (Lawnside, NJ): 35.0% Live Alone](household-size-08045.md) — source: <https://www.aptologia.com/us/studies/household-size/08045>
+- [Household Size in ZIP Code 08048 (Lumberton, NJ): 29.3% Live Alone](household-size-08048.md) — source: <https://www.aptologia.com/us/studies/household-size/08048>
+- [Household Size in ZIP Code 08051 (Mantua, NJ): 33.3% Live Alone](household-size-08051.md) — source: <https://www.aptologia.com/us/studies/household-size/08051>
+- [Household Size in ZIP Code 08052 (Maple Shade, NJ): 41.9% Live Alone](household-size-08052.md) — source: <https://www.aptologia.com/us/studies/household-size/08052>
+- [Household Size in ZIP Code 08053 (Marlton, NJ): 31.8% Live Alone](household-size-08053.md) — source: <https://www.aptologia.com/us/studies/household-size/08053>
+- [Household Size in ZIP Code 08055 (Medford, NJ): 22.0% Live Alone](household-size-08055.md) — source: <https://www.aptologia.com/us/studies/household-size/08055>
+- [Household Size in ZIP Code 08057 (Moorestown, NJ): 21.8% Live Alone](household-size-08057.md) — source: <https://www.aptologia.com/us/studies/household-size/08057>
+- [Household Size in ZIP Code 08059 (Mount Ephraim, NJ): 38.8% Live Alone](household-size-08059.md) — source: <https://www.aptologia.com/us/studies/household-size/08059>
+- [Household Size in ZIP Code 08061 (Mount Royal, NJ): 10.3% Live Alone](household-size-08061.md) — source: <https://www.aptologia.com/us/studies/household-size/08061>
+- [Household Size in ZIP Code 08063 (National Park, NJ): 20.5% Live Alone](household-size-08063.md) — source: <https://www.aptologia.com/us/studies/household-size/08063>
+- [Household Size in ZIP Code 08067 (Pedricktown, NJ): 19.3% Live Alone](household-size-08067.md) — source: <https://www.aptologia.com/us/studies/household-size/08067>
+- [Household Size in ZIP Code 08068 (Pemberton, NJ): 29.3% Live Alone](household-size-08068.md) — source: <https://www.aptologia.com/us/studies/household-size/08068>
+- [Household Size in ZIP Code 08069 (Penns Grove, NJ): 32.8% Live Alone](household-size-08069.md) — source: <https://www.aptologia.com/us/studies/household-size/08069>
+- [Household Size in ZIP Code 08071 (Pitman, NJ): 31.4% Live Alone](household-size-08071.md) — source: <https://www.aptologia.com/us/studies/household-size/08071>
+- [Household Size in ZIP Code 08075 (Riverside, NJ): 27.2% Live Alone](household-size-08075.md) — source: <https://www.aptologia.com/us/studies/household-size/08075>
+- [Household Size in ZIP Code 08078 (Runnemede, NJ): 30.9% Live Alone](household-size-08078.md) — source: <https://www.aptologia.com/us/studies/household-size/08078>
+- [Household Size in ZIP Code 08081 (Sicklerville, NJ): 24.0% Live Alone](household-size-08081.md) — source: <https://www.aptologia.com/us/studies/household-size/08081>
+- [Household Size in ZIP Code 08083 (Somerdale, NJ): 30.4% Live Alone](household-size-08083.md) — source: <https://www.aptologia.com/us/studies/household-size/08083>
+- [Household Size in ZIP Code 08086 (Thorofare, NJ): 30.9% Live Alone](household-size-08086.md) — source: <https://www.aptologia.com/us/studies/household-size/08086>
+- [Household Size in ZIP Code 08087 (Tuckerton, NJ): 27.0% Live Alone](household-size-08087.md) — source: <https://www.aptologia.com/us/studies/household-size/08087>
+- [Household Size in ZIP Code 08088 (Vincentown, NJ): 25.3% Live Alone](household-size-08088.md) — source: <https://www.aptologia.com/us/studies/household-size/08088>
+- [Household Size in ZIP Code 08090 (Wenonah, NJ): 16.3% Live Alone](household-size-08090.md) — source: <https://www.aptologia.com/us/studies/household-size/08090>
+- [Household Size in ZIP Code 08091 (West Berlin, NJ): 35.6% Live Alone](household-size-08091.md) — source: <https://www.aptologia.com/us/studies/household-size/08091>
+- [Household Size in ZIP Code 08093 (Westville, NJ): 36.7% Live Alone](household-size-08093.md) — source: <https://www.aptologia.com/us/studies/household-size/08093>
+- [Household Size in ZIP Code 08094 (Williamstown, NJ): 27.2% Live Alone](household-size-08094.md) — source: <https://www.aptologia.com/us/studies/household-size/08094>
+- [Household Size in ZIP Code 08096 (Deptford, NJ): 33.0% Live Alone](household-size-08096.md) — source: <https://www.aptologia.com/us/studies/household-size/08096>
+- [Household Size in ZIP Code 08098 (Woodstown, NJ): 21.9% Live Alone](household-size-08098.md) — source: <https://www.aptologia.com/us/studies/household-size/08098>
+- [Household Size in ZIP Code 08104 (Camden, NJ): 29.9% Live Alone](household-size-08104.md) — source: <https://www.aptologia.com/us/studies/household-size/08104>
+- [Household Size in ZIP Code 08105 (Camden, NJ): 18.9% Live Alone](household-size-08105.md) — source: <https://www.aptologia.com/us/studies/household-size/08105>
+- [Household Size in ZIP Code 08106 (Audubon, NJ): 28.7% Live Alone](household-size-08106.md) — source: <https://www.aptologia.com/us/studies/household-size/08106>
+- [Household Size in ZIP Code 08108 (Collingswood, NJ): 35.6% Live Alone](household-size-08108.md) — source: <https://www.aptologia.com/us/studies/household-size/08108>
+- [Household Size in ZIP Code 08109 (Merchantville, NJ): 23.6% Live Alone](household-size-08109.md) — source: <https://www.aptologia.com/us/studies/household-size/08109>
+- [Household Size in ZIP Code 08201 (Absecon, NJ): 27.2% Live Alone](household-size-08201.md) — source: <https://www.aptologia.com/us/studies/household-size/08201>
+- [Household Size in ZIP Code 08203 (Brigantine, NJ): 37.1% Live Alone](household-size-08203.md) — source: <https://www.aptologia.com/us/studies/household-size/08203>
+- [Household Size in ZIP Code 08210 (Cape May Court House, NJ): 24.2% Live Alone](household-size-08210.md) — source: <https://www.aptologia.com/us/studies/household-size/08210>
+- [Household Size in ZIP Code 08215 (Egg Harbor City, NJ): 32.1% Live Alone](household-size-08215.md) — source: <https://www.aptologia.com/us/studies/household-size/08215>
+- [Household Size in ZIP Code 08221 (Linwood, NJ): 20.5% Live Alone](household-size-08221.md) — source: <https://www.aptologia.com/us/studies/household-size/08221>
+- [Household Size in ZIP Code 08225 (Northfield, NJ): 20.8% Live Alone](household-size-08225.md) — source: <https://www.aptologia.com/us/studies/household-size/08225>
+- [Household Size in ZIP Code 08226 (Ocean City, NJ): 32.3% Live Alone](household-size-08226.md) — source: <https://www.aptologia.com/us/studies/household-size/08226>
+- [Household Size in ZIP Code 08232 (Pleasantville, NJ): 21.4% Live Alone](household-size-08232.md) — source: <https://www.aptologia.com/us/studies/household-size/08232>
+- [Household Size in ZIP Code 08234 (Egg Harbor Township, NJ): 21.8% Live Alone](household-size-08234.md) — source: <https://www.aptologia.com/us/studies/household-size/08234>
+- [Household Size in ZIP Code 08243 (Sea Isle City, NJ): 32.2% Live Alone](household-size-08243.md) — source: <https://www.aptologia.com/us/studies/household-size/08243>
+- [Household Size in ZIP Code 08251 (Villas, NJ): 25.6% Live Alone](household-size-08251.md) — source: <https://www.aptologia.com/us/studies/household-size/08251>
+- [Household Size in ZIP Code 08260 (Wildwood, NJ): 35.8% Live Alone](household-size-08260.md) — source: <https://www.aptologia.com/us/studies/household-size/08260>
+- [Household Size in ZIP Code 08270 (Woodbine, NJ): 18.8% Live Alone](household-size-08270.md) — source: <https://www.aptologia.com/us/studies/household-size/08270>
+- [Household Size in ZIP Code 08302 (Bridgeton, NJ): 23.2% Live Alone](household-size-08302.md) — source: <https://www.aptologia.com/us/studies/household-size/08302>
+- [Household Size in ZIP Code 08311 (Cedarville, NJ): 23.0% Live Alone](household-size-08311.md) — source: <https://www.aptologia.com/us/studies/household-size/08311>
+- [Household Size in ZIP Code 08312 (Clayton, NJ): 20.4% Live Alone](household-size-08312.md) — source: <https://www.aptologia.com/us/studies/household-size/08312>
+- [Household Size in ZIP Code 08318 (Elmer, NJ): 21.4% Live Alone](household-size-08318.md) — source: <https://www.aptologia.com/us/studies/household-size/08318>
+- [Household Size in ZIP Code 08326 (Landisville, NJ): 16.6% Live Alone](household-size-08326.md) — source: <https://www.aptologia.com/us/studies/household-size/08326>
+- [Household Size in ZIP Code 08332 (Millville, NJ): 31.2% Live Alone](household-size-08332.md) — source: <https://www.aptologia.com/us/studies/household-size/08332>
+- [Household Size in ZIP Code 08341 (Minotola, NJ): 45.3% Live Alone](household-size-08341.md) — source: <https://www.aptologia.com/us/studies/household-size/08341>
+- [Household Size in ZIP Code 08343 (Monroeville, NJ): 13.0% Live Alone](household-size-08343.md) — source: <https://www.aptologia.com/us/studies/household-size/08343>
+- [Household Size in ZIP Code 08344 (Newfield, NJ): 23.1% Live Alone](household-size-08344.md) — source: <https://www.aptologia.com/us/studies/household-size/08344>
+- [Household Size in ZIP Code 08361 (Vineland, NJ): 23.8% Live Alone](household-size-08361.md) — source: <https://www.aptologia.com/us/studies/household-size/08361>
+- [Household Size in ZIP Code 08402 (Margate City, NJ): 33.8% Live Alone](household-size-08402.md) — source: <https://www.aptologia.com/us/studies/household-size/08402>
+- [Household Size in ZIP Code 08406 (Ventnor City, NJ): 43.3% Live Alone](household-size-08406.md) — source: <https://www.aptologia.com/us/studies/household-size/08406>
+- [Household Size in ZIP Code 08502 (Belle Mead, NJ): 12.4% Live Alone](household-size-08502.md) — source: <https://www.aptologia.com/us/studies/household-size/08502>
+- [Household Size in ZIP Code 08512 (Cranbury, NJ): 24.3% Live Alone](household-size-08512.md) — source: <https://www.aptologia.com/us/studies/household-size/08512>
+- [Household Size in ZIP Code 08514 (Cream Ridge, NJ): 27.9% Live Alone](household-size-08514.md) — source: <https://www.aptologia.com/us/studies/household-size/08514>
+- [Household Size in ZIP Code 08515 (Chesterfield, NJ): 7.9% Live Alone](household-size-08515.md) — source: <https://www.aptologia.com/us/studies/household-size/08515>
+- [Household Size in ZIP Code 08520 (Hightstown, NJ): 18.9% Live Alone](household-size-08520.md) — source: <https://www.aptologia.com/us/studies/household-size/08520>
+- [Household Size in ZIP Code 08525 (Hopewell, NJ): 24.1% Live Alone](household-size-08525.md) — source: <https://www.aptologia.com/us/studies/household-size/08525>
+- [Household Size in ZIP Code 08527 (Jackson, NJ): 23.1% Live Alone](household-size-08527.md) — source: <https://www.aptologia.com/us/studies/household-size/08527>
+- [Household Size in ZIP Code 08533 (New Egypt, NJ): 21.3% Live Alone](household-size-08533.md) — source: <https://www.aptologia.com/us/studies/household-size/08533>
+- [Household Size in ZIP Code 08535 (Millstone Township, NJ): 4.4% Live Alone](household-size-08535.md) — source: <https://www.aptologia.com/us/studies/household-size/08535>
+- [Household Size in ZIP Code 08540 (Princeton, NJ): 27.1% Live Alone](household-size-08540.md) — source: <https://www.aptologia.com/us/studies/household-size/08540>
+- [Household Size in ZIP Code 08550 (Princeton Junction, NJ): 18.3% Live Alone](household-size-08550.md) — source: <https://www.aptologia.com/us/studies/household-size/08550>
+- [Household Size in ZIP Code 08551 (Ringoes, NJ): 18.3% Live Alone](household-size-08551.md) — source: <https://www.aptologia.com/us/studies/household-size/08551>
+- [Household Size in ZIP Code 08554 (Roebling, NJ): 31.2% Live Alone](household-size-08554.md) — source: <https://www.aptologia.com/us/studies/household-size/08554>
+- [Household Size in ZIP Code 08559 (Stockton, NJ): 17.7% Live Alone](household-size-08559.md) — source: <https://www.aptologia.com/us/studies/household-size/08559>
+- [Household Size in ZIP Code 08560 (Titusville, NJ): 26.6% Live Alone](household-size-08560.md) — source: <https://www.aptologia.com/us/studies/household-size/08560>
+- [Household Size in ZIP Code 08608 (Trenton, NJ): 45.8% Live Alone](household-size-08608.md) — source: <https://www.aptologia.com/us/studies/household-size/08608>
+- [Household Size in ZIP Code 08611 (Trenton, NJ): 32.7% Live Alone](household-size-08611.md) — source: <https://www.aptologia.com/us/studies/household-size/08611>
+- [Household Size in ZIP Code 08628 (Trenton, NJ): 42.4% Live Alone](household-size-08628.md) — source: <https://www.aptologia.com/us/studies/household-size/08628>
+- [Household Size in ZIP Code 08629 (Trenton, NJ): 23.8% Live Alone](household-size-08629.md) — source: <https://www.aptologia.com/us/studies/household-size/08629>
+- [Household Size in ZIP Code 08638 (Trenton, NJ): 36.6% Live Alone](household-size-08638.md) — source: <https://www.aptologia.com/us/studies/household-size/08638>
+- [Household Size in ZIP Code 08641 (Joint Base Mdl, NJ): 11.7% Live Alone](household-size-08641.md) — source: <https://www.aptologia.com/us/studies/household-size/08641>
+- [Household Size in ZIP Code 08648 (Lawrence Township, NJ): 32.3% Live Alone](household-size-08648.md) — source: <https://www.aptologia.com/us/studies/household-size/08648>
+- [Household Size in ZIP Code 08691 (Trenton, NJ): 30.0% Live Alone](household-size-08691.md) — source: <https://www.aptologia.com/us/studies/household-size/08691>
+- [Household Size in ZIP Code 08701 (Lakewood, NJ): 19.0% Live Alone](household-size-08701.md) — source: <https://www.aptologia.com/us/studies/household-size/08701>
+- [Household Size in ZIP Code 08722 (Beachwood, NJ): 16.6% Live Alone](household-size-08722.md) — source: <https://www.aptologia.com/us/studies/household-size/08722>
+- [Household Size in ZIP Code 08723 (Brick, NJ): 26.3% Live Alone](household-size-08723.md) — source: <https://www.aptologia.com/us/studies/household-size/08723>
+- [Household Size in ZIP Code 08724 (Brick, NJ): 27.7% Live Alone](household-size-08724.md) — source: <https://www.aptologia.com/us/studies/household-size/08724>
+- [Household Size in ZIP Code 08732 (Island Heights, NJ): 32.3% Live Alone](household-size-08732.md) — source: <https://www.aptologia.com/us/studies/household-size/08732>
+- [Household Size in ZIP Code 08733 (Lakehurst, NJ): 17.8% Live Alone](household-size-08733.md) — source: <https://www.aptologia.com/us/studies/household-size/08733>
+- [Household Size in ZIP Code 08734 (Lanoka Harbor, NJ): 19.2% Live Alone](household-size-08734.md) — source: <https://www.aptologia.com/us/studies/household-size/08734>
+- [Household Size in ZIP Code 08736 (Manasquan, NJ): 24.5% Live Alone](household-size-08736.md) — source: <https://www.aptologia.com/us/studies/household-size/08736>
+- [Household Size in ZIP Code 08738 (Mantoloking, NJ): 22.8% Live Alone](household-size-08738.md) — source: <https://www.aptologia.com/us/studies/household-size/08738>
+- [Household Size in ZIP Code 08741 (Pine Beach, NJ): 16.8% Live Alone](household-size-08741.md) — source: <https://www.aptologia.com/us/studies/household-size/08741>
+- [Household Size in ZIP Code 08750 (Sea Girt, NJ): 33.6% Live Alone](household-size-08750.md) — source: <https://www.aptologia.com/us/studies/household-size/08750>
+- [Household Size in ZIP Code 08753 (Toms River, NJ): 26.5% Live Alone](household-size-08753.md) — source: <https://www.aptologia.com/us/studies/household-size/08753>
+- [Household Size in ZIP Code 08755 (Toms River, NJ): 31.3% Live Alone](household-size-08755.md) — source: <https://www.aptologia.com/us/studies/household-size/08755>
+- [Household Size in ZIP Code 08757 (Toms River, NJ): 44.5% Live Alone](household-size-08757.md) — source: <https://www.aptologia.com/us/studies/household-size/08757>
+- [Household Size in ZIP Code 08758 (Waretown, NJ): 22.5% Live Alone](household-size-08758.md) — source: <https://www.aptologia.com/us/studies/household-size/08758>
+- [Household Size in ZIP Code 08759 (Manchester Township, NJ): 48.5% Live Alone](household-size-08759.md) — source: <https://www.aptologia.com/us/studies/household-size/08759>
+- [Household Size in ZIP Code 08801 (Annandale, NJ): 24.1% Live Alone](household-size-08801.md) — source: <https://www.aptologia.com/us/studies/household-size/08801>
+- [Household Size in ZIP Code 08804 (Bloomsbury, NJ): 26.0% Live Alone](household-size-08804.md) — source: <https://www.aptologia.com/us/studies/household-size/08804>
+- [Household Size in ZIP Code 08805 (Bound Brook, NJ): 26.6% Live Alone](household-size-08805.md) — source: <https://www.aptologia.com/us/studies/household-size/08805>
+- [Household Size in ZIP Code 08807 (Bridgewater, NJ): 21.5% Live Alone](household-size-08807.md) — source: <https://www.aptologia.com/us/studies/household-size/08807>
+- [Household Size in ZIP Code 08810 (Dayton, NJ): 11.8% Live Alone](household-size-08810.md) — source: <https://www.aptologia.com/us/studies/household-size/08810>
+- [Household Size in ZIP Code 08817 (Edison, NJ): 20.6% Live Alone](household-size-08817.md) — source: <https://www.aptologia.com/us/studies/household-size/08817>
+- [Household Size in ZIP Code 08820 (Edison, NJ): 14.5% Live Alone](household-size-08820.md) — source: <https://www.aptologia.com/us/studies/household-size/08820>
+- [Household Size in ZIP Code 08823 (Franklin Park, NJ): 18.5% Live Alone](household-size-08823.md) — source: <https://www.aptologia.com/us/studies/household-size/08823>
+- [Household Size in ZIP Code 08826 (Glen Gardner, NJ): 28.9% Live Alone](household-size-08826.md) — source: <https://www.aptologia.com/us/studies/household-size/08826>
+- [Household Size in ZIP Code 08827 (Hampton, NJ): 19.2% Live Alone](household-size-08827.md) — source: <https://www.aptologia.com/us/studies/household-size/08827>
+- [Household Size in ZIP Code 08828 (Helmetta, NJ): 29.9% Live Alone](household-size-08828.md) — source: <https://www.aptologia.com/us/studies/household-size/08828>
+- [Household Size in ZIP Code 08830 (Iselin, NJ): 14.3% Live Alone](household-size-08830.md) — source: <https://www.aptologia.com/us/studies/household-size/08830>
+- [Household Size in ZIP Code 08832 (Keasbey, NJ): 14.1% Live Alone](household-size-08832.md) — source: <https://www.aptologia.com/us/studies/household-size/08832>
+- [Household Size in ZIP Code 08835 (Manville, NJ): 26.9% Live Alone](household-size-08835.md) — source: <https://www.aptologia.com/us/studies/household-size/08835>
+- [Household Size in ZIP Code 08837 (Edison, NJ): 27.4% Live Alone](household-size-08837.md) — source: <https://www.aptologia.com/us/studies/household-size/08837>
+- [Household Size in ZIP Code 08848 (Milford, NJ): 19.4% Live Alone](household-size-08848.md) — source: <https://www.aptologia.com/us/studies/household-size/08848>
+- [Household Size in ZIP Code 08850 (Milltown, NJ): 21.3% Live Alone](household-size-08850.md) — source: <https://www.aptologia.com/us/studies/household-size/08850>
+- [Household Size in ZIP Code 08852 (Monmouth Junction, NJ): 24.0% Live Alone](household-size-08852.md) — source: <https://www.aptologia.com/us/studies/household-size/08852>
+- [Household Size in ZIP Code 08854 (Piscataway, NJ): 18.3% Live Alone](household-size-08854.md) — source: <https://www.aptologia.com/us/studies/household-size/08854>
+- [Household Size in ZIP Code 08857 (Old Bridge, NJ): 24.1% Live Alone](household-size-08857.md) — source: <https://www.aptologia.com/us/studies/household-size/08857>
+- [Household Size in ZIP Code 08859 (Parlin, NJ): 22.2% Live Alone](household-size-08859.md) — source: <https://www.aptologia.com/us/studies/household-size/08859>
+- [Household Size in ZIP Code 08861 (Perth Amboy, NJ): 23.4% Live Alone](household-size-08861.md) — source: <https://www.aptologia.com/us/studies/household-size/08861>
+- [Household Size in ZIP Code 08863 (Fords, NJ): 26.7% Live Alone](household-size-08863.md) — source: <https://www.aptologia.com/us/studies/household-size/08863>
+- [Household Size in ZIP Code 08867 (Pittstown, NJ): 11.1% Live Alone](household-size-08867.md) — source: <https://www.aptologia.com/us/studies/household-size/08867>
+- [Household Size in ZIP Code 08872 (Sayreville, NJ): 26.8% Live Alone](household-size-08872.md) — source: <https://www.aptologia.com/us/studies/household-size/08872>
+- [Household Size in ZIP Code 08873 (Somerset, NJ): 26.1% Live Alone](household-size-08873.md) — source: <https://www.aptologia.com/us/studies/household-size/08873>
+- [Household Size in ZIP Code 08880 (South Bound Brook, NJ): 20.2% Live Alone](household-size-08880.md) — source: <https://www.aptologia.com/us/studies/household-size/08880>
+- [Household Size in ZIP Code 08882 (South River, NJ): 18.6% Live Alone](household-size-08882.md) — source: <https://www.aptologia.com/us/studies/household-size/08882>
+- [Household Size in ZIP Code 08884 (Spotswood, NJ): 25.3% Live Alone](household-size-08884.md) — source: <https://www.aptologia.com/us/studies/household-size/08884>
+- [Household Size in ZIP Code 08887 (Three Bridges, NJ): 36.8% Live Alone](household-size-08887.md) — source: <https://www.aptologia.com/us/studies/household-size/08887>
+- [Household Size in ZIP Code 08889 (Whitehouse Station, NJ): 23.1% Live Alone](household-size-08889.md) — source: <https://www.aptologia.com/us/studies/household-size/08889>
+- [Household Size in ZIP Code 08901 (New Brunswick, NJ): 26.9% Live Alone](household-size-08901.md) — source: <https://www.aptologia.com/us/studies/household-size/08901>
+- [Household Size in ZIP Code 08902 (North Brunswick, NJ): 21.7% Live Alone](household-size-08902.md) — source: <https://www.aptologia.com/us/studies/household-size/08902>
+- [Household Size in ZIP Code 10001 (New York, NY): 54.7% Live Alone](household-size-10001.md) — source: <https://www.aptologia.com/us/studies/household-size/10001>
+- [Household Size in ZIP Code 10003 (New York, NY): 52.3% Live Alone](household-size-10003.md) — source: <https://www.aptologia.com/us/studies/household-size/10003>
+- [Household Size in ZIP Code 10005 (New York, NY): 53.8% Live Alone](household-size-10005.md) — source: <https://www.aptologia.com/us/studies/household-size/10005>
+- [Household Size in ZIP Code 10009 (New York, NY): 46.6% Live Alone](household-size-10009.md) — source: <https://www.aptologia.com/us/studies/household-size/10009>
+- [Household Size in ZIP Code 10010 (New York, NY): 49.5% Live Alone](household-size-10010.md) — source: <https://www.aptologia.com/us/studies/household-size/10010>
+- [Household Size in ZIP Code 10011 (New York, NY): 58.3% Live Alone](household-size-10011.md) — source: <https://www.aptologia.com/us/studies/household-size/10011>
+- [Household Size in ZIP Code 10012 (New York, NY): 54.6% Live Alone](household-size-10012.md) — source: <https://www.aptologia.com/us/studies/household-size/10012>
+- [Household Size in ZIP Code 10014 (New York, NY): 55.9% Live Alone](household-size-10014.md) — source: <https://www.aptologia.com/us/studies/household-size/10014>
+- [Household Size in ZIP Code 10016 (New York, NY): 57.6% Live Alone](household-size-10016.md) — source: <https://www.aptologia.com/us/studies/household-size/10016>
+- [Household Size in ZIP Code 10018 (New York, NY): 53.5% Live Alone](household-size-10018.md) — source: <https://www.aptologia.com/us/studies/household-size/10018>
+- [Household Size in ZIP Code 10021 (New York, NY): 47.7% Live Alone](household-size-10021.md) — source: <https://www.aptologia.com/us/studies/household-size/10021>
+- [Household Size in ZIP Code 10025 (New York, NY): 42.6% Live Alone](household-size-10025.md) — source: <https://www.aptologia.com/us/studies/household-size/10025>
+- [Household Size in ZIP Code 10027 (New York, NY): 45.7% Live Alone](household-size-10027.md) — source: <https://www.aptologia.com/us/studies/household-size/10027>
+- [Household Size in ZIP Code 10028 (New York, NY): 47.2% Live Alone](household-size-10028.md) — source: <https://www.aptologia.com/us/studies/household-size/10028>
+- [Household Size in ZIP Code 10029 (New York, NY): 43.9% Live Alone](household-size-10029.md) — source: <https://www.aptologia.com/us/studies/household-size/10029>
+- [Household Size in ZIP Code 10030 (New York, NY): 49.8% Live Alone](household-size-10030.md) — source: <https://www.aptologia.com/us/studies/household-size/10030>
+- [Household Size in ZIP Code 10031 (New York, NY): 34.3% Live Alone](household-size-10031.md) — source: <https://www.aptologia.com/us/studies/household-size/10031>
+- [Household Size in ZIP Code 10032 (New York, NY): 41.3% Live Alone](household-size-10032.md) — source: <https://www.aptologia.com/us/studies/household-size/10032>
+- [Household Size in ZIP Code 10033 (New York, NY): 32.9% Live Alone](household-size-10033.md) — source: <https://www.aptologia.com/us/studies/household-size/10033>
+- [Household Size in ZIP Code 10034 (New York, NY): 39.5% Live Alone](household-size-10034.md) — source: <https://www.aptologia.com/us/studies/household-size/10034>
+- [Household Size in ZIP Code 10036 (New York, NY): 64.2% Live Alone](household-size-10036.md) — source: <https://www.aptologia.com/us/studies/household-size/10036>
+- [Household Size in ZIP Code 10037 (New York, NY): 57.3% Live Alone](household-size-10037.md) — source: <https://www.aptologia.com/us/studies/household-size/10037>
+- [Household Size in ZIP Code 10039 (New York, NY): 37.9% Live Alone](household-size-10039.md) — source: <https://www.aptologia.com/us/studies/household-size/10039>
+- [Household Size in ZIP Code 10044 (New York, NY): 43.3% Live Alone](household-size-10044.md) — source: <https://www.aptologia.com/us/studies/household-size/10044>
+- [Household Size in ZIP Code 10075 (New York, NY): 50.7% Live Alone](household-size-10075.md) — source: <https://www.aptologia.com/us/studies/household-size/10075>
+- [Household Size in ZIP Code 10162 (New York, NY): 42.5% Live Alone](household-size-10162.md) — source: <https://www.aptologia.com/us/studies/household-size/10162>
+- [Household Size in ZIP Code 10280 (New York, NY): 36.3% Live Alone](household-size-10280.md) — source: <https://www.aptologia.com/us/studies/household-size/10280>
+- [Household Size in ZIP Code 10301 (Staten Island, NY): 30.4% Live Alone](household-size-10301.md) — source: <https://www.aptologia.com/us/studies/household-size/10301>
+- [Household Size in ZIP Code 10302 (Staten Island, NY): 25.3% Live Alone](household-size-10302.md) — source: <https://www.aptologia.com/us/studies/household-size/10302>
+- [Household Size in ZIP Code 10304 (Staten Island, NY): 27.3% Live Alone](household-size-10304.md) — source: <https://www.aptologia.com/us/studies/household-size/10304>
+- [Household Size in ZIP Code 10307 (Staten Island, NY): 21.7% Live Alone](household-size-10307.md) — source: <https://www.aptologia.com/us/studies/household-size/10307>
+- [Household Size in ZIP Code 10310 (Staten Island, NY): 23.7% Live Alone](household-size-10310.md) — source: <https://www.aptologia.com/us/studies/household-size/10310>
+- [Household Size in ZIP Code 10312 (Staten Island, NY): 19.7% Live Alone](household-size-10312.md) — source: <https://www.aptologia.com/us/studies/household-size/10312>
+- [Household Size in ZIP Code 10314 (Staten Island, NY): 22.2% Live Alone](household-size-10314.md) — source: <https://www.aptologia.com/us/studies/household-size/10314>
+- [Household Size in ZIP Code 10451 (Bronx, NY): 40.9% Live Alone](household-size-10451.md) — source: <https://www.aptologia.com/us/studies/household-size/10451>
+- [Household Size in ZIP Code 10454 (Bronx, NY): 37.3% Live Alone](household-size-10454.md) — source: <https://www.aptologia.com/us/studies/household-size/10454>
+- [Household Size in ZIP Code 10456 (Bronx, NY): 36.0% Live Alone](household-size-10456.md) — source: <https://www.aptologia.com/us/studies/household-size/10456>
+- [Household Size in ZIP Code 10457 (Bronx, NY): 29.0% Live Alone](household-size-10457.md) — source: <https://www.aptologia.com/us/studies/household-size/10457>
+- [Household Size in ZIP Code 10458 (Bronx, NY): 36.2% Live Alone](household-size-10458.md) — source: <https://www.aptologia.com/us/studies/household-size/10458>
+- [Household Size in ZIP Code 10459 (Bronx, NY): 35.0% Live Alone](household-size-10459.md) — source: <https://www.aptologia.com/us/studies/household-size/10459>
+- [Household Size in ZIP Code 10460 (Bronx, NY): 34.1% Live Alone](household-size-10460.md) — source: <https://www.aptologia.com/us/studies/household-size/10460>
+- [Household Size in ZIP Code 10461 (Bronx, NY): 29.3% Live Alone](household-size-10461.md) — source: <https://www.aptologia.com/us/studies/household-size/10461>
+- [Household Size in ZIP Code 10462 (Bronx, NY): 33.6% Live Alone](household-size-10462.md) — source: <https://www.aptologia.com/us/studies/household-size/10462>
+- [Household Size in ZIP Code 10463 (Bronx, NY): 37.7% Live Alone](household-size-10463.md) — source: <https://www.aptologia.com/us/studies/household-size/10463>
+- [Household Size in ZIP Code 10465 (Bronx, NY): 26.9% Live Alone](household-size-10465.md) — source: <https://www.aptologia.com/us/studies/household-size/10465>
+- [Household Size in ZIP Code 10466 (Bronx, NY): 26.1% Live Alone](household-size-10466.md) — source: <https://www.aptologia.com/us/studies/household-size/10466>
+- [Household Size in ZIP Code 10468 (Bronx, NY): 31.1% Live Alone](household-size-10468.md) — source: <https://www.aptologia.com/us/studies/household-size/10468>
+- [Household Size in ZIP Code 10469 (Bronx, NY): 27.7% Live Alone](household-size-10469.md) — source: <https://www.aptologia.com/us/studies/household-size/10469>
+- [Household Size in ZIP Code 10471 (Bronx, NY): 40.2% Live Alone](household-size-10471.md) — source: <https://www.aptologia.com/us/studies/household-size/10471>
+- [Household Size in ZIP Code 10502 (Ardsley, NY): 10.2% Live Alone](household-size-10502.md) — source: <https://www.aptologia.com/us/studies/household-size/10502>
+- [Household Size in ZIP Code 10504 (Armonk, NY): 10.3% Live Alone](household-size-10504.md) — source: <https://www.aptologia.com/us/studies/household-size/10504>
+- [Household Size in ZIP Code 10506 (Bedford, NY): 26.3% Live Alone](household-size-10506.md) — source: <https://www.aptologia.com/us/studies/household-size/10506>
+- [Household Size in ZIP Code 10509 (Brewster, NY): 22.8% Live Alone](household-size-10509.md) — source: <https://www.aptologia.com/us/studies/household-size/10509>
+- [Household Size in ZIP Code 10510 (Briarcliff Manor, NY): 18.2% Live Alone](household-size-10510.md) — source: <https://www.aptologia.com/us/studies/household-size/10510>
+- [Household Size in ZIP Code 10512 (Carmel, NY): 26.2% Live Alone](household-size-10512.md) — source: <https://www.aptologia.com/us/studies/household-size/10512>
+- [Household Size in ZIP Code 10516 (Cold Spring, NY): 27.9% Live Alone](household-size-10516.md) — source: <https://www.aptologia.com/us/studies/household-size/10516>
+- [Household Size in ZIP Code 10523 (Elmsford, NY): 18.7% Live Alone](household-size-10523.md) — source: <https://www.aptologia.com/us/studies/household-size/10523>
+- [Household Size in ZIP Code 10524 (Garrison, NY): 22.9% Live Alone](household-size-10524.md) — source: <https://www.aptologia.com/us/studies/household-size/10524>
+- [Household Size in ZIP Code 10526 (Goldens Bridge, NY): 15.4% Live Alone](household-size-10526.md) — source: <https://www.aptologia.com/us/studies/household-size/10526>
+- [Household Size in ZIP Code 10530 (Hartsdale, NY): 33.1% Live Alone](household-size-10530.md) — source: <https://www.aptologia.com/us/studies/household-size/10530>
+- [Household Size in ZIP Code 10532 (Hawthorne, NY): 20.7% Live Alone](household-size-10532.md) — source: <https://www.aptologia.com/us/studies/household-size/10532>
+- [Household Size in ZIP Code 10536 (Katonah, NY): 12.5% Live Alone](household-size-10536.md) — source: <https://www.aptologia.com/us/studies/household-size/10536>
+- [Household Size in ZIP Code 10538 (Larchmont, NY): 22.9% Live Alone](household-size-10538.md) — source: <https://www.aptologia.com/us/studies/household-size/10538>
+- [Household Size in ZIP Code 10546 (Millwood, NY): 20.2% Live Alone](household-size-10546.md) — source: <https://www.aptologia.com/us/studies/household-size/10546>
+- [Household Size in ZIP Code 10547 (Mohegan Lake, NY): 22.7% Live Alone](household-size-10547.md) — source: <https://www.aptologia.com/us/studies/household-size/10547>
+- [Household Size in ZIP Code 10548 (Montrose, NY): 13.6% Live Alone](household-size-10548.md) — source: <https://www.aptologia.com/us/studies/household-size/10548>
+- [Household Size in ZIP Code 10550 (Mount Vernon, NY): 37.9% Live Alone](household-size-10550.md) — source: <https://www.aptologia.com/us/studies/household-size/10550>
+- [Household Size in ZIP Code 10552 (Mount Vernon, NY): 34.1% Live Alone](household-size-10552.md) — source: <https://www.aptologia.com/us/studies/household-size/10552>
+- [Household Size in ZIP Code 10560 (North Salem, NY): 17.3% Live Alone](household-size-10560.md) — source: <https://www.aptologia.com/us/studies/household-size/10560>
+- [Household Size in ZIP Code 10566 (Peekskill, NY): 32.9% Live Alone](household-size-10566.md) — source: <https://www.aptologia.com/us/studies/household-size/10566>
+- [Household Size in ZIP Code 10573 (Port Chester, NY): 25.9% Live Alone](household-size-10573.md) — source: <https://www.aptologia.com/us/studies/household-size/10573>
+- [Household Size in ZIP Code 10576 (Pound Ridge, NY): 12.1% Live Alone](household-size-10576.md) — source: <https://www.aptologia.com/us/studies/household-size/10576>
+- [Household Size in ZIP Code 10577 (Purchase, NY): 7.1% Live Alone](household-size-10577.md) — source: <https://www.aptologia.com/us/studies/household-size/10577>
+- [Household Size in ZIP Code 10579 (Putnam Valley, NY): 17.7% Live Alone](household-size-10579.md) — source: <https://www.aptologia.com/us/studies/household-size/10579>
+- [Household Size in ZIP Code 10580 (Rye, NY): 18.0% Live Alone](household-size-10580.md) — source: <https://www.aptologia.com/us/studies/household-size/10580>
+- [Household Size in ZIP Code 10588 (Shrub Oak, NY): 22.1% Live Alone](household-size-10588.md) — source: <https://www.aptologia.com/us/studies/household-size/10588>
+- [Household Size in ZIP Code 10590 (South Salem, NY): 14.9% Live Alone](household-size-10590.md) — source: <https://www.aptologia.com/us/studies/household-size/10590>
+- [Household Size in ZIP Code 10595 (Valhalla, NY): 21.5% Live Alone](household-size-10595.md) — source: <https://www.aptologia.com/us/studies/household-size/10595>
+- [Household Size in ZIP Code 10598 (Yorktown Heights, NY): 20.2% Live Alone](household-size-10598.md) — source: <https://www.aptologia.com/us/studies/household-size/10598>
+- [Household Size in ZIP Code 10601 (White Plains, NY): 46.8% Live Alone](household-size-10601.md) — source: <https://www.aptologia.com/us/studies/household-size/10601>
+- [Household Size in ZIP Code 10604 (West Harrison, NY): 22.7% Live Alone](household-size-10604.md) — source: <https://www.aptologia.com/us/studies/household-size/10604>
+- [Household Size in ZIP Code 10605 (White Plains, NY): 30.9% Live Alone](household-size-10605.md) — source: <https://www.aptologia.com/us/studies/household-size/10605>
+- [Household Size in ZIP Code 10607 (White Plains, NY): 23.3% Live Alone](household-size-10607.md) — source: <https://www.aptologia.com/us/studies/household-size/10607>
+- [Household Size in ZIP Code 10704 (Yonkers, NY): 29.2% Live Alone](household-size-10704.md) — source: <https://www.aptologia.com/us/studies/household-size/10704>
+- [Household Size in ZIP Code 10707 (Tuckahoe, NY): 35.3% Live Alone](household-size-10707.md) — source: <https://www.aptologia.com/us/studies/household-size/10707>
+- [Household Size in ZIP Code 10708 (Bronxville, NY): 33.9% Live Alone](household-size-10708.md) — source: <https://www.aptologia.com/us/studies/household-size/10708>
+- [Household Size in ZIP Code 10709 (Eastchester, NY): 26.6% Live Alone](household-size-10709.md) — source: <https://www.aptologia.com/us/studies/household-size/10709>
+- [Household Size in ZIP Code 10801 (New Rochelle, NY): 37.9% Live Alone](household-size-10801.md) — source: <https://www.aptologia.com/us/studies/household-size/10801>
+- [Household Size in ZIP Code 10803 (Pelham, NY): 18.2% Live Alone](household-size-10803.md) — source: <https://www.aptologia.com/us/studies/household-size/10803>
+- [Household Size in ZIP Code 10805 (New Rochelle, NY): 35.5% Live Alone](household-size-10805.md) — source: <https://www.aptologia.com/us/studies/household-size/10805>
+- [Household Size in ZIP Code 10913 (Blauvelt, NY): 12.7% Live Alone](household-size-10913.md) — source: <https://www.aptologia.com/us/studies/household-size/10913>
+- [Household Size in ZIP Code 10918 (Chester, NY): 24.9% Live Alone](household-size-10918.md) — source: <https://www.aptologia.com/us/studies/household-size/10918>
+- [Household Size in ZIP Code 10919 (Circleville, NY): 13.6% Live Alone](household-size-10919.md) — source: <https://www.aptologia.com/us/studies/household-size/10919>
+- [Household Size in ZIP Code 10920 (Congers, NY): 17.4% Live Alone](household-size-10920.md) — source: <https://www.aptologia.com/us/studies/household-size/10920>
+- [Household Size in ZIP Code 10922 (Fort Montgomery, NY): 39.5% Live Alone](household-size-10922.md) — source: <https://www.aptologia.com/us/studies/household-size/10922>
+- [Household Size in ZIP Code 10923 (Garnerville, NY): 22.0% Live Alone](household-size-10923.md) — source: <https://www.aptologia.com/us/studies/household-size/10923>
+- [Household Size in ZIP Code 10925 (Greenwood Lake, NY): 38.7% Live Alone](household-size-10925.md) — source: <https://www.aptologia.com/us/studies/household-size/10925>
+- [Household Size in ZIP Code 10927 (Haverstraw, NY): 21.8% Live Alone](household-size-10927.md) — source: <https://www.aptologia.com/us/studies/household-size/10927>
+- [Household Size in ZIP Code 10940 (Middletown, NY): 26.9% Live Alone](household-size-10940.md) — source: <https://www.aptologia.com/us/studies/household-size/10940>
+- [Household Size in ZIP Code 10941 (Middletown, NY): 22.1% Live Alone](household-size-10941.md) — source: <https://www.aptologia.com/us/studies/household-size/10941>
+- [Household Size in ZIP Code 10950 (Monroe, NY): 13.8% Live Alone](household-size-10950.md) — source: <https://www.aptologia.com/us/studies/household-size/10950>
+- [Household Size in ZIP Code 10952 (Monsey, NY): 11.3% Live Alone](household-size-10952.md) — source: <https://www.aptologia.com/us/studies/household-size/10952>
+- [Household Size in ZIP Code 10954 (Nanuet, NY): 24.9% Live Alone](household-size-10954.md) — source: <https://www.aptologia.com/us/studies/household-size/10954>
+- [Household Size in ZIP Code 10958 (New Hampton, NY): 15.3% Live Alone](household-size-10958.md) — source: <https://www.aptologia.com/us/studies/household-size/10958>
+- [Household Size in ZIP Code 10960 (Nyack, NY): 25.4% Live Alone](household-size-10960.md) — source: <https://www.aptologia.com/us/studies/household-size/10960>
+- [Household Size in ZIP Code 10963 (Otisville, NY): 26.7% Live Alone](household-size-10963.md) — source: <https://www.aptologia.com/us/studies/household-size/10963>
+- [Household Size in ZIP Code 10968 (Piermont, NY): 40.4% Live Alone](household-size-10968.md) — source: <https://www.aptologia.com/us/studies/household-size/10968>
+- [Household Size in ZIP Code 10974 (Sloatsburg, NY): 33.2% Live Alone](household-size-10974.md) — source: <https://www.aptologia.com/us/studies/household-size/10974>
+- [Household Size in ZIP Code 10976 (Sparkill, NY): 48.0% Live Alone](household-size-10976.md) — source: <https://www.aptologia.com/us/studies/household-size/10976>
+- [Household Size in ZIP Code 10977 (Spring Valley, NY): 14.1% Live Alone](household-size-10977.md) — source: <https://www.aptologia.com/us/studies/household-size/10977>
+- [Household Size in ZIP Code 10980 (Stony Point, NY): 19.6% Live Alone](household-size-10980.md) — source: <https://www.aptologia.com/us/studies/household-size/10980>
+- [Household Size in ZIP Code 10984 (Thiells, NY): 13.5% Live Alone](household-size-10984.md) — source: <https://www.aptologia.com/us/studies/household-size/10984>
+- [Household Size in ZIP Code 10986 (Tomkins Cove, NY): 32.0% Live Alone](household-size-10986.md) — source: <https://www.aptologia.com/us/studies/household-size/10986>
+- [Household Size in ZIP Code 10989 (Valley Cottage, NY): 22.1% Live Alone](household-size-10989.md) — source: <https://www.aptologia.com/us/studies/household-size/10989>
+- [Household Size in ZIP Code 10992 (Washingtonville, NY): 19.7% Live Alone](household-size-10992.md) — source: <https://www.aptologia.com/us/studies/household-size/10992>
+- [Household Size in ZIP Code 10996 (West Point, NY): 2.4% Live Alone](household-size-10996.md) — source: <https://www.aptologia.com/us/studies/household-size/10996>
+- [Household Size in ZIP Code 10998 (Westtown, NY): 12.3% Live Alone](household-size-10998.md) — source: <https://www.aptologia.com/us/studies/household-size/10998>
+- [Household Size in ZIP Code 11001 (Floral Park, NY): 18.1% Live Alone](household-size-11001.md) — source: <https://www.aptologia.com/us/studies/household-size/11001>
+- [Household Size in ZIP Code 11004 (Glen Oaks, NY): 29.1% Live Alone](household-size-11004.md) — source: <https://www.aptologia.com/us/studies/household-size/11004>
+- [Household Size in ZIP Code 11005 (Floral Park, NY): 62.3% Live Alone](household-size-11005.md) — source: <https://www.aptologia.com/us/studies/household-size/11005>
+- [Household Size in ZIP Code 11020 (Great Neck, NY): 8.6% Live Alone](household-size-11020.md) — source: <https://www.aptologia.com/us/studies/household-size/11020>
+- [Household Size in ZIP Code 11023 (Great Neck, NY): 23.9% Live Alone](household-size-11023.md) — source: <https://www.aptologia.com/us/studies/household-size/11023>
+- [Household Size in ZIP Code 11040 (New Hyde Park, NY): 15.5% Live Alone](household-size-11040.md) — source: <https://www.aptologia.com/us/studies/household-size/11040>
+- [Household Size in ZIP Code 11050 (Port Washington, NY): 21.1% Live Alone](household-size-11050.md) — source: <https://www.aptologia.com/us/studies/household-size/11050>
+- [Household Size in ZIP Code 11096 (Inwood, NY): 15.2% Live Alone](household-size-11096.md) — source: <https://www.aptologia.com/us/studies/household-size/11096>
+- [Household Size in ZIP Code 11102 (Astoria, NY): 39.9% Live Alone](household-size-11102.md) — source: <https://www.aptologia.com/us/studies/household-size/11102>
+- [Household Size in ZIP Code 11103 (Astoria, NY): 36.7% Live Alone](household-size-11103.md) — source: <https://www.aptologia.com/us/studies/household-size/11103>
+- [Household Size in ZIP Code 11105 (Astoria, NY): 30.9% Live Alone](household-size-11105.md) — source: <https://www.aptologia.com/us/studies/household-size/11105>
+- [Household Size in ZIP Code 11109 (Long Island City, NY): 34.4% Live Alone](household-size-11109.md) — source: <https://www.aptologia.com/us/studies/household-size/11109>
+- [Household Size in ZIP Code 11201 (Brooklyn, NY): 42.9% Live Alone](household-size-11201.md) — source: <https://www.aptologia.com/us/studies/household-size/11201>
+- [Household Size in ZIP Code 11203 (Brooklyn, NY): 32.2% Live Alone](household-size-11203.md) — source: <https://www.aptologia.com/us/studies/household-size/11203>
+- [Household Size in ZIP Code 11204 (Brooklyn, NY): 18.2% Live Alone](household-size-11204.md) — source: <https://www.aptologia.com/us/studies/household-size/11204>
+- [Household Size in ZIP Code 11207 (Brooklyn, NY): 34.4% Live Alone](household-size-11207.md) — source: <https://www.aptologia.com/us/studies/household-size/11207>
+- [Household Size in ZIP Code 11208 (Brooklyn, NY): 23.8% Live Alone](household-size-11208.md) — source: <https://www.aptologia.com/us/studies/household-size/11208>
+- [Household Size in ZIP Code 11211 (Brooklyn, NY): 33.4% Live Alone](household-size-11211.md) — source: <https://www.aptologia.com/us/studies/household-size/11211>
+- [Household Size in ZIP Code 11212 (Brooklyn, NY): 34.6% Live Alone](household-size-11212.md) — source: <https://www.aptologia.com/us/studies/household-size/11212>
+- [Household Size in ZIP Code 11213 (Brooklyn, NY): 35.6% Live Alone](household-size-11213.md) — source: <https://www.aptologia.com/us/studies/household-size/11213>
+- [Household Size in ZIP Code 11214 (Brooklyn, NY): 25.4% Live Alone](household-size-11214.md) — source: <https://www.aptologia.com/us/studies/household-size/11214>
+- [Household Size in ZIP Code 11215 (Brooklyn, NY): 26.3% Live Alone](household-size-11215.md) — source: <https://www.aptologia.com/us/studies/household-size/11215>
+- [Household Size in ZIP Code 11216 (Brooklyn, NY): 37.0% Live Alone](household-size-11216.md) — source: <https://www.aptologia.com/us/studies/household-size/11216>
+- [Household Size in ZIP Code 11220 (Brooklyn, NY): 19.7% Live Alone](household-size-11220.md) — source: <https://www.aptologia.com/us/studies/household-size/11220>
+- [Household Size in ZIP Code 11221 (Brooklyn, NY): 30.1% Live Alone](household-size-11221.md) — source: <https://www.aptologia.com/us/studies/household-size/11221>
+- [Household Size in ZIP Code 11222 (Brooklyn, NY): 38.9% Live Alone](household-size-11222.md) — source: <https://www.aptologia.com/us/studies/household-size/11222>
+- [Household Size in ZIP Code 11224 (Brooklyn, NY): 34.1% Live Alone](household-size-11224.md) — source: <https://www.aptologia.com/us/studies/household-size/11224>
+- [Household Size in ZIP Code 11226 (Brooklyn, NY): 32.5% Live Alone](household-size-11226.md) — source: <https://www.aptologia.com/us/studies/household-size/11226>
+- [Household Size in ZIP Code 11228 (Brooklyn, NY): 22.9% Live Alone](household-size-11228.md) — source: <https://www.aptologia.com/us/studies/household-size/11228>
+- [Household Size in ZIP Code 11229 (Brooklyn, NY): 29.4% Live Alone](household-size-11229.md) — source: <https://www.aptologia.com/us/studies/household-size/11229>
+- [Household Size in ZIP Code 11230 (Brooklyn, NY): 31.2% Live Alone](household-size-11230.md) — source: <https://www.aptologia.com/us/studies/household-size/11230>
+- [Household Size in ZIP Code 11232 (Brooklyn, NY): 24.4% Live Alone](household-size-11232.md) — source: <https://www.aptologia.com/us/studies/household-size/11232>
+- [Household Size in ZIP Code 11233 (Brooklyn, NY): 34.4% Live Alone](household-size-11233.md) — source: <https://www.aptologia.com/us/studies/household-size/11233>
+- [Household Size in ZIP Code 11234 (Brooklyn, NY): 23.0% Live Alone](household-size-11234.md) — source: <https://www.aptologia.com/us/studies/household-size/11234>
+- [Household Size in ZIP Code 11235 (Brooklyn, NY): 35.5% Live Alone](household-size-11235.md) — source: <https://www.aptologia.com/us/studies/household-size/11235>
+- [Household Size in ZIP Code 11236 (Brooklyn, NY): 25.0% Live Alone](household-size-11236.md) — source: <https://www.aptologia.com/us/studies/household-size/11236>
+- [Household Size in ZIP Code 11237 (Brooklyn, NY): 29.5% Live Alone](household-size-11237.md) — source: <https://www.aptologia.com/us/studies/household-size/11237>
+- [Household Size in ZIP Code 11249 (Brooklyn, NY): 30.1% Live Alone](household-size-11249.md) — source: <https://www.aptologia.com/us/studies/household-size/11249>
+- [Household Size in ZIP Code 11355 (Flushing, NY): 29.2% Live Alone](household-size-11355.md) — source: <https://www.aptologia.com/us/studies/household-size/11355>
+- [Household Size in ZIP Code 11356 (College Point, NY): 15.9% Live Alone](household-size-11356.md) — source: <https://www.aptologia.com/us/studies/household-size/11356>
+- [Household Size in ZIP Code 11360 (Bayside, NY): 38.8% Live Alone](household-size-11360.md) — source: <https://www.aptologia.com/us/studies/household-size/11360>
+- [Household Size in ZIP Code 11361 (Bayside, NY): 24.7% Live Alone](household-size-11361.md) — source: <https://www.aptologia.com/us/studies/household-size/11361>
+- [Household Size in ZIP Code 11362 (Little Neck, NY): 24.1% Live Alone](household-size-11362.md) — source: <https://www.aptologia.com/us/studies/household-size/11362>
+- [Household Size in ZIP Code 11364 (Oakland Gardens, NY): 28.1% Live Alone](household-size-11364.md) — source: <https://www.aptologia.com/us/studies/household-size/11364>
+- [Household Size in ZIP Code 11365 (Fresh Meadows, NY): 28.2% Live Alone](household-size-11365.md) — source: <https://www.aptologia.com/us/studies/household-size/11365>
+- [Household Size in ZIP Code 11367 (Flushing, NY): 27.9% Live Alone](household-size-11367.md) — source: <https://www.aptologia.com/us/studies/household-size/11367>
+- [Household Size in ZIP Code 11368 (Corona, NY): 17.0% Live Alone](household-size-11368.md) — source: <https://www.aptologia.com/us/studies/household-size/11368>
+- [Household Size in ZIP Code 11370 (East Elmhurst, NY): 20.4% Live Alone](household-size-11370.md) — source: <https://www.aptologia.com/us/studies/household-size/11370>
+- [Household Size in ZIP Code 11377 (Woodside, NY): 36.2% Live Alone](household-size-11377.md) — source: <https://www.aptologia.com/us/studies/household-size/11377>
+- [Household Size in ZIP Code 11379 (Middle Village, NY): 24.9% Live Alone](household-size-11379.md) — source: <https://www.aptologia.com/us/studies/household-size/11379>
+- [Household Size in ZIP Code 11385 (Ridgewood, NY): 23.6% Live Alone](household-size-11385.md) — source: <https://www.aptologia.com/us/studies/household-size/11385>
+- [Household Size in ZIP Code 11411 (Cambria Heights, NY): 17.6% Live Alone](household-size-11411.md) — source: <https://www.aptologia.com/us/studies/household-size/11411>
+- [Household Size in ZIP Code 11412 (Saint Albans, NY): 21.1% Live Alone](household-size-11412.md) — source: <https://www.aptologia.com/us/studies/household-size/11412>
+- [Household Size in ZIP Code 11414 (Howard Beach, NY): 26.1% Live Alone](household-size-11414.md) — source: <https://www.aptologia.com/us/studies/household-size/11414>
+- [Household Size in ZIP Code 11415 (Kew Gardens, NY): 37.8% Live Alone](household-size-11415.md) — source: <https://www.aptologia.com/us/studies/household-size/11415>
+- [Household Size in ZIP Code 11417 (Ozone Park, NY): 18.9% Live Alone](household-size-11417.md) — source: <https://www.aptologia.com/us/studies/household-size/11417>
+- [Household Size in ZIP Code 11419 (South Richmond Hill, NY): 14.9% Live Alone](household-size-11419.md) — source: <https://www.aptologia.com/us/studies/household-size/11419>
+- [Household Size in ZIP Code 11422 (Rosedale, NY): 19.5% Live Alone](household-size-11422.md) — source: <https://www.aptologia.com/us/studies/household-size/11422>
+- [Household Size in ZIP Code 11423 (Hollis, NY): 23.4% Live Alone](household-size-11423.md) — source: <https://www.aptologia.com/us/studies/household-size/11423>
+- [Household Size in ZIP Code 11426 (Bellerose, NY): 18.3% Live Alone](household-size-11426.md) — source: <https://www.aptologia.com/us/studies/household-size/11426>
+- [Household Size in ZIP Code 11428 (Queens Village, NY): 15.7% Live Alone](household-size-11428.md) — source: <https://www.aptologia.com/us/studies/household-size/11428>
+- [Household Size in ZIP Code 11429 (Queens Village, NY): 15.4% Live Alone](household-size-11429.md) — source: <https://www.aptologia.com/us/studies/household-size/11429>
+- [Household Size in ZIP Code 11432 (Jamaica, NY): 24.7% Live Alone](household-size-11432.md) — source: <https://www.aptologia.com/us/studies/household-size/11432>
+- [Household Size in ZIP Code 11434 (Jamaica, NY): 27.1% Live Alone](household-size-11434.md) — source: <https://www.aptologia.com/us/studies/household-size/11434>
+- [Household Size in ZIP Code 11435 (Jamaica, NY): 29.2% Live Alone](household-size-11435.md) — source: <https://www.aptologia.com/us/studies/household-size/11435>
+- [Household Size in ZIP Code 11436 (Jamaica, NY): 17.4% Live Alone](household-size-11436.md) — source: <https://www.aptologia.com/us/studies/household-size/11436>
+- [Household Size in ZIP Code 11507 (Albertson, NY): 12.0% Live Alone](household-size-11507.md) — source: <https://www.aptologia.com/us/studies/household-size/11507>
+- [Household Size in ZIP Code 11514 (Carle Place, NY): 23.6% Live Alone](household-size-11514.md) — source: <https://www.aptologia.com/us/studies/household-size/11514>
+- [Household Size in ZIP Code 11516 (Cedarhurst, NY): 25.7% Live Alone](household-size-11516.md) — source: <https://www.aptologia.com/us/studies/household-size/11516>
+- [Household Size in ZIP Code 11518 (East Rockaway, NY): 24.2% Live Alone](household-size-11518.md) — source: <https://www.aptologia.com/us/studies/household-size/11518>
+- [Household Size in ZIP Code 11530 (Garden City, NY): 20.1% Live Alone](household-size-11530.md) — source: <https://www.aptologia.com/us/studies/household-size/11530>
+- [Household Size in ZIP Code 11542 (Glen Cove, NY): 28.8% Live Alone](household-size-11542.md) — source: <https://www.aptologia.com/us/studies/household-size/11542>
+- [Household Size in ZIP Code 11550 (Hempstead, NY): 22.5% Live Alone](household-size-11550.md) — source: <https://www.aptologia.com/us/studies/household-size/11550>
+- [Household Size in ZIP Code 11552 (West Hempstead, NY): 15.8% Live Alone](household-size-11552.md) — source: <https://www.aptologia.com/us/studies/household-size/11552>
+- [Household Size in ZIP Code 11554 (East Meadow, NY): 19.2% Live Alone](household-size-11554.md) — source: <https://www.aptologia.com/us/studies/household-size/11554>
+- [Household Size in ZIP Code 11559 (Lawrence, NY): 25.6% Live Alone](household-size-11559.md) — source: <https://www.aptologia.com/us/studies/household-size/11559>
+- [Household Size in ZIP Code 11560 (Locust Valley, NY): 14.1% Live Alone](household-size-11560.md) — source: <https://www.aptologia.com/us/studies/household-size/11560>
+- [Household Size in ZIP Code 11561 (Long Beach, NY): 34.1% Live Alone](household-size-11561.md) — source: <https://www.aptologia.com/us/studies/household-size/11561>
+- [Household Size in ZIP Code 11565 (Malverne, NY): 18.1% Live Alone](household-size-11565.md) — source: <https://www.aptologia.com/us/studies/household-size/11565>
+- [Household Size in ZIP Code 11566 (Merrick, NY): 14.6% Live Alone](household-size-11566.md) — source: <https://www.aptologia.com/us/studies/household-size/11566>
+- [Household Size in ZIP Code 11570 (Rockville Centre, NY): 26.0% Live Alone](household-size-11570.md) — source: <https://www.aptologia.com/us/studies/household-size/11570>
+- [Household Size in ZIP Code 11575 (Roosevelt, NY): 11.7% Live Alone](household-size-11575.md) — source: <https://www.aptologia.com/us/studies/household-size/11575>
+- [Household Size in ZIP Code 11579 (Sea Cliff, NY): 20.2% Live Alone](household-size-11579.md) — source: <https://www.aptologia.com/us/studies/household-size/11579>
+- [Household Size in ZIP Code 11580 (Valley Stream, NY): 19.2% Live Alone](household-size-11580.md) — source: <https://www.aptologia.com/us/studies/household-size/11580>
+- [Household Size in ZIP Code 11581 (Valley Stream, NY): 14.8% Live Alone](household-size-11581.md) — source: <https://www.aptologia.com/us/studies/household-size/11581>
+- [Household Size in ZIP Code 11596 (Williston Park, NY): 13.2% Live Alone](household-size-11596.md) — source: <https://www.aptologia.com/us/studies/household-size/11596>
+- [Household Size in ZIP Code 11598 (Woodmere, NY): 13.9% Live Alone](household-size-11598.md) — source: <https://www.aptologia.com/us/studies/household-size/11598>
+- [Household Size in ZIP Code 11693 (Far Rockaway, NY): 33.5% Live Alone](household-size-11693.md) — source: <https://www.aptologia.com/us/studies/household-size/11693>
+- [Household Size in ZIP Code 11697 (Breezy Point, NY): 36.4% Live Alone](household-size-11697.md) — source: <https://www.aptologia.com/us/studies/household-size/11697>
+- [Household Size in ZIP Code 11703 (North Babylon, NY): 19.3% Live Alone](household-size-11703.md) — source: <https://www.aptologia.com/us/studies/household-size/11703>
+- [Household Size in ZIP Code 11704 (West Babylon, NY): 21.4% Live Alone](household-size-11704.md) — source: <https://www.aptologia.com/us/studies/household-size/11704>
+- [Household Size in ZIP Code 11705 (Bayport, NY): 13.3% Live Alone](household-size-11705.md) — source: <https://www.aptologia.com/us/studies/household-size/11705>
+- [Household Size in ZIP Code 11706 (Bay Shore, NY): 23.9% Live Alone](household-size-11706.md) — source: <https://www.aptologia.com/us/studies/household-size/11706>
+- [Household Size in ZIP Code 11710 (Bellmore, NY): 12.9% Live Alone](household-size-11710.md) — source: <https://www.aptologia.com/us/studies/household-size/11710>
+- [Household Size in ZIP Code 11713 (Bellport, NY): 23.6% Live Alone](household-size-11713.md) — source: <https://www.aptologia.com/us/studies/household-size/11713>
+- [Household Size in ZIP Code 11715 (Blue Point, NY): 29.3% Live Alone](household-size-11715.md) — source: <https://www.aptologia.com/us/studies/household-size/11715>
+- [Household Size in ZIP Code 11718 (Brightwaters, NY): 12.3% Live Alone](household-size-11718.md) — source: <https://www.aptologia.com/us/studies/household-size/11718>
+- [Household Size in ZIP Code 11721 (Centerport, NY): 19.1% Live Alone](household-size-11721.md) — source: <https://www.aptologia.com/us/studies/household-size/11721>
+- [Household Size in ZIP Code 11722 (Central Islip, NY): 19.9% Live Alone](household-size-11722.md) — source: <https://www.aptologia.com/us/studies/household-size/11722>
+- [Household Size in ZIP Code 11724 (Cold Spring Harbor, NY): 17.3% Live Alone](household-size-11724.md) — source: <https://www.aptologia.com/us/studies/household-size/11724>
+- [Household Size in ZIP Code 11726 (Copiague, NY): 17.5% Live Alone](household-size-11726.md) — source: <https://www.aptologia.com/us/studies/household-size/11726>
+- [Household Size in ZIP Code 11727 (Coram, NY): 31.1% Live Alone](household-size-11727.md) — source: <https://www.aptologia.com/us/studies/household-size/11727>
+- [Household Size in ZIP Code 11730 (East Islip, NY): 23.8% Live Alone](household-size-11730.md) — source: <https://www.aptologia.com/us/studies/household-size/11730>
+- [Household Size in ZIP Code 11732 (East Norwich, NY): 36.5% Live Alone](household-size-11732.md) — source: <https://www.aptologia.com/us/studies/household-size/11732>
+- [Household Size in ZIP Code 11738 (Farmingville, NY): 10.4% Live Alone](household-size-11738.md) — source: <https://www.aptologia.com/us/studies/household-size/11738>
+- [Household Size in ZIP Code 11740 (Greenlawn, NY): 28.2% Live Alone](household-size-11740.md) — source: <https://www.aptologia.com/us/studies/household-size/11740>
+- [Household Size in ZIP Code 11741 (Holbrook, NY): 20.1% Live Alone](household-size-11741.md) — source: <https://www.aptologia.com/us/studies/household-size/11741>
+- [Household Size in ZIP Code 11743 (Huntington, NY): 22.0% Live Alone](household-size-11743.md) — source: <https://www.aptologia.com/us/studies/household-size/11743>
+- [Household Size in ZIP Code 11746 (Huntington Station, NY): 17.4% Live Alone](household-size-11746.md) — source: <https://www.aptologia.com/us/studies/household-size/11746>
+- [Household Size in ZIP Code 11747 (Melville, NY): 27.8% Live Alone](household-size-11747.md) — source: <https://www.aptologia.com/us/studies/household-size/11747>
+- [Household Size in ZIP Code 11751 (Islip, NY): 26.6% Live Alone](household-size-11751.md) — source: <https://www.aptologia.com/us/studies/household-size/11751>
+- [Household Size in ZIP Code 11753 (Jericho, NY): 14.6% Live Alone](household-size-11753.md) — source: <https://www.aptologia.com/us/studies/household-size/11753>
+- [Household Size in ZIP Code 11756 (Levittown, NY): 13.7% Live Alone](household-size-11756.md) — source: <https://www.aptologia.com/us/studies/household-size/11756>
+- [Household Size in ZIP Code 11757 (Lindenhurst, NY): 17.9% Live Alone](household-size-11757.md) — source: <https://www.aptologia.com/us/studies/household-size/11757>
+- [Household Size in ZIP Code 11762 (Massapequa Park, NY): 14.1% Live Alone](household-size-11762.md) — source: <https://www.aptologia.com/us/studies/household-size/11762>
+- [Household Size in ZIP Code 11764 (Miller Place, NY): 22.6% Live Alone](household-size-11764.md) — source: <https://www.aptologia.com/us/studies/household-size/11764>
+- [Household Size in ZIP Code 11766 (Mount Sinai, NY): 19.6% Live Alone](household-size-11766.md) — source: <https://www.aptologia.com/us/studies/household-size/11766>
+- [Household Size in ZIP Code 11768 (Northport, NY): 21.0% Live Alone](household-size-11768.md) — source: <https://www.aptologia.com/us/studies/household-size/11768>
+- [Household Size in ZIP Code 11771 (Oyster Bay, NY): 24.4% Live Alone](household-size-11771.md) — source: <https://www.aptologia.com/us/studies/household-size/11771>
+- [Household Size in ZIP Code 11777 (Port Jefferson, NY): 29.7% Live Alone](household-size-11777.md) — source: <https://www.aptologia.com/us/studies/household-size/11777>
+- [Household Size in ZIP Code 11778 (Rocky Point, NY): 23.1% Live Alone](household-size-11778.md) — source: <https://www.aptologia.com/us/studies/household-size/11778>
+- [Household Size in ZIP Code 11779 (Ronkonkoma, NY): 25.9% Live Alone](household-size-11779.md) — source: <https://www.aptologia.com/us/studies/household-size/11779>
+- [Household Size in ZIP Code 11782 (Sayville, NY): 27.7% Live Alone](household-size-11782.md) — source: <https://www.aptologia.com/us/studies/household-size/11782>
+- [Household Size in ZIP Code 11783 (Seaford, NY): 12.4% Live Alone](household-size-11783.md) — source: <https://www.aptologia.com/us/studies/household-size/11783>
+- [Household Size in ZIP Code 11786 (Shoreham, NY): 15.6% Live Alone](household-size-11786.md) — source: <https://www.aptologia.com/us/studies/household-size/11786>
+- [Household Size in ZIP Code 11788 (Hauppauge, NY): 17.3% Live Alone](household-size-11788.md) — source: <https://www.aptologia.com/us/studies/household-size/11788>
+- [Household Size in ZIP Code 11791 (Syosset, NY): 14.1% Live Alone](household-size-11791.md) — source: <https://www.aptologia.com/us/studies/household-size/11791>
+- [Household Size in ZIP Code 11792 (Wading River, NY): 23.7% Live Alone](household-size-11792.md) — source: <https://www.aptologia.com/us/studies/household-size/11792>
+- [Household Size in ZIP Code 11793 (Wantagh, NY): 12.4% Live Alone](household-size-11793.md) — source: <https://www.aptologia.com/us/studies/household-size/11793>
+- [Household Size in ZIP Code 11796 (West Sayville, NY): 17.0% Live Alone](household-size-11796.md) — source: <https://www.aptologia.com/us/studies/household-size/11796>
+- [Household Size in ZIP Code 11797 (Woodbury, NY): 20.0% Live Alone](household-size-11797.md) — source: <https://www.aptologia.com/us/studies/household-size/11797>
+- [Household Size in ZIP Code 11803 (Plainview, NY): 15.9% Live Alone](household-size-11803.md) — source: <https://www.aptologia.com/us/studies/household-size/11803>
+- [Household Size in ZIP Code 11901 (Riverhead, NY): 28.7% Live Alone](household-size-11901.md) — source: <https://www.aptologia.com/us/studies/household-size/11901>
+- [Household Size in ZIP Code 11935 (Cutchogue, NY): 20.2% Live Alone](household-size-11935.md) — source: <https://www.aptologia.com/us/studies/household-size/11935>
+- [Household Size in ZIP Code 11937 (East Hampton, NY): 24.2% Live Alone](household-size-11937.md) — source: <https://www.aptologia.com/us/studies/household-size/11937>
+- [Household Size in ZIP Code 11939 (East Marion, NY): 31.4% Live Alone](household-size-11939.md) — source: <https://www.aptologia.com/us/studies/household-size/11939>
+- [Household Size in ZIP Code 11941 (Eastport, NY): 13.8% Live Alone](household-size-11941.md) — source: <https://www.aptologia.com/us/studies/household-size/11941>
+- [Household Size in ZIP Code 11942 (East Quogue, NY): 27.7% Live Alone](household-size-11942.md) — source: <https://www.aptologia.com/us/studies/household-size/11942>
+- [Household Size in ZIP Code 11946 (Hampton Bays, NY): 27.0% Live Alone](household-size-11946.md) — source: <https://www.aptologia.com/us/studies/household-size/11946>
+- [Household Size in ZIP Code 11950 (Mastic, NY): 12.6% Live Alone](household-size-11950.md) — source: <https://www.aptologia.com/us/studies/household-size/11950>
+- [Household Size in ZIP Code 11953 (Middle Island, NY): 32.3% Live Alone](household-size-11953.md) — source: <https://www.aptologia.com/us/studies/household-size/11953>
+- [Household Size in ZIP Code 11954 (Montauk, NY): 32.2% Live Alone](household-size-11954.md) — source: <https://www.aptologia.com/us/studies/household-size/11954>
+- [Household Size in ZIP Code 11955 (Moriches, NY): 38.5% Live Alone](household-size-11955.md) — source: <https://www.aptologia.com/us/studies/household-size/11955>
+- [Household Size in ZIP Code 11961 (Ridge, NY): 43.0% Live Alone](household-size-11961.md) — source: <https://www.aptologia.com/us/studies/household-size/11961>
+- [Household Size in ZIP Code 11963 (Sag Harbor, NY): 26.4% Live Alone](household-size-11963.md) — source: <https://www.aptologia.com/us/studies/household-size/11963>
+- [Household Size in ZIP Code 11967 (Shirley, NY): 16.4% Live Alone](household-size-11967.md) — source: <https://www.aptologia.com/us/studies/household-size/11967>
+- [Household Size in ZIP Code 11971 (Southold, NY): 20.8% Live Alone](household-size-11971.md) — source: <https://www.aptologia.com/us/studies/household-size/11971>
+- [Household Size in ZIP Code 11978 (Westhampton Beach, NY): 26.0% Live Alone](household-size-11978.md) — source: <https://www.aptologia.com/us/studies/household-size/11978>
+- [Household Size in ZIP Code 11980 (Yaphank, NY): 29.9% Live Alone](household-size-11980.md) — source: <https://www.aptologia.com/us/studies/household-size/11980>
+- [Household Size in ZIP Code 12009 (Altamont, NY): 26.8% Live Alone](household-size-12009.md) — source: <https://www.aptologia.com/us/studies/household-size/12009>
+- [Household Size in ZIP Code 12015 (Athens, NY): 30.0% Live Alone](household-size-12015.md) — source: <https://www.aptologia.com/us/studies/household-size/12015>
+- [Household Size in ZIP Code 12018 (Averill Park, NY): 19.1% Live Alone](household-size-12018.md) — source: <https://www.aptologia.com/us/studies/household-size/12018>
+- [Household Size in ZIP Code 12020 (Ballston Spa, NY): 26.5% Live Alone](household-size-12020.md) — source: <https://www.aptologia.com/us/studies/household-size/12020>
+- [Household Size in ZIP Code 12025 (Broadalbin, NY): 34.8% Live Alone](household-size-12025.md) — source: <https://www.aptologia.com/us/studies/household-size/12025>
+- [Household Size in ZIP Code 12033 (Castleton On Hudson, NY): 32.3% Live Alone](household-size-12033.md) — source: <https://www.aptologia.com/us/studies/household-size/12033>
+- [Household Size in ZIP Code 12037 (Chatham, NY): 31.8% Live Alone](household-size-12037.md) — source: <https://www.aptologia.com/us/studies/household-size/12037>
+- [Household Size in ZIP Code 12043 (Cobleskill, NY): 36.7% Live Alone](household-size-12043.md) — source: <https://www.aptologia.com/us/studies/household-size/12043>
+- [Household Size in ZIP Code 12051 (Coxsackie, NY): 31.8% Live Alone](household-size-12051.md) — source: <https://www.aptologia.com/us/studies/household-size/12051>
+- [Household Size in ZIP Code 12052 (Cropseyville, NY): 17.7% Live Alone](household-size-12052.md) — source: <https://www.aptologia.com/us/studies/household-size/12052>
+- [Household Size in ZIP Code 12054 (Delmar, NY): 28.6% Live Alone](household-size-12054.md) — source: <https://www.aptologia.com/us/studies/household-size/12054>
+- [Household Size in ZIP Code 12057 (Eagle Bridge, NY): 34.0% Live Alone](household-size-12057.md) — source: <https://www.aptologia.com/us/studies/household-size/12057>
+- [Household Size in ZIP Code 12060 (East Chatham, NY): 16.6% Live Alone](household-size-12060.md) — source: <https://www.aptologia.com/us/studies/household-size/12060>
+- [Household Size in ZIP Code 12061 (East Greenbush, NY): 28.9% Live Alone](household-size-12061.md) — source: <https://www.aptologia.com/us/studies/household-size/12061>
+- [Household Size in ZIP Code 12062 (East Nassau, NY): 29.6% Live Alone](household-size-12062.md) — source: <https://www.aptologia.com/us/studies/household-size/12062>
+- [Household Size in ZIP Code 12066 (Esperance, NY): 20.4% Live Alone](household-size-12066.md) — source: <https://www.aptologia.com/us/studies/household-size/12066>
+- [Household Size in ZIP Code 12068 (Fonda, NY): 34.3% Live Alone](household-size-12068.md) — source: <https://www.aptologia.com/us/studies/household-size/12068>
+- [Household Size in ZIP Code 12072 (Fultonville, NY): 24.1% Live Alone](household-size-12072.md) — source: <https://www.aptologia.com/us/studies/household-size/12072>
+- [Household Size in ZIP Code 12075 (Ghent, NY): 22.1% Live Alone](household-size-12075.md) — source: <https://www.aptologia.com/us/studies/household-size/12075>
+- [Household Size in ZIP Code 12078 (Gloversville, NY): 31.8% Live Alone](household-size-12078.md) — source: <https://www.aptologia.com/us/studies/household-size/12078>
+- [Household Size in ZIP Code 12083 (Greenville, NY): 30.1% Live Alone](household-size-12083.md) — source: <https://www.aptologia.com/us/studies/household-size/12083>
+- [Household Size in ZIP Code 12084 (Guilderland, NY): 28.1% Live Alone](household-size-12084.md) — source: <https://www.aptologia.com/us/studies/household-size/12084>
+- [Household Size in ZIP Code 12087 (Hannacroix, NY): 15.6% Live Alone](household-size-12087.md) — source: <https://www.aptologia.com/us/studies/household-size/12087>
+- [Household Size in ZIP Code 12090 (Hoosick Falls, NY): 27.8% Live Alone](household-size-12090.md) — source: <https://www.aptologia.com/us/studies/household-size/12090>
+- [Household Size in ZIP Code 12093 (Jefferson, NY): 31.3% Live Alone](household-size-12093.md) — source: <https://www.aptologia.com/us/studies/household-size/12093>
+- [Household Size in ZIP Code 12095 (Johnstown, NY): 32.4% Live Alone](household-size-12095.md) — source: <https://www.aptologia.com/us/studies/household-size/12095>
+- [Household Size in ZIP Code 12116 (Maryland, NY): 20.6% Live Alone](household-size-12116.md) — source: <https://www.aptologia.com/us/studies/household-size/12116>
+- [Household Size in ZIP Code 12117 (Mayfield, NY): 28.2% Live Alone](household-size-12117.md) — source: <https://www.aptologia.com/us/studies/household-size/12117>
+- [Household Size in ZIP Code 12118 (Mechanicville, NY): 33.7% Live Alone](household-size-12118.md) — source: <https://www.aptologia.com/us/studies/household-size/12118>
+- [Household Size in ZIP Code 12122 (Middleburgh, NY): 30.7% Live Alone](household-size-12122.md) — source: <https://www.aptologia.com/us/studies/household-size/12122>
+- [Household Size in ZIP Code 12123 (Nassau, NY): 33.4% Live Alone](household-size-12123.md) — source: <https://www.aptologia.com/us/studies/household-size/12123>
+- [Household Size in ZIP Code 12137 (Pattersonville, NY): 19.1% Live Alone](household-size-12137.md) — source: <https://www.aptologia.com/us/studies/household-size/12137>
+- [Household Size in ZIP Code 12140 (Poestenkill, NY): 16.3% Live Alone](household-size-12140.md) — source: <https://www.aptologia.com/us/studies/household-size/12140>
+- [Household Size in ZIP Code 12148 (Rexford, NY): 25.3% Live Alone](household-size-12148.md) — source: <https://www.aptologia.com/us/studies/household-size/12148>
+- [Household Size in ZIP Code 12149 (Richmondville, NY): 40.4% Live Alone](household-size-12149.md) — source: <https://www.aptologia.com/us/studies/household-size/12149>
+- [Household Size in ZIP Code 12154 (Schaghticoke, NY): 18.6% Live Alone](household-size-12154.md) — source: <https://www.aptologia.com/us/studies/household-size/12154>
+- [Household Size in ZIP Code 12157 (Schoharie, NY): 27.4% Live Alone](household-size-12157.md) — source: <https://www.aptologia.com/us/studies/household-size/12157>
+- [Household Size in ZIP Code 12158 (Selkirk, NY): 30.3% Live Alone](household-size-12158.md) — source: <https://www.aptologia.com/us/studies/household-size/12158>
+- [Household Size in ZIP Code 12166 (Sprakers, NY): 19.2% Live Alone](household-size-12166.md) — source: <https://www.aptologia.com/us/studies/household-size/12166>
+- [Household Size in ZIP Code 12168 (Stephentown, NY): 22.7% Live Alone](household-size-12168.md) — source: <https://www.aptologia.com/us/studies/household-size/12168>
+- [Household Size in ZIP Code 12180 (Troy, NY): 38.8% Live Alone](household-size-12180.md) — source: <https://www.aptologia.com/us/studies/household-size/12180>
+- [Household Size in ZIP Code 12182 (Troy, NY): 39.6% Live Alone](household-size-12182.md) — source: <https://www.aptologia.com/us/studies/household-size/12182>
+- [Household Size in ZIP Code 12183 (Troy, NY): 49.5% Live Alone](household-size-12183.md) — source: <https://www.aptologia.com/us/studies/household-size/12183>
+- [Household Size in ZIP Code 12185 (Valley Falls, NY): 29.6% Live Alone](household-size-12185.md) — source: <https://www.aptologia.com/us/studies/household-size/12185>
+- [Household Size in ZIP Code 12186 (Voorheesville, NY): 22.5% Live Alone](household-size-12186.md) — source: <https://www.aptologia.com/us/studies/household-size/12186>
+- [Household Size in ZIP Code 12189 (Watervliet, NY): 44.9% Live Alone](household-size-12189.md) — source: <https://www.aptologia.com/us/studies/household-size/12189>
+- [Household Size in ZIP Code 12196 (West Sand Lake, NY): 9.0% Live Alone](household-size-12196.md) — source: <https://www.aptologia.com/us/studies/household-size/12196>
+- [Household Size in ZIP Code 12202 (Albany, NY): 39.7% Live Alone](household-size-12202.md) — source: <https://www.aptologia.com/us/studies/household-size/12202>
+- [Household Size in ZIP Code 12203 (Albany, NY): 41.6% Live Alone](household-size-12203.md) — source: <https://www.aptologia.com/us/studies/household-size/12203>
+- [Household Size in ZIP Code 12204 (Albany, NY): 42.4% Live Alone](household-size-12204.md) — source: <https://www.aptologia.com/us/studies/household-size/12204>
+- [Household Size in ZIP Code 12206 (Albany, NY): 44.7% Live Alone](household-size-12206.md) — source: <https://www.aptologia.com/us/studies/household-size/12206>
+- [Household Size in ZIP Code 12207 (Albany, NY): 71.0% Live Alone](household-size-12207.md) — source: <https://www.aptologia.com/us/studies/household-size/12207>
+- [Household Size in ZIP Code 12209 (Albany, NY): 28.5% Live Alone](household-size-12209.md) — source: <https://www.aptologia.com/us/studies/household-size/12209>
+- [Household Size in ZIP Code 12211 (Albany, NY): 24.0% Live Alone](household-size-12211.md) — source: <https://www.aptologia.com/us/studies/household-size/12211>
+- [Household Size in ZIP Code 12304 (Schenectady, NY): 34.1% Live Alone](household-size-12304.md) — source: <https://www.aptologia.com/us/studies/household-size/12304>
+- [Household Size in ZIP Code 12305 (Schenectady, NY): 62.0% Live Alone](household-size-12305.md) — source: <https://www.aptologia.com/us/studies/household-size/12305>
+- [Household Size in ZIP Code 12306 (Schenectady, NY): 32.3% Live Alone](household-size-12306.md) — source: <https://www.aptologia.com/us/studies/household-size/12306>
+- [Household Size in ZIP Code 12308 (Schenectady, NY): 36.1% Live Alone](household-size-12308.md) — source: <https://www.aptologia.com/us/studies/household-size/12308>
+- [Household Size in ZIP Code 12309 (Schenectady, NY): 24.0% Live Alone](household-size-12309.md) — source: <https://www.aptologia.com/us/studies/household-size/12309>
+- [Household Size in ZIP Code 12404 (Accord, NY): 30.1% Live Alone](household-size-12404.md) — source: <https://www.aptologia.com/us/studies/household-size/12404>
+- [Household Size in ZIP Code 12414 (Catskill, NY): 34.0% Live Alone](household-size-12414.md) — source: <https://www.aptologia.com/us/studies/household-size/12414>
+- [Household Size in ZIP Code 12431 (Freehold, NY): 12.4% Live Alone](household-size-12431.md) — source: <https://www.aptologia.com/us/studies/household-size/12431>
+- [Household Size in ZIP Code 12440 (High Falls, NY): 23.4% Live Alone](household-size-12440.md) — source: <https://www.aptologia.com/us/studies/household-size/12440>
+- [Household Size in ZIP Code 12443 (Hurley, NY): 26.0% Live Alone](household-size-12443.md) — source: <https://www.aptologia.com/us/studies/household-size/12443>
+- [Household Size in ZIP Code 12449 (Lake Katrine, NY): 29.5% Live Alone](household-size-12449.md) — source: <https://www.aptologia.com/us/studies/household-size/12449>
+- [Household Size in ZIP Code 12455 (Margaretville, NY): 40.8% Live Alone](household-size-12455.md) — source: <https://www.aptologia.com/us/studies/household-size/12455>
+- [Household Size in ZIP Code 12458 (Napanoch, NY): 34.1% Live Alone](household-size-12458.md) — source: <https://www.aptologia.com/us/studies/household-size/12458>
+- [Household Size in ZIP Code 12463 (Palenville, NY): 50.2% Live Alone](household-size-12463.md) — source: <https://www.aptologia.com/us/studies/household-size/12463>
+- [Household Size in ZIP Code 12468 (Prattsville, NY): 38.7% Live Alone](household-size-12468.md) — source: <https://www.aptologia.com/us/studies/household-size/12468>
+- [Household Size in ZIP Code 12472 (Rosendale, NY): 47.7% Live Alone](household-size-12472.md) — source: <https://www.aptologia.com/us/studies/household-size/12472>
+- [Household Size in ZIP Code 12477 (Saugerties, NY): 36.8% Live Alone](household-size-12477.md) — source: <https://www.aptologia.com/us/studies/household-size/12477>
+- [Household Size in ZIP Code 12484 (Stone Ridge, NY): 17.1% Live Alone](household-size-12484.md) — source: <https://www.aptologia.com/us/studies/household-size/12484>
+- [Household Size in ZIP Code 12486 (Tillson, NY): 40.9% Live Alone](household-size-12486.md) — source: <https://www.aptologia.com/us/studies/household-size/12486>
+- [Household Size in ZIP Code 12491 (West Hurley, NY): 38.0% Live Alone](household-size-12491.md) — source: <https://www.aptologia.com/us/studies/household-size/12491>
+- [Household Size in ZIP Code 12498 (Woodstock, NY): 41.8% Live Alone](household-size-12498.md) — source: <https://www.aptologia.com/us/studies/household-size/12498>
+- [Household Size in ZIP Code 12514 (Clinton Corners, NY): 20.8% Live Alone](household-size-12514.md) — source: <https://www.aptologia.com/us/studies/household-size/12514>
+- [Household Size in ZIP Code 12515 (Clintondale, NY): 15.5% Live Alone](household-size-12515.md) — source: <https://www.aptologia.com/us/studies/household-size/12515>
+- [Household Size in ZIP Code 12516 (Copake, NY): 22.0% Live Alone](household-size-12516.md) — source: <https://www.aptologia.com/us/studies/household-size/12516>
+- [Household Size in ZIP Code 12520 (Cornwall On Hudson, NY): 24.3% Live Alone](household-size-12520.md) — source: <https://www.aptologia.com/us/studies/household-size/12520>
+- [Household Size in ZIP Code 12521 (Craryville, NY): 18.9% Live Alone](household-size-12521.md) — source: <https://www.aptologia.com/us/studies/household-size/12521>
+- [Household Size in ZIP Code 12523 (Elizaville, NY): 31.0% Live Alone](household-size-12523.md) — source: <https://www.aptologia.com/us/studies/household-size/12523>
+- [Household Size in ZIP Code 12525 (Gardiner, NY): 41.3% Live Alone](household-size-12525.md) — source: <https://www.aptologia.com/us/studies/household-size/12525>
+- [Household Size in ZIP Code 12529 (Hillsdale, NY): 34.8% Live Alone](household-size-12529.md) — source: <https://www.aptologia.com/us/studies/household-size/12529>
+- [Household Size in ZIP Code 12531 (Holmes, NY): 23.6% Live Alone](household-size-12531.md) — source: <https://www.aptologia.com/us/studies/household-size/12531>
+- [Household Size in ZIP Code 12533 (Hopewell Junction, NY): 14.0% Live Alone](household-size-12533.md) — source: <https://www.aptologia.com/us/studies/household-size/12533>
+- [Household Size in ZIP Code 12538 (Hyde Park, NY): 32.2% Live Alone](household-size-12538.md) — source: <https://www.aptologia.com/us/studies/household-size/12538>
+- [Household Size in ZIP Code 12540 (Lagrangeville, NY): 16.3% Live Alone](household-size-12540.md) — source: <https://www.aptologia.com/us/studies/household-size/12540>
+- [Household Size in ZIP Code 12543 (Maybrook, NY): 40.0% Live Alone](household-size-12543.md) — source: <https://www.aptologia.com/us/studies/household-size/12543>
+- [Household Size in ZIP Code 12546 (Millerton, NY): 32.5% Live Alone](household-size-12546.md) — source: <https://www.aptologia.com/us/studies/household-size/12546>
+- [Household Size in ZIP Code 12553 (New Windsor, NY): 29.8% Live Alone](household-size-12553.md) — source: <https://www.aptologia.com/us/studies/household-size/12553>
+- [Household Size in ZIP Code 12561 (New Paltz, NY): 36.4% Live Alone](household-size-12561.md) — source: <https://www.aptologia.com/us/studies/household-size/12561>
+- [Household Size in ZIP Code 12563 (Patterson, NY): 22.9% Live Alone](household-size-12563.md) — source: <https://www.aptologia.com/us/studies/household-size/12563>
+- [Household Size in ZIP Code 12565 (Philmont, NY): 34.2% Live Alone](household-size-12565.md) — source: <https://www.aptologia.com/us/studies/household-size/12565>
+- [Household Size in ZIP Code 12566 (Pine Bush, NY): 21.9% Live Alone](household-size-12566.md) — source: <https://www.aptologia.com/us/studies/household-size/12566>
+- [Household Size in ZIP Code 12569 (Pleasant Valley, NY): 30.0% Live Alone](household-size-12569.md) — source: <https://www.aptologia.com/us/studies/household-size/12569>
+- [Household Size in ZIP Code 12571 (Red Hook, NY): 28.5% Live Alone](household-size-12571.md) — source: <https://www.aptologia.com/us/studies/household-size/12571>
+- [Household Size in ZIP Code 12577 (Salisbury Mills, NY): 18.7% Live Alone](household-size-12577.md) — source: <https://www.aptologia.com/us/studies/household-size/12577>
+- [Household Size in ZIP Code 12578 (Salt Point, NY): 26.2% Live Alone](household-size-12578.md) — source: <https://www.aptologia.com/us/studies/household-size/12578>
+- [Household Size in ZIP Code 12580 (Staatsburg, NY): 26.8% Live Alone](household-size-12580.md) — source: <https://www.aptologia.com/us/studies/household-size/12580>
+- [Household Size in ZIP Code 12582 (Stormville, NY): 9.3% Live Alone](household-size-12582.md) — source: <https://www.aptologia.com/us/studies/household-size/12582>
+- [Household Size in ZIP Code 12583 (Tivoli, NY): 31.3% Live Alone](household-size-12583.md) — source: <https://www.aptologia.com/us/studies/household-size/12583>
+- [Household Size in ZIP Code 12589 (Wallkill, NY): 20.8% Live Alone](household-size-12589.md) — source: <https://www.aptologia.com/us/studies/household-size/12589>
+- [Household Size in ZIP Code 12594 (Wingdale, NY): 23.0% Live Alone](household-size-12594.md) — source: <https://www.aptologia.com/us/studies/household-size/12594>
+- [Household Size in ZIP Code 12701 (Monticello, NY): 39.3% Live Alone](household-size-12701.md) — source: <https://www.aptologia.com/us/studies/household-size/12701>
+- [Household Size in ZIP Code 12719 (Barryville, NY): 40.0% Live Alone](household-size-12719.md) — source: <https://www.aptologia.com/us/studies/household-size/12719>
+- [Household Size in ZIP Code 12721 (Bloomingburg, NY): 23.6% Live Alone](household-size-12721.md) — source: <https://www.aptologia.com/us/studies/household-size/12721>
+- [Household Size in ZIP Code 12726 (Cochecton, NY): 39.8% Live Alone](household-size-12726.md) — source: <https://www.aptologia.com/us/studies/household-size/12726>
+- [Household Size in ZIP Code 12729 (Cuddebackville, NY): 30.8% Live Alone](household-size-12729.md) — source: <https://www.aptologia.com/us/studies/household-size/12729>
+- [Household Size in ZIP Code 12740 (Grahamsville, NY): 38.7% Live Alone](household-size-12740.md) — source: <https://www.aptologia.com/us/studies/household-size/12740>
+- [Household Size in ZIP Code 12748 (Jeffersonville, NY): 34.2% Live Alone](household-size-12748.md) — source: <https://www.aptologia.com/us/studies/household-size/12748>
+- [Household Size in ZIP Code 12759 (Loch Sheldrake, NY): 17.6% Live Alone](household-size-12759.md) — source: <https://www.aptologia.com/us/studies/household-size/12759>
+- [Household Size in ZIP Code 12764 (Narrowsburg, NY): 31.5% Live Alone](household-size-12764.md) — source: <https://www.aptologia.com/us/studies/household-size/12764>
+- [Household Size in ZIP Code 12771 (Port Jervis, NY): 36.7% Live Alone](household-size-12771.md) — source: <https://www.aptologia.com/us/studies/household-size/12771>
+- [Household Size in ZIP Code 12776 (Roscoe, NY): 26.8% Live Alone](household-size-12776.md) — source: <https://www.aptologia.com/us/studies/household-size/12776>
+- [Household Size in ZIP Code 12779 (South Fallsburg, NY): 33.9% Live Alone](household-size-12779.md) — source: <https://www.aptologia.com/us/studies/household-size/12779>
+- [Household Size in ZIP Code 12783 (Swan Lake, NY): 49.1% Live Alone](household-size-12783.md) — source: <https://www.aptologia.com/us/studies/household-size/12783>
+- [Household Size in ZIP Code 12789 (Woodridge, NY): 33.7% Live Alone](household-size-12789.md) — source: <https://www.aptologia.com/us/studies/household-size/12789>
+- [Household Size in ZIP Code 12803 (South Glens Falls, NY): 28.0% Live Alone](household-size-12803.md) — source: <https://www.aptologia.com/us/studies/household-size/12803>
+- [Household Size in ZIP Code 12804 (Queensbury, NY): 28.8% Live Alone](household-size-12804.md) — source: <https://www.aptologia.com/us/studies/household-size/12804>
+- [Household Size in ZIP Code 12809 (Argyle, NY): 21.5% Live Alone](household-size-12809.md) — source: <https://www.aptologia.com/us/studies/household-size/12809>
+- [Household Size in ZIP Code 12815 (Brant Lake, NY): 28.5% Live Alone](household-size-12815.md) — source: <https://www.aptologia.com/us/studies/household-size/12815>
+- [Household Size in ZIP Code 12816 (Cambridge, NY): 32.0% Live Alone](household-size-12816.md) — source: <https://www.aptologia.com/us/studies/household-size/12816>
+- [Household Size in ZIP Code 12822 (Corinth, NY): 25.7% Live Alone](household-size-12822.md) — source: <https://www.aptologia.com/us/studies/household-size/12822>
+- [Household Size in ZIP Code 12828 (Fort Edward, NY): 26.7% Live Alone](household-size-12828.md) — source: <https://www.aptologia.com/us/studies/household-size/12828>
+- [Household Size in ZIP Code 12833 (Greenfield Center, NY): 20.6% Live Alone](household-size-12833.md) — source: <https://www.aptologia.com/us/studies/household-size/12833>
+- [Household Size in ZIP Code 12834 (Greenwich, NY): 32.9% Live Alone](household-size-12834.md) — source: <https://www.aptologia.com/us/studies/household-size/12834>
+- [Household Size in ZIP Code 12835 (Hadley, NY): 27.6% Live Alone](household-size-12835.md) — source: <https://www.aptologia.com/us/studies/household-size/12835>
+- [Household Size in ZIP Code 12842 (Indian Lake, NY): 42.2% Live Alone](household-size-12842.md) — source: <https://www.aptologia.com/us/studies/household-size/12842>
+- [Household Size in ZIP Code 12845 (Lake George, NY): 26.7% Live Alone](household-size-12845.md) — source: <https://www.aptologia.com/us/studies/household-size/12845>
+- [Household Size in ZIP Code 12850 (Middle Grove, NY): 28.2% Live Alone](household-size-12850.md) — source: <https://www.aptologia.com/us/studies/household-size/12850>
+- [Household Size in ZIP Code 12859 (Porter Corners, NY): 27.1% Live Alone](household-size-12859.md) — source: <https://www.aptologia.com/us/studies/household-size/12859>
+- [Household Size in ZIP Code 12870 (Schroon Lake, NY): 25.0% Live Alone](household-size-12870.md) — source: <https://www.aptologia.com/us/studies/household-size/12870>
+- [Household Size in ZIP Code 12871 (Schuylerville, NY): 27.3% Live Alone](household-size-12871.md) — source: <https://www.aptologia.com/us/studies/household-size/12871>
+- [Household Size in ZIP Code 12883 (Ticonderoga, NY): 30.5% Live Alone](household-size-12883.md) — source: <https://www.aptologia.com/us/studies/household-size/12883>
+- [Household Size in ZIP Code 12887 (Whitehall, NY): 25.1% Live Alone](household-size-12887.md) — source: <https://www.aptologia.com/us/studies/household-size/12887>
+- [Household Size in ZIP Code 12901 (Plattsburgh, NY): 35.6% Live Alone](household-size-12901.md) — source: <https://www.aptologia.com/us/studies/household-size/12901>
+- [Household Size in ZIP Code 12910 (Altona, NY): 21.7% Live Alone](household-size-12910.md) — source: <https://www.aptologia.com/us/studies/household-size/12910>
+- [Household Size in ZIP Code 12916 (Brushton, NY): 21.5% Live Alone](household-size-12916.md) — source: <https://www.aptologia.com/us/studies/household-size/12916>
+- [Household Size in ZIP Code 12920 (Chateaugay, NY): 22.6% Live Alone](household-size-12920.md) — source: <https://www.aptologia.com/us/studies/household-size/12920>
+- [Household Size in ZIP Code 12921 (Chazy, NY): 20.9% Live Alone](household-size-12921.md) — source: <https://www.aptologia.com/us/studies/household-size/12921>
+- [Household Size in ZIP Code 12926 (Constable, NY): 28.5% Live Alone](household-size-12926.md) — source: <https://www.aptologia.com/us/studies/household-size/12926>
+- [Household Size in ZIP Code 12932 (Elizabethtown, NY): 41.7% Live Alone](household-size-12932.md) — source: <https://www.aptologia.com/us/studies/household-size/12932>
+- [Household Size in ZIP Code 12935 (Ellenburg Depot, NY): 33.5% Live Alone](household-size-12935.md) — source: <https://www.aptologia.com/us/studies/household-size/12935>
+- [Household Size in ZIP Code 12941 (Jay, NY): 32.6% Live Alone](household-size-12941.md) — source: <https://www.aptologia.com/us/studies/household-size/12941>
+- [Household Size in ZIP Code 12946 (Lake Placid, NY): 46.1% Live Alone](household-size-12946.md) — source: <https://www.aptologia.com/us/studies/household-size/12946>
+- [Household Size in ZIP Code 12958 (Mooers, NY): 24.7% Live Alone](household-size-12958.md) — source: <https://www.aptologia.com/us/studies/household-size/12958>
+- [Household Size in ZIP Code 12959 (Mooers Forks, NY): 36.0% Live Alone](household-size-12959.md) — source: <https://www.aptologia.com/us/studies/household-size/12959>
+- [Household Size in ZIP Code 12960 (Moriah, NY): 16.4% Live Alone](household-size-12960.md) — source: <https://www.aptologia.com/us/studies/household-size/12960>
+- [Household Size in ZIP Code 12966 (North Bangor, NY): 26.9% Live Alone](household-size-12966.md) — source: <https://www.aptologia.com/us/studies/household-size/12966>
+- [Household Size in ZIP Code 12972 (Peru, NY): 15.2% Live Alone](household-size-12972.md) — source: <https://www.aptologia.com/us/studies/household-size/12972>
+- [Household Size in ZIP Code 12979 (Rouses Point, NY): 42.8% Live Alone](household-size-12979.md) — source: <https://www.aptologia.com/us/studies/household-size/12979>
+- [Household Size in ZIP Code 12981 (Saranac, NY): 23.3% Live Alone](household-size-12981.md) — source: <https://www.aptologia.com/us/studies/household-size/12981>
+- [Household Size in ZIP Code 12989 (Vermontville, NY): 26.2% Live Alone](household-size-12989.md) — source: <https://www.aptologia.com/us/studies/household-size/12989>
+- [Household Size in ZIP Code 12992 (West Chazy, NY): 21.5% Live Alone](household-size-12992.md) — source: <https://www.aptologia.com/us/studies/household-size/12992>
+- [Household Size in ZIP Code 12993 (Westport, NY): 37.2% Live Alone](household-size-12993.md) — source: <https://www.aptologia.com/us/studies/household-size/12993>
+- [Household Size in ZIP Code 12997 (Wilmington, NY): 21.2% Live Alone](household-size-12997.md) — source: <https://www.aptologia.com/us/studies/household-size/12997>
+- [Household Size in ZIP Code 13021 (Auburn, NY): 36.9% Live Alone](household-size-13021.md) — source: <https://www.aptologia.com/us/studies/household-size/13021>
+- [Household Size in ZIP Code 13027 (Baldwinsville, NY): 30.6% Live Alone](household-size-13027.md) — source: <https://www.aptologia.com/us/studies/household-size/13027>
+- [Household Size in ZIP Code 13030 (Bridgeport, NY): 21.3% Live Alone](household-size-13030.md) — source: <https://www.aptologia.com/us/studies/household-size/13030>
+- [Household Size in ZIP Code 13033 (Cato, NY): 15.7% Live Alone](household-size-13033.md) — source: <https://www.aptologia.com/us/studies/household-size/13033>
+- [Household Size in ZIP Code 13034 (Cayuga, NY): 22.5% Live Alone](household-size-13034.md) — source: <https://www.aptologia.com/us/studies/household-size/13034>
+- [Household Size in ZIP Code 13035 (Cazenovia, NY): 25.7% Live Alone](household-size-13035.md) — source: <https://www.aptologia.com/us/studies/household-size/13035>
+- [Household Size in ZIP Code 13037 (Chittenango, NY): 25.5% Live Alone](household-size-13037.md) — source: <https://www.aptologia.com/us/studies/household-size/13037>
+- [Household Size in ZIP Code 13039 (Cicero, NY): 25.7% Live Alone](household-size-13039.md) — source: <https://www.aptologia.com/us/studies/household-size/13039>
+- [Household Size in ZIP Code 13041 (Clay, NY): 18.2% Live Alone](household-size-13041.md) — source: <https://www.aptologia.com/us/studies/household-size/13041>
+- [Household Size in ZIP Code 13044 (Constantia, NY): 15.5% Live Alone](household-size-13044.md) — source: <https://www.aptologia.com/us/studies/household-size/13044>
+- [Household Size in ZIP Code 13053 (Dryden, NY): 28.7% Live Alone](household-size-13053.md) — source: <https://www.aptologia.com/us/studies/household-size/13053>
+- [Household Size in ZIP Code 13057 (East Syracuse, NY): 34.4% Live Alone](household-size-13057.md) — source: <https://www.aptologia.com/us/studies/household-size/13057>
+- [Household Size in ZIP Code 13060 (Elbridge, NY): 29.8% Live Alone](household-size-13060.md) — source: <https://www.aptologia.com/us/studies/household-size/13060>
+- [Household Size in ZIP Code 13066 (Fayetteville, NY): 29.9% Live Alone](household-size-13066.md) — source: <https://www.aptologia.com/us/studies/household-size/13066>
+- [Household Size in ZIP Code 13068 (Freeville, NY): 28.8% Live Alone](household-size-13068.md) — source: <https://www.aptologia.com/us/studies/household-size/13068>
+- [Household Size in ZIP Code 13073 (Groton, NY): 26.1% Live Alone](household-size-13073.md) — source: <https://www.aptologia.com/us/studies/household-size/13073>
+- [Household Size in ZIP Code 13076 (Hastings, NY): 14.4% Live Alone](household-size-13076.md) — source: <https://www.aptologia.com/us/studies/household-size/13076>
+- [Household Size in ZIP Code 13080 (Jordan, NY): 24.9% Live Alone](household-size-13080.md) — source: <https://www.aptologia.com/us/studies/household-size/13080>
+- [Household Size in ZIP Code 13081 (King Ferry, NY): 27.4% Live Alone](household-size-13081.md) — source: <https://www.aptologia.com/us/studies/household-size/13081>
+- [Household Size in ZIP Code 13082 (Kirkville, NY): 21.5% Live Alone](household-size-13082.md) — source: <https://www.aptologia.com/us/studies/household-size/13082>
+- [Household Size in ZIP Code 13084 (La Fayette, NY): 14.6% Live Alone](household-size-13084.md) — source: <https://www.aptologia.com/us/studies/household-size/13084>
+- [Household Size in ZIP Code 13088 (Liverpool, NY): 43.1% Live Alone](household-size-13088.md) — source: <https://www.aptologia.com/us/studies/household-size/13088>
+- [Household Size in ZIP Code 13092 (Locke, NY): 21.4% Live Alone](household-size-13092.md) — source: <https://www.aptologia.com/us/studies/household-size/13092>
+- [Household Size in ZIP Code 13104 (Manlius, NY): 24.7% Live Alone](household-size-13104.md) — source: <https://www.aptologia.com/us/studies/household-size/13104>
+- [Household Size in ZIP Code 13111 (Martville, NY): 26.0% Live Alone](household-size-13111.md) — source: <https://www.aptologia.com/us/studies/household-size/13111>
+- [Household Size in ZIP Code 13112 (Memphis, NY): 16.2% Live Alone](household-size-13112.md) — source: <https://www.aptologia.com/us/studies/household-size/13112>
+- [Household Size in ZIP Code 13114 (Mexico, NY): 25.7% Live Alone](household-size-13114.md) — source: <https://www.aptologia.com/us/studies/household-size/13114>
+- [Household Size in ZIP Code 13118 (Moravia, NY): 30.4% Live Alone](household-size-13118.md) — source: <https://www.aptologia.com/us/studies/household-size/13118>
+- [Household Size in ZIP Code 13120 (Nedrow, NY): 32.3% Live Alone](household-size-13120.md) — source: <https://www.aptologia.com/us/studies/household-size/13120>
+- [Household Size in ZIP Code 13126 (Oswego, NY): 30.2% Live Alone](household-size-13126.md) — source: <https://www.aptologia.com/us/studies/household-size/13126>
+- [Household Size in ZIP Code 13132 (Pennellville, NY): 38.4% Live Alone](household-size-13132.md) — source: <https://www.aptologia.com/us/studies/household-size/13132>
+- [Household Size in ZIP Code 13142 (Pulaski, NY): 25.9% Live Alone](household-size-13142.md) — source: <https://www.aptologia.com/us/studies/household-size/13142>
+- [Household Size in ZIP Code 13143 (Red Creek, NY): 20.1% Live Alone](household-size-13143.md) — source: <https://www.aptologia.com/us/studies/household-size/13143>
+- [Household Size in ZIP Code 13145 (Sandy Creek, NY): 27.0% Live Alone](household-size-13145.md) — source: <https://www.aptologia.com/us/studies/household-size/13145>
+- [Household Size in ZIP Code 13148 (Seneca Falls, NY): 38.8% Live Alone](household-size-13148.md) — source: <https://www.aptologia.com/us/studies/household-size/13148>
+- [Household Size in ZIP Code 13152 (Skaneateles, NY): 28.5% Live Alone](household-size-13152.md) — source: <https://www.aptologia.com/us/studies/household-size/13152>
+- [Household Size in ZIP Code 13159 (Tully, NY): 23.0% Live Alone](household-size-13159.md) — source: <https://www.aptologia.com/us/studies/household-size/13159>
+- [Household Size in ZIP Code 13164 (Warners, NY): 21.6% Live Alone](household-size-13164.md) — source: <https://www.aptologia.com/us/studies/household-size/13164>
+- [Household Size in ZIP Code 13167 (West Monroe, NY): 20.5% Live Alone](household-size-13167.md) — source: <https://www.aptologia.com/us/studies/household-size/13167>
+- [Household Size in ZIP Code 13202 (Syracuse, NY): 53.2% Live Alone](household-size-13202.md) — source: <https://www.aptologia.com/us/studies/household-size/13202>
+- [Household Size in ZIP Code 13203 (Syracuse, NY): 49.3% Live Alone](household-size-13203.md) — source: <https://www.aptologia.com/us/studies/household-size/13203>
+- [Household Size in ZIP Code 13205 (Syracuse, NY): 40.7% Live Alone](household-size-13205.md) — source: <https://www.aptologia.com/us/studies/household-size/13205>
+- [Household Size in ZIP Code 13206 (Syracuse, NY): 40.8% Live Alone](household-size-13206.md) — source: <https://www.aptologia.com/us/studies/household-size/13206>
+- [Household Size in ZIP Code 13208 (Syracuse, NY): 36.6% Live Alone](household-size-13208.md) — source: <https://www.aptologia.com/us/studies/household-size/13208>
+- [Household Size in ZIP Code 13210 (Syracuse, NY): 47.4% Live Alone](household-size-13210.md) — source: <https://www.aptologia.com/us/studies/household-size/13210>
+- [Household Size in ZIP Code 13214 (Syracuse, NY): 35.0% Live Alone](household-size-13214.md) — source: <https://www.aptologia.com/us/studies/household-size/13214>
+- [Household Size in ZIP Code 13215 (Syracuse, NY): 29.9% Live Alone](household-size-13215.md) — source: <https://www.aptologia.com/us/studies/household-size/13215>
+- [Household Size in ZIP Code 13219 (Syracuse, NY): 30.1% Live Alone](household-size-13219.md) — source: <https://www.aptologia.com/us/studies/household-size/13219>
+- [Household Size in ZIP Code 13302 (Altmar, NY): 34.9% Live Alone](household-size-13302.md) — source: <https://www.aptologia.com/us/studies/household-size/13302>
+- [Household Size in ZIP Code 13303 (Ava, NY): 12.4% Live Alone](household-size-13303.md) — source: <https://www.aptologia.com/us/studies/household-size/13303>
+- [Household Size in ZIP Code 13308 (Blossvale, NY): 16.4% Live Alone](household-size-13308.md) — source: <https://www.aptologia.com/us/studies/household-size/13308>
+- [Household Size in ZIP Code 13316 (Camden, NY): 38.9% Live Alone](household-size-13316.md) — source: <https://www.aptologia.com/us/studies/household-size/13316>
+- [Household Size in ZIP Code 13323 (Clinton, NY): 38.8% Live Alone](household-size-13323.md) — source: <https://www.aptologia.com/us/studies/household-size/13323>
+- [Household Size in ZIP Code 13324 (Cold Brook, NY): 24.2% Live Alone](household-size-13324.md) — source: <https://www.aptologia.com/us/studies/household-size/13324>
+- [Household Size in ZIP Code 13326 (Cooperstown, NY): 37.7% Live Alone](household-size-13326.md) — source: <https://www.aptologia.com/us/studies/household-size/13326>
+- [Household Size in ZIP Code 13328 (Deansboro, NY): 21.4% Live Alone](household-size-13328.md) — source: <https://www.aptologia.com/us/studies/household-size/13328>
+- [Household Size in ZIP Code 13329 (Dolgeville, NY): 29.5% Live Alone](household-size-13329.md) — source: <https://www.aptologia.com/us/studies/household-size/13329>
+- [Household Size in ZIP Code 13335 (Edmeston, NY): 30.2% Live Alone](household-size-13335.md) — source: <https://www.aptologia.com/us/studies/household-size/13335>
+- [Household Size in ZIP Code 13339 (Fort Plain, NY): 32.5% Live Alone](household-size-13339.md) — source: <https://www.aptologia.com/us/studies/household-size/13339>
+- [Household Size in ZIP Code 13346 (Hamilton, NY): 41.8% Live Alone](household-size-13346.md) — source: <https://www.aptologia.com/us/studies/household-size/13346>
+- [Household Size in ZIP Code 13348 (Hartwick, NY): 32.7% Live Alone](household-size-13348.md) — source: <https://www.aptologia.com/us/studies/household-size/13348>
+- [Household Size in ZIP Code 13350 (Herkimer, NY): 32.9% Live Alone](household-size-13350.md) — source: <https://www.aptologia.com/us/studies/household-size/13350>
+- [Household Size in ZIP Code 13357 (Ilion, NY): 36.9% Live Alone](household-size-13357.md) — source: <https://www.aptologia.com/us/studies/household-size/13357>
+- [Household Size in ZIP Code 13363 (Lee Center, NY): 22.7% Live Alone](household-size-13363.md) — source: <https://www.aptologia.com/us/studies/household-size/13363>
+- [Household Size in ZIP Code 13367 (Lowville, NY): 26.4% Live Alone](household-size-13367.md) — source: <https://www.aptologia.com/us/studies/household-size/13367>
+- [Household Size in ZIP Code 13407 (Mohawk, NY): 31.5% Live Alone](household-size-13407.md) — source: <https://www.aptologia.com/us/studies/household-size/13407>
+- [Household Size in ZIP Code 13411 (New Berlin, NY): 31.2% Live Alone](household-size-13411.md) — source: <https://www.aptologia.com/us/studies/household-size/13411>
+- [Household Size in ZIP Code 13413 (New Hartford, NY): 27.9% Live Alone](household-size-13413.md) — source: <https://www.aptologia.com/us/studies/household-size/13413>
+- [Household Size in ZIP Code 13416 (Newport, NY): 27.6% Live Alone](household-size-13416.md) — source: <https://www.aptologia.com/us/studies/household-size/13416>
+- [Household Size in ZIP Code 13421 (Oneida, NY): 35.9% Live Alone](household-size-13421.md) — source: <https://www.aptologia.com/us/studies/household-size/13421>
+- [Household Size in ZIP Code 13424 (Oriskany, NY): 32.2% Live Alone](household-size-13424.md) — source: <https://www.aptologia.com/us/studies/household-size/13424>
+- [Household Size in ZIP Code 13428 (Palatine Bridge, NY): 33.9% Live Alone](household-size-13428.md) — source: <https://www.aptologia.com/us/studies/household-size/13428>
+- [Household Size in ZIP Code 13433 (Port Leyden, NY): 35.4% Live Alone](household-size-13433.md) — source: <https://www.aptologia.com/us/studies/household-size/13433>
+- [Household Size in ZIP Code 13440 (Rome, NY): 33.8% Live Alone](household-size-13440.md) — source: <https://www.aptologia.com/us/studies/household-size/13440>
+- [Household Size in ZIP Code 13452 (Saint Johnsville, NY): 28.8% Live Alone](household-size-13452.md) — source: <https://www.aptologia.com/us/studies/household-size/13452>
+- [Household Size in ZIP Code 13456 (Sauquoit, NY): 25.4% Live Alone](household-size-13456.md) — source: <https://www.aptologia.com/us/studies/household-size/13456>
+- [Household Size in ZIP Code 13460 (Sherburne, NY): 26.9% Live Alone](household-size-13460.md) — source: <https://www.aptologia.com/us/studies/household-size/13460>
+- [Household Size in ZIP Code 13461 (Sherrill, NY): 31.7% Live Alone](household-size-13461.md) — source: <https://www.aptologia.com/us/studies/household-size/13461>
+- [Household Size in ZIP Code 13471 (Taberg, NY): 18.7% Live Alone](household-size-13471.md) — source: <https://www.aptologia.com/us/studies/household-size/13471>
+- [Household Size in ZIP Code 13477 (Vernon Center, NY): 28.9% Live Alone](household-size-13477.md) — source: <https://www.aptologia.com/us/studies/household-size/13477>
+- [Household Size in ZIP Code 13485 (West Edmeston, NY): 18.3% Live Alone](household-size-13485.md) — source: <https://www.aptologia.com/us/studies/household-size/13485>
+- [Household Size in ZIP Code 13491 (West Winfield, NY): 27.5% Live Alone](household-size-13491.md) — source: <https://www.aptologia.com/us/studies/household-size/13491>
+- [Household Size in ZIP Code 13492 (Whitesboro, NY): 33.6% Live Alone](household-size-13492.md) — source: <https://www.aptologia.com/us/studies/household-size/13492>
+- [Household Size in ZIP Code 13495 (Yorkville, NY): 52.0% Live Alone](household-size-13495.md) — source: <https://www.aptologia.com/us/studies/household-size/13495>
+- [Household Size in ZIP Code 13501 (Utica, NY): 36.2% Live Alone](household-size-13501.md) — source: <https://www.aptologia.com/us/studies/household-size/13501>
+- [Household Size in ZIP Code 13601 (Watertown, NY): 36.5% Live Alone](household-size-13601.md) — source: <https://www.aptologia.com/us/studies/household-size/13601>
+- [Household Size in ZIP Code 13605 (Adams, NY): 20.9% Live Alone](household-size-13605.md) — source: <https://www.aptologia.com/us/studies/household-size/13605>
+- [Household Size in ZIP Code 13608 (Antwerp, NY): 23.4% Live Alone](household-size-13608.md) — source: <https://www.aptologia.com/us/studies/household-size/13608>
+- [Household Size in ZIP Code 13612 (Black River, NY): 25.9% Live Alone](household-size-13612.md) — source: <https://www.aptologia.com/us/studies/household-size/13612>
+- [Household Size in ZIP Code 13613 (Brasher Falls, NY): 27.1% Live Alone](household-size-13613.md) — source: <https://www.aptologia.com/us/studies/household-size/13613>
+- [Household Size in ZIP Code 13617 (Canton, NY): 40.8% Live Alone](household-size-13617.md) — source: <https://www.aptologia.com/us/studies/household-size/13617>
+- [Household Size in ZIP Code 13618 (Cape Vincent, NY): 39.3% Live Alone](household-size-13618.md) — source: <https://www.aptologia.com/us/studies/household-size/13618>
+- [Household Size in ZIP Code 13620 (Castorland, NY): 34.0% Live Alone](household-size-13620.md) — source: <https://www.aptologia.com/us/studies/household-size/13620>
+- [Household Size in ZIP Code 13624 (Clayton, NY): 26.2% Live Alone](household-size-13624.md) — source: <https://www.aptologia.com/us/studies/household-size/13624>
+- [Household Size in ZIP Code 13634 (Dexter, NY): 23.6% Live Alone](household-size-13634.md) — source: <https://www.aptologia.com/us/studies/household-size/13634>
+- [Household Size in ZIP Code 13637 (Evans Mills, NY): 27.3% Live Alone](household-size-13637.md) — source: <https://www.aptologia.com/us/studies/household-size/13637>
+- [Household Size in ZIP Code 13642 (Gouverneur, NY): 37.3% Live Alone](household-size-13642.md) — source: <https://www.aptologia.com/us/studies/household-size/13642>
+- [Household Size in ZIP Code 13648 (Harrisville, NY): 25.4% Live Alone](household-size-13648.md) — source: <https://www.aptologia.com/us/studies/household-size/13648>
+- [Household Size in ZIP Code 13650 (Henderson, NY): 18.4% Live Alone](household-size-13650.md) — source: <https://www.aptologia.com/us/studies/household-size/13650>
+- [Household Size in ZIP Code 13654 (Heuvelton, NY): 26.9% Live Alone](household-size-13654.md) — source: <https://www.aptologia.com/us/studies/household-size/13654>
+- [Household Size in ZIP Code 13656 (La Fargeville, NY): 25.5% Live Alone](household-size-13656.md) — source: <https://www.aptologia.com/us/studies/household-size/13656>
+- [Household Size in ZIP Code 13661 (Mannsville, NY): 20.9% Live Alone](household-size-13661.md) — source: <https://www.aptologia.com/us/studies/household-size/13661>
+- [Household Size in ZIP Code 13662 (Massena, NY): 37.1% Live Alone](household-size-13662.md) — source: <https://www.aptologia.com/us/studies/household-size/13662>
+- [Household Size in ZIP Code 13667 (Norfolk, NY): 21.5% Live Alone](household-size-13667.md) — source: <https://www.aptologia.com/us/studies/household-size/13667>
+- [Household Size in ZIP Code 13669 (Ogdensburg, NY): 29.5% Live Alone](household-size-13669.md) — source: <https://www.aptologia.com/us/studies/household-size/13669>
+- [Household Size in ZIP Code 13673 (Philadelphia, NY): 12.1% Live Alone](household-size-13673.md) — source: <https://www.aptologia.com/us/studies/household-size/13673>
+- [Household Size in ZIP Code 13685 (Sackets Harbor, NY): 36.6% Live Alone](household-size-13685.md) — source: <https://www.aptologia.com/us/studies/household-size/13685>
+- [Household Size in ZIP Code 13694 (Waddington, NY): 27.1% Live Alone](household-size-13694.md) — source: <https://www.aptologia.com/us/studies/household-size/13694>
+- [Household Size in ZIP Code 13731 (Andes, NY): 32.4% Live Alone](household-size-13731.md) — source: <https://www.aptologia.com/us/studies/household-size/13731>
+- [Household Size in ZIP Code 13732 (Apalachin, NY): 24.7% Live Alone](household-size-13732.md) — source: <https://www.aptologia.com/us/studies/household-size/13732>
+- [Household Size in ZIP Code 13733 (Bainbridge, NY): 30.9% Live Alone](household-size-13733.md) — source: <https://www.aptologia.com/us/studies/household-size/13733>
+- [Household Size in ZIP Code 13736 (Berkshire, NY): 21.5% Live Alone](household-size-13736.md) — source: <https://www.aptologia.com/us/studies/household-size/13736>
+- [Household Size in ZIP Code 13743 (Candor, NY): 36.1% Live Alone](household-size-13743.md) — source: <https://www.aptologia.com/us/studies/household-size/13743>
+- [Household Size in ZIP Code 13748 (Conklin, NY): 31.4% Live Alone](household-size-13748.md) — source: <https://www.aptologia.com/us/studies/household-size/13748>
+- [Household Size in ZIP Code 13754 (Deposit, NY): 31.1% Live Alone](household-size-13754.md) — source: <https://www.aptologia.com/us/studies/household-size/13754>
+- [Household Size in ZIP Code 13775 (Franklin, NY): 35.4% Live Alone](household-size-13775.md) — source: <https://www.aptologia.com/us/studies/household-size/13775>
+- [Household Size in ZIP Code 13778 (Greene, NY): 29.6% Live Alone](household-size-13778.md) — source: <https://www.aptologia.com/us/studies/household-size/13778>
+- [Household Size in ZIP Code 13783 (Hancock, NY): 42.7% Live Alone](household-size-13783.md) — source: <https://www.aptologia.com/us/studies/household-size/13783>
+- [Household Size in ZIP Code 13790 (Johnson City, NY): 38.1% Live Alone](household-size-13790.md) — source: <https://www.aptologia.com/us/studies/household-size/13790>
+- [Household Size in ZIP Code 13795 (Kirkwood, NY): 34.7% Live Alone](household-size-13795.md) — source: <https://www.aptologia.com/us/studies/household-size/13795>
+- [Household Size in ZIP Code 13801 (Mc Donough, NY): 28.7% Live Alone](household-size-13801.md) — source: <https://www.aptologia.com/us/studies/household-size/13801>
+- [Household Size in ZIP Code 13808 (Morris, NY): 30.4% Live Alone](household-size-13808.md) — source: <https://www.aptologia.com/us/studies/household-size/13808>
+- [Household Size in ZIP Code 13812 (Nichols, NY): 18.5% Live Alone](household-size-13812.md) — source: <https://www.aptologia.com/us/studies/household-size/13812>
+- [Household Size in ZIP Code 13815 (Norwich, NY): 36.4% Live Alone](household-size-13815.md) — source: <https://www.aptologia.com/us/studies/household-size/13815>
+- [Household Size in ZIP Code 13820 (Oneonta, NY): 35.2% Live Alone](household-size-13820.md) — source: <https://www.aptologia.com/us/studies/household-size/13820>
+- [Household Size in ZIP Code 13827 (Owego, NY): 32.2% Live Alone](household-size-13827.md) — source: <https://www.aptologia.com/us/studies/household-size/13827>
+- [Household Size in ZIP Code 13830 (Oxford, NY): 25.2% Live Alone](household-size-13830.md) — source: <https://www.aptologia.com/us/studies/household-size/13830>
