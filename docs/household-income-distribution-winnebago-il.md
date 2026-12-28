@@ -1,0 +1,106 @@
+---
+title: "Household Income Distribution in Winnebago, IL: 12.6% Earn $200,000 or More"
+description: "In Winnebago, IL, 12.6% of households earn $200,000 or more. That is 0.8 percentage points below the U.S. share (13.4%). It also stands out on “Under…"
+---
+
+# Household Income Distribution in Winnebago, IL: 12.6% Earn $200,000 or More
+
+In Winnebago, IL, 12.6% of households earn $200,000 or more. That is 0.8 percentage points below the U.S. share (13.4%). It also stands out on “Under…
+
+## Household Income Distribution in Winnebago, IL
+
+In Winnebago, IL, 12.6% of households earn $200,000 or more. That is 0.8 percentage points below the U.S. share (13.4%).
+
+It also stands out on “Under $25,000”: 6.4%, against 14.6% nationwide.
+
+Winnebago has the 192nd highest share of 635 Illinois cities and towns.
+
+## How it compares
+
+Winnebago 12.6% Winnebago County 6.5% Illinois 13.8% United States 13.4%
+
+## The full picture in Winnebago
+
+The dark line marks the U.S. share.
+
+Under $25,000 6.4% $25,000–$49,999 19.0% $50,000–$74,999 13.8% $75,000–$99,999 14.6% $100,000–$149,999 23.9% $150,000–$199,999 9.6% $200,000 or more 12.6% Group Households Share Illinois U.S.
+
+Under $25,000 73 6.4% 14.6% 14.6%
+
+$25,000–$49,999 216 19.0% 16.0% 16.7%
+
+$50,000–$74,999 157 13.8% 14.8% 15.5%
+
+$75,000–$99,999 165 14.6% 12.6% 12.6%
+
+$100,000–$149,999 271 23.9% 18.0% 17.5%
+
+$150,000–$199,999 109 9.6% 10.1% 9.6%
+
+$200,000 or more 143 12.6% 13.8% 13.4%
+
+## Where Winnebago falls among Illinois cities and towns
+
+Each bar counts Illinois cities and towns. The purple bar is where Winnebago falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 696 Illinois cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.91). Winnebago's median home value is $194,000. Going by that alone, you would expect its share of households earning $200,000 or more to be about 9.0%. It is 12.6%.
+
+↑ Share of households earning $200,000 or more (0.0% to 57.0%) Median home value ($54,000 to $913,600) → Each dot is one of the Illinois cities and towns; 232 of 696 are drawn. The purple dot is Winnebago. Two things moving together does not mean one causes the other.
+
+## Winnebago's statistical twins
+
+We compared Winnebago with 696 other Illinois cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Carlyle.
+
+City or town Residents Share of households earning $200,000 or more
+
+Winnebago 2,981 12.6%
+
+Carlyle 2,980 3.8%
+
+Le Roy 3,236 8.6%
+
+Sandwich 7,219 6.7%
+
+Peotone 4,587 11.9%
+
+Princeville 1,837 9.9%
+
+## What else is unusual about Winnebago
+
+Measure Winnebago Against U.S. cities and towns
+
+Share of homes heated with electricity 6.2% lower than about 95%
+
+## Highest and lowest in Winnebago County
+
+City or town Share of households earning $200,000 or more
+
+Westlake Village 18.3%
+
+Rockton 17.4%
+
+Winnebago 12.6%
+
+Roscoe 11.0%
+
+Lake Summerset 8.8%
+
+Pecatonica 6.8%
+
+Loves Park 6.7%
+
+Rockford 4.9%
+
+South Beloit 4.9%
+
+Durand 4.0%
+
+12 cities and towns in Winnebago County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/winnebago-il](https://www.aptologia.com/us/studies/household-income-distribution/winnebago-il)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

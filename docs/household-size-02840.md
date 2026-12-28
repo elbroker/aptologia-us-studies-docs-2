@@ -1,0 +1,102 @@
+---
+title: "Household Size in ZIP Code 02840 (Newport, RI): 38.0% Live Alone"
+description: "In ZIP Code 02840 (Newport, RI), 38.0% of households are one person living alone. That is 9.3 percentage points above the U.S. share (28.7%). ZIP 0284"
+---
+
+# Household Size in ZIP Code 02840 (Newport, RI): 38.0% Live Alone
+
+In ZIP Code 02840 (Newport, RI), 38.0% of households are one person living alone. That is 9.3 percentage points above the U.S. share (28.7%). ZIP 02840 has
+
+## Household Size in ZIP Code 02840 (Newport, RI)
+
+In ZIP Code 02840 (Newport, RI), 38.0% of households are one person living alone. That is 9.3 percentage points above the U.S. share (28.7%).
+
+ZIP 02840 has the 6th highest share of 62 Rhode Island ZIP codes.
+
+It is the highest of the 6 ZIP codes measured in Newport County.
+
+It also stands out on “4 people”: 5.8%, against 12.6% nationwide.
+
+## How it compares
+
+ZIP 02840 38.0% Newport County 30.5% Rhode Island 30.4% United States 28.7%
+
+## The full picture in ZIP 02840
+
+The dark line marks the U.S. share.
+
+1 person 38.0% 2 people 40.9% 3 people 11.9% 4 people 5.8% 5 people 2.3% 6 people 0.9% 7 or more 0.1% Group Households Share Rhode Island U.S.
+
+1 person 4,198 38.0% 30.4% 28.7%
+
+2 people 4,518 40.9% 34.3% 33.8%
+
+3 people 1,316 11.9% 15.6% 15.3%
+
+4 people 644 5.8% 12.2% 12.6%
+
+5 people 250 2.3% 5.1% 5.9%
+
+6 people 95 0.9% 1.5% 2.2%
+
+7 or more 13 0.1% 0.9% 1.4%
+
+## Where ZIP 02840 falls among Rhode Island ZIP codes
+
+Each bar counts Rhode Island ZIP codes. The purple bar is where ZIP 02840 falls. The ends group the lowest and highest 1%.
+
+## ZIP 02840 breaks a Rhode Island pattern
+
+Across 63 Rhode Island ZIP codes with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of one-person households (correlation 0.82). ZIP 02840's share of homes in buildings with 10 or more units is 11.0%. Going by that alone, you would expect its share of one-person households to be about 28.4%. It is 38.0%, much higher than expected.
+
+↑ Share of one-person households (4.0% to 65.0%) Share of homes in buildings with 10 or more units (0.0% to 62.6%) → Each dot is one of the Rhode Island ZIP codes. The purple dot is ZIP 02840. Two things moving together does not mean one causes the other.
+
+## ZIP 02840's statistical twins
+
+We compared ZIP 02840 with 65 other Rhode Island ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 02842.
+
+ZIP code Residents Share of one-person households
+
+ZIP 02840 23,448 38.0%
+
+ZIP 02842 16,832 29.8%
+
+ZIP 02882 13,091 30.0%
+
+ZIP 02809 22,220 35.6%
+
+ZIP 02879 21,802 28.4%
+
+ZIP 02871 17,488 25.6%
+
+## What else is unusual about ZIP 02840
+
+Measure ZIP 02840 Against U.S. ZIP codes
+
+Share of residents who came from another state 8.4% higher than about 97%
+
+Median home value $746,900 higher than about 94%
+
+## Highest and lowest in Newport County
+
+ZIP code Share of one-person households
+
+ZIP 02840 38.0%
+
+ZIP 02842 29.8%
+
+ZIP 02835 29.0%
+
+ZIP 02878 27.0%
+
+ZIP 02871 25.6%
+
+ZIP 02837 23.7%
+
+6 ZIP codes in Newport County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/02840](https://www.aptologia.com/us/studies/household-size/02840)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
