@@ -1,0 +1,106 @@
+---
+title: "Home Value Distribution in Baxter County, AR: 1.5% Worth $1 Million or More"
+description: "In Baxter County, AR, 1.5% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). Baxter County has the 9"
+---
+
+# Home Value Distribution in Baxter County, AR: 1.5% Worth $1 Million or More
+
+In Baxter County, AR, 1.5% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). Baxter County has the 9th…
+
+## Home Value Distribution in Baxter County, AR
+
+In Baxter County, AR, 1.5% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+Baxter County has the 9th highest share of 75 Arkansas counties.
+
+It also stands out on “$100,000–$199,999”: 37.5%, against 15.8% nationwide.
+
+## How it compares
+
+Baxter County 1.5% Arkansas 1.4% United States 7.1%
+
+## The full picture in Baxter County
+
+The dark line marks the U.S. share.
+
+Under $100,000 19.9% $100,000–$199,999 37.5% $200,000–$299,999 22.4% $300,000–$399,999 10.8% $400,000–$499,999 3.6% $500,000–$749,999 3.5% $750,000–$999,999 0.8% $1 million or more 1.5% Group Owner-occupied homes Share Arkansas U.S.
+
+Under $100,000 2,901 19.9% 24.4% 11.4%
+
+$100,000–$199,999 5,459 37.5% 28.6% 15.8%
+
+$200,000–$299,999 3,264 22.4% 21.7% 17.8%
+
+$300,000–$399,999 1,567 10.8% 11.5% 15.2%
+
+$400,000–$499,999 520 3.6% 5.7% 11.7%
+
+$500,000–$749,999 510 3.5% 5.0% 14.2%
+
+$750,000–$999,999 113 0.8% 1.7% 6.8%
+
+$1 million or more 215 1.5% 1.4% 7.1%
+
+## Where Baxter County falls among Arkansas counties
+
+Each bar counts Arkansas counties. The purple bar is where Baxter County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 75 Arkansas counties with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.52). Baxter County's share of households earning $200,000 or more is 3.7%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 0.7%. It is 1.5%.
+
+↑ Share of homes worth $1 million or more (0.0% to 4.7%) Share of households earning $200,000 or more (1.2% to 15.5%) → Each dot is one of the Arkansas counties. The purple dot is Baxter County. Two things moving together does not mean one causes the other.
+
+## Baxter County's statistical twins
+
+We compared Baxter County with 74 other Arkansas counties across up to 35 measures of housing, income, work and daily life. The closest match is Cleburne County.
+
+County Residents Share of homes worth $1 million or more
+
+Baxter County 42,407 1.5%
+
+Cleburne County 25,226 1.4%
+
+Garland County 100,035 1.3%
+
+Marion County 17,228 0.4%
+
+Izard County 14,009 0.1%
+
+Sharp County 17,773 0.3%
+
+## What else is unusual about Baxter County
+
+Measure Baxter County Against U.S. counties
+
+Share of residents 65 or older 31.0% higher than about 97%
+
+Share of adults who are veterans 11.8% higher than about 96%
+
+Share of residents who came from another state 4.5% higher than about 94%
+
+## Cities and towns in Baxter County
+
+City or town Residents Share of homes worth $1 million or more
+
+Mountain Home 13,108 0.6%
+
+Gassville 1,850 0.0%
+
+Midway 1,279 0.0%
+
+Cotter 1,063 0.0%
+
+Lakeview 851 0.6%
+
+Norfork 690 0.0%
+
+Salesville 515 0.0%
+
+Henderson 415 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/baxter-county-ar](https://www.aptologia.com/us/studies/home-value-distribution/baxter-county-ar)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
