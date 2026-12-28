@@ -72021,3 +72021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Household Size in ZIP Code 56535 (Erskine, MN): 40.8% Live Alone](household-size-56535.md) — source: <https://www.aptologia.com/us/studies/household-size/56535>
 - [Household Size in ZIP Code 56537 (Fergus Falls, MN): 37.7% Live Alone](household-size-56537.md) — source: <https://www.aptologia.com/us/studies/household-size/56537>
 - [Household Size in ZIP Code 56540 (Fertile, MN): 28.2% Live Alone](household-size-56540.md) — source: <https://www.aptologia.com/us/studies/household-size/56540>
+- [Household Size in ZIP Code 56560 (Moorhead, MN): 32.6% Live Alone](household-size-56560.md) — source: <https://www.aptologia.com/us/studies/household-size/56560>
+- [Household Size in ZIP Code 56572 (Pelican Rapids, MN): 24.5% Live Alone](household-size-56572.md) — source: <https://www.aptologia.com/us/studies/household-size/56572>
+- [Household Size in ZIP Code 56573 (Perham, MN): 27.4% Live Alone](household-size-56573.md) — source: <https://www.aptologia.com/us/studies/household-size/56573>
+- [Household Size in ZIP Code 56584 (Twin Valley, MN): 29.8% Live Alone](household-size-56584.md) — source: <https://www.aptologia.com/us/studies/household-size/56584>
+- [Household Size in ZIP Code 56601 (Bemidji, MN): 29.7% Live Alone](household-size-56601.md) — source: <https://www.aptologia.com/us/studies/household-size/56601>
+- [Household Size in ZIP Code 56636 (Deer River, MN): 25.5% Live Alone](household-size-56636.md) — source: <https://www.aptologia.com/us/studies/household-size/56636>
+- [Household Size in ZIP Code 56649 (International Falls, MN): 37.8% Live Alone](household-size-56649.md) — source: <https://www.aptologia.com/us/studies/household-size/56649>
+- [Household Size in ZIP Code 56653 (Littlefork, MN): 36.1% Live Alone](household-size-56653.md) — source: <https://www.aptologia.com/us/studies/household-size/56653>
+- [Household Size in ZIP Code 56738 (Newfolden, MN): 29.8% Live Alone](household-size-56738.md) — source: <https://www.aptologia.com/us/studies/household-size/56738>
+- [Household Size in ZIP Code 56750 (Red Lake Falls, MN): 33.3% Live Alone](household-size-56750.md) — source: <https://www.aptologia.com/us/studies/household-size/56750>
+- [Household Size in ZIP Code 56751 (Roseau, MN): 28.7% Live Alone](household-size-56751.md) — source: <https://www.aptologia.com/us/studies/household-size/56751>
+- [Household Size in ZIP Code 57003 (Baltic, SD): 10.7% Live Alone](household-size-57003.md) — source: <https://www.aptologia.com/us/studies/household-size/57003>
+- [Household Size in ZIP Code 57006 (Brookings, SD): 37.4% Live Alone](household-size-57006.md) — source: <https://www.aptologia.com/us/studies/household-size/57006>
+- [Household Size in ZIP Code 57013 (Canton, SD): 33.0% Live Alone](household-size-57013.md) — source: <https://www.aptologia.com/us/studies/household-size/57013>
+- [Household Size in ZIP Code 57025 (Elk Point, SD): 25.0% Live Alone](household-size-57025.md) — source: <https://www.aptologia.com/us/studies/household-size/57025>
+- [Household Size in ZIP Code 57028 (Flandreau, SD): 32.1% Live Alone](household-size-57028.md) — source: <https://www.aptologia.com/us/studies/household-size/57028>
+- [Household Size in ZIP Code 57029 (Freeman, SD): 27.6% Live Alone](household-size-57029.md) — source: <https://www.aptologia.com/us/studies/household-size/57029>
+- [Household Size in ZIP Code 57030 (Garretson, SD): 33.2% Live Alone](household-size-57030.md) — source: <https://www.aptologia.com/us/studies/household-size/57030>
+- [Household Size in ZIP Code 57032 (Harrisburg, SD): 11.0% Live Alone](household-size-57032.md) — source: <https://www.aptologia.com/us/studies/household-size/57032>
+- [Household Size in ZIP Code 57033 (Hartford, SD): 16.8% Live Alone](household-size-57033.md) — source: <https://www.aptologia.com/us/studies/household-size/57033>
+- [Household Size in ZIP Code 57035 (Humboldt, SD): 20.5% Live Alone](household-size-57035.md) — source: <https://www.aptologia.com/us/studies/household-size/57035>
+- [Household Size in ZIP Code 57038 (Jefferson, SD): 18.6% Live Alone](household-size-57038.md) — source: <https://www.aptologia.com/us/studies/household-size/57038>
+- [Household Size in ZIP Code 57039 (Lennox, SD): 20.5% Live Alone](household-size-57039.md) — source: <https://www.aptologia.com/us/studies/household-size/57039>
+- [Household Size in ZIP Code 57043 (Marion, SD): 31.5% Live Alone](household-size-57043.md) — source: <https://www.aptologia.com/us/studies/household-size/57043>
+- [Household Size in ZIP Code 57049 (North Sioux City, SD): 22.8% Live Alone](household-size-57049.md) — source: <https://www.aptologia.com/us/studies/household-size/57049>
+- [Household Size in ZIP Code 57053 (Parker, SD): 27.5% Live Alone](household-size-57053.md) — source: <https://www.aptologia.com/us/studies/household-size/57053>
+- [Household Size in ZIP Code 57055 (Renner, SD): 15.3% Live Alone](household-size-57055.md) — source: <https://www.aptologia.com/us/studies/household-size/57055>
+- [Household Size in ZIP Code 57069 (Vermillion, SD): 40.4% Live Alone](household-size-57069.md) — source: <https://www.aptologia.com/us/studies/household-size/57069>
+- [Household Size in ZIP Code 57071 (Volga, SD): 28.6% Live Alone](household-size-57071.md) — source: <https://www.aptologia.com/us/studies/household-size/57071>
+- [Household Size in ZIP Code 57078 (Yankton, SD): 38.5% Live Alone](household-size-57078.md) — source: <https://www.aptologia.com/us/studies/household-size/57078>
+- [Household Size in ZIP Code 57103 (Sioux Falls, SD): 33.3% Live Alone](household-size-57103.md) — source: <https://www.aptologia.com/us/studies/household-size/57103>
+- [Household Size in ZIP Code 57104 (Sioux Falls, SD): 51.0% Live Alone](household-size-57104.md) — source: <https://www.aptologia.com/us/studies/household-size/57104>
+- [Household Size in ZIP Code 57105 (Sioux Falls, SD): 36.1% Live Alone](household-size-57105.md) — source: <https://www.aptologia.com/us/studies/household-size/57105>
+- [Household Size in ZIP Code 57107 (Sioux Falls, SD): 36.5% Live Alone](household-size-57107.md) — source: <https://www.aptologia.com/us/studies/household-size/57107>
+- [Household Size in ZIP Code 57108 (Sioux Falls, SD): 28.5% Live Alone](household-size-57108.md) — source: <https://www.aptologia.com/us/studies/household-size/57108>
+- [Household Size in ZIP Code 57212 (Arlington, SD): 24.2% Live Alone](household-size-57212.md) — source: <https://www.aptologia.com/us/studies/household-size/57212>
+- [Household Size in ZIP Code 57225 (Clark, SD): 34.3% Live Alone](household-size-57225.md) — source: <https://www.aptologia.com/us/studies/household-size/57225>
+- [Household Size in ZIP Code 57226 (Clear Lake, SD): 27.2% Live Alone](household-size-57226.md) — source: <https://www.aptologia.com/us/studies/household-size/57226>
+- [Household Size in ZIP Code 57231 (De Smet, SD): 33.1% Live Alone](household-size-57231.md) — source: <https://www.aptologia.com/us/studies/household-size/57231>
+- [Household Size in ZIP Code 57252 (Milbank, SD): 35.8% Live Alone](household-size-57252.md) — source: <https://www.aptologia.com/us/studies/household-size/57252>
+- [Household Size in ZIP Code 57262 (Sisseton, SD): 34.6% Live Alone](household-size-57262.md) — source: <https://www.aptologia.com/us/studies/household-size/57262>
+- [Household Size in ZIP Code 57325 (Chamberlain, SD): 30.4% Live Alone](household-size-57325.md) — source: <https://www.aptologia.com/us/studies/household-size/57325>
+- [Household Size in ZIP Code 57349 (Howard, SD): 33.3% Live Alone](household-size-57349.md) — source: <https://www.aptologia.com/us/studies/household-size/57349>
+- [Household Size in ZIP Code 57350 (Huron, SD): 34.6% Live Alone](household-size-57350.md) — source: <https://www.aptologia.com/us/studies/household-size/57350>
+- [Household Size in ZIP Code 57366 (Parkston, SD): 27.1% Live Alone](household-size-57366.md) — source: <https://www.aptologia.com/us/studies/household-size/57366>
+- [Household Size in ZIP Code 57369 (Platte, SD): 32.3% Live Alone](household-size-57369.md) — source: <https://www.aptologia.com/us/studies/household-size/57369>
+- [Household Size in ZIP Code 57380 (Wagner, SD): 32.2% Live Alone](household-size-57380.md) — source: <https://www.aptologia.com/us/studies/household-size/57380>
+- [Household Size in ZIP Code 57382 (Wessington Springs, SD): 41.2% Live Alone](household-size-57382.md) — source: <https://www.aptologia.com/us/studies/household-size/57382>
+- [Household Size in ZIP Code 57385 (Woonsocket, SD): 39.0% Live Alone](household-size-57385.md) — source: <https://www.aptologia.com/us/studies/household-size/57385>
+- [Household Size in ZIP Code 57401 (Aberdeen, SD): 39.2% Live Alone](household-size-57401.md) — source: <https://www.aptologia.com/us/studies/household-size/57401>
+- [Household Size in ZIP Code 57430 (Britton, SD): 34.5% Live Alone](household-size-57430.md) — source: <https://www.aptologia.com/us/studies/household-size/57430>
+- [Household Size in ZIP Code 57442 (Gettysburg, SD): 38.6% Live Alone](household-size-57442.md) — source: <https://www.aptologia.com/us/studies/household-size/57442>
+- [Household Size in ZIP Code 57445 (Groton, SD): 34.6% Live Alone](household-size-57445.md) — source: <https://www.aptologia.com/us/studies/household-size/57445>
+- [Household Size in ZIP Code 57469 (Redfield, SD): 45.3% Live Alone](household-size-57469.md) — source: <https://www.aptologia.com/us/studies/household-size/57469>
+- [Household Size in ZIP Code 57501 (Pierre, SD): 33.5% Live Alone](household-size-57501.md) — source: <https://www.aptologia.com/us/studies/household-size/57501>
+- [Household Size in ZIP Code 57580 (Winner, SD): 36.7% Live Alone](household-size-57580.md) — source: <https://www.aptologia.com/us/studies/household-size/57580>
+- [Household Size in ZIP Code 57601 (Mobridge, SD): 36.7% Live Alone](household-size-57601.md) — source: <https://www.aptologia.com/us/studies/household-size/57601>
+- [Household Size in ZIP Code 57625 (Eagle Butte, SD): 22.6% Live Alone](household-size-57625.md) — source: <https://www.aptologia.com/us/studies/household-size/57625>
+- [Household Size in ZIP Code 57638 (Lemmon, SD): 36.7% Live Alone](household-size-57638.md) — source: <https://www.aptologia.com/us/studies/household-size/57638>
+- [Household Size in ZIP Code 57642 (Mc Laughlin, SD): 21.1% Live Alone](household-size-57642.md) — source: <https://www.aptologia.com/us/studies/household-size/57642>
+- [Household Size in ZIP Code 57701 (Rapid City, SD): 40.7% Live Alone](household-size-57701.md) — source: <https://www.aptologia.com/us/studies/household-size/57701>
+- [Household Size in ZIP Code 57703 (Rapid City, SD): 27.5% Live Alone](household-size-57703.md) — source: <https://www.aptologia.com/us/studies/household-size/57703>
+- [Household Size in ZIP Code 57706 (Ellsworth Afb, SD): 17.1% Live Alone](household-size-57706.md) — source: <https://www.aptologia.com/us/studies/household-size/57706>
+- [Household Size in ZIP Code 57719 (Box Elder, SD): 21.0% Live Alone](household-size-57719.md) — source: <https://www.aptologia.com/us/studies/household-size/57719>
+- [Household Size in ZIP Code 57730 (Custer, SD): 25.1% Live Alone](household-size-57730.md) — source: <https://www.aptologia.com/us/studies/household-size/57730>
+- [Household Size in ZIP Code 57732 (Deadwood, SD): 48.1% Live Alone](household-size-57732.md) — source: <https://www.aptologia.com/us/studies/household-size/57732>
+- [Household Size in ZIP Code 57735 (Edgemont, SD): 30.9% Live Alone](household-size-57735.md) — source: <https://www.aptologia.com/us/studies/household-size/57735>
+- [Household Size in ZIP Code 57744 (Hermosa, SD): 22.1% Live Alone](household-size-57744.md) — source: <https://www.aptologia.com/us/studies/household-size/57744>
+- [Household Size in ZIP Code 57745 (Hill City, SD): 20.0% Live Alone](household-size-57745.md) — source: <https://www.aptologia.com/us/studies/household-size/57745>
+- [Household Size in ZIP Code 57769 (Piedmont, SD): 18.0% Live Alone](household-size-57769.md) — source: <https://www.aptologia.com/us/studies/household-size/57769>
+- [Household Size in ZIP Code 57770 (Pine Ridge, SD): 6.9% Live Alone](household-size-57770.md) — source: <https://www.aptologia.com/us/studies/household-size/57770>
+- [Household Size in ZIP Code 57793 (Whitewood, SD): 16.5% Live Alone](household-size-57793.md) — source: <https://www.aptologia.com/us/studies/household-size/57793>
+- [Household Size in ZIP Code 58012 (Casselton, ND): 33.6% Live Alone](household-size-58012.md) — source: <https://www.aptologia.com/us/studies/household-size/58012>
+- [Household Size in ZIP Code 58027 (Enderlin, ND): 37.0% Live Alone](household-size-58027.md) — source: <https://www.aptologia.com/us/studies/household-size/58027>
+- [Household Size in ZIP Code 58041 (Hankinson, ND): 24.5% Live Alone](household-size-58041.md) — source: <https://www.aptologia.com/us/studies/household-size/58041>
+- [Household Size in ZIP Code 58042 (Harwood, ND): 29.4% Live Alone](household-size-58042.md) — source: <https://www.aptologia.com/us/studies/household-size/58042>
+- [Household Size in ZIP Code 58045 (Hillsboro, ND): 32.9% Live Alone](household-size-58045.md) — source: <https://www.aptologia.com/us/studies/household-size/58045>
+- [Household Size in ZIP Code 58047 (Horace, ND): 14.0% Live Alone](household-size-58047.md) — source: <https://www.aptologia.com/us/studies/household-size/58047>
+- [Household Size in ZIP Code 58053 (Lidgerwood, ND): 42.6% Live Alone](household-size-58053.md) — source: <https://www.aptologia.com/us/studies/household-size/58053>
+- [Household Size in ZIP Code 58054 (Lisbon, ND): 35.1% Live Alone](household-size-58054.md) — source: <https://www.aptologia.com/us/studies/household-size/58054>
+- [Household Size in ZIP Code 58075 (Wahpeton, ND): 35.3% Live Alone](household-size-58075.md) — source: <https://www.aptologia.com/us/studies/household-size/58075>
+- [Household Size in ZIP Code 58078 (West Fargo, ND): 27.2% Live Alone](household-size-58078.md) — source: <https://www.aptologia.com/us/studies/household-size/58078>
+- [Household Size in ZIP Code 58102 (Fargo, ND): 43.1% Live Alone](household-size-58102.md) — source: <https://www.aptologia.com/us/studies/household-size/58102>
+- [Household Size in ZIP Code 58103 (Fargo, ND): 44.6% Live Alone](household-size-58103.md) — source: <https://www.aptologia.com/us/studies/household-size/58103>
+- [Household Size in ZIP Code 58104 (Fargo, ND): 36.9% Live Alone](household-size-58104.md) — source: <https://www.aptologia.com/us/studies/household-size/58104>
+- [Household Size in ZIP Code 58201 (Grand Forks, ND): 40.0% Live Alone](household-size-58201.md) — source: <https://www.aptologia.com/us/studies/household-size/58201>
+- [Household Size in ZIP Code 58204 (Grand Forks Afb, ND): 9.5% Live Alone](household-size-58204.md) — source: <https://www.aptologia.com/us/studies/household-size/58204>
+- [Household Size in ZIP Code 58220 (Cavalier, ND): 42.6% Live Alone](household-size-58220.md) — source: <https://www.aptologia.com/us/studies/household-size/58220>
+- [Household Size in ZIP Code 58251 (Larimore, ND): 28.2% Live Alone](household-size-58251.md) — source: <https://www.aptologia.com/us/studies/household-size/58251>
+- [Household Size in ZIP Code 58257 (Mayville, ND): 34.5% Live Alone](household-size-58257.md) — source: <https://www.aptologia.com/us/studies/household-size/58257>
+- [Household Size in ZIP Code 58261 (Minto, ND): 18.6% Live Alone](household-size-58261.md) — source: <https://www.aptologia.com/us/studies/household-size/58261>
+- [Household Size in ZIP Code 58267 (Northwood, ND): 30.0% Live Alone](household-size-58267.md) — source: <https://www.aptologia.com/us/studies/household-size/58267>
+- [Household Size in ZIP Code 58270 (Park River, ND): 29.5% Live Alone](household-size-58270.md) — source: <https://www.aptologia.com/us/studies/household-size/58270>
+- [Household Size in ZIP Code 58278 (Thompson, ND): 17.4% Live Alone](household-size-58278.md) — source: <https://www.aptologia.com/us/studies/household-size/58278>
+- [Household Size in ZIP Code 58316 (Belcourt, ND): 18.2% Live Alone](household-size-58316.md) — source: <https://www.aptologia.com/us/studies/household-size/58316>
+- [Household Size in ZIP Code 58318 (Bottineau, ND): 34.4% Live Alone](household-size-58318.md) — source: <https://www.aptologia.com/us/studies/household-size/58318>
+- [Household Size in ZIP Code 58341 (Harvey, ND): 41.1% Live Alone](household-size-58341.md) — source: <https://www.aptologia.com/us/studies/household-size/58341>
+- [Household Size in ZIP Code 58356 (New Rockford, ND): 50.5% Live Alone](household-size-58356.md) — source: <https://www.aptologia.com/us/studies/household-size/58356>
+- [Household Size in ZIP Code 58367 (Rolla, ND): 41.6% Live Alone](household-size-58367.md) — source: <https://www.aptologia.com/us/studies/household-size/58367>
+- [Household Size in ZIP Code 58368 (Rugby, ND): 38.3% Live Alone](household-size-58368.md) — source: <https://www.aptologia.com/us/studies/household-size/58368>
+- [Household Size in ZIP Code 58401 (Jamestown, ND): 45.7% Live Alone](household-size-58401.md) — source: <https://www.aptologia.com/us/studies/household-size/58401>
+- [Household Size in ZIP Code 58413 (Ashley, ND): 43.4% Live Alone](household-size-58413.md) — source: <https://www.aptologia.com/us/studies/household-size/58413>
+- [Household Size in ZIP Code 58421 (Carrington, ND): 33.0% Live Alone](household-size-58421.md) — source: <https://www.aptologia.com/us/studies/household-size/58421>
+- [Household Size in ZIP Code 58436 (Ellendale, ND): 32.2% Live Alone](household-size-58436.md) — source: <https://www.aptologia.com/us/studies/household-size/58436>
+- [Household Size in ZIP Code 58474 (Oakes, ND): 30.3% Live Alone](household-size-58474.md) — source: <https://www.aptologia.com/us/studies/household-size/58474>
+- [Household Size in ZIP Code 58504 (Bismarck, ND): 32.9% Live Alone](household-size-58504.md) — source: <https://www.aptologia.com/us/studies/household-size/58504>
+- [Household Size in ZIP Code 58523 (Beulah, ND): 33.1% Live Alone](household-size-58523.md) — source: <https://www.aptologia.com/us/studies/household-size/58523>
+- [Household Size in ZIP Code 58538 (Fort Yates, ND): 28.3% Live Alone](household-size-58538.md) — source: <https://www.aptologia.com/us/studies/household-size/58538>
+- [Household Size in ZIP Code 58540 (Garrison, ND): 33.5% Live Alone](household-size-58540.md) — source: <https://www.aptologia.com/us/studies/household-size/58540>
+- [Household Size in ZIP Code 58545 (Hazen, ND): 30.5% Live Alone](household-size-58545.md) — source: <https://www.aptologia.com/us/studies/household-size/58545>
+- [Household Size in ZIP Code 58552 (Linton, ND): 43.5% Live Alone](household-size-58552.md) — source: <https://www.aptologia.com/us/studies/household-size/58552>
+- [Household Size in ZIP Code 58563 (New Salem, ND): 23.3% Live Alone](household-size-58563.md) — source: <https://www.aptologia.com/us/studies/household-size/58563>
+- [Household Size in ZIP Code 58577 (Washburn, ND): 36.4% Live Alone](household-size-58577.md) — source: <https://www.aptologia.com/us/studies/household-size/58577>
+- [Household Size in ZIP Code 58622 (Belfield, ND): 30.6% Live Alone](household-size-58622.md) — source: <https://www.aptologia.com/us/studies/household-size/58622>
+- [Household Size in ZIP Code 58623 (Bowman, ND): 39.7% Live Alone](household-size-58623.md) — source: <https://www.aptologia.com/us/studies/household-size/58623>
+- [Household Size in ZIP Code 58639 (Hettinger, ND): 41.4% Live Alone](household-size-58639.md) — source: <https://www.aptologia.com/us/studies/household-size/58639>
+- [Household Size in ZIP Code 58646 (Mott, ND): 42.3% Live Alone](household-size-58646.md) — source: <https://www.aptologia.com/us/studies/household-size/58646>
+- [Household Size in ZIP Code 58647 (New England, ND): 43.3% Live Alone](household-size-58647.md) — source: <https://www.aptologia.com/us/studies/household-size/58647>
+- [Household Size in ZIP Code 58701 (Minot, ND): 35.1% Live Alone](household-size-58701.md) — source: <https://www.aptologia.com/us/studies/household-size/58701>
+- [Household Size in ZIP Code 58722 (Burlington, ND): 19.6% Live Alone](household-size-58722.md) — source: <https://www.aptologia.com/us/studies/household-size/58722>
+- [Household Size in ZIP Code 58730 (Crosby, ND): 42.4% Live Alone](household-size-58730.md) — source: <https://www.aptologia.com/us/studies/household-size/58730>
+- [Household Size in ZIP Code 58770 (Parshall, ND): 31.6% Live Alone](household-size-58770.md) — source: <https://www.aptologia.com/us/studies/household-size/58770>
+- [Household Size in ZIP Code 58784 (Stanley, ND): 26.7% Live Alone](household-size-58784.md) — source: <https://www.aptologia.com/us/studies/household-size/58784>
+- [Household Size in ZIP Code 58785 (Surrey, ND): 14.4% Live Alone](household-size-58785.md) — source: <https://www.aptologia.com/us/studies/household-size/58785>
+- [Household Size in ZIP Code 58790 (Velva, ND): 24.9% Live Alone](household-size-58790.md) — source: <https://www.aptologia.com/us/studies/household-size/58790>
+- [Household Size in ZIP Code 58801 (Williston, ND): 29.4% Live Alone](household-size-58801.md) — source: <https://www.aptologia.com/us/studies/household-size/58801>
+- [Household Size in ZIP Code 58852 (Tioga, ND): 48.2% Live Alone](household-size-58852.md) — source: <https://www.aptologia.com/us/studies/household-size/58852>
+- [Household Size in ZIP Code 58854 (Watford City, ND): 27.7% Live Alone](household-size-58854.md) — source: <https://www.aptologia.com/us/studies/household-size/58854>
+- [Household Size in ZIP Code 59019 (Columbus, MT): 32.6% Live Alone](household-size-59019.md) — source: <https://www.aptologia.com/us/studies/household-size/59019>
+- [Household Size in ZIP Code 59034 (Hardin, MT): 31.0% Live Alone](household-size-59034.md) — source: <https://www.aptologia.com/us/studies/household-size/59034>
+- [Household Size in ZIP Code 59047 (Livingston, MT): 32.4% Live Alone](household-size-59047.md) — source: <https://www.aptologia.com/us/studies/household-size/59047>
+- [Household Size in ZIP Code 59063 (Park City, MT): 15.9% Live Alone](household-size-59063.md) — source: <https://www.aptologia.com/us/studies/household-size/59063>
+- [Household Size in ZIP Code 59068 (Red Lodge, MT): 41.6% Live Alone](household-size-59068.md) — source: <https://www.aptologia.com/us/studies/household-size/59068>
+- [Household Size in ZIP Code 59072 (Roundup, MT): 31.1% Live Alone](household-size-59072.md) — source: <https://www.aptologia.com/us/studies/household-size/59072>
+- [Household Size in ZIP Code 59079 (Shepherd, MT): 36.7% Live Alone](household-size-59079.md) — source: <https://www.aptologia.com/us/studies/household-size/59079>
+- [Household Size in ZIP Code 59101 (Billings, MT): 36.4% Live Alone](household-size-59101.md) — source: <https://www.aptologia.com/us/studies/household-size/59101>
+- [Household Size in ZIP Code 59102 (Billings, MT): 36.5% Live Alone](household-size-59102.md) — source: <https://www.aptologia.com/us/studies/household-size/59102>
+- [Household Size in ZIP Code 59106 (Billings, MT): 21.7% Live Alone](household-size-59106.md) — source: <https://www.aptologia.com/us/studies/household-size/59106>
+- [Household Size in ZIP Code 59201 (Wolf Point, MT): 42.6% Live Alone](household-size-59201.md) — source: <https://www.aptologia.com/us/studies/household-size/59201>
+- [Household Size in ZIP Code 59221 (Fairview, MT): 40.0% Live Alone](household-size-59221.md) — source: <https://www.aptologia.com/us/studies/household-size/59221>
+- [Household Size in ZIP Code 59254 (Plentywood, MT): 37.8% Live Alone](household-size-59254.md) — source: <https://www.aptologia.com/us/studies/household-size/59254>
+- [Household Size in ZIP Code 59270 (Sidney, MT): 32.8% Live Alone](household-size-59270.md) — source: <https://www.aptologia.com/us/studies/household-size/59270>
+- [Household Size in ZIP Code 59301 (Miles City, MT): 32.5% Live Alone](household-size-59301.md) — source: <https://www.aptologia.com/us/studies/household-size/59301>
+- [Household Size in ZIP Code 59327 (Forsyth, MT): 31.4% Live Alone](household-size-59327.md) — source: <https://www.aptologia.com/us/studies/household-size/59327>
+- [Household Size in ZIP Code 59330 (Glendive, MT): 35.6% Live Alone](household-size-59330.md) — source: <https://www.aptologia.com/us/studies/household-size/59330>
+- [Household Size in ZIP Code 59401 (Great Falls, MT): 45.0% Live Alone](household-size-59401.md) — source: <https://www.aptologia.com/us/studies/household-size/59401>
+- [Household Size in ZIP Code 59404 (Great Falls, MT): 25.8% Live Alone](household-size-59404.md) — source: <https://www.aptologia.com/us/studies/household-size/59404>
+- [Household Size in ZIP Code 59422 (Choteau, MT): 31.0% Live Alone](household-size-59422.md) — source: <https://www.aptologia.com/us/studies/household-size/59422>
+- [Household Size in ZIP Code 59425 (Conrad, MT): 36.0% Live Alone](household-size-59425.md) — source: <https://www.aptologia.com/us/studies/household-size/59425>
+- [Household Size in ZIP Code 59474 (Shelby, MT): 36.9% Live Alone](household-size-59474.md) — source: <https://www.aptologia.com/us/studies/household-size/59474>
+- [Household Size in ZIP Code 59501 (Havre, MT): 36.4% Live Alone](household-size-59501.md) — source: <https://www.aptologia.com/us/studies/household-size/59501>
+- [Household Size in ZIP Code 59521 (Box Elder, MT): 31.1% Live Alone](household-size-59521.md) — source: <https://www.aptologia.com/us/studies/household-size/59521>
+- [Household Size in ZIP Code 59523 (Chinook, MT): 28.9% Live Alone](household-size-59523.md) — source: <https://www.aptologia.com/us/studies/household-size/59523>
+- [Household Size in ZIP Code 59538 (Malta, MT): 31.4% Live Alone](household-size-59538.md) — source: <https://www.aptologia.com/us/studies/household-size/59538>
+- [Household Size in ZIP Code 59601 (Helena, MT): 43.2% Live Alone](household-size-59601.md) — source: <https://www.aptologia.com/us/studies/household-size/59601>
+- [Household Size in ZIP Code 59602 (Helena, MT): 21.3% Live Alone](household-size-59602.md) — source: <https://www.aptologia.com/us/studies/household-size/59602>
+- [Household Size in ZIP Code 59634 (Clancy, MT): 15.5% Live Alone](household-size-59634.md) — source: <https://www.aptologia.com/us/studies/household-size/59634>
+- [Household Size in ZIP Code 59635 (East Helena, MT): 24.0% Live Alone](household-size-59635.md) — source: <https://www.aptologia.com/us/studies/household-size/59635>
+- [Household Size in ZIP Code 59639 (Lincoln, MT): 42.5% Live Alone](household-size-59639.md) — source: <https://www.aptologia.com/us/studies/household-size/59639>
+- [Household Size in ZIP Code 59645 (White Sulphur Springs, MT): 27.4% Live Alone](household-size-59645.md) — source: <https://www.aptologia.com/us/studies/household-size/59645>
+- [Household Size in ZIP Code 59714 (Belgrade, MT): 20.9% Live Alone](household-size-59714.md) — source: <https://www.aptologia.com/us/studies/household-size/59714>
+- [Household Size in ZIP Code 59715 (Bozeman, MT): 28.9% Live Alone](household-size-59715.md) — source: <https://www.aptologia.com/us/studies/household-size/59715>
+- [Household Size in ZIP Code 59716 (Big Sky, MT): 22.1% Live Alone](household-size-59716.md) — source: <https://www.aptologia.com/us/studies/household-size/59716>
+- [Household Size in ZIP Code 59718 (Bozeman, MT): 24.4% Live Alone](household-size-59718.md) — source: <https://www.aptologia.com/us/studies/household-size/59718>
+- [Household Size in ZIP Code 59722 (Deer Lodge, MT): 29.9% Live Alone](household-size-59722.md) — source: <https://www.aptologia.com/us/studies/household-size/59722>
+- [Household Size in ZIP Code 59725 (Dillon, MT): 36.2% Live Alone](household-size-59725.md) — source: <https://www.aptologia.com/us/studies/household-size/59725>
+- [Household Size in ZIP Code 59729 (Ennis, MT): 28.5% Live Alone](household-size-59729.md) — source: <https://www.aptologia.com/us/studies/household-size/59729>
+- [Household Size in ZIP Code 59741 (Manhattan, MT): 21.8% Live Alone](household-size-59741.md) — source: <https://www.aptologia.com/us/studies/household-size/59741>
+- [Household Size in ZIP Code 59752 (Three Forks, MT): 21.1% Live Alone](household-size-59752.md) — source: <https://www.aptologia.com/us/studies/household-size/59752>
+- [Household Size in ZIP Code 59802 (Missoula, MT): 39.9% Live Alone](household-size-59802.md) — source: <https://www.aptologia.com/us/studies/household-size/59802>
+- [Household Size in ZIP Code 59803 (Missoula, MT): 16.9% Live Alone](household-size-59803.md) — source: <https://www.aptologia.com/us/studies/household-size/59803>
+- [Household Size in ZIP Code 59804 (Missoula, MT): 29.6% Live Alone](household-size-59804.md) — source: <https://www.aptologia.com/us/studies/household-size/59804>
+- [Household Size in ZIP Code 59808 (Missoula, MT): 30.8% Live Alone](household-size-59808.md) — source: <https://www.aptologia.com/us/studies/household-size/59808>
+- [Household Size in ZIP Code 59821 (Arlee, MT): 20.4% Live Alone](household-size-59821.md) — source: <https://www.aptologia.com/us/studies/household-size/59821>
+- [Household Size in ZIP Code 59825 (Clinton, MT): 15.8% Live Alone](household-size-59825.md) — source: <https://www.aptologia.com/us/studies/household-size/59825>
+- [Household Size in ZIP Code 59833 (Florence, MT): 19.4% Live Alone](household-size-59833.md) — source: <https://www.aptologia.com/us/studies/household-size/59833>
+- [Household Size in ZIP Code 59834 (Frenchtown, MT): 20.0% Live Alone](household-size-59834.md) — source: <https://www.aptologia.com/us/studies/household-size/59834>
+- [Household Size in ZIP Code 59840 (Hamilton, MT): 36.7% Live Alone](household-size-59840.md) — source: <https://www.aptologia.com/us/studies/household-size/59840>
+- [Household Size in ZIP Code 59860 (Polson, MT): 31.6% Live Alone](household-size-59860.md) — source: <https://www.aptologia.com/us/studies/household-size/59860>
+- [Household Size in ZIP Code 59864 (Ronan, MT): 27.2% Live Alone](household-size-59864.md) — source: <https://www.aptologia.com/us/studies/household-size/59864>
+- [Household Size in ZIP Code 59865 (Saint Ignatius, MT): 32.8% Live Alone](household-size-59865.md) — source: <https://www.aptologia.com/us/studies/household-size/59865>
+- [Household Size in ZIP Code 59866 (Saint Regis, MT): 45.5% Live Alone](household-size-59866.md) — source: <https://www.aptologia.com/us/studies/household-size/59866>
+- [Household Size in ZIP Code 59868 (Seeley Lake, MT): 28.5% Live Alone](household-size-59868.md) — source: <https://www.aptologia.com/us/studies/household-size/59868>
+- [Household Size in ZIP Code 59870 (Stevensville, MT): 24.7% Live Alone](household-size-59870.md) — source: <https://www.aptologia.com/us/studies/household-size/59870>
+- [Household Size in ZIP Code 59872 (Superior, MT): 34.9% Live Alone](household-size-59872.md) — source: <https://www.aptologia.com/us/studies/household-size/59872>
+- [Household Size in ZIP Code 59873 (Thompson Falls, MT): 26.2% Live Alone](household-size-59873.md) — source: <https://www.aptologia.com/us/studies/household-size/59873>
+- [Household Size in ZIP Code 59874 (Trout Creek, MT): 20.6% Live Alone](household-size-59874.md) — source: <https://www.aptologia.com/us/studies/household-size/59874>
+- [Household Size in ZIP Code 59875 (Victor, MT): 31.1% Live Alone](household-size-59875.md) — source: <https://www.aptologia.com/us/studies/household-size/59875>
+- [Household Size in ZIP Code 59911 (Bigfork, MT): 29.5% Live Alone](household-size-59911.md) — source: <https://www.aptologia.com/us/studies/household-size/59911>
+- [Household Size in ZIP Code 59912 (Columbia Falls, MT): 23.2% Live Alone](household-size-59912.md) — source: <https://www.aptologia.com/us/studies/household-size/59912>
+- [Household Size in ZIP Code 59935 (Troy, MT): 35.7% Live Alone](household-size-59935.md) — source: <https://www.aptologia.com/us/studies/household-size/59935>
+- [Household Size in ZIP Code 59937 (Whitefish, MT): 36.2% Live Alone](household-size-59937.md) — source: <https://www.aptologia.com/us/studies/household-size/59937>
+- [Household Size in ZIP Code 60004 (Arlington Heights, IL): 25.2% Live Alone](household-size-60004.md) — source: <https://www.aptologia.com/us/studies/household-size/60004>
+- [Household Size in ZIP Code 60010 (Barrington, IL): 19.1% Live Alone](household-size-60010.md) — source: <https://www.aptologia.com/us/studies/household-size/60010>
+- [Household Size in ZIP Code 60014 (Crystal Lake, IL): 20.5% Live Alone](household-size-60014.md) — source: <https://www.aptologia.com/us/studies/household-size/60014>
+- [Household Size in ZIP Code 60015 (Deerfield, IL): 19.1% Live Alone](household-size-60015.md) — source: <https://www.aptologia.com/us/studies/household-size/60015>
+- [Household Size in ZIP Code 60016 (Des Plaines, IL): 28.1% Live Alone](household-size-60016.md) — source: <https://www.aptologia.com/us/studies/household-size/60016>
+- [Household Size in ZIP Code 60018 (Des Plaines, IL): 20.5% Live Alone](household-size-60018.md) — source: <https://www.aptologia.com/us/studies/household-size/60018>
+- [Household Size in ZIP Code 60020 (Fox Lake, IL): 37.4% Live Alone](household-size-60020.md) — source: <https://www.aptologia.com/us/studies/household-size/60020>
+- [Household Size in ZIP Code 60041 (Ingleside, IL): 30.4% Live Alone](household-size-60041.md) — source: <https://www.aptologia.com/us/studies/household-size/60041>
+- [Household Size in ZIP Code 60042 (Island Lake, IL): 24.0% Live Alone](household-size-60042.md) — source: <https://www.aptologia.com/us/studies/household-size/60042>
+- [Household Size in ZIP Code 60043 (Kenilworth, IL): 12.2% Live Alone](household-size-60043.md) — source: <https://www.aptologia.com/us/studies/household-size/60043>
+- [Household Size in ZIP Code 60047 (Lake Zurich, IL): 12.4% Live Alone](household-size-60047.md) — source: <https://www.aptologia.com/us/studies/household-size/60047>
+- [Household Size in ZIP Code 60056 (Mount Prospect, IL): 27.6% Live Alone](household-size-60056.md) — source: <https://www.aptologia.com/us/studies/household-size/60056>
+- [Household Size in ZIP Code 60064 (North Chicago, IL): 33.1% Live Alone](household-size-60064.md) — source: <https://www.aptologia.com/us/studies/household-size/60064>
+- [Household Size in ZIP Code 60067 (Palatine, IL): 26.1% Live Alone](household-size-60067.md) — source: <https://www.aptologia.com/us/studies/household-size/60067>
+- [Household Size in ZIP Code 60068 (Park Ridge, IL): 26.0% Live Alone](household-size-60068.md) — source: <https://www.aptologia.com/us/studies/household-size/60068>
+- [Household Size in ZIP Code 60085 (Waukegan, IL): 27.7% Live Alone](household-size-60085.md) — source: <https://www.aptologia.com/us/studies/household-size/60085>
+- [Household Size in ZIP Code 60087 (Waukegan, IL): 25.3% Live Alone](household-size-60087.md) — source: <https://www.aptologia.com/us/studies/household-size/60087>
+- [Household Size in ZIP Code 60088 (Great Lakes, IL): 17.4% Live Alone](household-size-60088.md) — source: <https://www.aptologia.com/us/studies/household-size/60088>
+- [Household Size in ZIP Code 60089 (Buffalo Grove, IL): 23.8% Live Alone](household-size-60089.md) — source: <https://www.aptologia.com/us/studies/household-size/60089>
+- [Household Size in ZIP Code 60090 (Wheeling, IL): 30.5% Live Alone](household-size-60090.md) — source: <https://www.aptologia.com/us/studies/household-size/60090>
+- [Household Size in ZIP Code 60103 (Bartlett, IL): 16.2% Live Alone](household-size-60103.md) — source: <https://www.aptologia.com/us/studies/household-size/60103>
+- [Household Size in ZIP Code 60106 (Bensenville, IL): 32.9% Live Alone](household-size-60106.md) — source: <https://www.aptologia.com/us/studies/household-size/60106>
+- [Household Size in ZIP Code 60107 (Streamwood, IL): 22.9% Live Alone](household-size-60107.md) — source: <https://www.aptologia.com/us/studies/household-size/60107>
+- [Household Size in ZIP Code 60108 (Bloomingdale, IL): 29.9% Live Alone](household-size-60108.md) — source: <https://www.aptologia.com/us/studies/household-size/60108>
+- [Household Size in ZIP Code 60110 (Carpentersville, IL): 18.3% Live Alone](household-size-60110.md) — source: <https://www.aptologia.com/us/studies/household-size/60110>
+- [Household Size in ZIP Code 60115 (Dekalb, IL): 37.5% Live Alone](household-size-60115.md) — source: <https://www.aptologia.com/us/studies/household-size/60115>
+- [Household Size in ZIP Code 60120 (Elgin, IL): 18.2% Live Alone](household-size-60120.md) — source: <https://www.aptologia.com/us/studies/household-size/60120>
+- [Household Size in ZIP Code 60136 (Gilberts, IL): 11.7% Live Alone](household-size-60136.md) — source: <https://www.aptologia.com/us/studies/household-size/60136>
+- [Household Size in ZIP Code 60137 (Glen Ellyn, IL): 23.9% Live Alone](household-size-60137.md) — source: <https://www.aptologia.com/us/studies/household-size/60137>
+- [Household Size in ZIP Code 60139 (Glendale Heights, IL): 19.7% Live Alone](household-size-60139.md) — source: <https://www.aptologia.com/us/studies/household-size/60139>
+- [Household Size in ZIP Code 60148 (Lombard, IL): 28.0% Live Alone](household-size-60148.md) — source: <https://www.aptologia.com/us/studies/household-size/60148>
+- [Household Size in ZIP Code 60154 (Westchester, IL): 28.7% Live Alone](household-size-60154.md) — source: <https://www.aptologia.com/us/studies/household-size/60154>
+- [Household Size in ZIP Code 60155 (Broadview, IL): 36.5% Live Alone](household-size-60155.md) — source: <https://www.aptologia.com/us/studies/household-size/60155>
+- [Household Size in ZIP Code 60156 (Lake In The Hills, IL): 16.1% Live Alone](household-size-60156.md) — source: <https://www.aptologia.com/us/studies/household-size/60156>
+- [Household Size in ZIP Code 60173 (Schaumburg, IL): 37.2% Live Alone](household-size-60173.md) — source: <https://www.aptologia.com/us/studies/household-size/60173>
+- [Household Size in ZIP Code 60174 (Saint Charles, IL): 25.5% Live Alone](household-size-60174.md) — source: <https://www.aptologia.com/us/studies/household-size/60174>
+- [Household Size in ZIP Code 60175 (Saint Charles, IL): 12.8% Live Alone](household-size-60175.md) — source: <https://www.aptologia.com/us/studies/household-size/60175>
+- [Household Size in ZIP Code 60188 (Carol Stream, IL): 22.9% Live Alone](household-size-60188.md) — source: <https://www.aptologia.com/us/studies/household-size/60188>
+- [Household Size in ZIP Code 60190 (Winfield, IL): 22.8% Live Alone](household-size-60190.md) — source: <https://www.aptologia.com/us/studies/household-size/60190>
+- [Household Size in ZIP Code 60191 (Wood Dale, IL): 23.5% Live Alone](household-size-60191.md) — source: <https://www.aptologia.com/us/studies/household-size/60191>
+- [Household Size in ZIP Code 60192 (Hoffman Estates, IL): 10.5% Live Alone](household-size-60192.md) — source: <https://www.aptologia.com/us/studies/household-size/60192>
+- [Household Size in ZIP Code 60402 (Berwyn, IL): 27.9% Live Alone](household-size-60402.md) — source: <https://www.aptologia.com/us/studies/household-size/60402>
+- [Household Size in ZIP Code 60403 (Crest Hill, IL): 38.7% Live Alone](household-size-60403.md) — source: <https://www.aptologia.com/us/studies/household-size/60403>
+- [Household Size in ZIP Code 60404 (Shorewood, IL): 20.4% Live Alone](household-size-60404.md) — source: <https://www.aptologia.com/us/studies/household-size/60404>
+- [Household Size in ZIP Code 60406 (Blue Island, IL): 37.0% Live Alone](household-size-60406.md) — source: <https://www.aptologia.com/us/studies/household-size/60406>
+- [Household Size in ZIP Code 60411 (Chicago Heights, IL): 29.2% Live Alone](household-size-60411.md) — source: <https://www.aptologia.com/us/studies/household-size/60411>
+- [Household Size in ZIP Code 60420 (Dwight, IL): 26.4% Live Alone](household-size-60420.md) — source: <https://www.aptologia.com/us/studies/household-size/60420>
+- [Household Size in ZIP Code 60421 (Elwood, IL): 20.1% Live Alone](household-size-60421.md) — source: <https://www.aptologia.com/us/studies/household-size/60421>
+- [Household Size in ZIP Code 60422 (Flossmoor, IL): 15.9% Live Alone](household-size-60422.md) — source: <https://www.aptologia.com/us/studies/household-size/60422>
+- [Household Size in ZIP Code 60433 (Joliet, IL): 28.1% Live Alone](household-size-60433.md) — source: <https://www.aptologia.com/us/studies/household-size/60433>
+- [Household Size in ZIP Code 60435 (Joliet, IL): 33.1% Live Alone](household-size-60435.md) — source: <https://www.aptologia.com/us/studies/household-size/60435>
+- [Household Size in ZIP Code 60436 (Joliet, IL): 31.6% Live Alone](household-size-60436.md) — source: <https://www.aptologia.com/us/studies/household-size/60436>
+- [Household Size in ZIP Code 60438 (Lansing, IL): 31.4% Live Alone](household-size-60438.md) — source: <https://www.aptologia.com/us/studies/household-size/60438>
+- [Household Size in ZIP Code 60440 (Bolingbrook, IL): 22.0% Live Alone](household-size-60440.md) — source: <https://www.aptologia.com/us/studies/household-size/60440>
+- [Household Size in ZIP Code 60446 (Romeoville, IL): 20.0% Live Alone](household-size-60446.md) — source: <https://www.aptologia.com/us/studies/household-size/60446>
+- [Household Size in ZIP Code 60450 (Morris, IL): 31.1% Live Alone](household-size-60450.md) — source: <https://www.aptologia.com/us/studies/household-size/60450>
+- [Household Size in ZIP Code 60451 (New Lenox, IL): 15.1% Live Alone](household-size-60451.md) — source: <https://www.aptologia.com/us/studies/household-size/60451>
+- [Household Size in ZIP Code 60452 (Oak Forest, IL): 26.5% Live Alone](household-size-60452.md) — source: <https://www.aptologia.com/us/studies/household-size/60452>
+- [Household Size in ZIP Code 60453 (Oak Lawn, IL): 30.9% Live Alone](household-size-60453.md) — source: <https://www.aptologia.com/us/studies/household-size/60453>
+- [Household Size in ZIP Code 60462 (Orland Park, IL): 28.5% Live Alone](household-size-60462.md) — source: <https://www.aptologia.com/us/studies/household-size/60462>
+- [Household Size in ZIP Code 60465 (Palos Hills, IL): 35.8% Live Alone](household-size-60465.md) — source: <https://www.aptologia.com/us/studies/household-size/60465>
+- [Household Size in ZIP Code 60466 (Park Forest, IL): 29.5% Live Alone](household-size-60466.md) — source: <https://www.aptologia.com/us/studies/household-size/60466>
+- [Household Size in ZIP Code 60467 (Orland Park, IL): 26.3% Live Alone](household-size-60467.md) — source: <https://www.aptologia.com/us/studies/household-size/60467>
+- [Household Size in ZIP Code 60480 (Willow Springs, IL): 30.0% Live Alone](household-size-60480.md) — source: <https://www.aptologia.com/us/studies/household-size/60480>
+- [Household Size in ZIP Code 60481 (Wilmington, IL): 32.3% Live Alone](household-size-60481.md) — source: <https://www.aptologia.com/us/studies/household-size/60481>
+- [Household Size in ZIP Code 60482 (Worth, IL): 36.5% Live Alone](household-size-60482.md) — source: <https://www.aptologia.com/us/studies/household-size/60482>
+- [Household Size in ZIP Code 60504 (Aurora, IL): 19.8% Live Alone](household-size-60504.md) — source: <https://www.aptologia.com/us/studies/household-size/60504>
+- [Household Size in ZIP Code 60505 (Aurora, IL): 19.3% Live Alone](household-size-60505.md) — source: <https://www.aptologia.com/us/studies/household-size/60505>
+- [Household Size in ZIP Code 60506 (Aurora, IL): 25.7% Live Alone](household-size-60506.md) — source: <https://www.aptologia.com/us/studies/household-size/60506>
+- [Household Size in ZIP Code 60513 (Brookfield, IL): 26.4% Live Alone](household-size-60513.md) — source: <https://www.aptologia.com/us/studies/household-size/60513>
+- [Household Size in ZIP Code 60514 (Clarendon Hills, IL): 30.3% Live Alone](household-size-60514.md) — source: <https://www.aptologia.com/us/studies/household-size/60514>
+- [Household Size in ZIP Code 60515 (Downers Grove, IL): 32.6% Live Alone](household-size-60515.md) — source: <https://www.aptologia.com/us/studies/household-size/60515>
+- [Household Size in ZIP Code 60531 (Leland, IL): 25.1% Live Alone](household-size-60531.md) — source: <https://www.aptologia.com/us/studies/household-size/60531>
+- [Household Size in ZIP Code 60532 (Lisle, IL): 35.7% Live Alone](household-size-60532.md) — source: <https://www.aptologia.com/us/studies/household-size/60532>
+- [Household Size in ZIP Code 60534 (Lyons, IL): 37.2% Live Alone](household-size-60534.md) — source: <https://www.aptologia.com/us/studies/household-size/60534>
+- [Household Size in ZIP Code 60554 (Sugar Grove, IL): 22.3% Live Alone](household-size-60554.md) — source: <https://www.aptologia.com/us/studies/household-size/60554>
+- [Household Size in ZIP Code 60555 (Warrenville, IL): 24.5% Live Alone](household-size-60555.md) — source: <https://www.aptologia.com/us/studies/household-size/60555>
+- [Household Size in ZIP Code 60556 (Waterman, IL): 17.0% Live Alone](household-size-60556.md) — source: <https://www.aptologia.com/us/studies/household-size/60556>
+- [Household Size in ZIP Code 60564 (Naperville, IL): 12.0% Live Alone](household-size-60564.md) — source: <https://www.aptologia.com/us/studies/household-size/60564>
+- [Household Size in ZIP Code 60565 (Naperville, IL): 15.0% Live Alone](household-size-60565.md) — source: <https://www.aptologia.com/us/studies/household-size/60565>
+- [Household Size in ZIP Code 60586 (Plainfield, IL): 10.2% Live Alone](household-size-60586.md) — source: <https://www.aptologia.com/us/studies/household-size/60586>
+- [Household Size in ZIP Code 60606 (Chicago, IL): 70.0% Live Alone](household-size-60606.md) — source: <https://www.aptologia.com/us/studies/household-size/60606>
+- [Household Size in ZIP Code 60607 (Chicago, IL): 48.0% Live Alone](household-size-60607.md) — source: <https://www.aptologia.com/us/studies/household-size/60607>
+- [Household Size in ZIP Code 60608 (Chicago, IL): 35.2% Live Alone](household-size-60608.md) — source: <https://www.aptologia.com/us/studies/household-size/60608>
+- [Household Size in ZIP Code 60609 (Chicago, IL): 30.2% Live Alone](household-size-60609.md) — source: <https://www.aptologia.com/us/studies/household-size/60609>
+- [Household Size in ZIP Code 60610 (Chicago, IL): 63.1% Live Alone](household-size-60610.md) — source: <https://www.aptologia.com/us/studies/household-size/60610>
+- [Household Size in ZIP Code 60611 (Chicago, IL): 59.8% Live Alone](household-size-60611.md) — source: <https://www.aptologia.com/us/studies/household-size/60611>
+- [Household Size in ZIP Code 60614 (Chicago, IL): 45.9% Live Alone](household-size-60614.md) — source: <https://www.aptologia.com/us/studies/household-size/60614>
+- [Household Size in ZIP Code 60615 (Chicago, IL): 51.3% Live Alone](household-size-60615.md) — source: <https://www.aptologia.com/us/studies/household-size/60615>
+- [Household Size in ZIP Code 60618 (Chicago, IL): 30.0% Live Alone](household-size-60618.md) — source: <https://www.aptologia.com/us/studies/household-size/60618>
+- [Household Size in ZIP Code 60619 (Chicago, IL): 47.0% Live Alone](household-size-60619.md) — source: <https://www.aptologia.com/us/studies/household-size/60619>
+- [Household Size in ZIP Code 60620 (Chicago, IL): 36.4% Live Alone](household-size-60620.md) — source: <https://www.aptologia.com/us/studies/household-size/60620>
+- [Household Size in ZIP Code 60622 (Chicago, IL): 33.9% Live Alone](household-size-60622.md) — source: <https://www.aptologia.com/us/studies/household-size/60622>
+- [Household Size in ZIP Code 60623 (Chicago, IL): 27.4% Live Alone](household-size-60623.md) — source: <https://www.aptologia.com/us/studies/household-size/60623>
+- [Household Size in ZIP Code 60625 (Chicago, IL): 32.7% Live Alone](household-size-60625.md) — source: <https://www.aptologia.com/us/studies/household-size/60625>
+- [Household Size in ZIP Code 60629 (Chicago, IL): 24.8% Live Alone](household-size-60629.md) — source: <https://www.aptologia.com/us/studies/household-size/60629>
+- [Household Size in ZIP Code 60630 (Chicago, IL): 29.7% Live Alone](household-size-60630.md) — source: <https://www.aptologia.com/us/studies/household-size/60630>
+- [Household Size in ZIP Code 60637 (Chicago, IL): 47.6% Live Alone](household-size-60637.md) — source: <https://www.aptologia.com/us/studies/household-size/60637>
+- [Household Size in ZIP Code 60638 (Chicago, IL): 28.1% Live Alone](household-size-60638.md) — source: <https://www.aptologia.com/us/studies/household-size/60638>
+- [Household Size in ZIP Code 60639 (Chicago, IL): 22.0% Live Alone](household-size-60639.md) — source: <https://www.aptologia.com/us/studies/household-size/60639>
+- [Household Size in ZIP Code 60640 (Chicago, IL): 56.9% Live Alone](household-size-60640.md) — source: <https://www.aptologia.com/us/studies/household-size/60640>
+- [Household Size in ZIP Code 60641 (Chicago, IL): 28.6% Live Alone](household-size-60641.md) — source: <https://www.aptologia.com/us/studies/household-size/60641>
+- [Household Size in ZIP Code 60643 (Chicago, IL): 33.3% Live Alone](household-size-60643.md) — source: <https://www.aptologia.com/us/studies/household-size/60643>
+- [Household Size in ZIP Code 60644 (Chicago, IL): 43.2% Live Alone](household-size-60644.md) — source: <https://www.aptologia.com/us/studies/household-size/60644>
+- [Household Size in ZIP Code 60647 (Chicago, IL): 36.0% Live Alone](household-size-60647.md) — source: <https://www.aptologia.com/us/studies/household-size/60647>
+- [Household Size in ZIP Code 60649 (Chicago, IL): 53.8% Live Alone](household-size-60649.md) — source: <https://www.aptologia.com/us/studies/household-size/60649>
+- [Household Size in ZIP Code 60654 (Chicago, IL): 55.6% Live Alone](household-size-60654.md) — source: <https://www.aptologia.com/us/studies/household-size/60654>
+- [Household Size in ZIP Code 60655 (Chicago, IL): 32.1% Live Alone](household-size-60655.md) — source: <https://www.aptologia.com/us/studies/household-size/60655>
+- [Household Size in ZIP Code 60656 (Chicago, IL): 32.8% Live Alone](household-size-60656.md) — source: <https://www.aptologia.com/us/studies/household-size/60656>
+- [Household Size in ZIP Code 60659 (Chicago, IL): 23.7% Live Alone](household-size-60659.md) — source: <https://www.aptologia.com/us/studies/household-size/60659>
+- [Household Size in ZIP Code 60660 (Chicago, IL): 51.8% Live Alone](household-size-60660.md) — source: <https://www.aptologia.com/us/studies/household-size/60660>
+- [Household Size in ZIP Code 60707 (Elmwood Park, IL): 31.0% Live Alone](household-size-60707.md) — source: <https://www.aptologia.com/us/studies/household-size/60707>
+- [Household Size in ZIP Code 60804 (Cicero, IL): 18.6% Live Alone](household-size-60804.md) — source: <https://www.aptologia.com/us/studies/household-size/60804>
+- [Household Size in ZIP Code 60913 (Bonfield, IL): 19.0% Live Alone](household-size-60913.md) — source: <https://www.aptologia.com/us/studies/household-size/60913>
+- [Household Size in ZIP Code 60914 (Bourbonnais, IL): 27.1% Live Alone](household-size-60914.md) — source: <https://www.aptologia.com/us/studies/household-size/60914>
+- [Household Size in ZIP Code 60915 (Bradley, IL): 34.4% Live Alone](household-size-60915.md) — source: <https://www.aptologia.com/us/studies/household-size/60915>
+- [Household Size in ZIP Code 60948 (Loda, IL): 24.4% Live Alone](household-size-60948.md) — source: <https://www.aptologia.com/us/studies/household-size/60948>
+- [Household Size in ZIP Code 60950 (Manteno, IL): 33.3% Live Alone](household-size-60950.md) — source: <https://www.aptologia.com/us/studies/household-size/60950>
+- [Household Size in ZIP Code 60953 (Milford, IL): 29.9% Live Alone](household-size-60953.md) — source: <https://www.aptologia.com/us/studies/household-size/60953>
+- [Household Size in ZIP Code 61006 (Ashton, IL): 35.2% Live Alone](household-size-61006.md) — source: <https://www.aptologia.com/us/studies/household-size/61006>
+- [Household Size in ZIP Code 61008 (Belvidere, IL): 24.4% Live Alone](household-size-61008.md) — source: <https://www.aptologia.com/us/studies/household-size/61008>
+- [Household Size in ZIP Code 61010 (Byron, IL): 26.4% Live Alone](household-size-61010.md) — source: <https://www.aptologia.com/us/studies/household-size/61010>
+- [Household Size in ZIP Code 61030 (Forreston, IL): 32.7% Live Alone](household-size-61030.md) — source: <https://www.aptologia.com/us/studies/household-size/61030>
+- [Household Size in ZIP Code 61031 (Franklin Grove, IL): 27.3% Live Alone](household-size-61031.md) — source: <https://www.aptologia.com/us/studies/household-size/61031>
+- [Household Size in ZIP Code 61032 (Freeport, IL): 35.0% Live Alone](household-size-61032.md) — source: <https://www.aptologia.com/us/studies/household-size/61032>
+- [Household Size in ZIP Code 61061 (Oregon, IL): 32.1% Live Alone](household-size-61061.md) — source: <https://www.aptologia.com/us/studies/household-size/61061>
+- [Household Size in ZIP Code 61062 (Pearl City, IL): 23.4% Live Alone](household-size-61062.md) — source: <https://www.aptologia.com/us/studies/household-size/61062>
+- [Household Size in ZIP Code 61063 (Pecatonica, IL): 30.9% Live Alone](household-size-61063.md) — source: <https://www.aptologia.com/us/studies/household-size/61063>
+- [Household Size in ZIP Code 61081 (Sterling, IL): 34.5% Live Alone](household-size-61081.md) — source: <https://www.aptologia.com/us/studies/household-size/61081>
+- [Household Size in ZIP Code 61084 (Stillman Valley, IL): 19.2% Live Alone](household-size-61084.md) — source: <https://www.aptologia.com/us/studies/household-size/61084>
+- [Household Size in ZIP Code 61085 (Stockton, IL): 25.6% Live Alone](household-size-61085.md) — source: <https://www.aptologia.com/us/studies/household-size/61085>
+- [Household Size in ZIP Code 61111 (Loves Park, IL): 36.3% Live Alone](household-size-61111.md) — source: <https://www.aptologia.com/us/studies/household-size/61111>
+- [Household Size in ZIP Code 61114 (Rockford, IL): 28.2% Live Alone](household-size-61114.md) — source: <https://www.aptologia.com/us/studies/household-size/61114>
+- [Household Size in ZIP Code 61115 (Machesney Park, IL): 23.4% Live Alone](household-size-61115.md) — source: <https://www.aptologia.com/us/studies/household-size/61115>
+- [Household Size in ZIP Code 61252 (Fulton, IL): 34.3% Live Alone](household-size-61252.md) — source: <https://www.aptologia.com/us/studies/household-size/61252>
+- [Household Size in ZIP Code 61254 (Geneseo, IL): 25.2% Live Alone](household-size-61254.md) — source: <https://www.aptologia.com/us/studies/household-size/61254>
+- [Household Size in ZIP Code 61256 (Hampton, IL): 32.3% Live Alone](household-size-61256.md) — source: <https://www.aptologia.com/us/studies/household-size/61256>
+- [Household Size in ZIP Code 61265 (Moline, IL): 32.6% Live Alone](household-size-61265.md) — source: <https://www.aptologia.com/us/studies/household-size/61265>
+- [Household Size in ZIP Code 61285 (Thomson, IL): 28.0% Live Alone](household-size-61285.md) — source: <https://www.aptologia.com/us/studies/household-size/61285>
+- [Household Size in ZIP Code 61301 (La Salle, IL): 32.5% Live Alone](household-size-61301.md) — source: <https://www.aptologia.com/us/studies/household-size/61301>
+- [Household Size in ZIP Code 61310 (Amboy, IL): 24.5% Live Alone](household-size-61310.md) — source: <https://www.aptologia.com/us/studies/household-size/61310>
+- [Household Size in ZIP Code 61354 (Peru, IL): 32.6% Live Alone](household-size-61354.md) — source: <https://www.aptologia.com/us/studies/household-size/61354>
+- [Household Size in ZIP Code 61356 (Princeton, IL): 33.9% Live Alone](household-size-61356.md) — source: <https://www.aptologia.com/us/studies/household-size/61356>
+- [Household Size in ZIP Code 61360 (Seneca, IL): 17.7% Live Alone](household-size-61360.md) — source: <https://www.aptologia.com/us/studies/household-size/61360>
+- [Household Size in ZIP Code 61401 (Galesburg, IL): 42.7% Live Alone](household-size-61401.md) — source: <https://www.aptologia.com/us/studies/household-size/61401>
+- [Household Size in ZIP Code 61410 (Abingdon, IL): 37.8% Live Alone](household-size-61410.md) — source: <https://www.aptologia.com/us/studies/household-size/61410>
+- [Household Size in ZIP Code 61412 (Alexis, IL): 22.8% Live Alone](household-size-61412.md) — source: <https://www.aptologia.com/us/studies/household-size/61412>
+- [Household Size in ZIP Code 61462 (Monmouth, IL): 32.9% Live Alone](household-size-61462.md) — source: <https://www.aptologia.com/us/studies/household-size/61462>
+- [Household Size in ZIP Code 61465 (New Windsor, IL): 24.7% Live Alone](household-size-61465.md) — source: <https://www.aptologia.com/us/studies/household-size/61465>
+- [Household Size in ZIP Code 61469 (Oquawka, IL): 29.9% Live Alone](household-size-61469.md) — source: <https://www.aptologia.com/us/studies/household-size/61469>
+- [Household Size in ZIP Code 61523 (Chillicothe, IL): 35.4% Live Alone](household-size-61523.md) — source: <https://www.aptologia.com/us/studies/household-size/61523>
+- [Household Size in ZIP Code 61525 (Dunlap, IL): 14.9% Live Alone](household-size-61525.md) — source: <https://www.aptologia.com/us/studies/household-size/61525>
+- [Household Size in ZIP Code 61528 (Edwards, IL): 2.4% Live Alone](household-size-61528.md) — source: <https://www.aptologia.com/us/studies/household-size/61528>
+- [Household Size in ZIP Code 61542 (Lewistown, IL): 30.3% Live Alone](household-size-61542.md) — source: <https://www.aptologia.com/us/studies/household-size/61542>
+- [Household Size in ZIP Code 61546 (Manito, IL): 24.6% Live Alone](household-size-61546.md) — source: <https://www.aptologia.com/us/studies/household-size/61546>
+- [Household Size in ZIP Code 61547 (Mapleton, IL): 14.7% Live Alone](household-size-61547.md) — source: <https://www.aptologia.com/us/studies/household-size/61547>
+- [Household Size in ZIP Code 61554 (Pekin, IL): 36.4% Live Alone](household-size-61554.md) — source: <https://www.aptologia.com/us/studies/household-size/61554>
+- [Household Size in ZIP Code 61603 (Peoria, IL): 43.9% Live Alone](household-size-61603.md) — source: <https://www.aptologia.com/us/studies/household-size/61603>
+- [Household Size in ZIP Code 61604 (Peoria, IL): 39.4% Live Alone](household-size-61604.md) — source: <https://www.aptologia.com/us/studies/household-size/61604>
+- [Household Size in ZIP Code 61605 (Peoria, IL): 36.0% Live Alone](household-size-61605.md) — source: <https://www.aptologia.com/us/studies/household-size/61605>
+- [Household Size in ZIP Code 61705 (Bloomington, IL): 22.5% Live Alone](household-size-61705.md) — source: <https://www.aptologia.com/us/studies/household-size/61705>
+- [Household Size in ZIP Code 61723 (Atlanta, IL): 21.7% Live Alone](household-size-61723.md) — source: <https://www.aptologia.com/us/studies/household-size/61723>
+- [Household Size in ZIP Code 61725 (Carlock, IL): 10.7% Live Alone](household-size-61725.md) — source: <https://www.aptologia.com/us/studies/household-size/61725>
+- [Household Size in ZIP Code 61742 (Goodfield, IL): 17.3% Live Alone](household-size-61742.md) — source: <https://www.aptologia.com/us/studies/household-size/61742>
+- [Household Size in ZIP Code 61744 (Gridley, IL): 22.5% Live Alone](household-size-61744.md) — source: <https://www.aptologia.com/us/studies/household-size/61744>
+- [Household Size in ZIP Code 61745 (Heyworth, IL): 14.8% Live Alone](household-size-61745.md) — source: <https://www.aptologia.com/us/studies/household-size/61745>
+- [Household Size in ZIP Code 61776 (Towanda, IL): 17.0% Live Alone](household-size-61776.md) — source: <https://www.aptologia.com/us/studies/household-size/61776>
+- [Household Size in ZIP Code 61801 (Urbana, IL): 48.4% Live Alone](household-size-61801.md) — source: <https://www.aptologia.com/us/studies/household-size/61801>
+- [Household Size in ZIP Code 61802 (Urbana, IL): 43.3% Live Alone](household-size-61802.md) — source: <https://www.aptologia.com/us/studies/household-size/61802>
+- [Household Size in ZIP Code 61820 (Champaign, IL): 52.7% Live Alone](household-size-61820.md) — source: <https://www.aptologia.com/us/studies/household-size/61820>
+- [Household Size in ZIP Code 61843 (Fisher, IL): 16.6% Live Alone](household-size-61843.md) — source: <https://www.aptologia.com/us/studies/household-size/61843>
+- [Household Size in ZIP Code 61846 (Georgetown, IL): 28.9% Live Alone](household-size-61846.md) — source: <https://www.aptologia.com/us/studies/household-size/61846>
+- [Household Size in ZIP Code 61849 (Homer, IL): 30.3% Live Alone](household-size-61849.md) — source: <https://www.aptologia.com/us/studies/household-size/61849>
+- [Household Size in ZIP Code 61880 (Tolono, IL): 21.7% Live Alone](household-size-61880.md) — source: <https://www.aptologia.com/us/studies/household-size/61880>
+- [Household Size in ZIP Code 61883 (Westville, IL): 44.1% Live Alone](household-size-61883.md) — source: <https://www.aptologia.com/us/studies/household-size/61883>
+- [Household Size in ZIP Code 61910 (Arcola, IL): 21.8% Live Alone](household-size-61910.md) — source: <https://www.aptologia.com/us/studies/household-size/61910>
+- [Household Size in ZIP Code 61942 (Newman, IL): 25.0% Live Alone](household-size-61942.md) — source: <https://www.aptologia.com/us/studies/household-size/61942>
+- [Household Size in ZIP Code 61943 (Oakland, IL): 39.9% Live Alone](household-size-61943.md) — source: <https://www.aptologia.com/us/studies/household-size/61943>
+- [Household Size in ZIP Code 61944 (Paris, IL): 33.8% Live Alone](household-size-61944.md) — source: <https://www.aptologia.com/us/studies/household-size/61944>
+- [Household Size in ZIP Code 62014 (Bunker Hill, IL): 27.5% Live Alone](household-size-62014.md) — source: <https://www.aptologia.com/us/studies/household-size/62014>
+- [Household Size in ZIP Code 62016 (Carrollton, IL): 31.9% Live Alone](household-size-62016.md) — source: <https://www.aptologia.com/us/studies/household-size/62016>
+- [Household Size in ZIP Code 62018 (Cottage Hills, IL): 29.8% Live Alone](household-size-62018.md) — source: <https://www.aptologia.com/us/studies/household-size/62018>
+- [Household Size in ZIP Code 62040 (Granite City, IL): 34.3% Live Alone](household-size-62040.md) — source: <https://www.aptologia.com/us/studies/household-size/62040>
+- [Household Size in ZIP Code 62052 (Jerseyville, IL): 27.4% Live Alone](household-size-62052.md) — source: <https://www.aptologia.com/us/studies/household-size/62052>
+- [Household Size in ZIP Code 62056 (Litchfield, IL): 39.0% Live Alone](household-size-62056.md) — source: <https://www.aptologia.com/us/studies/household-size/62056>
+- [Household Size in ZIP Code 62060 (Madison, IL): 42.9% Live Alone](household-size-62060.md) — source: <https://www.aptologia.com/us/studies/household-size/62060>
+- [Household Size in ZIP Code 62088 (Staunton, IL): 36.5% Live Alone](household-size-62088.md) — source: <https://www.aptologia.com/us/studies/household-size/62088>
+- [Household Size in ZIP Code 62092 (White Hall, IL): 31.5% Live Alone](household-size-62092.md) — source: <https://www.aptologia.com/us/studies/household-size/62092>
+- [Household Size in ZIP Code 62095 (Wood River, IL): 35.6% Live Alone](household-size-62095.md) — source: <https://www.aptologia.com/us/studies/household-size/62095>
+- [Household Size in ZIP Code 62216 (Aviston, IL): 18.0% Live Alone](household-size-62216.md) — source: <https://www.aptologia.com/us/studies/household-size/62216>
+- [Household Size in ZIP Code 62218 (Bartelso, IL): 24.3% Live Alone](household-size-62218.md) — source: <https://www.aptologia.com/us/studies/household-size/62218>
+- [Household Size in ZIP Code 62220 (Belleville, IL): 36.9% Live Alone](household-size-62220.md) — source: <https://www.aptologia.com/us/studies/household-size/62220>
+- [Household Size in ZIP Code 62236 (Columbia, IL): 24.7% Live Alone](household-size-62236.md) — source: <https://www.aptologia.com/us/studies/household-size/62236>
+- [Household Size in ZIP Code 62237 (Coulterville, IL): 29.8% Live Alone](household-size-62237.md) — source: <https://www.aptologia.com/us/studies/household-size/62237>
+- [Household Size in ZIP Code 62239 (Dupo, IL): 27.8% Live Alone](household-size-62239.md) — source: <https://www.aptologia.com/us/studies/household-size/62239>
+- [Household Size in ZIP Code 62260 (Millstadt, IL): 28.7% Live Alone](household-size-62260.md) — source: <https://www.aptologia.com/us/studies/household-size/62260>
+- [Household Size in ZIP Code 62262 (Mulberry Grove, IL): 36.0% Live Alone](household-size-62262.md) — source: <https://www.aptologia.com/us/studies/household-size/62262>
+- [Household Size in ZIP Code 62263 (Nashville, IL): 34.6% Live Alone](household-size-62263.md) — source: <https://www.aptologia.com/us/studies/household-size/62263>
+- [Household Size in ZIP Code 62285 (Smithton, IL): 16.2% Live Alone](household-size-62285.md) — source: <https://www.aptologia.com/us/studies/household-size/62285>
+- [Household Size in ZIP Code 62286 (Sparta, IL): 33.0% Live Alone](household-size-62286.md) — source: <https://www.aptologia.com/us/studies/household-size/62286>
+- [Household Size in ZIP Code 62288 (Steeleville, IL): 32.1% Live Alone](household-size-62288.md) — source: <https://www.aptologia.com/us/studies/household-size/62288>
+- [Household Size in ZIP Code 62326 (Colchester, IL): 24.7% Live Alone](household-size-62326.md) — source: <https://www.aptologia.com/us/studies/household-size/62326>
+- [Household Size in ZIP Code 62330 (Dallas City, IL): 35.9% Live Alone](household-size-62330.md) — source: <https://www.aptologia.com/us/studies/household-size/62330>
+- [Household Size in ZIP Code 62340 (Griggsville, IL): 28.0% Live Alone](household-size-62340.md) — source: <https://www.aptologia.com/us/studies/household-size/62340>
+- [Household Size in ZIP Code 62379 (Warsaw, IL): 33.7% Live Alone](household-size-62379.md) — source: <https://www.aptologia.com/us/studies/household-size/62379>
+- [Household Size in ZIP Code 62401 (Effingham, IL): 30.7% Live Alone](household-size-62401.md) — source: <https://www.aptologia.com/us/studies/household-size/62401>
+- [Household Size in ZIP Code 62411 (Altamont, IL): 30.0% Live Alone](household-size-62411.md) — source: <https://www.aptologia.com/us/studies/household-size/62411>
+- [Household Size in ZIP Code 62442 (Martinsville, IL): 30.6% Live Alone](household-size-62442.md) — source: <https://www.aptologia.com/us/studies/household-size/62442>
+- [Household Size in ZIP Code 62443 (Mason, IL): 17.0% Live Alone](household-size-62443.md) — source: <https://www.aptologia.com/us/studies/household-size/62443>
+- [Household Size in ZIP Code 62447 (Neoga, IL): 24.8% Live Alone](household-size-62447.md) — source: <https://www.aptologia.com/us/studies/household-size/62447>
+- [Household Size in ZIP Code 62471 (Vandalia, IL): 33.0% Live Alone](household-size-62471.md) — source: <https://www.aptologia.com/us/studies/household-size/62471>
+- [Household Size in ZIP Code 62473 (Watson, IL): 21.0% Live Alone](household-size-62473.md) — source: <https://www.aptologia.com/us/studies/household-size/62473>
+- [Household Size in ZIP Code 62476 (West Salem, IL): 30.5% Live Alone](household-size-62476.md) — source: <https://www.aptologia.com/us/studies/household-size/62476>
+- [Household Size in ZIP Code 62535 (Forsyth, IL): 19.6% Live Alone](household-size-62535.md) — source: <https://www.aptologia.com/us/studies/household-size/62535>
+- [Household Size in ZIP Code 62539 (Illiopolis, IL): 27.5% Live Alone](household-size-62539.md) — source: <https://www.aptologia.com/us/studies/household-size/62539>
+- [Household Size in ZIP Code 62540 (Kincaid, IL): 33.5% Live Alone](household-size-62540.md) — source: <https://www.aptologia.com/us/studies/household-size/62540>
+- [Household Size in ZIP Code 62561 (Riverton, IL): 34.2% Live Alone](household-size-62561.md) — source: <https://www.aptologia.com/us/studies/household-size/62561>
+- [Household Size in ZIP Code 62563 (Rochester, IL): 16.0% Live Alone](household-size-62563.md) — source: <https://www.aptologia.com/us/studies/household-size/62563>
+- [Household Size in ZIP Code 62565 (Shelbyville, IL): 30.2% Live Alone](household-size-62565.md) — source: <https://www.aptologia.com/us/studies/household-size/62565>
+- [Household Size in ZIP Code 62638 (Franklin, IL): 24.0% Live Alone](household-size-62638.md) — source: <https://www.aptologia.com/us/studies/household-size/62638>
+- [Household Size in ZIP Code 62640 (Girard, IL): 24.5% Live Alone](household-size-62640.md) — source: <https://www.aptologia.com/us/studies/household-size/62640>
+- [Household Size in ZIP Code 62642 (Greenview, IL): 30.9% Live Alone](household-size-62642.md) — source: <https://www.aptologia.com/us/studies/household-size/62642>
+- [Household Size in ZIP Code 62681 (Rushville, IL): 31.5% Live Alone](household-size-62681.md) — source: <https://www.aptologia.com/us/studies/household-size/62681>
+- [Household Size in ZIP Code 62684 (Sherman, IL): 16.4% Live Alone](household-size-62684.md) — source: <https://www.aptologia.com/us/studies/household-size/62684>
+- [Household Size in ZIP Code 62685 (Shipman, IL): 22.4% Live Alone](household-size-62685.md) — source: <https://www.aptologia.com/us/studies/household-size/62685>
+- [Household Size in ZIP Code 62711 (Springfield, IL): 31.7% Live Alone](household-size-62711.md) — source: <https://www.aptologia.com/us/studies/household-size/62711>
+- [Household Size in ZIP Code 62712 (Springfield, IL): 28.6% Live Alone](household-size-62712.md) — source: <https://www.aptologia.com/us/studies/household-size/62712>
+- [Household Size in ZIP Code 62801 (Centralia, IL): 37.3% Live Alone](household-size-62801.md) — source: <https://www.aptologia.com/us/studies/household-size/62801>
+- [Household Size in ZIP Code 62828 (Dahlgren, IL): 18.6% Live Alone](household-size-62828.md) — source: <https://www.aptologia.com/us/studies/household-size/62828>
+- [Household Size in ZIP Code 62830 (Dix, IL): 40.5% Live Alone](household-size-62830.md) — source: <https://www.aptologia.com/us/studies/household-size/62830>
+- [Household Size in ZIP Code 62832 (Du Quoin, IL): 28.1% Live Alone](household-size-62832.md) — source: <https://www.aptologia.com/us/studies/household-size/62832>
+- [Household Size in ZIP Code 62863 (Mount Carmel, IL): 32.9% Live Alone](household-size-62863.md) — source: <https://www.aptologia.com/us/studies/household-size/62863>
+- [Household Size in ZIP Code 62864 (Mount Vernon, IL): 34.5% Live Alone](household-size-62864.md) — source: <https://www.aptologia.com/us/studies/household-size/62864>
+- [Household Size in ZIP Code 62865 (Mulkeytown, IL): 27.7% Live Alone](household-size-62865.md) — source: <https://www.aptologia.com/us/studies/household-size/62865>
+- [Household Size in ZIP Code 62896 (West Frankfort, IL): 31.4% Live Alone](household-size-62896.md) — source: <https://www.aptologia.com/us/studies/household-size/62896>
+- [Household Size in ZIP Code 62898 (Woodlawn, IL): 20.7% Live Alone](household-size-62898.md) — source: <https://www.aptologia.com/us/studies/household-size/62898>
+- [Household Size in ZIP Code 62899 (Xenia, IL): 21.0% Live Alone](household-size-62899.md) — source: <https://www.aptologia.com/us/studies/household-size/62899>
+- [Household Size in ZIP Code 62918 (Carterville, IL): 31.8% Live Alone](household-size-62918.md) — source: <https://www.aptologia.com/us/studies/household-size/62918>
+- [Household Size in ZIP Code 62920 (Cobden, IL): 35.2% Live Alone](household-size-62920.md) — source: <https://www.aptologia.com/us/studies/household-size/62920>
+- [Household Size in ZIP Code 62922 (Creal Springs, IL): 20.6% Live Alone](household-size-62922.md) — source: <https://www.aptologia.com/us/studies/household-size/62922>
+- [Household Size in ZIP Code 62948 (Herrin, IL): 30.3% Live Alone](household-size-62948.md) — source: <https://www.aptologia.com/us/studies/household-size/62948>
+- [Household Size in ZIP Code 62951 (Johnston City, IL): 33.4% Live Alone](household-size-62951.md) — source: <https://www.aptologia.com/us/studies/household-size/62951>
+- [Household Size in ZIP Code 62952 (Jonesboro, IL): 34.3% Live Alone](household-size-62952.md) — source: <https://www.aptologia.com/us/studies/household-size/62952>
+- [Household Size in ZIP Code 62999 (Zeigler, IL): 49.6% Live Alone](household-size-62999.md) — source: <https://www.aptologia.com/us/studies/household-size/62999>
+- [Household Size in ZIP Code 63005 (Chesterfield, MO): 13.5% Live Alone](household-size-63005.md) — source: <https://www.aptologia.com/us/studies/household-size/63005>
+- [Household Size in ZIP Code 63011 (Ballwin, MO): 25.6% Live Alone](household-size-63011.md) — source: <https://www.aptologia.com/us/studies/household-size/63011>
+- [Household Size in ZIP Code 63012 (Barnhart, MO): 15.7% Live Alone](household-size-63012.md) — source: <https://www.aptologia.com/us/studies/household-size/63012>
+- [Household Size in ZIP Code 63017 (Chesterfield, MO): 28.2% Live Alone](household-size-63017.md) — source: <https://www.aptologia.com/us/studies/household-size/63017>
+- [Household Size in ZIP Code 63021 (Ballwin, MO): 26.0% Live Alone](household-size-63021.md) — source: <https://www.aptologia.com/us/studies/household-size/63021>
+- [Household Size in ZIP Code 63026 (Fenton, MO): 24.8% Live Alone](household-size-63026.md) — source: <https://www.aptologia.com/us/studies/household-size/63026>
+- [Household Size in ZIP Code 63028 (Festus, MO): 24.8% Live Alone](household-size-63028.md) — source: <https://www.aptologia.com/us/studies/household-size/63028>
+- [Household Size in ZIP Code 63031 (Florissant, MO): 30.0% Live Alone](household-size-63031.md) — source: <https://www.aptologia.com/us/studies/household-size/63031>
+- [Household Size in ZIP Code 63040 (Grover, MO): 21.7% Live Alone](household-size-63040.md) — source: <https://www.aptologia.com/us/studies/household-size/63040>
+- [Household Size in ZIP Code 63042 (Hazelwood, MO): 46.6% Live Alone](household-size-63042.md) — source: <https://www.aptologia.com/us/studies/household-size/63042>
+- [Household Size in ZIP Code 63043 (Maryland Heights, MO): 37.5% Live Alone](household-size-63043.md) — source: <https://www.aptologia.com/us/studies/household-size/63043>
+- [Household Size in ZIP Code 63069 (Pacific, MO): 30.2% Live Alone](household-size-63069.md) — source: <https://www.aptologia.com/us/studies/household-size/63069>
+- [Household Size in ZIP Code 63070 (Pevely, MO): 29.6% Live Alone](household-size-63070.md) — source: <https://www.aptologia.com/us/studies/household-size/63070>
+- [Household Size in ZIP Code 63072 (Robertsville, MO): 19.5% Live Alone](household-size-63072.md) — source: <https://www.aptologia.com/us/studies/household-size/63072>
+- [Household Size in ZIP Code 63090 (Washington, MO): 29.1% Live Alone](household-size-63090.md) — source: <https://www.aptologia.com/us/studies/household-size/63090>
+- [Household Size in ZIP Code 63103 (Saint Louis, MO): 76.6% Live Alone](household-size-63103.md) — source: <https://www.aptologia.com/us/studies/household-size/63103>
+- [Household Size in ZIP Code 63104 (Saint Louis, MO): 45.4% Live Alone](household-size-63104.md) — source: <https://www.aptologia.com/us/studies/household-size/63104>
+- [Household Size in ZIP Code 63105 (Saint Louis, MO): 43.9% Live Alone](household-size-63105.md) — source: <https://www.aptologia.com/us/studies/household-size/63105>
+- [Household Size in ZIP Code 63109 (Saint Louis, MO): 51.6% Live Alone](household-size-63109.md) — source: <https://www.aptologia.com/us/studies/household-size/63109>
+- [Household Size in ZIP Code 63118 (Saint Louis, MO): 42.3% Live Alone](household-size-63118.md) — source: <https://www.aptologia.com/us/studies/household-size/63118>
+- [Household Size in ZIP Code 63119 (Saint Louis, MO): 33.7% Live Alone](household-size-63119.md) — source: <https://www.aptologia.com/us/studies/household-size/63119>
+- [Household Size in ZIP Code 63120 (Saint Louis, MO): 36.9% Live Alone](household-size-63120.md) — source: <https://www.aptologia.com/us/studies/household-size/63120>
+- [Household Size in ZIP Code 63121 (Saint Louis, MO): 45.9% Live Alone](household-size-63121.md) — source: <https://www.aptologia.com/us/studies/household-size/63121>
+- [Household Size in ZIP Code 63122 (Saint Louis, MO): 29.5% Live Alone](household-size-63122.md) — source: <https://www.aptologia.com/us/studies/household-size/63122>
+- [Household Size in ZIP Code 63123 (Saint Louis, MO): 34.9% Live Alone](household-size-63123.md) — source: <https://www.aptologia.com/us/studies/household-size/63123>
+- [Household Size in ZIP Code 63124 (Saint Louis, MO): 31.0% Live Alone](household-size-63124.md) — source: <https://www.aptologia.com/us/studies/household-size/63124>
+- [Household Size in ZIP Code 63125 (Saint Louis, MO): 34.7% Live Alone](household-size-63125.md) — source: <https://www.aptologia.com/us/studies/household-size/63125>
+- [Household Size in ZIP Code 63126 (Saint Louis, MO): 23.4% Live Alone](household-size-63126.md) — source: <https://www.aptologia.com/us/studies/household-size/63126>
+- [Household Size in ZIP Code 63128 (Saint Louis, MO): 30.6% Live Alone](household-size-63128.md) — source: <https://www.aptologia.com/us/studies/household-size/63128>
+- [Household Size in ZIP Code 63130 (Saint Louis, MO): 37.8% Live Alone](household-size-63130.md) — source: <https://www.aptologia.com/us/studies/household-size/63130>
+- [Household Size in ZIP Code 63136 (Saint Louis, MO): 40.8% Live Alone](household-size-63136.md) — source: <https://www.aptologia.com/us/studies/household-size/63136>
+- [Household Size in ZIP Code 63141 (Saint Louis, MO): 31.5% Live Alone](household-size-63141.md) — source: <https://www.aptologia.com/us/studies/household-size/63141>
+- [Household Size in ZIP Code 63143 (Saint Louis, MO): 52.3% Live Alone](household-size-63143.md) — source: <https://www.aptologia.com/us/studies/household-size/63143>
+- [Household Size in ZIP Code 63144 (Saint Louis, MO): 44.9% Live Alone](household-size-63144.md) — source: <https://www.aptologia.com/us/studies/household-size/63144>
+- [Household Size in ZIP Code 63304 (Saint Charles, MO): 17.5% Live Alone](household-size-63304.md) — source: <https://www.aptologia.com/us/studies/household-size/63304>
+- [Household Size in ZIP Code 63351 (Jonesburg, MO): 21.5% Live Alone](household-size-63351.md) — source: <https://www.aptologia.com/us/studies/household-size/63351>
+- [Household Size in ZIP Code 63353 (Louisiana, MO): 34.2% Live Alone](household-size-63353.md) — source: <https://www.aptologia.com/us/studies/household-size/63353>
+- [Household Size in ZIP Code 63357 (Marthasville, MO): 21.1% Live Alone](household-size-63357.md) — source: <https://www.aptologia.com/us/studies/household-size/63357>
+- [Household Size in ZIP Code 63366 (O Fallon, MO): 24.5% Live Alone](household-size-63366.md) — source: <https://www.aptologia.com/us/studies/household-size/63366>
+- [Household Size in ZIP Code 63367 (Lake Saint Louis, MO): 16.7% Live Alone](household-size-63367.md) — source: <https://www.aptologia.com/us/studies/household-size/63367>
+- [Household Size in ZIP Code 63368 (O Fallon, MO): 20.3% Live Alone](household-size-63368.md) — source: <https://www.aptologia.com/us/studies/household-size/63368>
+- [Household Size in ZIP Code 63376 (Saint Peters, MO): 27.7% Live Alone](household-size-63376.md) — source: <https://www.aptologia.com/us/studies/household-size/63376>
+- [Household Size in ZIP Code 63379 (Troy, MO): 23.8% Live Alone](household-size-63379.md) — source: <https://www.aptologia.com/us/studies/household-size/63379>
+- [Household Size in ZIP Code 63385 (Wentzville, MO): 20.6% Live Alone](household-size-63385.md) — source: <https://www.aptologia.com/us/studies/household-size/63385>
+- [Household Size in ZIP Code 63390 (Wright City, MO): 18.7% Live Alone](household-size-63390.md) — source: <https://www.aptologia.com/us/studies/household-size/63390>
+- [Household Size in ZIP Code 63401 (Hannibal, MO): 32.8% Live Alone](household-size-63401.md) — source: <https://www.aptologia.com/us/studies/household-size/63401>
+- [Household Size in ZIP Code 63435 (Canton, MO): 38.7% Live Alone](household-size-63435.md) — source: <https://www.aptologia.com/us/studies/household-size/63435>
+- [Household Size in ZIP Code 63501 (Kirksville, MO): 36.8% Live Alone](household-size-63501.md) — source: <https://www.aptologia.com/us/studies/household-size/63501>
+- [Household Size in ZIP Code 63532 (Bevier, MO): 45.2% Live Alone](household-size-63532.md) — source: <https://www.aptologia.com/us/studies/household-size/63532>
+- [Household Size in ZIP Code 63537 (Edina, MO): 35.6% Live Alone](household-size-63537.md) — source: <https://www.aptologia.com/us/studies/household-size/63537>
+- [Household Size in ZIP Code 63628 (Bonne Terre, MO): 27.7% Live Alone](household-size-63628.md) — source: <https://www.aptologia.com/us/studies/household-size/63628>
+- [Household Size in ZIP Code 63630 (Cadet, MO): 15.9% Live Alone](household-size-63630.md) — source: <https://www.aptologia.com/us/studies/household-size/63630>
+- [Household Size in ZIP Code 63638 (Ellington, MO): 28.1% Live Alone](household-size-63638.md) — source: <https://www.aptologia.com/us/studies/household-size/63638>
+- [Household Size in ZIP Code 63640 (Farmington, MO): 27.6% Live Alone](household-size-63640.md) — source: <https://www.aptologia.com/us/studies/household-size/63640>
+- [Household Size in ZIP Code 63701 (Cape Girardeau, MO): 35.4% Live Alone](household-size-63701.md) — source: <https://www.aptologia.com/us/studies/household-size/63701>
+- [Household Size in ZIP Code 63730 (Advance, MO): 34.7% Live Alone](household-size-63730.md) — source: <https://www.aptologia.com/us/studies/household-size/63730>
+- [Household Size in ZIP Code 63736 (Benton, MO): 18.6% Live Alone](household-size-63736.md) — source: <https://www.aptologia.com/us/studies/household-size/63736>
+- [Household Size in ZIP Code 63740 (Chaffee, MO): 35.7% Live Alone](household-size-63740.md) — source: <https://www.aptologia.com/us/studies/household-size/63740>
+- [Household Size in ZIP Code 63822 (Bernie, MO): 29.7% Live Alone](household-size-63822.md) — source: <https://www.aptologia.com/us/studies/household-size/63822>
+- [Household Size in ZIP Code 63823 (Bertrand, MO): 23.9% Live Alone](household-size-63823.md) — source: <https://www.aptologia.com/us/studies/household-size/63823>
+- [Household Size in ZIP Code 63825 (Bloomfield, MO): 26.7% Live Alone](household-size-63825.md) — source: <https://www.aptologia.com/us/studies/household-size/63825>
+- [Household Size in ZIP Code 63869 (New Madrid, MO): 31.9% Live Alone](household-size-63869.md) — source: <https://www.aptologia.com/us/studies/household-size/63869>
+- [Household Size in ZIP Code 63873 (Portageville, MO): 31.1% Live Alone](household-size-63873.md) — source: <https://www.aptologia.com/us/studies/household-size/63873>
+- [Household Size in ZIP Code 63876 (Senath, MO): 32.6% Live Alone](household-size-63876.md) — source: <https://www.aptologia.com/us/studies/household-size/63876>
+- [Household Size in ZIP Code 63966 (Wappapello, MO): 29.8% Live Alone](household-size-63966.md) — source: <https://www.aptologia.com/us/studies/household-size/63966>
+- [Household Size in ZIP Code 63967 (Williamsville, MO): 45.9% Live Alone](household-size-63967.md) — source: <https://www.aptologia.com/us/studies/household-size/63967>
+- [Household Size in ZIP Code 64011 (Bates City, MO): 16.9% Live Alone](household-size-64011.md) — source: <https://www.aptologia.com/us/studies/household-size/64011>
+- [Household Size in ZIP Code 64012 (Belton, MO): 28.1% Live Alone](household-size-64012.md) — source: <https://www.aptologia.com/us/studies/household-size/64012>
+- [Household Size in ZIP Code 64014 (Blue Springs, MO): 21.8% Live Alone](household-size-64014.md) — source: <https://www.aptologia.com/us/studies/household-size/64014>
+- [Household Size in ZIP Code 64015 (Blue Springs, MO): 28.5% Live Alone](household-size-64015.md) — source: <https://www.aptologia.com/us/studies/household-size/64015>
+- [Household Size in ZIP Code 64030 (Grandview, MO): 38.5% Live Alone](household-size-64030.md) — source: <https://www.aptologia.com/us/studies/household-size/64030>
+- [Household Size in ZIP Code 64050 (Independence, MO): 43.5% Live Alone](household-size-64050.md) — source: <https://www.aptologia.com/us/studies/household-size/64050>
+- [Household Size in ZIP Code 64052 (Independence, MO): 32.4% Live Alone](household-size-64052.md) — source: <https://www.aptologia.com/us/studies/household-size/64052>
+- [Household Size in ZIP Code 64053 (Independence, MO): 38.5% Live Alone](household-size-64053.md) — source: <https://www.aptologia.com/us/studies/household-size/64053>
+- [Household Size in ZIP Code 64054 (Independence, MO): 34.6% Live Alone](household-size-64054.md) — source: <https://www.aptologia.com/us/studies/household-size/64054>
+- [Household Size in ZIP Code 64055 (Independence, MO): 38.0% Live Alone](household-size-64055.md) — source: <https://www.aptologia.com/us/studies/household-size/64055>
+- [Household Size in ZIP Code 64070 (Lone Jack, MO): 12.8% Live Alone](household-size-64070.md) — source: <https://www.aptologia.com/us/studies/household-size/64070>
+- [Household Size in ZIP Code 64075 (Oak Grove, MO): 26.3% Live Alone](household-size-64075.md) — source: <https://www.aptologia.com/us/studies/household-size/64075>
+- [Household Size in ZIP Code 64076 (Odessa, MO): 19.4% Live Alone](household-size-64076.md) — source: <https://www.aptologia.com/us/studies/household-size/64076>
+- [Household Size in ZIP Code 64083 (Raymore, MO): 24.2% Live Alone](household-size-64083.md) — source: <https://www.aptologia.com/us/studies/household-size/64083>
+- [Household Size in ZIP Code 64086 (Lees Summit, MO): 24.5% Live Alone](household-size-64086.md) — source: <https://www.aptologia.com/us/studies/household-size/64086>
+- [Household Size in ZIP Code 64105 (Kansas City, MO): 68.1% Live Alone](household-size-64105.md) — source: <https://www.aptologia.com/us/studies/household-size/64105>
+- [Household Size in ZIP Code 64106 (Kansas City, MO): 53.8% Live Alone](household-size-64106.md) — source: <https://www.aptologia.com/us/studies/household-size/64106>
+- [Household Size in ZIP Code 64108 (Kansas City, MO): 52.9% Live Alone](household-size-64108.md) — source: <https://www.aptologia.com/us/studies/household-size/64108>
+- [Household Size in ZIP Code 64118 (Kansas City, MO): 35.3% Live Alone](household-size-64118.md) — source: <https://www.aptologia.com/us/studies/household-size/64118>
+- [Household Size in ZIP Code 64119 (Kansas City, MO): 29.4% Live Alone](household-size-64119.md) — source: <https://www.aptologia.com/us/studies/household-size/64119>
+- [Household Size in ZIP Code 64125 (Kansas City, MO): 23.5% Live Alone](household-size-64125.md) — source: <https://www.aptologia.com/us/studies/household-size/64125>
+- [Household Size in ZIP Code 64126 (Kansas City, MO): 27.9% Live Alone](household-size-64126.md) — source: <https://www.aptologia.com/us/studies/household-size/64126>
+- [Household Size in ZIP Code 64127 (Kansas City, MO): 48.5% Live Alone](household-size-64127.md) — source: <https://www.aptologia.com/us/studies/household-size/64127>
+- [Household Size in ZIP Code 64133 (Kansas City, MO): 33.1% Live Alone](household-size-64133.md) — source: <https://www.aptologia.com/us/studies/household-size/64133>
+- [Household Size in ZIP Code 64134 (Kansas City, MO): 29.2% Live Alone](household-size-64134.md) — source: <https://www.aptologia.com/us/studies/household-size/64134>
+- [Household Size in ZIP Code 64138 (Kansas City, MO): 34.7% Live Alone](household-size-64138.md) — source: <https://www.aptologia.com/us/studies/household-size/64138>
+- [Household Size in ZIP Code 64146 (Kansas City, MO): 50.6% Live Alone](household-size-64146.md) — source: <https://www.aptologia.com/us/studies/household-size/64146>
+- [Household Size in ZIP Code 64150 (Riverside, MO): 29.6% Live Alone](household-size-64150.md) — source: <https://www.aptologia.com/us/studies/household-size/64150>
+- [Household Size in ZIP Code 64151 (Kansas City, MO): 26.9% Live Alone](household-size-64151.md) — source: <https://www.aptologia.com/us/studies/household-size/64151>
+- [Household Size in ZIP Code 64152 (Kansas City, MO): 22.0% Live Alone](household-size-64152.md) — source: <https://www.aptologia.com/us/studies/household-size/64152>
+- [Household Size in ZIP Code 64153 (Kansas City, MO): 36.2% Live Alone](household-size-64153.md) — source: <https://www.aptologia.com/us/studies/household-size/64153>
+- [Household Size in ZIP Code 64157 (Kansas City, MO): 14.2% Live Alone](household-size-64157.md) — source: <https://www.aptologia.com/us/studies/household-size/64157>
+- [Household Size in ZIP Code 64454 (Gower, MO): 21.3% Live Alone](household-size-64454.md) — source: <https://www.aptologia.com/us/studies/household-size/64454>
+- [Household Size in ZIP Code 64456 (Grant City, MO): 33.3% Live Alone](household-size-64456.md) — source: <https://www.aptologia.com/us/studies/household-size/64456>
+- [Household Size in ZIP Code 64463 (King City, MO): 27.5% Live Alone](household-size-64463.md) — source: <https://www.aptologia.com/us/studies/household-size/64463>
+- [Household Size in ZIP Code 64490 (Stewartsville, MO): 18.3% Live Alone](household-size-64490.md) — source: <https://www.aptologia.com/us/studies/household-size/64490>
+- [Household Size in ZIP Code 64491 (Tarkio, MO): 35.2% Live Alone](household-size-64491.md) — source: <https://www.aptologia.com/us/studies/household-size/64491>
+- [Household Size in ZIP Code 64492 (Trimble, MO): 17.7% Live Alone](household-size-64492.md) — source: <https://www.aptologia.com/us/studies/household-size/64492>
+- [Household Size in ZIP Code 64633 (Carrollton, MO): 33.2% Live Alone](household-size-64633.md) — source: <https://www.aptologia.com/us/studies/household-size/64633>
+- [Household Size in ZIP Code 64640 (Gallatin, MO): 27.0% Live Alone](household-size-64640.md) — source: <https://www.aptologia.com/us/studies/household-size/64640>
+- [Household Size in ZIP Code 64644 (Hamilton, MO): 29.5% Live Alone](household-size-64644.md) — source: <https://www.aptologia.com/us/studies/household-size/64644>
+- [Household Size in ZIP Code 64725 (Archie, MO): 23.2% Live Alone](household-size-64725.md) — source: <https://www.aptologia.com/us/studies/household-size/64725>
+- [Household Size in ZIP Code 64730 (Butler, MO): 27.2% Live Alone](household-size-64730.md) — source: <https://www.aptologia.com/us/studies/household-size/64730>
+- [Household Size in ZIP Code 64734 (Cleveland, MO): 13.9% Live Alone](household-size-64734.md) — source: <https://www.aptologia.com/us/studies/household-size/64734>
+- [Household Size in ZIP Code 64761 (Leeton, MO): 39.5% Live Alone](household-size-64761.md) — source: <https://www.aptologia.com/us/studies/household-size/64761>
+- [Household Size in ZIP Code 64762 (Liberal, MO): 29.7% Live Alone](household-size-64762.md) — source: <https://www.aptologia.com/us/studies/household-size/64762>
+- [Household Size in ZIP Code 64763 (Lowry City, MO): 28.2% Live Alone](household-size-64763.md) — source: <https://www.aptologia.com/us/studies/household-size/64763>
+- [Household Size in ZIP Code 64801 (Joplin, MO): 34.9% Live Alone](household-size-64801.md) — source: <https://www.aptologia.com/us/studies/household-size/64801>
+- [Household Size in ZIP Code 64840 (Diamond, MO): 15.7% Live Alone](household-size-64840.md) — source: <https://www.aptologia.com/us/studies/household-size/64840>
+- [Household Size in ZIP Code 64841 (Duenweg, MO): 31.5% Live Alone](household-size-64841.md) — source: <https://www.aptologia.com/us/studies/household-size/64841>
+- [Household Size in ZIP Code 64843 (Goodman, MO): 21.7% Live Alone](household-size-64843.md) — source: <https://www.aptologia.com/us/studies/household-size/64843>
+- [Household Size in ZIP Code 64870 (Webb City, MO): 26.1% Live Alone](household-size-64870.md) — source: <https://www.aptologia.com/us/studies/household-size/64870>
+- [Household Size in ZIP Code 65010 (Ashland, MO): 24.6% Live Alone](household-size-65010.md) — source: <https://www.aptologia.com/us/studies/household-size/65010>
+- [Household Size in ZIP Code 65011 (Barnett, MO): 35.5% Live Alone](household-size-65011.md) — source: <https://www.aptologia.com/us/studies/household-size/65011>
+- [Household Size in ZIP Code 65039 (Hartsburg, MO): 10.8% Live Alone](household-size-65039.md) — source: <https://www.aptologia.com/us/studies/household-size/65039>
+- [Household Size in ZIP Code 65041 (Hermann, MO): 31.0% Live Alone](household-size-65041.md) — source: <https://www.aptologia.com/us/studies/household-size/65041>
+- [Household Size in ZIP Code 65043 (Holts Summit, MO): 19.3% Live Alone](household-size-65043.md) — source: <https://www.aptologia.com/us/studies/household-size/65043>
+- [Household Size in ZIP Code 65072 (Rocky Mount, MO): 30.9% Live Alone](household-size-65072.md) — source: <https://www.aptologia.com/us/studies/household-size/65072>
+- [Household Size in ZIP Code 65074 (Russellville, MO): 36.0% Live Alone](household-size-65074.md) — source: <https://www.aptologia.com/us/studies/household-size/65074>
+- [Household Size in ZIP Code 65078 (Stover, MO): 32.1% Live Alone](household-size-65078.md) — source: <https://www.aptologia.com/us/studies/household-size/65078>
+- [Household Size in ZIP Code 65101 (Jefferson City, MO): 32.4% Live Alone](household-size-65101.md) — source: <https://www.aptologia.com/us/studies/household-size/65101>
+- [Household Size in ZIP Code 65109 (Jefferson City, MO): 35.7% Live Alone](household-size-65109.md) — source: <https://www.aptologia.com/us/studies/household-size/65109>
+- [Household Size in ZIP Code 65201 (Columbia, MO): 38.4% Live Alone](household-size-65201.md) — source: <https://www.aptologia.com/us/studies/household-size/65201>
+- [Household Size in ZIP Code 65202 (Columbia, MO): 30.0% Live Alone](household-size-65202.md) — source: <https://www.aptologia.com/us/studies/household-size/65202>
+- [Household Size in ZIP Code 65203 (Columbia, MO): 33.3% Live Alone](household-size-65203.md) — source: <https://www.aptologia.com/us/studies/household-size/65203>
+- [Household Size in ZIP Code 65251 (Fulton, MO): 29.8% Live Alone](household-size-65251.md) — source: <https://www.aptologia.com/us/studies/household-size/65251>
+- [Household Size in ZIP Code 65254 (Glasgow, MO): 37.8% Live Alone](household-size-65254.md) — source: <https://www.aptologia.com/us/studies/household-size/65254>
+- [Household Size in ZIP Code 65255 (Hallsville, MO): 18.9% Live Alone](household-size-65255.md) — source: <https://www.aptologia.com/us/studies/household-size/65255>
+- [Household Size in ZIP Code 65256 (Harrisburg, MO): 18.3% Live Alone](household-size-65256.md) — source: <https://www.aptologia.com/us/studies/household-size/65256>
+- [Household Size in ZIP Code 65281 (Salisbury, MO): 23.1% Live Alone](household-size-65281.md) — source: <https://www.aptologia.com/us/studies/household-size/65281>
+- [Household Size in ZIP Code 65284 (Sturgeon, MO): 22.9% Live Alone](household-size-65284.md) — source: <https://www.aptologia.com/us/studies/household-size/65284>
+- [Household Size in ZIP Code 65305 (Whiteman Air Force Base, MO)](household-size-65305.md) — source: <https://www.aptologia.com/us/studies/household-size/65305>
+- [Household Size in ZIP Code 65349 (Slater, MO): 36.9% Live Alone](household-size-65349.md) — source: <https://www.aptologia.com/us/studies/household-size/65349>
+- [Household Size in ZIP Code 65350 (Smithton, MO): 28.9% Live Alone](household-size-65350.md) — source: <https://www.aptologia.com/us/studies/household-size/65350>
+- [Household Size in ZIP Code 65351 (Sweet Springs, MO): 24.8% Live Alone](household-size-65351.md) — source: <https://www.aptologia.com/us/studies/household-size/65351>
+- [Household Size in ZIP Code 65401 (Rolla, MO): 32.0% Live Alone](household-size-65401.md) — source: <https://www.aptologia.com/us/studies/household-size/65401>
+- [Household Size in ZIP Code 65473 (Fort Leonard Wood, MO): 24.8% Live Alone](household-size-65473.md) — source: <https://www.aptologia.com/us/studies/household-size/65473>
+- [Household Size in ZIP Code 65483 (Houston, MO): 33.1% Live Alone](household-size-65483.md) — source: <https://www.aptologia.com/us/studies/household-size/65483>
+- [Household Size in ZIP Code 65486 (Iberia, MO): 32.1% Live Alone](household-size-65486.md) — source: <https://www.aptologia.com/us/studies/household-size/65486>
+- [Household Size in ZIP Code 65536 (Lebanon, MO): 30.4% Live Alone](household-size-65536.md) — source: <https://www.aptologia.com/us/studies/household-size/65536>
+- [Household Size in ZIP Code 65565 (Steelville, MO): 29.3% Live Alone](household-size-65565.md) — source: <https://www.aptologia.com/us/studies/household-size/65565>
+- [Household Size in ZIP Code 65567 (Stoutland, MO): 26.1% Live Alone](household-size-65567.md) — source: <https://www.aptologia.com/us/studies/household-size/65567>
+- [Household Size in ZIP Code 65571 (Summersville, MO): 28.1% Live Alone](household-size-65571.md) — source: <https://www.aptologia.com/us/studies/household-size/65571>
+- [Household Size in ZIP Code 65608 (Ava, MO): 26.7% Live Alone](household-size-65608.md) — source: <https://www.aptologia.com/us/studies/household-size/65608>
+- [Household Size in ZIP Code 65610 (Billings, MO): 26.3% Live Alone](household-size-65610.md) — source: <https://www.aptologia.com/us/studies/household-size/65610>
+- [Household Size in ZIP Code 65611 (Blue Eye, MO): 39.4% Live Alone](household-size-65611.md) — source: <https://www.aptologia.com/us/studies/household-size/65611>
+- [Household Size in ZIP Code 65632 (Conway, MO): 27.2% Live Alone](household-size-65632.md) — source: <https://www.aptologia.com/us/studies/household-size/65632>
+- [Household Size in ZIP Code 65633 (Crane, MO): 19.2% Live Alone](household-size-65633.md) — source: <https://www.aptologia.com/us/studies/household-size/65633>
+- [Household Size in ZIP Code 65644 (Elkland, MO): 8.0% Live Alone](household-size-65644.md) — source: <https://www.aptologia.com/us/studies/household-size/65644>
+- [Household Size in ZIP Code 65658 (Golden, MO): 39.1% Live Alone](household-size-65658.md) — source: <https://www.aptologia.com/us/studies/household-size/65658>
+- [Household Size in ZIP Code 65661 (Greenfield, MO): 30.2% Live Alone](household-size-65661.md) — source: <https://www.aptologia.com/us/studies/household-size/65661>
+- [Household Size in ZIP Code 65663 (Half Way, MO): 25.6% Live Alone](household-size-65663.md) — source: <https://www.aptologia.com/us/studies/household-size/65663>
+- [Household Size in ZIP Code 65689 (Cabool, MO): 30.5% Live Alone](household-size-65689.md) — source: <https://www.aptologia.com/us/studies/household-size/65689>
+- [Household Size in ZIP Code 65704 (Mansfield, MO): 27.6% Live Alone](household-size-65704.md) — source: <https://www.aptologia.com/us/studies/household-size/65704>
+- [Household Size in ZIP Code 65705 (Marionville, MO): 24.1% Live Alone](household-size-65705.md) — source: <https://www.aptologia.com/us/studies/household-size/65705>
+- [Household Size in ZIP Code 65721 (Ozark, MO): 24.7% Live Alone](household-size-65721.md) — source: <https://www.aptologia.com/us/studies/household-size/65721>
+- [Household Size in ZIP Code 65724 (Pittsburg, MO): 30.8% Live Alone](household-size-65724.md) — source: <https://www.aptologia.com/us/studies/household-size/65724>
+- [Household Size in ZIP Code 65725 (Pleasant Hope, MO): 17.7% Live Alone](household-size-65725.md) — source: <https://www.aptologia.com/us/studies/household-size/65725>
+- [Household Size in ZIP Code 65734 (Purdy, MO): 24.9% Live Alone](household-size-65734.md) — source: <https://www.aptologia.com/us/studies/household-size/65734>
+- [Household Size in ZIP Code 65761 (Theodosia, MO): 30.4% Live Alone](household-size-65761.md) — source: <https://www.aptologia.com/us/studies/household-size/65761>
+- [Household Size in ZIP Code 65764 (Tunas, MO): 26.2% Live Alone](household-size-65764.md) — source: <https://www.aptologia.com/us/studies/household-size/65764>
+- [Household Size in ZIP Code 65767 (Urbana, MO): 26.1% Live Alone](household-size-65767.md) — source: <https://www.aptologia.com/us/studies/household-size/65767>
+- [Household Size in ZIP Code 65775 (West Plains, MO): 30.3% Live Alone](household-size-65775.md) — source: <https://www.aptologia.com/us/studies/household-size/65775>
+- [Household Size in ZIP Code 65789 (Pomona, MO): 26.4% Live Alone](household-size-65789.md) — source: <https://www.aptologia.com/us/studies/household-size/65789>
+- [Household Size in ZIP Code 65791 (Thayer, MO): 24.7% Live Alone](household-size-65791.md) — source: <https://www.aptologia.com/us/studies/household-size/65791>
+- [Household Size in ZIP Code 65793 (Willow Springs, MO): 31.4% Live Alone](household-size-65793.md) — source: <https://www.aptologia.com/us/studies/household-size/65793>
+- [Household Size in ZIP Code 65802 (Springfield, MO): 32.0% Live Alone](household-size-65802.md) — source: <https://www.aptologia.com/us/studies/household-size/65802>
+- [Household Size in ZIP Code 65803 (Springfield, MO): 34.0% Live Alone](household-size-65803.md) — source: <https://www.aptologia.com/us/studies/household-size/65803>
+- [Household Size in ZIP Code 65804 (Springfield, MO): 38.4% Live Alone](household-size-65804.md) — source: <https://www.aptologia.com/us/studies/household-size/65804>
+- [Household Size in ZIP Code 65807 (Springfield, MO): 38.9% Live Alone](household-size-65807.md) — source: <https://www.aptologia.com/us/studies/household-size/65807>
+- [Household Size in ZIP Code 66023 (Effingham, KS): 41.4% Live Alone](household-size-66023.md) — source: <https://www.aptologia.com/us/studies/household-size/66023>
+- [Household Size in ZIP Code 66025 (Eudora, KS): 22.3% Live Alone](household-size-66025.md) — source: <https://www.aptologia.com/us/studies/household-size/66025>
+- [Household Size in ZIP Code 66027 (Fort Leavenworth, KS): 12.2% Live Alone](household-size-66027.md) — source: <https://www.aptologia.com/us/studies/household-size/66027>
+- [Household Size in ZIP Code 66030 (Gardner, KS): 19.2% Live Alone](household-size-66030.md) — source: <https://www.aptologia.com/us/studies/household-size/66030>
+- [Household Size in ZIP Code 66044 (Lawrence, KS): 38.2% Live Alone](household-size-66044.md) — source: <https://www.aptologia.com/us/studies/household-size/66044>
+- [Household Size in ZIP Code 66048 (Leavenworth, KS): 34.6% Live Alone](household-size-66048.md) — source: <https://www.aptologia.com/us/studies/household-size/66048>
+- [Household Size in ZIP Code 66049 (Lawrence, KS): 34.5% Live Alone](household-size-66049.md) — source: <https://www.aptologia.com/us/studies/household-size/66049>
+- [Household Size in ZIP Code 66061 (Olathe, KS): 19.2% Live Alone](household-size-66061.md) — source: <https://www.aptologia.com/us/studies/household-size/66061>
+- [Household Size in ZIP Code 66062 (Olathe, KS): 20.6% Live Alone](household-size-66062.md) — source: <https://www.aptologia.com/us/studies/household-size/66062>
+- [Household Size in ZIP Code 66064 (Osawatomie, KS): 24.2% Live Alone](household-size-66064.md) — source: <https://www.aptologia.com/us/studies/household-size/66064>
+- [Household Size in ZIP Code 66066 (Oskaloosa, KS): 21.1% Live Alone](household-size-66066.md) — source: <https://www.aptologia.com/us/studies/household-size/66066>
+- [Household Size in ZIP Code 66067 (Ottawa, KS): 28.7% Live Alone](household-size-66067.md) — source: <https://www.aptologia.com/us/studies/household-size/66067>
+- [Household Size in ZIP Code 66070 (Ozawkie, KS): 22.6% Live Alone](household-size-66070.md) — source: <https://www.aptologia.com/us/studies/household-size/66070>
+- [Household Size in ZIP Code 66083 (Spring Hill, KS): 16.0% Live Alone](household-size-66083.md) — source: <https://www.aptologia.com/us/studies/household-size/66083>
+- [Household Size in ZIP Code 66092 (Wellsville, KS): 28.7% Live Alone](household-size-66092.md) — source: <https://www.aptologia.com/us/studies/household-size/66092>
+- [Household Size in ZIP Code 66101 (Kansas City, KS): 38.6% Live Alone](household-size-66101.md) — source: <https://www.aptologia.com/us/studies/household-size/66101>
+- [Household Size in ZIP Code 66103 (Kansas City, KS): 39.9% Live Alone](household-size-66103.md) — source: <https://www.aptologia.com/us/studies/household-size/66103>
+- [Household Size in ZIP Code 66104 (Kansas City, KS): 28.2% Live Alone](household-size-66104.md) — source: <https://www.aptologia.com/us/studies/household-size/66104>
+- [Household Size in ZIP Code 66105 (Kansas City, KS): 27.7% Live Alone](household-size-66105.md) — source: <https://www.aptologia.com/us/studies/household-size/66105>
+- [Household Size in ZIP Code 66111 (Kansas City, KS): 22.4% Live Alone](household-size-66111.md) — source: <https://www.aptologia.com/us/studies/household-size/66111>
+- [Household Size in ZIP Code 66202 (Mission, KS): 49.1% Live Alone](household-size-66202.md) — source: <https://www.aptologia.com/us/studies/household-size/66202>
+- [Household Size in ZIP Code 66203 (Shawnee, KS): 35.3% Live Alone](household-size-66203.md) — source: <https://www.aptologia.com/us/studies/household-size/66203>
+- [Household Size in ZIP Code 66204 (Overland Park, KS): 44.6% Live Alone](household-size-66204.md) — source: <https://www.aptologia.com/us/studies/household-size/66204>
+- [Household Size in ZIP Code 66205 (Mission, KS): 35.9% Live Alone](household-size-66205.md) — source: <https://www.aptologia.com/us/studies/household-size/66205>
+- [Household Size in ZIP Code 66207 (Overland Park, KS): 24.8% Live Alone](household-size-66207.md) — source: <https://www.aptologia.com/us/studies/household-size/66207>
+- [Household Size in ZIP Code 66208 (Prairie Village, KS): 29.6% Live Alone](household-size-66208.md) — source: <https://www.aptologia.com/us/studies/household-size/66208>
+- [Household Size in ZIP Code 66210 (Overland Park, KS): 36.0% Live Alone](household-size-66210.md) — source: <https://www.aptologia.com/us/studies/household-size/66210>
+- [Household Size in ZIP Code 66212 (Overland Park, KS): 33.9% Live Alone](household-size-66212.md) — source: <https://www.aptologia.com/us/studies/household-size/66212>
+- [Household Size in ZIP Code 66216 (Shawnee, KS): 20.4% Live Alone](household-size-66216.md) — source: <https://www.aptologia.com/us/studies/household-size/66216>
+- [Household Size in ZIP Code 66219 (Lenexa, KS): 44.0% Live Alone](household-size-66219.md) — source: <https://www.aptologia.com/us/studies/household-size/66219>
+- [Household Size in ZIP Code 66221 (Overland Park, KS): 14.9% Live Alone](household-size-66221.md) — source: <https://www.aptologia.com/us/studies/household-size/66221>
+- [Household Size in ZIP Code 66223 (Overland Park, KS): 30.1% Live Alone](household-size-66223.md) — source: <https://www.aptologia.com/us/studies/household-size/66223>
+- [Household Size in ZIP Code 66224 (Overland Park, KS): 19.2% Live Alone](household-size-66224.md) — source: <https://www.aptologia.com/us/studies/household-size/66224>
+- [Household Size in ZIP Code 66226 (Shawnee, KS): 8.4% Live Alone](household-size-66226.md) — source: <https://www.aptologia.com/us/studies/household-size/66226>
+- [Household Size in ZIP Code 66409 (Berryton, KS): 16.0% Live Alone](household-size-66409.md) — source: <https://www.aptologia.com/us/studies/household-size/66409>
+- [Household Size in ZIP Code 66413 (Burlingame, KS): 28.1% Live Alone](household-size-66413.md) — source: <https://www.aptologia.com/us/studies/household-size/66413>
+- [Household Size in ZIP Code 66414 (Carbondale, KS): 34.1% Live Alone](household-size-66414.md) — source: <https://www.aptologia.com/us/studies/household-size/66414>
+- [Household Size in ZIP Code 66502 (Manhattan, KS): 35.3% Live Alone](household-size-66502.md) — source: <https://www.aptologia.com/us/studies/household-size/66502>
+- [Household Size in ZIP Code 66503 (Manhattan, KS): 25.1% Live Alone](household-size-66503.md) — source: <https://www.aptologia.com/us/studies/household-size/66503>
+- [Household Size in ZIP Code 66517 (Ogden, KS): 29.2% Live Alone](household-size-66517.md) — source: <https://www.aptologia.com/us/studies/household-size/66517>
+- [Household Size in ZIP Code 66521 (Onaga, KS): 30.8% Live Alone](household-size-66521.md) — source: <https://www.aptologia.com/us/studies/household-size/66521>
+- [Household Size in ZIP Code 66523 (Osage City, KS): 37.2% Live Alone](household-size-66523.md) — source: <https://www.aptologia.com/us/studies/household-size/66523>
+- [Household Size in ZIP Code 66542 (Tecumseh, KS): 19.1% Live Alone](household-size-66542.md) — source: <https://www.aptologia.com/us/studies/household-size/66542>
+- [Household Size in ZIP Code 66547 (Wamego, KS): 31.1% Live Alone](household-size-66547.md) — source: <https://www.aptologia.com/us/studies/household-size/66547>
+- [Household Size in ZIP Code 66549 (Westmoreland, KS): 26.5% Live Alone](household-size-66549.md) — source: <https://www.aptologia.com/us/studies/household-size/66549>
+- [Household Size in ZIP Code 66614 (Topeka, KS): 37.1% Live Alone](household-size-66614.md) — source: <https://www.aptologia.com/us/studies/household-size/66614>
+- [Household Size in ZIP Code 66616 (Topeka, KS): 43.5% Live Alone](household-size-66616.md) — source: <https://www.aptologia.com/us/studies/household-size/66616>
+- [Household Size in ZIP Code 66617 (Topeka, KS): 16.8% Live Alone](household-size-66617.md) — source: <https://www.aptologia.com/us/studies/household-size/66617>
+- [Household Size in ZIP Code 66618 (Topeka, KS): 23.5% Live Alone](household-size-66618.md) — source: <https://www.aptologia.com/us/studies/household-size/66618>
+- [Household Size in ZIP Code 66743 (Girard, KS): 32.0% Live Alone](household-size-66743.md) — source: <https://www.aptologia.com/us/studies/household-size/66743>
+- [Household Size in ZIP Code 66748 (Humboldt, KS): 26.3% Live Alone](household-size-66748.md) — source: <https://www.aptologia.com/us/studies/household-size/66748>
+- [Household Size in ZIP Code 66749 (Iola, KS): 32.4% Live Alone](household-size-66749.md) — source: <https://www.aptologia.com/us/studies/household-size/66749>
+- [Household Size in ZIP Code 66762 (Pittsburg, KS): 32.8% Live Alone](household-size-66762.md) — source: <https://www.aptologia.com/us/studies/household-size/66762>
+- [Household Size in ZIP Code 66801 (Emporia, KS): 35.5% Live Alone](household-size-66801.md) — source: <https://www.aptologia.com/us/studies/household-size/66801>
+- [Household Size in ZIP Code 66861 (Marion, KS): 40.1% Live Alone](household-size-66861.md) — source: <https://www.aptologia.com/us/studies/household-size/66861>
+- [Household Size in ZIP Code 66866 (Peabody, KS): 30.4% Live Alone](household-size-66866.md) — source: <https://www.aptologia.com/us/studies/household-size/66866>
+- [Household Size in ZIP Code 66871 (Waverly, KS): 25.2% Live Alone](household-size-66871.md) — source: <https://www.aptologia.com/us/studies/household-size/66871>
+- [Household Size in ZIP Code 67002 (Andover, KS): 17.3% Live Alone](household-size-67002.md) — source: <https://www.aptologia.com/us/studies/household-size/67002>
+- [Household Size in ZIP Code 67005 (Arkansas City, KS): 36.8% Live Alone](household-size-67005.md) — source: <https://www.aptologia.com/us/studies/household-size/67005>
+- [Household Size in ZIP Code 67010 (Augusta, KS): 23.4% Live Alone](household-size-67010.md) — source: <https://www.aptologia.com/us/studies/household-size/67010>
+- [Household Size in ZIP Code 67017 (Benton, KS): 16.7% Live Alone](household-size-67017.md) — source: <https://www.aptologia.com/us/studies/household-size/67017>
+- [Household Size in ZIP Code 67020 (Burrton, KS): 24.9% Live Alone](household-size-67020.md) — source: <https://www.aptologia.com/us/studies/household-size/67020>
+- [Household Size in ZIP Code 67022 (Caldwell, KS): 37.4% Live Alone](household-size-67022.md) — source: <https://www.aptologia.com/us/studies/household-size/67022>
+- [Household Size in ZIP Code 67037 (Derby, KS): 29.8% Live Alone](household-size-67037.md) — source: <https://www.aptologia.com/us/studies/household-size/67037>
+- [Household Size in ZIP Code 67056 (Halstead, KS): 25.0% Live Alone](household-size-67056.md) — source: <https://www.aptologia.com/us/studies/household-size/67056>
+- [Household Size in ZIP Code 67058 (Harper, KS): 35.0% Live Alone](household-size-67058.md) — source: <https://www.aptologia.com/us/studies/household-size/67058>
+- [Household Size in ZIP Code 67060 (Haysville, KS): 20.7% Live Alone](household-size-67060.md) — source: <https://www.aptologia.com/us/studies/household-size/67060>
+- [Household Size in ZIP Code 67062 (Hesston, KS): 36.2% Live Alone](household-size-67062.md) — source: <https://www.aptologia.com/us/studies/household-size/67062>
+- [Household Size in ZIP Code 67114 (Newton, KS): 29.9% Live Alone](household-size-67114.md) — source: <https://www.aptologia.com/us/studies/household-size/67114>
+- [Household Size in ZIP Code 67117 (North Newton, KS): 33.5% Live Alone](household-size-67117.md) — source: <https://www.aptologia.com/us/studies/household-size/67117>
+- [Household Size in ZIP Code 67119 (Oxford, KS): 37.9% Live Alone](household-size-67119.md) — source: <https://www.aptologia.com/us/studies/household-size/67119>
+- [Household Size in ZIP Code 67124 (Pratt, KS): 35.2% Live Alone](household-size-67124.md) — source: <https://www.aptologia.com/us/studies/household-size/67124>
+- [Household Size in ZIP Code 67205 (Wichita, KS): 18.1% Live Alone](household-size-67205.md) — source: <https://www.aptologia.com/us/studies/household-size/67205>
+- [Household Size in ZIP Code 67206 (Wichita, KS): 37.1% Live Alone](household-size-67206.md) — source: <https://www.aptologia.com/us/studies/household-size/67206>
+- [Household Size in ZIP Code 67207 (Wichita, KS): 38.5% Live Alone](household-size-67207.md) — source: <https://www.aptologia.com/us/studies/household-size/67207>
+- [Household Size in ZIP Code 67208 (Wichita, KS): 35.3% Live Alone](household-size-67208.md) — source: <https://www.aptologia.com/us/studies/household-size/67208>
+- [Household Size in ZIP Code 67209 (Wichita, KS): 28.1% Live Alone](household-size-67209.md) — source: <https://www.aptologia.com/us/studies/household-size/67209>
+- [Household Size in ZIP Code 67211 (Wichita, KS): 41.0% Live Alone](household-size-67211.md) — source: <https://www.aptologia.com/us/studies/household-size/67211>
+- [Household Size in ZIP Code 67213 (Wichita, KS): 40.4% Live Alone](household-size-67213.md) — source: <https://www.aptologia.com/us/studies/household-size/67213>
+- [Household Size in ZIP Code 67214 (Wichita, KS): 36.5% Live Alone](household-size-67214.md) — source: <https://www.aptologia.com/us/studies/household-size/67214>
+- [Household Size in ZIP Code 67215 (Wichita, KS): 15.7% Live Alone](household-size-67215.md) — source: <https://www.aptologia.com/us/studies/household-size/67215>
+- [Household Size in ZIP Code 67218 (Wichita, KS): 37.1% Live Alone](household-size-67218.md) — source: <https://www.aptologia.com/us/studies/household-size/67218>
+- [Household Size in ZIP Code 67219 (Wichita, KS): 22.8% Live Alone](household-size-67219.md) — source: <https://www.aptologia.com/us/studies/household-size/67219>
+- [Household Size in ZIP Code 67220 (Wichita, KS): 31.3% Live Alone](household-size-67220.md) — source: <https://www.aptologia.com/us/studies/household-size/67220>
+- [Household Size in ZIP Code 67226 (Wichita, KS): 32.6% Live Alone](household-size-67226.md) — source: <https://www.aptologia.com/us/studies/household-size/67226>
+- [Household Size in ZIP Code 67228 (Wichita, KS): 11.3% Live Alone](household-size-67228.md) — source: <https://www.aptologia.com/us/studies/household-size/67228>
+- [Household Size in ZIP Code 67230 (Wichita, KS): 12.8% Live Alone](household-size-67230.md) — source: <https://www.aptologia.com/us/studies/household-size/67230>
+- [Household Size in ZIP Code 67235 (Wichita, KS): 13.7% Live Alone](household-size-67235.md) — source: <https://www.aptologia.com/us/studies/household-size/67235>
+- [Household Size in ZIP Code 67301 (Independence, KS): 30.7% Live Alone](household-size-67301.md) — source: <https://www.aptologia.com/us/studies/household-size/67301>
+- [Household Size in ZIP Code 67422 (Bennington, KS): 17.2% Live Alone](household-size-67422.md) — source: <https://www.aptologia.com/us/studies/household-size/67422>
+- [Household Size in ZIP Code 67431 (Chapman, KS): 20.4% Live Alone](household-size-67431.md) — source: <https://www.aptologia.com/us/studies/household-size/67431>
+- [Household Size in ZIP Code 67432 (Clay Center, KS): 24.1% Live Alone](household-size-67432.md) — source: <https://www.aptologia.com/us/studies/household-size/67432>
+- [Household Size in ZIP Code 67487 (Wakefield, KS): 21.2% Live Alone](household-size-67487.md) — source: <https://www.aptologia.com/us/studies/household-size/67487>
+- [Household Size in ZIP Code 67501 (Hutchinson, KS): 36.7% Live Alone](household-size-67501.md) — source: <https://www.aptologia.com/us/studies/household-size/67501>
+- [Household Size in ZIP Code 67502 (Hutchinson, KS): 30.9% Live Alone](household-size-67502.md) — source: <https://www.aptologia.com/us/studies/household-size/67502>
+- [Household Size in ZIP Code 67505 (South Hutchinson, KS): 34.6% Live Alone](household-size-67505.md) — source: <https://www.aptologia.com/us/studies/household-size/67505>
+- [Household Size in ZIP Code 67522 (Buhler, KS): 27.2% Live Alone](household-size-67522.md) — source: <https://www.aptologia.com/us/studies/household-size/67522>
+- [Household Size in ZIP Code 67561 (Nickerson, KS): 20.2% Live Alone](household-size-67561.md) — source: <https://www.aptologia.com/us/studies/household-size/67561>
+- [Household Size in ZIP Code 67570 (Pretty Prairie, KS): 28.3% Live Alone](household-size-67570.md) — source: <https://www.aptologia.com/us/studies/household-size/67570>
+- [Household Size in ZIP Code 67576 (St John, KS): 29.5% Live Alone](household-size-67576.md) — source: <https://www.aptologia.com/us/studies/household-size/67576>
+- [Household Size in ZIP Code 67672 (Wakeeney, KS): 29.7% Live Alone](household-size-67672.md) — source: <https://www.aptologia.com/us/studies/household-size/67672>
+- [Household Size in ZIP Code 67701 (Colby, KS): 34.0% Live Alone](household-size-67701.md) — source: <https://www.aptologia.com/us/studies/household-size/67701>
+- [Household Size in ZIP Code 67730 (Atwood, KS): 37.6% Live Alone](household-size-67730.md) — source: <https://www.aptologia.com/us/studies/household-size/67730>
+- [Household Size in ZIP Code 67801 (Dodge City, KS): 23.1% Live Alone](household-size-67801.md) — source: <https://www.aptologia.com/us/studies/household-size/67801>
+- [Household Size in ZIP Code 67846 (Garden City, KS): 26.1% Live Alone](household-size-67846.md) — source: <https://www.aptologia.com/us/studies/household-size/67846>
+- [Household Size in ZIP Code 67855 (Johnson, KS): 31.5% Live Alone](household-size-67855.md) — source: <https://www.aptologia.com/us/studies/household-size/67855>
+- [Household Size in ZIP Code 67860 (Lakin, KS): 24.3% Live Alone](household-size-67860.md) — source: <https://www.aptologia.com/us/studies/household-size/67860>
+- [Household Size in ZIP Code 67861 (Leoti, KS): 25.7% Live Alone](household-size-67861.md) — source: <https://www.aptologia.com/us/studies/household-size/67861>
+- [Household Size in ZIP Code 67901 (Liberal, KS): 28.2% Live Alone](household-size-67901.md) — source: <https://www.aptologia.com/us/studies/household-size/67901>
+- [Household Size in ZIP Code 67950 (Elkhart, KS): 27.9% Live Alone](household-size-67950.md) — source: <https://www.aptologia.com/us/studies/household-size/67950>
+- [Household Size in ZIP Code 67951 (Hugoton, KS): 36.9% Live Alone](household-size-67951.md) — source: <https://www.aptologia.com/us/studies/household-size/67951>
+- [Household Size in ZIP Code 68002 (Arlington, NE): 32.6% Live Alone](household-size-68002.md) — source: <https://www.aptologia.com/us/studies/household-size/68002>
+- [Household Size in ZIP Code 68005 (Bellevue, NE): 33.1% Live Alone](household-size-68005.md) — source: <https://www.aptologia.com/us/studies/household-size/68005>
+- [Household Size in ZIP Code 68007 (Bennington, NE): 13.0% Live Alone](household-size-68007.md) — source: <https://www.aptologia.com/us/studies/household-size/68007>
+- [Household Size in ZIP Code 68008 (Blair, NE): 26.0% Live Alone](household-size-68008.md) — source: <https://www.aptologia.com/us/studies/household-size/68008>
+- [Household Size in ZIP Code 68022 (Elkhorn, NE): 20.5% Live Alone](household-size-68022.md) — source: <https://www.aptologia.com/us/studies/household-size/68022>
+- [Household Size in ZIP Code 68028 (Gretna, NE): 14.8% Live Alone](household-size-68028.md) — source: <https://www.aptologia.com/us/studies/household-size/68028>
+- [Household Size in ZIP Code 68046 (Papillion, NE): 22.0% Live Alone](household-size-68046.md) — source: <https://www.aptologia.com/us/studies/household-size/68046>
+- [Household Size in ZIP Code 68059 (Springfield, NE): 15.9% Live Alone](household-size-68059.md) — source: <https://www.aptologia.com/us/studies/household-size/68059>
+- [Household Size in ZIP Code 68061 (Tekamah, NE): 25.7% Live Alone](household-size-68061.md) — source: <https://www.aptologia.com/us/studies/household-size/68061>
+- [Household Size in ZIP Code 68064 (Valley, NE): 38.9% Live Alone](household-size-68064.md) — source: <https://www.aptologia.com/us/studies/household-size/68064>
+- [Household Size in ZIP Code 68104 (Omaha, NE): 35.6% Live Alone](household-size-68104.md) — source: <https://www.aptologia.com/us/studies/household-size/68104>
+- [Household Size in ZIP Code 68105 (Omaha, NE): 41.2% Live Alone](household-size-68105.md) — source: <https://www.aptologia.com/us/studies/household-size/68105>
+- [Household Size in ZIP Code 68106 (Omaha, NE): 49.9% Live Alone](household-size-68106.md) — source: <https://www.aptologia.com/us/studies/household-size/68106>
+- [Household Size in ZIP Code 68107 (Omaha, NE): 23.0% Live Alone](household-size-68107.md) — source: <https://www.aptologia.com/us/studies/household-size/68107>
+- [Household Size in ZIP Code 68108 (Omaha, NE): 36.0% Live Alone](household-size-68108.md) — source: <https://www.aptologia.com/us/studies/household-size/68108>
+- [Household Size in ZIP Code 68110 (Omaha, NE): 40.5% Live Alone](household-size-68110.md) — source: <https://www.aptologia.com/us/studies/household-size/68110>
+- [Household Size in ZIP Code 68112 (Omaha, NE): 31.4% Live Alone](household-size-68112.md) — source: <https://www.aptologia.com/us/studies/household-size/68112>
+- [Household Size in ZIP Code 68114 (Omaha, NE): 40.4% Live Alone](household-size-68114.md) — source: <https://www.aptologia.com/us/studies/household-size/68114>
+- [Household Size in ZIP Code 68118 (Omaha, NE): 20.7% Live Alone](household-size-68118.md) — source: <https://www.aptologia.com/us/studies/household-size/68118>
+- [Household Size in ZIP Code 68122 (Omaha, NE): 15.7% Live Alone](household-size-68122.md) — source: <https://www.aptologia.com/us/studies/household-size/68122>
+- [Household Size in ZIP Code 68123 (Bellevue, NE): 22.5% Live Alone](household-size-68123.md) — source: <https://www.aptologia.com/us/studies/household-size/68123>
+- [Household Size in ZIP Code 68124 (Omaha, NE): 31.7% Live Alone](household-size-68124.md) — source: <https://www.aptologia.com/us/studies/household-size/68124>
+- [Household Size in ZIP Code 68127 (Omaha, NE): 42.6% Live Alone](household-size-68127.md) — source: <https://www.aptologia.com/us/studies/household-size/68127>
+- [Household Size in ZIP Code 68128 (La Vista, NE): 29.8% Live Alone](household-size-68128.md) — source: <https://www.aptologia.com/us/studies/household-size/68128>
+- [Household Size in ZIP Code 68132 (Omaha, NE): 42.6% Live Alone](household-size-68132.md) — source: <https://www.aptologia.com/us/studies/household-size/68132>
+- [Household Size in ZIP Code 68133 (Papillion, NE): 21.4% Live Alone](household-size-68133.md) — source: <https://www.aptologia.com/us/studies/household-size/68133>
+- [Household Size in ZIP Code 68136 (Omaha, NE): 12.8% Live Alone](household-size-68136.md) — source: <https://www.aptologia.com/us/studies/household-size/68136>
+- [Household Size in ZIP Code 68137 (Omaha, NE): 36.3% Live Alone](household-size-68137.md) — source: <https://www.aptologia.com/us/studies/household-size/68137>
+- [Household Size in ZIP Code 68138 (Omaha, NE): 30.7% Live Alone](household-size-68138.md) — source: <https://www.aptologia.com/us/studies/household-size/68138>
+- [Household Size in ZIP Code 68144 (Omaha, NE): 34.0% Live Alone](household-size-68144.md) — source: <https://www.aptologia.com/us/studies/household-size/68144>
+- [Household Size in ZIP Code 68147 (Bellevue, NE): 25.5% Live Alone](household-size-68147.md) — source: <https://www.aptologia.com/us/studies/household-size/68147>
+- [Household Size in ZIP Code 68152 (Omaha, NE): 32.4% Live Alone](household-size-68152.md) — source: <https://www.aptologia.com/us/studies/household-size/68152>
+- [Household Size in ZIP Code 68154 (Omaha, NE): 38.2% Live Alone](household-size-68154.md) — source: <https://www.aptologia.com/us/studies/household-size/68154>
+- [Household Size in ZIP Code 68310 (Beatrice, NE): 37.8% Live Alone](household-size-68310.md) — source: <https://www.aptologia.com/us/studies/household-size/68310>
+- [Household Size in ZIP Code 68333 (Crete, NE): 17.3% Live Alone](household-size-68333.md) — source: <https://www.aptologia.com/us/studies/household-size/68333>
+- [Household Size in ZIP Code 68347 (Eagle, NE): 24.1% Live Alone](household-size-68347.md) — source: <https://www.aptologia.com/us/studies/household-size/68347>
+- [Household Size in ZIP Code 68349 (Elmwood, NE): 24.8% Live Alone](household-size-68349.md) — source: <https://www.aptologia.com/us/studies/household-size/68349>
+- [Household Size in ZIP Code 68352 (Fairbury, NE): 35.8% Live Alone](household-size-68352.md) — source: <https://www.aptologia.com/us/studies/household-size/68352>
+- [Household Size in ZIP Code 68405 (Milford, NE): 24.0% Live Alone](household-size-68405.md) — source: <https://www.aptologia.com/us/studies/household-size/68405>
+- [Household Size in ZIP Code 68420 (Pawnee City, NE): 38.7% Live Alone](household-size-68420.md) — source: <https://www.aptologia.com/us/studies/household-size/68420>
+- [Household Size in ZIP Code 68428 (Raymond, NE): 13.6% Live Alone](household-size-68428.md) — source: <https://www.aptologia.com/us/studies/household-size/68428>
+- [Household Size in ZIP Code 68502 (Lincoln, NE): 42.4% Live Alone](household-size-68502.md) — source: <https://www.aptologia.com/us/studies/household-size/68502>
+- [Household Size in ZIP Code 68503 (Lincoln, NE): 35.9% Live Alone](household-size-68503.md) — source: <https://www.aptologia.com/us/studies/household-size/68503>
+- [Household Size in ZIP Code 68504 (Lincoln, NE): 42.4% Live Alone](household-size-68504.md) — source: <https://www.aptologia.com/us/studies/household-size/68504>
+- [Household Size in ZIP Code 68505 (Lincoln, NE): 29.1% Live Alone](household-size-68505.md) — source: <https://www.aptologia.com/us/studies/household-size/68505>
+- [Household Size in ZIP Code 68506 (Lincoln, NE): 39.2% Live Alone](household-size-68506.md) — source: <https://www.aptologia.com/us/studies/household-size/68506>
+- [Household Size in ZIP Code 68507 (Lincoln, NE): 31.6% Live Alone](household-size-68507.md) — source: <https://www.aptologia.com/us/studies/household-size/68507>
+- [Household Size in ZIP Code 68510 (Lincoln, NE): 37.2% Live Alone](household-size-68510.md) — source: <https://www.aptologia.com/us/studies/household-size/68510>
+- [Household Size in ZIP Code 68512 (Lincoln, NE): 27.6% Live Alone](household-size-68512.md) — source: <https://www.aptologia.com/us/studies/household-size/68512>
+- [Household Size in ZIP Code 68522 (Lincoln, NE): 19.3% Live Alone](household-size-68522.md) — source: <https://www.aptologia.com/us/studies/household-size/68522>
+- [Household Size in ZIP Code 68524 (Lincoln, NE): 16.8% Live Alone](household-size-68524.md) — source: <https://www.aptologia.com/us/studies/household-size/68524>
+- [Household Size in ZIP Code 68526 (Lincoln, NE): 29.2% Live Alone](household-size-68526.md) — source: <https://www.aptologia.com/us/studies/household-size/68526>
+- [Household Size in ZIP Code 68527 (Lincoln, NE): 6.3% Live Alone](household-size-68527.md) — source: <https://www.aptologia.com/us/studies/household-size/68527>
+- [Household Size in ZIP Code 68528 (Lincoln, NE): 24.8% Live Alone](household-size-68528.md) — source: <https://www.aptologia.com/us/studies/household-size/68528>
+- [Household Size in ZIP Code 68601 (Columbus, NE): 31.0% Live Alone](household-size-68601.md) — source: <https://www.aptologia.com/us/studies/household-size/68601>
+- [Household Size in ZIP Code 68620 (Albion, NE): 25.9% Live Alone](household-size-68620.md) — source: <https://www.aptologia.com/us/studies/household-size/68620>
+- [Household Size in ZIP Code 68632 (David City, NE): 35.3% Live Alone](household-size-68632.md) — source: <https://www.aptologia.com/us/studies/household-size/68632>
+- [Household Size in ZIP Code 68661 (Schuyler, NE): 11.4% Live Alone](household-size-68661.md) — source: <https://www.aptologia.com/us/studies/household-size/68661>
+- [Household Size in ZIP Code 68718 (Bloomfield, NE): 36.9% Live Alone](household-size-68718.md) — source: <https://www.aptologia.com/us/studies/household-size/68718>
+- [Household Size in ZIP Code 68729 (Creighton, NE): 33.6% Live Alone](household-size-68729.md) — source: <https://www.aptologia.com/us/studies/household-size/68729>
+- [Household Size in ZIP Code 68730 (Crofton, NE): 23.3% Live Alone](household-size-68730.md) — source: <https://www.aptologia.com/us/studies/household-size/68730>
+- [Household Size in ZIP Code 68771 (Randolph, NE): 29.9% Live Alone](household-size-68771.md) — source: <https://www.aptologia.com/us/studies/household-size/68771>
+- [Household Size in ZIP Code 68779 (Stanton, NE): 26.8% Live Alone](household-size-68779.md) — source: <https://www.aptologia.com/us/studies/household-size/68779>
+- [Household Size in ZIP Code 68781 (Tilden, NE): 34.9% Live Alone](household-size-68781.md) — source: <https://www.aptologia.com/us/studies/household-size/68781>
+- [Household Size in ZIP Code 68787 (Wayne, NE): 31.7% Live Alone](household-size-68787.md) — source: <https://www.aptologia.com/us/studies/household-size/68787>
+- [Household Size in ZIP Code 68801 (Grand Island, NE): 26.6% Live Alone](household-size-68801.md) — source: <https://www.aptologia.com/us/studies/household-size/68801>
+- [Household Size in ZIP Code 68836 (Elm Creek, NE): 20.2% Live Alone](household-size-68836.md) — source: <https://www.aptologia.com/us/studies/household-size/68836>
+- [Household Size in ZIP Code 68840 (Gibbon, NE): 28.7% Live Alone](household-size-68840.md) — source: <https://www.aptologia.com/us/studies/household-size/68840>
+- [Household Size in ZIP Code 68847 (Kearney, NE): 33.8% Live Alone](household-size-68847.md) — source: <https://www.aptologia.com/us/studies/household-size/68847>
+- [Household Size in ZIP Code 68850 (Lexington, NE): 18.5% Live Alone](household-size-68850.md) — source: <https://www.aptologia.com/us/studies/household-size/68850>
+- [Household Size in ZIP Code 68853 (Loup City, NE): 36.3% Live Alone](household-size-68853.md) — source: <https://www.aptologia.com/us/studies/household-size/68853>
+- [Household Size in ZIP Code 68901 (Hastings, NE): 30.8% Live Alone](household-size-68901.md) — source: <https://www.aptologia.com/us/studies/household-size/68901>
+- [Household Size in ZIP Code 68930 (Blue Hill, NE): 20.3% Live Alone](household-size-68930.md) — source: <https://www.aptologia.com/us/studies/household-size/68930>
+- [Household Size in ZIP Code 68937 (Elwood, NE): 27.5% Live Alone](household-size-68937.md) — source: <https://www.aptologia.com/us/studies/household-size/68937>
+- [Household Size in ZIP Code 68939 (Franklin, NE): 38.7% Live Alone](household-size-68939.md) — source: <https://www.aptologia.com/us/studies/household-size/68939>
+- [Household Size in ZIP Code 68949 (Holdrege, NE): 37.8% Live Alone](household-size-68949.md) — source: <https://www.aptologia.com/us/studies/household-size/68949>
+- [Household Size in ZIP Code 69001 (Mc Cook, NE): 33.7% Live Alone](household-size-69001.md) — source: <https://www.aptologia.com/us/studies/household-size/69001>
+- [Household Size in ZIP Code 69101 (North Platte, NE): 36.3% Live Alone](household-size-69101.md) — source: <https://www.aptologia.com/us/studies/household-size/69101>
+- [Household Size in ZIP Code 69129 (Chappell, NE): 34.2% Live Alone](household-size-69129.md) — source: <https://www.aptologia.com/us/studies/household-size/69129>
+- [Household Size in ZIP Code 69130 (Cozad, NE): 35.2% Live Alone](household-size-69130.md) — source: <https://www.aptologia.com/us/studies/household-size/69130>
+- [Household Size in ZIP Code 69138 (Gothenburg, NE): 28.8% Live Alone](household-size-69138.md) — source: <https://www.aptologia.com/us/studies/household-size/69138>
+- [Household Size in ZIP Code 69162 (Sidney, NE): 37.0% Live Alone](household-size-69162.md) — source: <https://www.aptologia.com/us/studies/household-size/69162>
+- [Household Size in ZIP Code 69336 (Bridgeport, NE): 37.9% Live Alone](household-size-69336.md) — source: <https://www.aptologia.com/us/studies/household-size/69336>
+- [Household Size in ZIP Code 69337 (Chadron, NE): 41.6% Live Alone](household-size-69337.md) — source: <https://www.aptologia.com/us/studies/household-size/69337>
+- [Household Size in ZIP Code 69339 (Crawford, NE): 38.2% Live Alone](household-size-69339.md) — source: <https://www.aptologia.com/us/studies/household-size/69339>
+- [Household Size in ZIP Code 69341 (Gering, NE): 25.3% Live Alone](household-size-69341.md) — source: <https://www.aptologia.com/us/studies/household-size/69341>
+- [Household Size in ZIP Code 69343 (Gordon, NE): 28.7% Live Alone](household-size-69343.md) — source: <https://www.aptologia.com/us/studies/household-size/69343>
+- [Household Size in ZIP Code 70005 (Metairie, LA): 43.6% Live Alone](household-size-70005.md) — source: <https://www.aptologia.com/us/studies/household-size/70005>
+- [Household Size in ZIP Code 70032 (Arabi, LA): 39.8% Live Alone](household-size-70032.md) — source: <https://www.aptologia.com/us/studies/household-size/70032>
+- [Household Size in ZIP Code 70037 (Belle Chasse, LA): 20.4% Live Alone](household-size-70037.md) — source: <https://www.aptologia.com/us/studies/household-size/70037>
+- [Household Size in ZIP Code 70039 (Boutte, LA): 38.5% Live Alone](household-size-70039.md) — source: <https://www.aptologia.com/us/studies/household-size/70039>
+- [Household Size in ZIP Code 70043 (Chalmette, LA): 24.8% Live Alone](household-size-70043.md) — source: <https://www.aptologia.com/us/studies/household-size/70043>
+- [Household Size in ZIP Code 70056 (Gretna, LA): 30.0% Live Alone](household-size-70056.md) — source: <https://www.aptologia.com/us/studies/household-size/70056>
+- [Household Size in ZIP Code 70058 (Harvey, LA): 28.2% Live Alone](household-size-70058.md) — source: <https://www.aptologia.com/us/studies/household-size/70058>
+- [Household Size in ZIP Code 70065 (Kenner, LA): 32.3% Live Alone](household-size-70065.md) — source: <https://www.aptologia.com/us/studies/household-size/70065>
+- [Household Size in ZIP Code 70068 (La Place, LA): 24.8% Live Alone](household-size-70068.md) — source: <https://www.aptologia.com/us/studies/household-size/70068>
+- [Household Size in ZIP Code 70070 (Luling, LA): 21.4% Live Alone](household-size-70070.md) — source: <https://www.aptologia.com/us/studies/household-size/70070>
+- [Household Size in ZIP Code 70071 (Lutcher, LA): 28.4% Live Alone](household-size-70071.md) — source: <https://www.aptologia.com/us/studies/household-size/70071>
+- [Household Size in ZIP Code 70075 (Meraux, LA): 20.6% Live Alone](household-size-70075.md) — source: <https://www.aptologia.com/us/studies/household-size/70075>
+- [Household Size in ZIP Code 70094 (Westwego, LA): 27.8% Live Alone](household-size-70094.md) — source: <https://www.aptologia.com/us/studies/household-size/70094>
+- [Household Size in ZIP Code 70113 (New Orleans, LA): 45.5% Live Alone](household-size-70113.md) — source: <https://www.aptologia.com/us/studies/household-size/70113>
+- [Household Size in ZIP Code 70114 (New Orleans, LA): 44.4% Live Alone](household-size-70114.md) — source: <https://www.aptologia.com/us/studies/household-size/70114>
+- [Household Size in ZIP Code 70116 (New Orleans, LA): 61.1% Live Alone](household-size-70116.md) — source: <https://www.aptologia.com/us/studies/household-size/70116>
+- [Household Size in ZIP Code 70118 (New Orleans, LA): 39.7% Live Alone](household-size-70118.md) — source: <https://www.aptologia.com/us/studies/household-size/70118>
+- [Household Size in ZIP Code 70119 (New Orleans, LA): 53.6% Live Alone](household-size-70119.md) — source: <https://www.aptologia.com/us/studies/household-size/70119>
+- [Household Size in ZIP Code 70121 (New Orleans, LA): 49.2% Live Alone](household-size-70121.md) — source: <https://www.aptologia.com/us/studies/household-size/70121>
+- [Household Size in ZIP Code 70122 (New Orleans, LA): 45.3% Live Alone](household-size-70122.md) — source: <https://www.aptologia.com/us/studies/household-size/70122>
+- [Household Size in ZIP Code 70123 (New Orleans, LA): 39.8% Live Alone](household-size-70123.md) — source: <https://www.aptologia.com/us/studies/household-size/70123>
+- [Household Size in ZIP Code 70124 (New Orleans, LA): 27.4% Live Alone](household-size-70124.md) — source: <https://www.aptologia.com/us/studies/household-size/70124>
+- [Household Size in ZIP Code 70126 (New Orleans, LA): 38.2% Live Alone](household-size-70126.md) — source: <https://www.aptologia.com/us/studies/household-size/70126>
+- [Household Size in ZIP Code 70131 (New Orleans, LA): 39.6% Live Alone](household-size-70131.md) — source: <https://www.aptologia.com/us/studies/household-size/70131>
+- [Household Size in ZIP Code 70301 (Thibodaux, LA): 29.8% Live Alone](household-size-70301.md) — source: <https://www.aptologia.com/us/studies/household-size/70301>
+- [Household Size in ZIP Code 70346 (Donaldsonville, LA): 28.8% Live Alone](household-size-70346.md) — source: <https://www.aptologia.com/us/studies/household-size/70346>
+- [Household Size in ZIP Code 70354 (Galliano, LA): 36.5% Live Alone](household-size-70354.md) — source: <https://www.aptologia.com/us/studies/household-size/70354>
+- [Household Size in ZIP Code 70356 (Gibson, LA): 25.2% Live Alone](household-size-70356.md) — source: <https://www.aptologia.com/us/studies/household-size/70356>
+- [Household Size in ZIP Code 70364 (Houma, LA): 25.1% Live Alone](household-size-70364.md) — source: <https://www.aptologia.com/us/studies/household-size/70364>
+- [Household Size in ZIP Code 70394 (Raceland, LA): 25.7% Live Alone](household-size-70394.md) — source: <https://www.aptologia.com/us/studies/household-size/70394>
+- [Household Size in ZIP Code 70395 (Schriever, LA): 22.5% Live Alone](household-size-70395.md) — source: <https://www.aptologia.com/us/studies/household-size/70395>
+- [Household Size in ZIP Code 70401 (Hammond, LA): 28.6% Live Alone](household-size-70401.md) — source: <https://www.aptologia.com/us/studies/household-size/70401>
+- [Household Size in ZIP Code 70403 (Hammond, LA): 35.3% Live Alone](household-size-70403.md) — source: <https://www.aptologia.com/us/studies/household-size/70403>
+- [Household Size in ZIP Code 70433 (Covington, LA): 29.5% Live Alone](household-size-70433.md) — source: <https://www.aptologia.com/us/studies/household-size/70433>
+- [Household Size in ZIP Code 70435 (Covington, LA): 20.4% Live Alone](household-size-70435.md) — source: <https://www.aptologia.com/us/studies/household-size/70435>
+- [Household Size in ZIP Code 70444 (Kentwood, LA): 33.9% Live Alone](household-size-70444.md) — source: <https://www.aptologia.com/us/studies/household-size/70444>
+- [Household Size in ZIP Code 70445 (Lacombe, LA): 24.2% Live Alone](household-size-70445.md) — source: <https://www.aptologia.com/us/studies/household-size/70445>
+- [Household Size in ZIP Code 70446 (Loranger, LA): 17.9% Live Alone](household-size-70446.md) — source: <https://www.aptologia.com/us/studies/household-size/70446>
+- [Household Size in ZIP Code 70448 (Mandeville, LA): 21.7% Live Alone](household-size-70448.md) — source: <https://www.aptologia.com/us/studies/household-size/70448>
+- [Household Size in ZIP Code 70454 (Ponchatoula, LA): 30.7% Live Alone](household-size-70454.md) — source: <https://www.aptologia.com/us/studies/household-size/70454>
+- [Household Size in ZIP Code 70458 (Slidell, LA): 27.0% Live Alone](household-size-70458.md) — source: <https://www.aptologia.com/us/studies/household-size/70458>
+- [Household Size in ZIP Code 70461 (Slidell, LA): 25.5% Live Alone](household-size-70461.md) — source: <https://www.aptologia.com/us/studies/household-size/70461>
+- [Household Size in ZIP Code 70471 (Mandeville, LA): 29.6% Live Alone](household-size-70471.md) — source: <https://www.aptologia.com/us/studies/household-size/70471>
+- [Household Size in ZIP Code 70507 (Lafayette, LA): 25.2% Live Alone](household-size-70507.md) — source: <https://www.aptologia.com/us/studies/household-size/70507>
+- [Household Size in ZIP Code 70508 (Lafayette, LA): 31.1% Live Alone](household-size-70508.md) — source: <https://www.aptologia.com/us/studies/household-size/70508>
+- [Household Size in ZIP Code 70510 (Abbeville, LA): 27.3% Live Alone](household-size-70510.md) — source: <https://www.aptologia.com/us/studies/household-size/70510>
+- [Household Size in ZIP Code 70512 (Arnaudville, LA): 29.3% Live Alone](household-size-70512.md) — source: <https://www.aptologia.com/us/studies/household-size/70512>
+- [Household Size in ZIP Code 70514 (Baldwin, LA): 38.1% Live Alone](household-size-70514.md) — source: <https://www.aptologia.com/us/studies/household-size/70514>
+- [Household Size in ZIP Code 70517 (Breaux Bridge, LA): 28.4% Live Alone](household-size-70517.md) — source: <https://www.aptologia.com/us/studies/household-size/70517>
+- [Household Size in ZIP Code 70533 (Erath, LA): 27.0% Live Alone](household-size-70533.md) — source: <https://www.aptologia.com/us/studies/household-size/70533>
+- [Household Size in ZIP Code 70535 (Eunice, LA): 31.9% Live Alone](household-size-70535.md) — source: <https://www.aptologia.com/us/studies/household-size/70535>
+- [Household Size in ZIP Code 70538 (Franklin, LA): 34.4% Live Alone](household-size-70538.md) — source: <https://www.aptologia.com/us/studies/household-size/70538>
+- [Household Size in ZIP Code 70560 (New Iberia, LA): 31.2% Live Alone](household-size-70560.md) — source: <https://www.aptologia.com/us/studies/household-size/70560>
+- [Household Size in ZIP Code 70563 (New Iberia, LA): 21.6% Live Alone](household-size-70563.md) — source: <https://www.aptologia.com/us/studies/household-size/70563>
+- [Household Size in ZIP Code 70570 (Opelousas, LA): 34.1% Live Alone](household-size-70570.md) — source: <https://www.aptologia.com/us/studies/household-size/70570>
+- [Household Size in ZIP Code 70577 (Port Barre, LA): 34.2% Live Alone](household-size-70577.md) — source: <https://www.aptologia.com/us/studies/household-size/70577>
+- [Household Size in ZIP Code 70578 (Rayne, LA): 33.0% Live Alone](household-size-70578.md) — source: <https://www.aptologia.com/us/studies/household-size/70578>
+- [Household Size in ZIP Code 70592 (Youngsville, LA): 19.4% Live Alone](household-size-70592.md) — source: <https://www.aptologia.com/us/studies/household-size/70592>
+- [Household Size in ZIP Code 70605 (Lake Charles, LA): 26.0% Live Alone](household-size-70605.md) — source: <https://www.aptologia.com/us/studies/household-size/70605>
+- [Household Size in ZIP Code 70607 (Lake Charles, LA): 30.1% Live Alone](household-size-70607.md) — source: <https://www.aptologia.com/us/studies/household-size/70607>
+- [Household Size in ZIP Code 70648 (Kinder, LA): 29.1% Live Alone](household-size-70648.md) — source: <https://www.aptologia.com/us/studies/household-size/70648>
+- [Household Size in ZIP Code 70652 (Longville, LA): 28.3% Live Alone](household-size-70652.md) — source: <https://www.aptologia.com/us/studies/household-size/70652>
+- [Household Size in ZIP Code 70653 (Merryville, LA): 27.8% Live Alone](household-size-70653.md) — source: <https://www.aptologia.com/us/studies/household-size/70653>
+- [Household Size in ZIP Code 70663 (Sulphur, LA): 30.9% Live Alone](household-size-70663.md) — source: <https://www.aptologia.com/us/studies/household-size/70663>
+- [Household Size in ZIP Code 70706 (Denham Springs, LA): 16.5% Live Alone](household-size-70706.md) — source: <https://www.aptologia.com/us/studies/household-size/70706>
+- [Household Size in ZIP Code 70710 (Addis, LA): 28.1% Live Alone](household-size-70710.md) — source: <https://www.aptologia.com/us/studies/household-size/70710>
+- [Household Size in ZIP Code 70711 (Albany, LA): 18.8% Live Alone](household-size-70711.md) — source: <https://www.aptologia.com/us/studies/household-size/70711>
+- [Household Size in ZIP Code 70714 (Baker, LA): 26.1% Live Alone](household-size-70714.md) — source: <https://www.aptologia.com/us/studies/household-size/70714>
+- [Household Size in ZIP Code 70726 (Denham Springs, LA): 24.2% Live Alone](household-size-70726.md) — source: <https://www.aptologia.com/us/studies/household-size/70726>
+- [Household Size in ZIP Code 70737 (Gonzales, LA): 23.8% Live Alone](household-size-70737.md) — source: <https://www.aptologia.com/us/studies/household-size/70737>
+- [Household Size in ZIP Code 70749 (Jarreau, LA): 39.2% Live Alone](household-size-70749.md) — source: <https://www.aptologia.com/us/studies/household-size/70749>
+- [Household Size in ZIP Code 70750 (Krotz Springs, LA): 21.4% Live Alone](household-size-70750.md) — source: <https://www.aptologia.com/us/studies/household-size/70750>
+- [Household Size in ZIP Code 70754 (Livingston, LA): 27.5% Live Alone](household-size-70754.md) — source: <https://www.aptologia.com/us/studies/household-size/70754>
+- [Household Size in ZIP Code 70769 (Prairieville, LA): 17.4% Live Alone](household-size-70769.md) — source: <https://www.aptologia.com/us/studies/household-size/70769>
+- [Household Size in ZIP Code 70776 (Saint Gabriel, LA): 15.7% Live Alone](household-size-70776.md) — source: <https://www.aptologia.com/us/studies/household-size/70776>
+- [Household Size in ZIP Code 70777 (Slaughter, LA): 24.2% Live Alone](household-size-70777.md) — source: <https://www.aptologia.com/us/studies/household-size/70777>
+- [Household Size in ZIP Code 70778 (Sorrento, LA): 14.4% Live Alone](household-size-70778.md) — source: <https://www.aptologia.com/us/studies/household-size/70778>
+- [Household Size in ZIP Code 70785 (Walker, LA): 21.6% Live Alone](household-size-70785.md) — source: <https://www.aptologia.com/us/studies/household-size/70785>
+- [Household Size in ZIP Code 70805 (Baton Rouge, LA): 40.5% Live Alone](household-size-70805.md) — source: <https://www.aptologia.com/us/studies/household-size/70805>
+- [Household Size in ZIP Code 70806 (Baton Rouge, LA): 44.1% Live Alone](household-size-70806.md) — source: <https://www.aptologia.com/us/studies/household-size/70806>
+- [Household Size in ZIP Code 70810 (Baton Rouge, LA): 25.9% Live Alone](household-size-70810.md) — source: <https://www.aptologia.com/us/studies/household-size/70810>
+- [Household Size in ZIP Code 70815 (Baton Rouge, LA): 26.5% Live Alone](household-size-70815.md) — source: <https://www.aptologia.com/us/studies/household-size/70815>
+- [Household Size in ZIP Code 70816 (Baton Rouge, LA): 32.9% Live Alone](household-size-70816.md) — source: <https://www.aptologia.com/us/studies/household-size/70816>
+- [Household Size in ZIP Code 70817 (Baton Rouge, LA): 33.8% Live Alone](household-size-70817.md) — source: <https://www.aptologia.com/us/studies/household-size/70817>
+- [Household Size in ZIP Code 70820 (Baton Rouge, LA): 30.1% Live Alone](household-size-70820.md) — source: <https://www.aptologia.com/us/studies/household-size/70820>
+- [Household Size in ZIP Code 71006 (Benton, LA): 15.1% Live Alone](household-size-71006.md) — source: <https://www.aptologia.com/us/studies/household-size/71006>
+- [Household Size in ZIP Code 71007 (Bethany, LA): 36.7% Live Alone](household-size-71007.md) — source: <https://www.aptologia.com/us/studies/household-size/71007>
+- [Household Size in ZIP Code 71016 (Castor, LA): 35.7% Live Alone](household-size-71016.md) — source: <https://www.aptologia.com/us/studies/household-size/71016>
+- [Household Size in ZIP Code 71040 (Homer, LA): 44.0% Live Alone](household-size-71040.md) — source: <https://www.aptologia.com/us/studies/household-size/71040>
+- [Household Size in ZIP Code 71047 (Keithville, LA): 23.5% Live Alone](household-size-71047.md) — source: <https://www.aptologia.com/us/studies/household-size/71047>
+- [Household Size in ZIP Code 71049 (Logansport, LA): 38.7% Live Alone](household-size-71049.md) — source: <https://www.aptologia.com/us/studies/household-size/71049>
+- [Household Size in ZIP Code 71071 (Sarepta, LA): 30.7% Live Alone](household-size-71071.md) — source: <https://www.aptologia.com/us/studies/household-size/71071>
+- [Household Size in ZIP Code 71072 (Shongaloo, LA): 23.0% Live Alone](household-size-71072.md) — source: <https://www.aptologia.com/us/studies/household-size/71072>
+- [Household Size in ZIP Code 71073 (Sibley, LA): 19.6% Live Alone](household-size-71073.md) — source: <https://www.aptologia.com/us/studies/household-size/71073>
+- [Household Size in ZIP Code 71106 (Shreveport, LA): 29.3% Live Alone](household-size-71106.md) — source: <https://www.aptologia.com/us/studies/household-size/71106>
+- [Household Size in ZIP Code 71107 (Shreveport, LA): 28.4% Live Alone](household-size-71107.md) — source: <https://www.aptologia.com/us/studies/household-size/71107>
+- [Household Size in ZIP Code 71110 (Barksdale Afb, LA): 22.1% Live Alone](household-size-71110.md) — source: <https://www.aptologia.com/us/studies/household-size/71110>
+- [Household Size in ZIP Code 71112 (Bossier City, LA): 32.9% Live Alone](household-size-71112.md) — source: <https://www.aptologia.com/us/studies/household-size/71112>
+- [Household Size in ZIP Code 71115 (Shreveport, LA): 41.7% Live Alone](household-size-71115.md) — source: <https://www.aptologia.com/us/studies/household-size/71115>
+- [Household Size in ZIP Code 71118 (Shreveport, LA): 34.1% Live Alone](household-size-71118.md) — source: <https://www.aptologia.com/us/studies/household-size/71118>
+- [Household Size in ZIP Code 71119 (Shreveport, LA): 39.2% Live Alone](household-size-71119.md) — source: <https://www.aptologia.com/us/studies/household-size/71119>
+- [Household Size in ZIP Code 71235 (Dubach, LA): 38.0% Live Alone](household-size-71235.md) — source: <https://www.aptologia.com/us/studies/household-size/71235>
+- [Household Size in ZIP Code 71238 (Eros, LA): 32.2% Live Alone](household-size-71238.md) — source: <https://www.aptologia.com/us/studies/household-size/71238>
+- [Household Size in ZIP Code 71241 (Farmerville, LA): 35.2% Live Alone](household-size-71241.md) — source: <https://www.aptologia.com/us/studies/household-size/71241>
+- [Household Size in ZIP Code 71269 (Rayville, LA): 22.3% Live Alone](household-size-71269.md) — source: <https://www.aptologia.com/us/studies/household-size/71269>
+- [Household Size in ZIP Code 71270 (Ruston, LA): 32.0% Live Alone](household-size-71270.md) — source: <https://www.aptologia.com/us/studies/household-size/71270>
+- [Household Size in ZIP Code 71275 (Simsboro, LA): 43.3% Live Alone](household-size-71275.md) — source: <https://www.aptologia.com/us/studies/household-size/71275>
+- [Household Size in ZIP Code 71277 (Spearsville, LA): 58.6% Live Alone](household-size-71277.md) — source: <https://www.aptologia.com/us/studies/household-size/71277>
+- [Household Size in ZIP Code 71291 (West Monroe, LA): 26.5% Live Alone](household-size-71291.md) — source: <https://www.aptologia.com/us/studies/household-size/71291>
+- [Household Size in ZIP Code 71292 (West Monroe, LA): 29.0% Live Alone](household-size-71292.md) — source: <https://www.aptologia.com/us/studies/household-size/71292>
+- [Household Size in ZIP Code 71303 (Alexandria, LA): 31.6% Live Alone](household-size-71303.md) — source: <https://www.aptologia.com/us/studies/household-size/71303>
+- [Household Size in ZIP Code 71334 (Ferriday, LA): 26.3% Live Alone](household-size-71334.md) — source: <https://www.aptologia.com/us/studies/household-size/71334>
+- [Household Size in ZIP Code 71336 (Gilbert, LA): 28.5% Live Alone](household-size-71336.md) — source: <https://www.aptologia.com/us/studies/household-size/71336>
+- [Household Size in ZIP Code 71341 (Hessmer, LA): 24.1% Live Alone](household-size-71341.md) — source: <https://www.aptologia.com/us/studies/household-size/71341>
+- [Household Size in ZIP Code 71360 (Pineville, LA): 31.5% Live Alone](household-size-71360.md) — source: <https://www.aptologia.com/us/studies/household-size/71360>
+- [Household Size in ZIP Code 71366 (Saint Joseph, LA): 43.6% Live Alone](household-size-71366.md) — source: <https://www.aptologia.com/us/studies/household-size/71366>
+- [Household Size in ZIP Code 71367 (Saint Landry, LA): 24.1% Live Alone](household-size-71367.md) — source: <https://www.aptologia.com/us/studies/household-size/71367>
+- [Household Size in ZIP Code 71368 (Sicily Island, LA): 27.9% Live Alone](household-size-71368.md) — source: <https://www.aptologia.com/us/studies/household-size/71368>
+- [Household Size in ZIP Code 71418 (Columbia, LA): 34.4% Live Alone](household-size-71418.md) — source: <https://www.aptologia.com/us/studies/household-size/71418>
+- [Household Size in ZIP Code 71419 (Converse, LA): 13.4% Live Alone](household-size-71419.md) — source: <https://www.aptologia.com/us/studies/household-size/71419>
+- [Household Size in ZIP Code 71422 (Dodson, LA): 18.4% Live Alone](household-size-71422.md) — source: <https://www.aptologia.com/us/studies/household-size/71422>
+- [Household Size in ZIP Code 71454 (Montgomery, LA): 33.5% Live Alone](household-size-71454.md) — source: <https://www.aptologia.com/us/studies/household-size/71454>
+- [Household Size in ZIP Code 71456 (Natchez, LA): 20.8% Live Alone](household-size-71456.md) — source: <https://www.aptologia.com/us/studies/household-size/71456>
+- [Household Size in ZIP Code 71457 (Natchitoches, LA): 33.7% Live Alone](household-size-71457.md) — source: <https://www.aptologia.com/us/studies/household-size/71457>
+- [Household Size in ZIP Code 71459 (Fort Polk, LA): 19.2% Live Alone](household-size-71459.md) — source: <https://www.aptologia.com/us/studies/household-size/71459>
+- [Household Size in ZIP Code 71602 (White Hall, AR): 32.7% Live Alone](household-size-71602.md) — source: <https://www.aptologia.com/us/studies/household-size/71602>
+- [Household Size in ZIP Code 71603 (Pine Bluff, AR): 36.0% Live Alone](household-size-71603.md) — source: <https://www.aptologia.com/us/studies/household-size/71603>
+- [Household Size in ZIP Code 71635 (Crossett, AR): 38.9% Live Alone](household-size-71635.md) — source: <https://www.aptologia.com/us/studies/household-size/71635>
+- [Household Size in ZIP Code 71638 (Dermott, AR): 50.1% Live Alone](household-size-71638.md) — source: <https://www.aptologia.com/us/studies/household-size/71638>
+- [Household Size in ZIP Code 71639 (Dumas, AR): 36.5% Live Alone](household-size-71639.md) — source: <https://www.aptologia.com/us/studies/household-size/71639>
+- [Household Size in ZIP Code 71720 (Bearden, AR): 20.6% Live Alone](household-size-71720.md) — source: <https://www.aptologia.com/us/studies/household-size/71720>
+- [Household Size in ZIP Code 71726 (Chidester, AR): 46.1% Live Alone](household-size-71726.md) — source: <https://www.aptologia.com/us/studies/household-size/71726>
+- [Household Size in ZIP Code 71730 (El Dorado, AR): 36.2% Live Alone](household-size-71730.md) — source: <https://www.aptologia.com/us/studies/household-size/71730>
+- [Household Size in ZIP Code 71740 (Emerson, AR): 22.9% Live Alone](household-size-71740.md) — source: <https://www.aptologia.com/us/studies/household-size/71740>
+- [Household Size in ZIP Code 71753 (Magnolia, AR): 34.0% Live Alone](household-size-71753.md) — source: <https://www.aptologia.com/us/studies/household-size/71753>
+- [Household Size in ZIP Code 71801 (Hope, AR): 39.3% Live Alone](household-size-71801.md) — source: <https://www.aptologia.com/us/studies/household-size/71801>
+- [Household Size in ZIP Code 71822 (Ashdown, AR): 31.0% Live Alone](household-size-71822.md) — source: <https://www.aptologia.com/us/studies/household-size/71822>
+- [Household Size in ZIP Code 71832 (De Queen, AR): 29.4% Live Alone](household-size-71832.md) — source: <https://www.aptologia.com/us/studies/household-size/71832>
+- [Household Size in ZIP Code 71833 (Dierks, AR): 46.1% Live Alone](household-size-71833.md) — source: <https://www.aptologia.com/us/studies/household-size/71833>
+- [Household Size in ZIP Code 71854 (Texarkana, AR): 35.2% Live Alone](household-size-71854.md) — source: <https://www.aptologia.com/us/studies/household-size/71854>
+- [Household Size in ZIP Code 71857 (Prescott, AR): 41.0% Live Alone](household-size-71857.md) — source: <https://www.aptologia.com/us/studies/household-size/71857>
+- [Household Size in ZIP Code 71858 (Rosston, AR): 28.5% Live Alone](household-size-71858.md) — source: <https://www.aptologia.com/us/studies/household-size/71858>
+- [Household Size in ZIP Code 71860 (Stamps, AR): 41.5% Live Alone](household-size-71860.md) — source: <https://www.aptologia.com/us/studies/household-size/71860>
+- [Household Size in ZIP Code 71901 (Hot Springs National Park, AR)](household-size-71901.md) — source: <https://www.aptologia.com/us/studies/household-size/71901>
+- [Household Size in ZIP Code 71909 (Hot Springs Village, AR): 30.6% Live Alone](household-size-71909.md) — source: <https://www.aptologia.com/us/studies/household-size/71909>
+- [Household Size in ZIP Code 71953 (Mena, AR): 36.2% Live Alone](household-size-71953.md) — source: <https://www.aptologia.com/us/studies/household-size/71953>
+- [Household Size in ZIP Code 71957 (Mount Ida, AR): 28.7% Live Alone](household-size-71957.md) — source: <https://www.aptologia.com/us/studies/household-size/71957>
+- [Household Size in ZIP Code 71958 (Murfreesboro, AR): 29.9% Live Alone](household-size-71958.md) — source: <https://www.aptologia.com/us/studies/household-size/71958>
+- [Household Size in ZIP Code 71964 (Pearcy, AR): 23.5% Live Alone](household-size-71964.md) — source: <https://www.aptologia.com/us/studies/household-size/71964>
+- [Household Size in ZIP Code 72002 (Alexander, AR): 19.6% Live Alone](household-size-72002.md) — source: <https://www.aptologia.com/us/studies/household-size/72002>
+- [Household Size in ZIP Code 72019 (Benton, AR): 23.9% Live Alone](household-size-72019.md) — source: <https://www.aptologia.com/us/studies/household-size/72019>
+- [Household Size in ZIP Code 72022 (Bryant, AR): 26.7% Live Alone](household-size-72022.md) — source: <https://www.aptologia.com/us/studies/household-size/72022>
+- [Household Size in ZIP Code 72023 (Cabot, AR): 21.7% Live Alone](household-size-72023.md) — source: <https://www.aptologia.com/us/studies/household-size/72023>
+- [Household Size in ZIP Code 72024 (Carlisle, AR): 25.0% Live Alone](household-size-72024.md) — source: <https://www.aptologia.com/us/studies/household-size/72024>
+- [Household Size in ZIP Code 72027 (Center Ridge, AR): 33.7% Live Alone](household-size-72027.md) — source: <https://www.aptologia.com/us/studies/household-size/72027>
+- [Household Size in ZIP Code 72029 (Clarendon, AR): 42.8% Live Alone](household-size-72029.md) — source: <https://www.aptologia.com/us/studies/household-size/72029>
+- [Household Size in ZIP Code 72032 (Conway, AR): 25.0% Live Alone](household-size-72032.md) — source: <https://www.aptologia.com/us/studies/household-size/72032>
+- [Household Size in ZIP Code 72034 (Conway, AR): 30.4% Live Alone](household-size-72034.md) — source: <https://www.aptologia.com/us/studies/household-size/72034>
+- [Household Size in ZIP Code 72058 (Greenbrier, AR): 15.9% Live Alone](household-size-72058.md) — source: <https://www.aptologia.com/us/studies/household-size/72058>
+- [Household Size in ZIP Code 72064 (Hazen, AR): 26.7% Live Alone](household-size-72064.md) — source: <https://www.aptologia.com/us/studies/household-size/72064>
+- [Household Size in ZIP Code 72065 (Hensley, AR): 21.9% Live Alone](household-size-72065.md) — source: <https://www.aptologia.com/us/studies/household-size/72065>
+- [Household Size in ZIP Code 72067 (Higden, AR): 35.7% Live Alone](household-size-72067.md) — source: <https://www.aptologia.com/us/studies/household-size/72067>
+- [Household Size in ZIP Code 72076 (Jacksonville, AR): 31.7% Live Alone](household-size-72076.md) — source: <https://www.aptologia.com/us/studies/household-size/72076>
+- [Household Size in ZIP Code 72103 (Mabelvale, AR): 27.0% Live Alone](household-size-72103.md) — source: <https://www.aptologia.com/us/studies/household-size/72103>
+- [Household Size in ZIP Code 72104 (Malvern, AR): 29.5% Live Alone](household-size-72104.md) — source: <https://www.aptologia.com/us/studies/household-size/72104>
+- [Household Size in ZIP Code 72112 (Newport, AR): 35.2% Live Alone](household-size-72112.md) — source: <https://www.aptologia.com/us/studies/household-size/72112>
+- [Household Size in ZIP Code 72114 (North Little Rock, AR): 55.5% Live Alone](household-size-72114.md) — source: <https://www.aptologia.com/us/studies/household-size/72114>
+- [Household Size in ZIP Code 72118 (North Little Rock, AR): 34.3% Live Alone](household-size-72118.md) — source: <https://www.aptologia.com/us/studies/household-size/72118>
+- [Household Size in ZIP Code 72120 (Sherwood, AR): 30.6% Live Alone](household-size-72120.md) — source: <https://www.aptologia.com/us/studies/household-size/72120>
+- [Household Size in ZIP Code 72121 (Pangburn, AR): 30.7% Live Alone](household-size-72121.md) — source: <https://www.aptologia.com/us/studies/household-size/72121>
+- [Household Size in ZIP Code 72142 (Scott, AR): 23.0% Live Alone](household-size-72142.md) — source: <https://www.aptologia.com/us/studies/household-size/72142>
+- [Household Size in ZIP Code 72143 (Searcy, AR): 27.7% Live Alone](household-size-72143.md) — source: <https://www.aptologia.com/us/studies/household-size/72143>
+- [Household Size in ZIP Code 72150 (Sheridan, AR): 27.9% Live Alone](household-size-72150.md) — source: <https://www.aptologia.com/us/studies/household-size/72150>
+- [Household Size in ZIP Code 72153 (Shirley, AR): 18.2% Live Alone](household-size-72153.md) — source: <https://www.aptologia.com/us/studies/household-size/72153>
+- [Household Size in ZIP Code 72157 (Springfield, AR): 21.3% Live Alone](household-size-72157.md) — source: <https://www.aptologia.com/us/studies/household-size/72157>
+- [Household Size in ZIP Code 72204 (Little Rock, AR): 36.8% Live Alone](household-size-72204.md) — source: <https://www.aptologia.com/us/studies/household-size/72204>
+- [Household Size in ZIP Code 72205 (Little Rock, AR): 45.3% Live Alone](household-size-72205.md) — source: <https://www.aptologia.com/us/studies/household-size/72205>
+- [Household Size in ZIP Code 72209 (Little Rock, AR): 36.4% Live Alone](household-size-72209.md) — source: <https://www.aptologia.com/us/studies/household-size/72209>
+- [Household Size in ZIP Code 72210 (Little Rock, AR): 30.4% Live Alone](household-size-72210.md) — source: <https://www.aptologia.com/us/studies/household-size/72210>
+- [Household Size in ZIP Code 72223 (Little Rock, AR): 31.3% Live Alone](household-size-72223.md) — source: <https://www.aptologia.com/us/studies/household-size/72223>
+- [Household Size in ZIP Code 72301 (West Memphis, AR): 30.4% Live Alone](household-size-72301.md) — source: <https://www.aptologia.com/us/studies/household-size/72301>
+- [Household Size in ZIP Code 72315 (Blytheville, AR): 34.4% Live Alone](household-size-72315.md) — source: <https://www.aptologia.com/us/studies/household-size/72315>
+- [Household Size in ZIP Code 72331 (Earle, AR): 31.7% Live Alone](household-size-72331.md) — source: <https://www.aptologia.com/us/studies/household-size/72331>
+- [Household Size in ZIP Code 72335 (Forrest City, AR): 40.1% Live Alone](household-size-72335.md) — source: <https://www.aptologia.com/us/studies/household-size/72335>
+- [Household Size in ZIP Code 72342 (Helena, AR): 44.3% Live Alone](household-size-72342.md) — source: <https://www.aptologia.com/us/studies/household-size/72342>
+- [Household Size in ZIP Code 72348 (Hughes, AR): 34.4% Live Alone](household-size-72348.md) — source: <https://www.aptologia.com/us/studies/household-size/72348>
+- [Household Size in ZIP Code 72364 (Marion, AR): 26.1% Live Alone](household-size-72364.md) — source: <https://www.aptologia.com/us/studies/household-size/72364>
+- [Household Size in ZIP Code 72386 (Tyronza, AR): 34.9% Live Alone](household-size-72386.md) — source: <https://www.aptologia.com/us/studies/household-size/72386>
+- [Household Size in ZIP Code 72390 (West Helena, AR): 31.6% Live Alone](household-size-72390.md) — source: <https://www.aptologia.com/us/studies/household-size/72390>
+- [Household Size in ZIP Code 72396 (Wynne, AR): 24.6% Live Alone](household-size-72396.md) — source: <https://www.aptologia.com/us/studies/household-size/72396>

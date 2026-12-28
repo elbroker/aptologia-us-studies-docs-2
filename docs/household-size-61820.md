@@ -1,0 +1,122 @@
+---
+title: "Household Size in ZIP Code 61820 (Champaign, IL): 52.7% Live Alone"
+description: "In ZIP Code 61820 (Champaign, IL), 52.7% of households are one person living alone. That is 23.9 percentage points above the U.S. share (28.7%). It is"
+---
+
+# Household Size in ZIP Code 61820 (Champaign, IL): 52.7% Live Alone
+
+In ZIP Code 61820 (Champaign, IL), 52.7% of households are one person living alone. That is 23.9 percentage points above the U.S. share (28.7%). It is high
+
+In ZIP Code 61820 (Champaign, IL), 52.7% of households are one person living alone. That is 23.9 percentage points above the U.S. share (28.7%). It is higher…
+
+## Household Size in ZIP Code 61820 (Champaign, IL)
+
+In ZIP Code 61820 (Champaign, IL), 52.7% of households are one person living alone. That is 23.9 percentage points above the U.S. share (28.7%).
+
+It is higher than in about 99% of U.S. ZIP codes.
+
+It is the highest of the 14 ZIP codes measured in Champaign County.
+
+ZIP 61820 has the 14th highest share of 831 Illinois ZIP codes.
+
+It also stands out on “5 people”: 1.7%, against 5.9% nationwide.
+
+## How it compares
+
+ZIP 61820 52.7% Champaign County 37.7% Illinois 31.2% United States 28.7%
+
+## The full picture in ZIP 61820
+
+The dark line marks the U.S. share.
+
+1 person 52.7% 2 people 25.9% 3 people 10.6% 4 people 8.6% 5 people 1.7% 6 people 0.2% 7 or more 0.4% Group Households Share Illinois U.S.
+
+1 person 8,446 52.7% 31.2% 28.7%
+
+2 people 4,149 25.9% 32.3% 33.8%
+
+3 people 1,702 10.6% 14.7% 15.3%
+
+4 people 1,377 8.6% 12.6% 12.6%
+
+5 people 269 1.7% 5.8% 5.9%
+
+6 people 33 0.2% 2.1% 2.2%
+
+7 or more 57 0.4% 1.3% 1.4%
+
+## Where ZIP 61820 falls among Illinois ZIP codes
+
+Each bar counts Illinois ZIP codes. The purple bar is where ZIP 61820 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 916 Illinois ZIP codes with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of one-person households (correlation 0.62). ZIP 61820's share of households without a car is 30.8%. Going by that alone, you would expect its share of one-person households to be about 46.8%. It is 52.7%.
+
+↑ Share of one-person households (10.5% to 55.6%) Share of households without a car (0.0% to 41.3%) → Each dot is one of the Illinois ZIP codes; 229 of 916 are drawn. The purple dot is ZIP 61820. Two things moving together does not mean one causes the other.
+
+## ZIP 61820's statistical twins
+
+We compared ZIP 61820 with 916 other Illinois ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 61801.
+
+ZIP code Residents Share of one-person households
+
+ZIP 61820 40,599 52.7%
+
+ZIP 61801 27,891 48.4%
+
+ZIP 62901 22,946 50.8%
+
+ZIP 62903 2,666 35.8%
+
+ZIP 61761 54,075 33.4%
+
+ZIP 60612 35,744 43.3%
+
+## What else is unusual about ZIP 61820
+
+Measure ZIP 61820 Against U.S. ZIP codes
+
+Share of households that moved in since 2020 59.4% higher than about 99%
+
+Share of workers in education and health care 45.1% higher than about 99%
+
+Median household income $27,539 lower than about 99%
+
+Income gap between owners and renters 5.92 times higher than about 99%
+
+Median age 21.9 years lower than about 99%
+
+Share of households that rent 80.4% higher than about 99%
+
+## Highest and lowest in Champaign County
+
+ZIP code Share of one-person households
+
+ZIP 61820 52.7%
+
+ZIP 61801 48.4%
+
+ZIP 61802 43.3%
+
+ZIP 61866 40.2%
+
+ZIP 61878 38.5%
+
+ZIP 61873 26.2%
+
+ZIP 61880 21.7%
+
+ZIP 61843 16.6%
+
+ZIP 61864 15.6%
+
+ZIP 61853 14.6%
+
+14 ZIP codes in Champaign County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/61820](https://www.aptologia.com/us/studies/household-size/61820)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
