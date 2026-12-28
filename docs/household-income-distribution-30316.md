@@ -1,0 +1,108 @@
+---
+title: "Household Income Distribution in ZIP Code 30316 (Atlanta, GA)"
+description: "In ZIP Code 30316 (Atlanta, GA), 21.4% of households earn $200,000 or more. That is 8.0 percentage points above the U.S. share (13.4%). ZIP 30316 has "
+---
+
+# Household Income Distribution in ZIP Code 30316 (Atlanta, GA)
+
+In ZIP Code 30316 (Atlanta, GA), 21.4% of households earn $200,000 or more. That is 8.0 percentage points above the U.S. share (13.4%). ZIP 30316 has the…
+
+In ZIP Code 30316 (Atlanta, GA), 21.4% of households earn $200,000 or more. That is 8.0 percentage points above the U.S. share (13.4%).
+
+ZIP 30316 has the 48th highest share of 590 Georgia ZIP codes.
+
+## How it compares
+
+ZIP 30316 21.4% DeKalb County 16.2% Georgia 11.9% United States 13.4%
+
+## The full picture in ZIP 30316
+
+The dark line marks the U.S. share.
+
+Under $25,000 13.8% $25,000–$49,999 13.4% $50,000–$74,999 11.8% $75,000–$99,999 10.1% $100,000–$149,999 17.7% $150,000–$199,999 11.8% $200,000 or more 21.4% Group Households Share Georgia U.S.
+
+Under $25,000 2,205 13.8% 15.4% 14.6%
+
+$25,000–$49,999 2,134 13.4% 17.5% 16.7%
+
+$50,000–$74,999 1,881 11.8% 15.9% 15.5%
+
+$75,000–$99,999 1,608 10.1% 13.0% 12.6%
+
+$100,000–$149,999 2,822 17.7% 17.3% 17.5%
+
+$150,000–$199,999 1,888 11.8% 9.2% 9.6%
+
+$200,000 or more 3,406 21.4% 11.9% 13.4%
+
+## Where ZIP 30316 falls among Georgia ZIP codes
+
+Each bar counts Georgia ZIP codes. The purple bar is where ZIP 30316 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 601 Georgia ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.85). ZIP 30316's median home value is $443,400. Going by that alone, you would expect its share of households earning $200,000 or more to be about 17.7%. It is 21.4%.
+
+↑ Share of households earning $200,000 or more (0.0% to 35.8%) Median home value ($63,100 to $727,200) → Each dot is one of the Georgia ZIP codes; 201 of 601 are drawn. The purple dot is ZIP 30316. Two things moving together does not mean one causes the other.
+
+## ZIP 30316's statistical twins
+
+We compared ZIP 30316 with 624 other Georgia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 30080.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 30316 35,107 21.4%
+
+ZIP 30080 53,316 17.3%
+
+ZIP 30317 15,622 30.7%
+
+ZIP 30341 36,021 17.7%
+
+ZIP 30033 31,310 20.8%
+
+ZIP 30318 59,609 18.1%
+
+## What else is unusual about ZIP 30316
+
+Measure ZIP 30316 Against U.S. ZIP codes
+
+Share of workers who work from home 33.6% higher than about 98%
+
+Share of homeowners with no mortgage 23.3% lower than about 97%
+
+Share of workers in management, science and arts 62.7% higher than about 95%
+
+Share of remote workers aged 25 to 44 65.6% higher than about 95%
+
+## Highest and lowest in DeKalb County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 30307 35.8%
+
+ZIP 30319 34.2%
+
+ZIP 30338 34.2%
+
+ZIP 30030 32.1%
+
+ZIP 30317 30.7%
+
+ZIP 30083 5.0%
+
+ZIP 30058 4.8%
+
+ZIP 30021 4.6%
+
+ZIP 30032 4.6%
+
+ZIP 30035 3.1%
+
+27 ZIP codes in DeKalb County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/30316](https://www.aptologia.com/us/studies/household-income-distribution/30316)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

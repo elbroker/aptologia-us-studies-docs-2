@@ -1,0 +1,88 @@
+---
+title: "Household Income Distribution in ZIP Code 32336 (Lamont, FL)"
+description: "In ZIP Code 32336 (Lamont, FL), 2.7% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under…"
+---
+
+# Household Income Distribution in ZIP Code 32336 (Lamont, FL)
+
+In ZIP Code 32336 (Lamont, FL), 2.7% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under…
+
+In ZIP Code 32336 (Lamont, FL), 2.7% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “Under $25,000”: 33.3%, against 14.6% nationwide.
+
+ZIP 32336 has the 91st lowest share of 896 Florida ZIP codes.
+
+## How it compares
+
+ZIP 32336 2.7% Taylor County 2.7% Florida 11.0% United States 13.4%
+
+## The full picture in ZIP 32336
+
+The dark line marks the U.S. share.
+
+Under $25,000 33.3% $25,000–$49,999 25.6% $50,000–$74,999 14.1% $75,000–$99,999 8.2% $100,000–$149,999 10.6% $150,000–$199,999 5.5% $200,000 or more 2.7% Group Households Share Florida U.S.
+
+Under $25,000 186 33.3% 15.0% 14.6%
+
+$25,000–$49,999 143 25.6% 18.4% 16.7%
+
+$50,000–$74,999 79 14.1% 16.8% 15.5%
+
+$75,000–$99,999 46 8.2% 13.1% 12.6%
+
+$100,000–$149,999 59 10.6% 17.2% 17.5%
+
+$150,000–$199,999 31 5.5% 8.4% 9.6%
+
+$200,000 or more 15 2.7% 11.0% 13.4%
+
+## Where ZIP 32336 falls among Florida ZIP codes
+
+Each bar counts Florida ZIP codes. The purple bar is where ZIP 32336 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 895 Florida ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.85). ZIP 32336's median home value is $109,200. Going by that alone, you would expect its share of households earning $200,000 or more to be about 1.5%. It is 2.7%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.5% to 39.0%) Median home value ($99,000 to $1,052,700) → Each dot is one of the Florida ZIP codes; 224 of 895 are drawn. The purple dot is ZIP 32336. Two things moving together does not mean one causes the other.
+
+## ZIP 32336's statistical twins
+
+We compared ZIP 32336 with 914 other Florida ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 32340.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 32336 1,414 2.7%
+
+ZIP 32340 10,302 2.8%
+
+ZIP 32564 2,676 9.6%
+
+ZIP 32535 5,649 0.3%
+
+ZIP 32102 2,371 4.0%
+
+ZIP 34667 30,689 3.7%
+
+## What else is unusual about ZIP 32336
+
+Measure ZIP 32336 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 80.4% higher than about 99%
+
+Share of workers in education and health care 7.8% lower than about 99%
+
+Share of adults with a bachelor's degree 5.0% lower than about 99%
+
+Share of commuters traveling an hour or more 31.2% higher than about 99%
+
+Share of adults who are veterans 14.9% higher than about 97%
+
+Share of households without a car 16.1% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/32336](https://www.aptologia.com/us/studies/household-income-distribution/32336)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
