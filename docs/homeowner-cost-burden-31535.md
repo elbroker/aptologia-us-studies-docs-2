@@ -1,0 +1,90 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 31535 (Douglas, GA): 10.6% Spend 30% or More"
+description: "In ZIP Code 31535 (Douglas, GA), 10.6% of homeowners spend 30% or more of income on housing. That is less than half the U.S. share (22.7%). It also st"
+---
+
+# Homeowner Cost Burden in ZIP Code 31535 (Douglas, GA): 10.6% Spend 30% or More
+
+In ZIP Code 31535 (Douglas, GA), 10.6% of homeowners spend 30% or more of income on housing. That is less than half the U.S. share (22.7%). It also stands…
+
+## Homeowner Cost Burden in ZIP Code 31535 (Douglas, GA)
+
+In ZIP Code 31535 (Douglas, GA), 10.6% of homeowners spend 30% or more of income on housing. That is less than half the U.S. share (22.7%).
+
+It also stands out on “Under 20% of income”: 79.8%, against 58.1% nationwide.
+
+It is lower than in about 96% of U.S. ZIP codes.
+
+ZIP 31535 has the 33rd lowest share of 550 Georgia ZIP codes.
+
+## How it compares
+
+ZIP 31535 10.6% Coffee County 15.9% Georgia 21.0% United States 22.7%
+
+## The full picture in ZIP 31535
+
+The dark line marks the U.S. share.
+
+Under 20% of income 79.8% 20–29.9% 9.6% 30–49.9% 3.6% 50% or more 7.0% Group Owner-occupied homes Share Georgia U.S.
+
+Under 20% of income 2,756 79.8% 60.7% 58.1%
+
+20–29.9% 330 9.6% 18.4% 19.2%
+
+30–49.9% 126 3.6% 11.9% 13.0%
+
+50% or more 241 7.0% 9.0% 9.7%
+
+## Where ZIP 31535 falls among Georgia ZIP codes
+
+Each bar counts Georgia ZIP codes. The purple bar is where ZIP 31535 falls. The ends group the lowest and highest 1%.
+
+## ZIP 31535's statistical twins
+
+We compared ZIP 31535 with 624 other Georgia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 30705.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 31535 13,463 10.6%
+
+ZIP 30705 33,726 11.3%
+
+ZIP 31620 10,969 17.8%
+
+ZIP 31768 21,903 15.4%
+
+ZIP 30755 9,813 9.6%
+
+ZIP 31030 17,473 11.7%
+
+## What else is unusual about ZIP 31535
+
+Measure ZIP 31535 Against U.S. ZIP codes
+
+Share of homes heated with electricity 95.6% higher than about 99%
+
+Share of homeowners with no mortgage 67.3% higher than about 96%
+
+Share of residents without health insurance 18.7% higher than about 94%
+
+## Highest and lowest in Coffee County
+
+ZIP code Share of homeowners spending 30% or more on housing
+
+ZIP 31554 25.1%
+
+ZIP 31533 21.3%
+
+ZIP 31519 19.8%
+
+ZIP 31535 10.6%
+
+ZIP 31512 5.7%
+
+5 ZIP codes in Coffee County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/31535](https://www.aptologia.com/us/studies/homeowner-cost-burden/31535)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
