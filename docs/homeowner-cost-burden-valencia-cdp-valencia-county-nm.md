@@ -1,0 +1,70 @@
+---
+title: "Homeowner Cost Burden in Valencia CDP (Valencia County), NM"
+description: "In Valencia CDP (Valencia County), NM, 29.7% of homeowners spend 30% or more of income on housing. That is 6.9 percentage points above the U.S. share…"
+---
+
+# Homeowner Cost Burden in Valencia CDP (Valencia County), NM
+
+In Valencia CDP (Valencia County), NM, 29.7% of homeowners spend 30% or more of income on housing. That is 6.9 percentage points above the U.S. share…
+
+Valencia CDP (Valencia County) has the 9th highest share of 104 New Mexico cities and towns.
+
+It also stands out on “20–29.9%”: 10.8%, against 19.2% nationwide.
+
+## How it compares
+
+Valencia CDP (Valencia County) 29.7% New Mexico 20.8% United States 22.7%
+
+## The full picture in Valencia CDP (Valencia County)
+
+The dark line marks the U.S. share.
+
+Under 20% of income 59.6% 20–29.9% 10.8% 30–49.9% 15.4% 50% or more 14.2% Group Owner-occupied homes Share New Mexico U.S.
+
+Under 20% of income 498 59.6% 62.8% 58.1%
+
+20–29.9% 90 10.8% 16.5% 19.2%
+
+30–49.9% 129 15.4% 11.2% 13.0%
+
+50% or more 119 14.2% 9.6% 9.7%
+
+## Where Valencia CDP (Valencia County) falls among New Mexico cities and towns
+
+Each bar counts New Mexico cities and towns. The purple bar is where Valencia CDP (Valencia County) falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 156 New Mexico cities and towns with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a lower share of homeowners spending 30% or more on housing (correlation -0.44). Valencia CDP (Valencia County)'s share of homeowners with no mortgage is 55.4%. Going by that alone, you would expect its share of homeowners spending 30% or more on housing to be about 20.3%. It is 29.7%.
+
+↑ Share of homeowners spending 30% or more on housing (0.0% to 66.5%) Share of homeowners with no mortgage (19.9% to 100.0%) → Each dot is one of the New Mexico cities and towns. The purple dot is Valencia CDP (Valencia County). Two things moving together does not mean one causes the other.
+
+## Valencia CDP (Valencia County)'s statistical twins
+
+We compared Valencia CDP (Valencia County) with 162 other New Mexico cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is South Valley.
+
+City or town Residents Share of homeowners spending 30% or more on housing
+
+Valencia CDP (Valencia County) 2,406 29.7%
+
+South Valley 37,120 28.3%
+
+El Rancho 1,451 22.9%
+
+West Hammond 2,236 38.6%
+
+Peralta 3,404 23.7%
+
+Lee Acres 4,272 17.2%
+
+## What else is unusual about Valencia CDP (Valencia County)
+
+Measure Valencia CDP (Valencia County) Against U.S. cities and towns
+
+Share of households that moved in since 2020 9.4% lower than about 97%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/valencia-cdp-valencia-county-nm](https://www.aptologia.com/us/studies/homeowner-cost-burden/valencia-cdp-valencia-county-nm)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
