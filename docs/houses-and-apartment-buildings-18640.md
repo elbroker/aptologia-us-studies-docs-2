@@ -1,0 +1,102 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 18640 (Pittston, PA)"
+description: "In ZIP Code 18640 (Pittston, PA), 8.3% of homes are in buildings with 10 or more units. That is 6.3 percentage points below the U.S. share (14.6%). It"
+---
+
+# Houses and Apartment Buildings in ZIP Code 18640 (Pittston, PA)
+
+In ZIP Code 18640 (Pittston, PA), 8.3% of homes are in buildings with 10 or more units. That is 6.3 percentage points below the U.S. share (14.6%). It also
+
+In ZIP Code 18640 (Pittston, PA), 8.3% of homes are in buildings with 10 or more units. That is 6.3 percentage points below the U.S. share (14.6%).
+
+It also stands out on “Attached house”: 12.8%, against 6.2% nationwide.
+
+ZIP 18640 has the 275th highest share of 1,148 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 18640 8.3% Luzerne County 5.7% Pennsylvania 9.6% United States 14.6%
+
+## The full picture in ZIP 18640
+
+The dark line marks the U.S. share.
+
+Detached house 58.8% Attached house 12.8% 2–4 units 12.1% 5–9 units 2.6% 10–19 units 0.2% 20–49 units 1.8% 50 or more units 6.3% Mobile home 5.2% Boat, RV or van 0.2% Group Homes Share Pennsylvania U.S.
+
+Detached house 4,776 58.8% 56.6% 61.3%
+
+Attached house 1,041 12.8% 18.8% 6.2%
+
+2–4 units 986 12.1% 8.3% 7.7%
+
+5–9 units 211 2.6% 3.1% 4.5%
+
+10–19 units 14 0.2% 2.6% 4.3%
+
+20–49 units 147 1.8% 2.3% 3.8%
+
+50 or more units 515 6.3% 4.7% 6.6%
+
+Mobile home 421 5.2% 3.5% 5.6%
+
+Boat, RV or van 14 0.2% under 0.1% 0.1%
+
+## Where ZIP 18640 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 18640 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,146 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a higher share of homes in buildings with 10 or more units (correlation 0.72). ZIP 18640's share of households that moved in since 2020 is 24.2%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 12.4%. It is 8.3%.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 52.2%) Share of households that moved in since 2020 (4.3% to 45.8%) → Each dot is one of the Pennsylvania ZIP codes; 230 of 1,146 are drawn. The purple dot is ZIP 18640. Two things moving together does not mean one causes the other.
+
+## ZIP 18640's statistical twins
+
+We compared ZIP 18640 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 15301.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 18640 16,581 8.3%
+
+ZIP 15301 50,348 9.1%
+
+ZIP 18706 16,387 5.4%
+
+ZIP 17701 43,104 11.9%
+
+ZIP 16001 39,234 8.9%
+
+ZIP 16335 27,175 7.0%
+
+## Highest and lowest in Luzerne County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 18701 55.8%
+
+ZIP 18709 12.0%
+
+ZIP 18702 10.5%
+
+ZIP 18642 8.9%
+
+ZIP 18640 8.3%
+
+ZIP 18707 0.3%
+
+ZIP 18249 0.2%
+
+ZIP 18618 0.0%
+
+ZIP 18656 0.0%
+
+ZIP 18660 0.0%
+
+30 ZIP codes in Luzerne County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18640](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18640)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

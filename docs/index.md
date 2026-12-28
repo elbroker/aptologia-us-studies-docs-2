@@ -83021,3 +83021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Houses and Apartment Buildings in ZIP Code 12307 (Schenectady, NY)](houses-and-apartment-buildings-12307.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12307>
 - [Houses and Apartment Buildings in ZIP Code 12418 (Cornwallville, NY)](houses-and-apartment-buildings-12418.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12418>
 - [Houses and Apartment Buildings in ZIP Code 12423 (East Durham, NY)](houses-and-apartment-buildings-12423.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12423>
+- [Houses and Apartment Buildings in ZIP Code 12428 (Ellenville, NY)](houses-and-apartment-buildings-12428.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12428>
+- [Houses and Apartment Buildings in ZIP Code 12449 (Lake Katrine, NY)](houses-and-apartment-buildings-12449.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12449>
+- [Houses and Apartment Buildings in ZIP Code 12451 (Leeds, NY)](houses-and-apartment-buildings-12451.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12451>
+- [Houses and Apartment Buildings in ZIP Code 12455 (Margaretville, NY)](houses-and-apartment-buildings-12455.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12455>
+- [Houses and Apartment Buildings in ZIP Code 12474 (Roxbury, NY)](houses-and-apartment-buildings-12474.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12474>
+- [Houses and Apartment Buildings in ZIP Code 12477 (Saugerties, NY)](houses-and-apartment-buildings-12477.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12477>
+- [Houses and Apartment Buildings in ZIP Code 12481 (Shokan, NY)](houses-and-apartment-buildings-12481.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12481>
+- [Houses and Apartment Buildings in ZIP Code 12502 (Ancram, NY)](houses-and-apartment-buildings-12502.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12502>
+- [Houses and Apartment Buildings in ZIP Code 12503 (Ancramdale, NY)](houses-and-apartment-buildings-12503.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12503>
+- [Houses and Apartment Buildings in ZIP Code 12508 (Beacon, NY)](houses-and-apartment-buildings-12508.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12508>
+- [Houses and Apartment Buildings in ZIP Code 12525 (Gardiner, NY)](houses-and-apartment-buildings-12525.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12525>
+- [Houses and Apartment Buildings in ZIP Code 12526 (Germantown, NY)](houses-and-apartment-buildings-12526.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12526>
+- [Houses and Apartment Buildings in ZIP Code 12528 (Highland, NY)](houses-and-apartment-buildings-12528.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12528>
+- [Houses and Apartment Buildings in ZIP Code 12546 (Millerton, NY)](houses-and-apartment-buildings-12546.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12546>
+- [Houses and Apartment Buildings in ZIP Code 12547 (Milton, NY)](houses-and-apartment-buildings-12547.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12547>
+- [Houses and Apartment Buildings in ZIP Code 12549 (Montgomery, NY)](houses-and-apartment-buildings-12549.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12549>
+- [Houses and Apartment Buildings in ZIP Code 12550 (Newburgh, NY)](houses-and-apartment-buildings-12550.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12550>
+- [Houses and Apartment Buildings in ZIP Code 12571 (Red Hook, NY)](houses-and-apartment-buildings-12571.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12571>
+- [Houses and Apartment Buildings in ZIP Code 12572 (Rhinebeck, NY)](houses-and-apartment-buildings-12572.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12572>
+- [Houses and Apartment Buildings in ZIP Code 12575 (Rock Tavern, NY)](houses-and-apartment-buildings-12575.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12575>
+- [Houses and Apartment Buildings in ZIP Code 12592 (Wassaic, NY)](houses-and-apartment-buildings-12592.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12592>
+- [Houses and Apartment Buildings in ZIP Code 12594 (Wingdale, NY)](houses-and-apartment-buildings-12594.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12594>
+- [Houses and Apartment Buildings in ZIP Code 12601 (Poughkeepsie, NY)](houses-and-apartment-buildings-12601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12601>
+- [Houses and Apartment Buildings in ZIP Code 12734 (Ferndale, NY)](houses-and-apartment-buildings-12734.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12734>
+- [Houses and Apartment Buildings in ZIP Code 12737 (Glen Spey, NY)](houses-and-apartment-buildings-12737.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12737>
+- [Houses and Apartment Buildings in ZIP Code 12740 (Grahamsville, NY)](houses-and-apartment-buildings-12740.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12740>
+- [Houses and Apartment Buildings in ZIP Code 12771 (Port Jervis, NY)](houses-and-apartment-buildings-12771.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12771>
+- [Houses and Apartment Buildings in ZIP Code 12775 (Rock Hill, NY)](houses-and-apartment-buildings-12775.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12775>
+- [Houses and Apartment Buildings in ZIP Code 12776 (Roscoe, NY)](houses-and-apartment-buildings-12776.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12776>
+- [Houses and Apartment Buildings in ZIP Code 12801 (Glens Falls, NY)](houses-and-apartment-buildings-12801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12801>
+- [Houses and Apartment Buildings in ZIP Code 12803 (South Glens Falls, NY)](houses-and-apartment-buildings-12803.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12803>
+- [Houses and Apartment Buildings in ZIP Code 12804 (Queensbury, NY)](houses-and-apartment-buildings-12804.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12804>
+- [Houses and Apartment Buildings in ZIP Code 12831 (Gansevoort, NY)](houses-and-apartment-buildings-12831.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12831>
+- [Houses and Apartment Buildings in ZIP Code 12832 (Granville, NY)](houses-and-apartment-buildings-12832.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12832>
+- [Houses and Apartment Buildings in ZIP Code 12833 (Greenfield Center, NY)](houses-and-apartment-buildings-12833.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12833>
+- [Houses and Apartment Buildings in ZIP Code 12852 (Newcomb, NY)](houses-and-apartment-buildings-12852.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12852>
+- [Houses and Apartment Buildings in ZIP Code 12853 (North Creek, NY)](houses-and-apartment-buildings-12853.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12853>
+- [Houses and Apartment Buildings in ZIP Code 12857 (Olmstedville, NY)](houses-and-apartment-buildings-12857.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12857>
+- [Houses and Apartment Buildings in ZIP Code 12901 (Plattsburgh, NY)](houses-and-apartment-buildings-12901.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12901>
+- [Houses and Apartment Buildings in ZIP Code 12903 (Plattsburgh, NY)](houses-and-apartment-buildings-12903.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12903>
+- [Houses and Apartment Buildings in ZIP Code 12910 (Altona, NY)](houses-and-apartment-buildings-12910.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12910>
+- [Houses and Apartment Buildings in ZIP Code 12927 (Cranberry Lake, NY)](houses-and-apartment-buildings-12927.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12927>
+- [Houses and Apartment Buildings in ZIP Code 12928 (Crown Point, NY)](houses-and-apartment-buildings-12928.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12928>
+- [Houses and Apartment Buildings in ZIP Code 12932 (Elizabethtown, NY)](houses-and-apartment-buildings-12932.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12932>
+- [Houses and Apartment Buildings in ZIP Code 12956 (Mineville, NY)](houses-and-apartment-buildings-12956.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12956>
+- [Houses and Apartment Buildings in ZIP Code 12957 (Moira, NY)](houses-and-apartment-buildings-12957.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12957>
+- [Houses and Apartment Buildings in ZIP Code 12958 (Mooers, NY)](houses-and-apartment-buildings-12958.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12958>
+- [Houses and Apartment Buildings in ZIP Code 12983 (Saranac Lake, NY)](houses-and-apartment-buildings-12983.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12983>
+- [Houses and Apartment Buildings in ZIP Code 12986 (Tupper Lake, NY)](houses-and-apartment-buildings-12986.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12986>
+- [Houses and Apartment Buildings in ZIP Code 12989 (Vermontville, NY)](houses-and-apartment-buildings-12989.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/12989>
+- [Houses and Apartment Buildings in ZIP Code 13030 (Bridgeport, NY)](houses-and-apartment-buildings-13030.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13030>
+- [Houses and Apartment Buildings in ZIP Code 13031 (Camillus, NY)](houses-and-apartment-buildings-13031.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13031>
+- [Houses and Apartment Buildings in ZIP Code 13032 (Canastota, NY)](houses-and-apartment-buildings-13032.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13032>
+- [Houses and Apartment Buildings in ZIP Code 13044 (Constantia, NY)](houses-and-apartment-buildings-13044.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13044>
+- [Houses and Apartment Buildings in ZIP Code 13045 (Cortland, NY)](houses-and-apartment-buildings-13045.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13045>
+- [Houses and Apartment Buildings in ZIP Code 13052 (De Ruyter, NY)](houses-and-apartment-buildings-13052.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13052>
+- [Houses and Apartment Buildings in ZIP Code 13073 (Groton, NY)](houses-and-apartment-buildings-13073.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13073>
+- [Houses and Apartment Buildings in ZIP Code 13074 (Hannibal, NY)](houses-and-apartment-buildings-13074.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13074>
+- [Houses and Apartment Buildings in ZIP Code 13076 (Hastings, NY)](houses-and-apartment-buildings-13076.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13076>
+- [Houses and Apartment Buildings in ZIP Code 13092 (Locke, NY)](houses-and-apartment-buildings-13092.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13092>
+- [Houses and Apartment Buildings in ZIP Code 13101 (Mc Graw, NY)](houses-and-apartment-buildings-13101.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13101>
+- [Houses and Apartment Buildings in ZIP Code 13104 (Manlius, NY)](houses-and-apartment-buildings-13104.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13104>
+- [Houses and Apartment Buildings in ZIP Code 13126 (Oswego, NY)](houses-and-apartment-buildings-13126.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13126>
+- [Houses and Apartment Buildings in ZIP Code 13131 (Parish, NY)](houses-and-apartment-buildings-13131.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13131>
+- [Houses and Apartment Buildings in ZIP Code 13132 (Pennellville, NY)](houses-and-apartment-buildings-13132.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13132>
+- [Houses and Apartment Buildings in ZIP Code 13152 (Skaneateles, NY)](houses-and-apartment-buildings-13152.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13152>
+- [Houses and Apartment Buildings in ZIP Code 13156 (Sterling, NY)](houses-and-apartment-buildings-13156.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13156>
+- [Houses and Apartment Buildings in ZIP Code 13157 (Sylvan Beach, NY)](houses-and-apartment-buildings-13157.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13157>
+- [Houses and Apartment Buildings in ZIP Code 13204 (Syracuse, NY)](houses-and-apartment-buildings-13204.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13204>
+- [Houses and Apartment Buildings in ZIP Code 13205 (Syracuse, NY)](houses-and-apartment-buildings-13205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13205>
+- [Houses and Apartment Buildings in ZIP Code 13206 (Syracuse, NY)](houses-and-apartment-buildings-13206.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13206>
+- [Houses and Apartment Buildings in ZIP Code 13224 (Syracuse, NY)](houses-and-apartment-buildings-13224.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13224>
+- [Houses and Apartment Buildings in ZIP Code 13302 (Altmar, NY)](houses-and-apartment-buildings-13302.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13302>
+- [Houses and Apartment Buildings in ZIP Code 13303 (Ava, NY)](houses-and-apartment-buildings-13303.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13303>
+- [Houses and Apartment Buildings in ZIP Code 13323 (Clinton, NY)](houses-and-apartment-buildings-13323.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13323>
+- [Houses and Apartment Buildings in ZIP Code 13324 (Cold Brook, NY)](houses-and-apartment-buildings-13324.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13324>
+- [Houses and Apartment Buildings in ZIP Code 13325 (Constableville, NY)](houses-and-apartment-buildings-13325.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13325>
+- [Houses and Apartment Buildings in ZIP Code 13339 (Fort Plain, NY)](houses-and-apartment-buildings-13339.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13339>
+- [Houses and Apartment Buildings in ZIP Code 13340 (Frankfort, NY)](houses-and-apartment-buildings-13340.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13340>
+- [Houses and Apartment Buildings in ZIP Code 13343 (Glenfield, NY)](houses-and-apartment-buildings-13343.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13343>
+- [Houses and Apartment Buildings in ZIP Code 13368 (Lyons Falls, NY)](houses-and-apartment-buildings-13368.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13368>
+- [Houses and Apartment Buildings in ZIP Code 13402 (Madison, NY)](houses-and-apartment-buildings-13402.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13402>
+- [Houses and Apartment Buildings in ZIP Code 13403 (Marcy, NY)](houses-and-apartment-buildings-13403.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13403>
+- [Houses and Apartment Buildings in ZIP Code 13424 (Oriskany, NY)](houses-and-apartment-buildings-13424.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13424>
+- [Houses and Apartment Buildings in ZIP Code 13425 (Oriskany Falls, NY)](houses-and-apartment-buildings-13425.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13425>
+- [Houses and Apartment Buildings in ZIP Code 13428 (Palatine Bridge, NY)](houses-and-apartment-buildings-13428.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13428>
+- [Houses and Apartment Buildings in ZIP Code 13460 (Sherburne, NY)](houses-and-apartment-buildings-13460.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13460>
+- [Houses and Apartment Buildings in ZIP Code 13461 (Sherrill, NY)](houses-and-apartment-buildings-13461.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13461>
+- [Houses and Apartment Buildings in ZIP Code 13464 (Smyrna, NY)](houses-and-apartment-buildings-13464.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13464>
+- [Houses and Apartment Buildings in ZIP Code 13492 (Whitesboro, NY)](houses-and-apartment-buildings-13492.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13492>
+- [Houses and Apartment Buildings in ZIP Code 13493 (Williamstown, NY)](houses-and-apartment-buildings-13493.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13493>
+- [Houses and Apartment Buildings in ZIP Code 13494 (Woodgate, NY)](houses-and-apartment-buildings-13494.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13494>
+- [Houses and Apartment Buildings in ZIP Code 13612 (Black River, NY)](houses-and-apartment-buildings-13612.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13612>
+- [Houses and Apartment Buildings in ZIP Code 13613 (Brasher Falls, NY)](houses-and-apartment-buildings-13613.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13613>
+- [Houses and Apartment Buildings in ZIP Code 13616 (Calcium, NY)](houses-and-apartment-buildings-13616.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13616>
+- [Houses and Apartment Buildings in ZIP Code 13637 (Evans Mills, NY)](houses-and-apartment-buildings-13637.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13637>
+- [Houses and Apartment Buildings in ZIP Code 13640 (Wellesley Island, NY)](houses-and-apartment-buildings-13640.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13640>
+- [Houses and Apartment Buildings in ZIP Code 13642 (Gouverneur, NY)](houses-and-apartment-buildings-13642.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13642>
+- [Houses and Apartment Buildings in ZIP Code 13661 (Mannsville, NY)](houses-and-apartment-buildings-13661.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13661>
+- [Houses and Apartment Buildings in ZIP Code 13662 (Massena, NY)](houses-and-apartment-buildings-13662.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13662>
+- [Houses and Apartment Buildings in ZIP Code 13667 (Norfolk, NY)](houses-and-apartment-buildings-13667.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13667>
+- [Houses and Apartment Buildings in ZIP Code 13692 (Thousand Island Park, NY)](houses-and-apartment-buildings-13692.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13692>
+- [Houses and Apartment Buildings in ZIP Code 13693 (Three Mile Bay, NY)](houses-and-apartment-buildings-13693.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13693>
+- [Houses and Apartment Buildings in ZIP Code 13694 (Waddington, NY)](houses-and-apartment-buildings-13694.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13694>
+- [Houses and Apartment Buildings in ZIP Code 13743 (Candor, NY)](houses-and-apartment-buildings-13743.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13743>
+- [Houses and Apartment Buildings in ZIP Code 13746 (Chenango Forks, NY)](houses-and-apartment-buildings-13746.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13746>
+- [Houses and Apartment Buildings in ZIP Code 13748 (Conklin, NY)](houses-and-apartment-buildings-13748.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13748>
+- [Houses and Apartment Buildings in ZIP Code 13778 (Greene, NY)](houses-and-apartment-buildings-13778.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13778>
+- [Houses and Apartment Buildings in ZIP Code 13780 (Guilford, NY)](houses-and-apartment-buildings-13780.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13780>
+- [Houses and Apartment Buildings in ZIP Code 13782 (Hamden, NY)](houses-and-apartment-buildings-13782.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13782>
+- [Houses and Apartment Buildings in ZIP Code 13807 (Milford, NY)](houses-and-apartment-buildings-13807.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13807>
+- [Houses and Apartment Buildings in ZIP Code 13808 (Morris, NY)](houses-and-apartment-buildings-13808.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13808>
+- [Houses and Apartment Buildings in ZIP Code 13809 (Mount Upton, NY)](houses-and-apartment-buildings-13809.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13809>
+- [Houses and Apartment Buildings in ZIP Code 13835 (Richford, NY)](houses-and-apartment-buildings-13835.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13835>
+- [Houses and Apartment Buildings in ZIP Code 13838 (Sidney, NY)](houses-and-apartment-buildings-13838.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13838>
+- [Houses and Apartment Buildings in ZIP Code 13839 (Sidney Center, NY)](houses-and-apartment-buildings-13839.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13839>
+- [Houses and Apartment Buildings in ZIP Code 13904 (Binghamton, NY)](houses-and-apartment-buildings-13904.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13904>
+- [Houses and Apartment Buildings in ZIP Code 13905 (Binghamton, NY)](houses-and-apartment-buildings-13905.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/13905>
+- [Houses and Apartment Buildings in ZIP Code 14001 (Akron, NY)](houses-and-apartment-buildings-14001.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14001>
+- [Houses and Apartment Buildings in ZIP Code 14024 (Bliss, NY)](houses-and-apartment-buildings-14024.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14024>
+- [Houses and Apartment Buildings in ZIP Code 14025 (Boston, NY)](houses-and-apartment-buildings-14025.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14025>
+- [Houses and Apartment Buildings in ZIP Code 14028 (Burt, NY)](houses-and-apartment-buildings-14028.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14028>
+- [Houses and Apartment Buildings in ZIP Code 14047 (Derby, NY)](houses-and-apartment-buildings-14047.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14047>
+- [Houses and Apartment Buildings in ZIP Code 14048 (Dunkirk, NY)](houses-and-apartment-buildings-14048.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14048>
+- [Houses and Apartment Buildings in ZIP Code 14051 (East Amherst, NY)](houses-and-apartment-buildings-14051.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14051>
+- [Houses and Apartment Buildings in ZIP Code 14066 (Gainesville, NY)](houses-and-apartment-buildings-14066.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14066>
+- [Houses and Apartment Buildings in ZIP Code 14067 (Gasport, NY)](houses-and-apartment-buildings-14067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14067>
+- [Houses and Apartment Buildings in ZIP Code 14068 (Getzville, NY)](houses-and-apartment-buildings-14068.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14068>
+- [Houses and Apartment Buildings in ZIP Code 14094 (Lockport, NY)](houses-and-apartment-buildings-14094.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14094>
+- [Houses and Apartment Buildings in ZIP Code 14098 (Lyndonville, NY)](houses-and-apartment-buildings-14098.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14098>
+- [Houses and Apartment Buildings in ZIP Code 14101 (Machias, NY)](houses-and-apartment-buildings-14101.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14101>
+- [Houses and Apartment Buildings in ZIP Code 14131 (Ransomville, NY)](houses-and-apartment-buildings-14131.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14131>
+- [Houses and Apartment Buildings in ZIP Code 14132 (Sanborn, NY)](houses-and-apartment-buildings-14132.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14132>
+- [Houses and Apartment Buildings in ZIP Code 14136 (Silver Creek, NY)](houses-and-apartment-buildings-14136.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14136>
+- [Houses and Apartment Buildings in ZIP Code 14172 (Wilson, NY)](houses-and-apartment-buildings-14172.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14172>
+- [Houses and Apartment Buildings in ZIP Code 14174 (Youngstown, NY)](houses-and-apartment-buildings-14174.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14174>
+- [Houses and Apartment Buildings in ZIP Code 14201 (Buffalo, NY)](houses-and-apartment-buildings-14201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14201>
+- [Houses and Apartment Buildings in ZIP Code 14212 (Buffalo, NY)](houses-and-apartment-buildings-14212.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14212>
+- [Houses and Apartment Buildings in ZIP Code 14213 (Buffalo, NY)](houses-and-apartment-buildings-14213.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14213>
+- [Houses and Apartment Buildings in ZIP Code 14214 (Buffalo, NY)](houses-and-apartment-buildings-14214.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14214>
+- [Houses and Apartment Buildings in ZIP Code 14225 (Buffalo, NY)](houses-and-apartment-buildings-14225.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14225>
+- [Houses and Apartment Buildings in ZIP Code 14226 (Buffalo, NY)](houses-and-apartment-buildings-14226.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14226>
+- [Houses and Apartment Buildings in ZIP Code 14227 (Buffalo, NY)](houses-and-apartment-buildings-14227.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14227>
+- [Houses and Apartment Buildings in ZIP Code 14420 (Brockport, NY)](houses-and-apartment-buildings-14420.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14420>
+- [Houses and Apartment Buildings in ZIP Code 14422 (Byron, NY)](houses-and-apartment-buildings-14422.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14422>
+- [Houses and Apartment Buildings in ZIP Code 14423 (Caledonia, NY)](houses-and-apartment-buildings-14423.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14423>
+- [Houses and Apartment Buildings in ZIP Code 14450 (Fairport, NY)](houses-and-apartment-buildings-14450.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14450>
+- [Houses and Apartment Buildings in ZIP Code 14454 (Geneseo, NY)](houses-and-apartment-buildings-14454.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14454>
+- [Houses and Apartment Buildings in ZIP Code 14456 (Geneva, NY)](houses-and-apartment-buildings-14456.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14456>
+- [Houses and Apartment Buildings in ZIP Code 14477 (Kent, NY)](houses-and-apartment-buildings-14477.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14477>
+- [Houses and Apartment Buildings in ZIP Code 14478 (Keuka Park, NY)](houses-and-apartment-buildings-14478.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14478>
+- [Houses and Apartment Buildings in ZIP Code 14481 (Leicester, NY)](houses-and-apartment-buildings-14481.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14481>
+- [Houses and Apartment Buildings in ZIP Code 14512 (Naples, NY)](houses-and-apartment-buildings-14512.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14512>
+- [Houses and Apartment Buildings in ZIP Code 14513 (Newark, NY)](houses-and-apartment-buildings-14513.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14513>
+- [Houses and Apartment Buildings in ZIP Code 14514 (North Chili, NY)](houses-and-apartment-buildings-14514.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14514>
+- [Houses and Apartment Buildings in ZIP Code 14532 (Phelps, NY)](houses-and-apartment-buildings-14532.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14532>
+- [Houses and Apartment Buildings in ZIP Code 14533 (Piffard, NY)](houses-and-apartment-buildings-14533.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14533>
+- [Houses and Apartment Buildings in ZIP Code 14534 (Pittsford, NY)](houses-and-apartment-buildings-14534.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14534>
+- [Houses and Apartment Buildings in ZIP Code 14560 (Springwater, NY)](houses-and-apartment-buildings-14560.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14560>
+- [Houses and Apartment Buildings in ZIP Code 14561 (Stanley, NY)](houses-and-apartment-buildings-14561.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14561>
+- [Houses and Apartment Buildings in ZIP Code 14564 (Victor, NY)](houses-and-apartment-buildings-14564.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14564>
+- [Houses and Apartment Buildings in ZIP Code 14580 (Webster, NY)](houses-and-apartment-buildings-14580.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14580>
+- [Houses and Apartment Buildings in ZIP Code 14605 (Rochester, NY)](houses-and-apartment-buildings-14605.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14605>
+- [Houses and Apartment Buildings in ZIP Code 14606 (Rochester, NY)](houses-and-apartment-buildings-14606.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14606>
+- [Houses and Apartment Buildings in ZIP Code 14607 (Rochester, NY)](houses-and-apartment-buildings-14607.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14607>
+- [Houses and Apartment Buildings in ZIP Code 14618 (Rochester, NY)](houses-and-apartment-buildings-14618.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14618>
+- [Houses and Apartment Buildings in ZIP Code 14619 (Rochester, NY)](houses-and-apartment-buildings-14619.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14619>
+- [Houses and Apartment Buildings in ZIP Code 14620 (Rochester, NY)](houses-and-apartment-buildings-14620.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14620>
+- [Houses and Apartment Buildings in ZIP Code 14710 (Ashville, NY)](houses-and-apartment-buildings-14710.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14710>
+- [Houses and Apartment Buildings in ZIP Code 14711 (Belfast, NY)](houses-and-apartment-buildings-14711.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14711>
+- [Houses and Apartment Buildings in ZIP Code 14712 (Bemus Point, NY)](houses-and-apartment-buildings-14712.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14712>
+- [Houses and Apartment Buildings in ZIP Code 14727 (Cuba, NY)](houses-and-apartment-buildings-14727.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14727>
+- [Houses and Apartment Buildings in ZIP Code 14728 (Dewittville, NY)](houses-and-apartment-buildings-14728.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14728>
+- [Houses and Apartment Buildings in ZIP Code 14729 (East Otto, NY)](houses-and-apartment-buildings-14729.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14729>
+- [Houses and Apartment Buildings in ZIP Code 14744 (Houghton, NY)](houses-and-apartment-buildings-14744.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14744>
+- [Houses and Apartment Buildings in ZIP Code 14747 (Kennedy, NY)](houses-and-apartment-buildings-14747.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14747>
+- [Houses and Apartment Buildings in ZIP Code 14750 (Lakewood, NY)](houses-and-apartment-buildings-14750.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14750>
+- [Houses and Apartment Buildings in ZIP Code 14779 (Salamanca, NY)](houses-and-apartment-buildings-14779.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14779>
+- [Houses and Apartment Buildings in ZIP Code 14781 (Sherman, NY)](houses-and-apartment-buildings-14781.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14781>
+- [Houses and Apartment Buildings in ZIP Code 14782 (Sinclairville, NY)](houses-and-apartment-buildings-14782.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14782>
+- [Houses and Apartment Buildings in ZIP Code 14812 (Beaver Dams, NY)](houses-and-apartment-buildings-14812.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14812>
+- [Houses and Apartment Buildings in ZIP Code 14813 (Belmont, NY)](houses-and-apartment-buildings-14813.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14813>
+- [Houses and Apartment Buildings in ZIP Code 14814 (Big Flats, NY)](houses-and-apartment-buildings-14814.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14814>
+- [Houses and Apartment Buildings in ZIP Code 14837 (Dundee, NY)](houses-and-apartment-buildings-14837.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14837>
+- [Houses and Apartment Buildings in ZIP Code 14838 (Erin, NY)](houses-and-apartment-buildings-14838.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14838>
+- [Houses and Apartment Buildings in ZIP Code 14840 (Hammondsport, NY)](houses-and-apartment-buildings-14840.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14840>
+- [Houses and Apartment Buildings in ZIP Code 14850 (Ithaca, NY)](houses-and-apartment-buildings-14850.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14850>
+- [Houses and Apartment Buildings in ZIP Code 14865 (Montour Falls, NY)](houses-and-apartment-buildings-14865.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14865>
+- [Houses and Apartment Buildings in ZIP Code 14867 (Newfield, NY)](houses-and-apartment-buildings-14867.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14867>
+- [Houses and Apartment Buildings in ZIP Code 14869 (Odessa, NY)](houses-and-apartment-buildings-14869.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14869>
+- [Houses and Apartment Buildings in ZIP Code 14891 (Watkins Glen, NY)](houses-and-apartment-buildings-14891.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14891>
+- [Houses and Apartment Buildings in ZIP Code 14892 (Waverly, NY)](houses-and-apartment-buildings-14892.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14892>
+- [Houses and Apartment Buildings in ZIP Code 14894 (Wellsburg, NY)](houses-and-apartment-buildings-14894.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/14894>
+- [Houses and Apartment Buildings in ZIP Code 15009 (Beaver, PA)](houses-and-apartment-buildings-15009.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15009>
+- [Houses and Apartment Buildings in ZIP Code 15010 (Beaver Falls, PA)](houses-and-apartment-buildings-15010.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15010>
+- [Houses and Apartment Buildings in ZIP Code 15012 (Belle Vernon, PA)](houses-and-apartment-buildings-15012.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15012>
+- [Houses and Apartment Buildings in ZIP Code 15027 (Conway, PA)](houses-and-apartment-buildings-15027.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15027>
+- [Houses and Apartment Buildings in ZIP Code 15030 (Creighton, PA)](houses-and-apartment-buildings-15030.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15030>
+- [Houses and Apartment Buildings in ZIP Code 15033 (Donora, PA)](houses-and-apartment-buildings-15033.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15033>
+- [Houses and Apartment Buildings in ZIP Code 15050 (Hookstown, PA)](houses-and-apartment-buildings-15050.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15050>
+- [Houses and Apartment Buildings in ZIP Code 15052 (Industry, PA)](houses-and-apartment-buildings-15052.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15052>
+- [Houses and Apartment Buildings in ZIP Code 15055 (Lawrence, PA)](houses-and-apartment-buildings-15055.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15055>
+- [Houses and Apartment Buildings in ZIP Code 15067 (New Eagle, PA)](houses-and-apartment-buildings-15067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15067>
+- [Houses and Apartment Buildings in ZIP Code 15071 (Oakdale, PA)](houses-and-apartment-buildings-15071.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15071>
+- [Houses and Apartment Buildings in ZIP Code 15074 (Rochester, PA)](houses-and-apartment-buildings-15074.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15074>
+- [Houses and Apartment Buildings in ZIP Code 15112 (East Pittsburgh, PA)](houses-and-apartment-buildings-15112.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15112>
+- [Houses and Apartment Buildings in ZIP Code 15116 (Glenshaw, PA)](houses-and-apartment-buildings-15116.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15116>
+- [Houses and Apartment Buildings in ZIP Code 15120 (Homestead, PA)](houses-and-apartment-buildings-15120.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15120>
+- [Houses and Apartment Buildings in ZIP Code 15139 (Oakmont, PA)](houses-and-apartment-buildings-15139.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15139>
+- [Houses and Apartment Buildings in ZIP Code 15140 (Pitcairn, PA)](houses-and-apartment-buildings-15140.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15140>
+- [Houses and Apartment Buildings in ZIP Code 15142 (Presto, PA)](houses-and-apartment-buildings-15142.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15142>
+- [Houses and Apartment Buildings in ZIP Code 15204 (Pittsburgh, PA)](houses-and-apartment-buildings-15204.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15204>
+- [Houses and Apartment Buildings in ZIP Code 15205 (Pittsburgh, PA)](houses-and-apartment-buildings-15205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15205>
+- [Houses and Apartment Buildings in ZIP Code 15206 (Pittsburgh, PA)](houses-and-apartment-buildings-15206.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15206>
+- [Houses and Apartment Buildings in ZIP Code 15216 (Pittsburgh, PA)](houses-and-apartment-buildings-15216.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15216>
+- [Houses and Apartment Buildings in ZIP Code 15217 (Pittsburgh, PA)](houses-and-apartment-buildings-15217.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15217>
+- [Houses and Apartment Buildings in ZIP Code 15218 (Pittsburgh, PA)](houses-and-apartment-buildings-15218.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15218>
+- [Houses and Apartment Buildings in ZIP Code 15228 (Pittsburgh, PA)](houses-and-apartment-buildings-15228.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15228>
+- [Houses and Apartment Buildings in ZIP Code 15229 (Pittsburgh, PA)](houses-and-apartment-buildings-15229.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15229>
+- [Houses and Apartment Buildings in ZIP Code 15232 (Pittsburgh, PA)](houses-and-apartment-buildings-15232.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15232>
+- [Houses and Apartment Buildings in ZIP Code 15237 (Pittsburgh, PA)](houses-and-apartment-buildings-15237.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15237>
+- [Houses and Apartment Buildings in ZIP Code 15301 (Washington, PA)](houses-and-apartment-buildings-15301.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15301>
+- [Houses and Apartment Buildings in ZIP Code 15317 (Canonsburg, PA)](houses-and-apartment-buildings-15317.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15317>
+- [Houses and Apartment Buildings in ZIP Code 15320 (Carmichaels, PA)](houses-and-apartment-buildings-15320.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15320>
+- [Houses and Apartment Buildings in ZIP Code 15321 (Cecil, PA)](houses-and-apartment-buildings-15321.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15321>
+- [Houses and Apartment Buildings in ZIP Code 15322 (Clarksville, PA)](houses-and-apartment-buildings-15322.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15322>
+- [Houses and Apartment Buildings in ZIP Code 15345 (Marianna, PA)](houses-and-apartment-buildings-15345.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15345>
+- [Houses and Apartment Buildings in ZIP Code 15349 (Mount Morris, PA)](houses-and-apartment-buildings-15349.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15349>
+- [Houses and Apartment Buildings in ZIP Code 15351 (Nemacolin, PA)](houses-and-apartment-buildings-15351.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15351>
+- [Houses and Apartment Buildings in ZIP Code 15423 (Coal Center, PA)](houses-and-apartment-buildings-15423.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15423>
+- [Houses and Apartment Buildings in ZIP Code 15424 (Confluence, PA)](houses-and-apartment-buildings-15424.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15424>
+- [Houses and Apartment Buildings in ZIP Code 15425 (Connellsville, PA)](houses-and-apartment-buildings-15425.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15425>
+- [Houses and Apartment Buildings in ZIP Code 15458 (Mc Clellandtown, PA)](houses-and-apartment-buildings-15458.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15458>
+- [Houses and Apartment Buildings in ZIP Code 15459 (Markleysburg, PA)](houses-and-apartment-buildings-15459.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15459>
+- [Houses and Apartment Buildings in ZIP Code 15461 (Masontown, PA)](houses-and-apartment-buildings-15461.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15461>
+- [Houses and Apartment Buildings in ZIP Code 15486 (Vanderbilt, PA)](houses-and-apartment-buildings-15486.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15486>
+- [Houses and Apartment Buildings in ZIP Code 15501 (Somerset, PA)](houses-and-apartment-buildings-15501.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15501>
+- [Houses and Apartment Buildings in ZIP Code 15502 (Hidden Valley, PA)](houses-and-apartment-buildings-15502.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15502>
+- [Houses and Apartment Buildings in ZIP Code 15542 (Garrett, PA)](houses-and-apartment-buildings-15542.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15542>
+- [Houses and Apartment Buildings in ZIP Code 15545 (Hyndman, PA)](houses-and-apartment-buildings-15545.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15545>
+- [Houses and Apartment Buildings in ZIP Code 15550 (Manns Choice, PA)](houses-and-apartment-buildings-15550.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15550>
+- [Houses and Apartment Buildings in ZIP Code 15601 (Greensburg, PA)](houses-and-apartment-buildings-15601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15601>
+- [Houses and Apartment Buildings in ZIP Code 15622 (Champion, PA)](houses-and-apartment-buildings-15622.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15622>
+- [Houses and Apartment Buildings in ZIP Code 15626 (Delmont, PA)](houses-and-apartment-buildings-15626.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15626>
+- [Houses and Apartment Buildings in ZIP Code 15627 (Derry, PA)](houses-and-apartment-buildings-15627.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15627>
+- [Houses and Apartment Buildings in ZIP Code 15642 (Irwin, PA)](houses-and-apartment-buildings-15642.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15642>
+- [Houses and Apartment Buildings in ZIP Code 15666 (Mount Pleasant, PA)](houses-and-apartment-buildings-15666.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15666>
+- [Houses and Apartment Buildings in ZIP Code 15668 (Murrysville, PA)](houses-and-apartment-buildings-15668.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15668>
+- [Houses and Apartment Buildings in ZIP Code 15670 (New Alexandria, PA)](houses-and-apartment-buildings-15670.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15670>
+- [Houses and Apartment Buildings in ZIP Code 15701 (Indiana, PA)](houses-and-apartment-buildings-15701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15701>
+- [Houses and Apartment Buildings in ZIP Code 15714 (Northern Cambria, PA)](houses-and-apartment-buildings-15714.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15714>
+- [Houses and Apartment Buildings in ZIP Code 15717 (Blairsville, PA)](houses-and-apartment-buildings-15717.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15717>
+- [Houses and Apartment Buildings in ZIP Code 15767 (Punxsutawney, PA)](houses-and-apartment-buildings-15767.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15767>
+- [Houses and Apartment Buildings in ZIP Code 15772 (Rossiter, PA)](houses-and-apartment-buildings-15772.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15772>
+- [Houses and Apartment Buildings in ZIP Code 15774 (Shelocta, PA)](houses-and-apartment-buildings-15774.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15774>
+- [Houses and Apartment Buildings in ZIP Code 15846 (Kersey, PA)](houses-and-apartment-buildings-15846.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15846>
+- [Houses and Apartment Buildings in ZIP Code 15849 (Penfield, PA)](houses-and-apartment-buildings-15849.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15849>
+- [Houses and Apartment Buildings in ZIP Code 15851 (Reynoldsville, PA)](houses-and-apartment-buildings-15851.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15851>
+- [Houses and Apartment Buildings in ZIP Code 15904 (Johnstown, PA)](houses-and-apartment-buildings-15904.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15904>
+- [Houses and Apartment Buildings in ZIP Code 15905 (Johnstown, PA)](houses-and-apartment-buildings-15905.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15905>
+- [Houses and Apartment Buildings in ZIP Code 15906 (Johnstown, PA)](houses-and-apartment-buildings-15906.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15906>
+- [Houses and Apartment Buildings in ZIP Code 15942 (Mineral Point, PA)](houses-and-apartment-buildings-15942.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15942>
+- [Houses and Apartment Buildings in ZIP Code 15943 (Nanty Glo, PA)](houses-and-apartment-buildings-15943.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15943>
+- [Houses and Apartment Buildings in ZIP Code 15944 (New Florence, PA)](houses-and-apartment-buildings-15944.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/15944>
+- [Houses and Apartment Buildings in ZIP Code 16001 (Butler, PA)](houses-and-apartment-buildings-16001.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16001>
+- [Houses and Apartment Buildings in ZIP Code 16028 (East Brady, PA)](houses-and-apartment-buildings-16028.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16028>
+- [Houses and Apartment Buildings in ZIP Code 16033 (Evans City, PA)](houses-and-apartment-buildings-16033.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16033>
+- [Houses and Apartment Buildings in ZIP Code 16034 (Fenelton, PA)](houses-and-apartment-buildings-16034.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16034>
+- [Houses and Apartment Buildings in ZIP Code 16053 (Renfrew, PA)](houses-and-apartment-buildings-16053.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16053>
+- [Houses and Apartment Buildings in ZIP Code 16055 (Sarver, PA)](houses-and-apartment-buildings-16055.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16055>
+- [Houses and Apartment Buildings in ZIP Code 16056 (Saxonburg, PA)](houses-and-apartment-buildings-16056.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16056>
+- [Houses and Apartment Buildings in ZIP Code 16116 (Edinburg, PA)](houses-and-apartment-buildings-16116.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16116>
+- [Houses and Apartment Buildings in ZIP Code 16117 (Ellwood City, PA)](houses-and-apartment-buildings-16117.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16117>
+- [Houses and Apartment Buildings in ZIP Code 16120 (Enon Valley, PA)](houses-and-apartment-buildings-16120.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16120>
+- [Houses and Apartment Buildings in ZIP Code 16141 (New Galilee, PA)](houses-and-apartment-buildings-16141.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16141>
+- [Houses and Apartment Buildings in ZIP Code 16142 (New Wilmington, PA)](houses-and-apartment-buildings-16142.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16142>
+- [Houses and Apartment Buildings in ZIP Code 16143 (Pulaski, PA)](houses-and-apartment-buildings-16143.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16143>
+- [Houses and Apartment Buildings in ZIP Code 16201 (Kittanning, PA)](houses-and-apartment-buildings-16201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16201>
+- [Houses and Apartment Buildings in ZIP Code 16214 (Clarion, PA)](houses-and-apartment-buildings-16214.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16214>
+- [Houses and Apartment Buildings in ZIP Code 16218 (Cowansville, PA)](houses-and-apartment-buildings-16218.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16218>
+- [Houses and Apartment Buildings in ZIP Code 16248 (Rimersburg, PA)](houses-and-apartment-buildings-16248.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16248>
+- [Houses and Apartment Buildings in ZIP Code 16249 (Rural Valley, PA)](houses-and-apartment-buildings-16249.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16249>
+- [Houses and Apartment Buildings in ZIP Code 16254 (Shippenville, PA)](houses-and-apartment-buildings-16254.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16254>
+- [Houses and Apartment Buildings in ZIP Code 16317 (Cooperstown, PA)](houses-and-apartment-buildings-16317.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16317>
+- [Houses and Apartment Buildings in ZIP Code 16323 (Franklin, PA)](houses-and-apartment-buildings-16323.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16323>
+- [Houses and Apartment Buildings in ZIP Code 16327 (Guys Mills, PA)](houses-and-apartment-buildings-16327.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16327>
+- [Houses and Apartment Buildings in ZIP Code 16353 (Tionesta, PA)](houses-and-apartment-buildings-16353.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16353>
+- [Houses and Apartment Buildings in ZIP Code 16354 (Titusville, PA)](houses-and-apartment-buildings-16354.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16354>
+- [Houses and Apartment Buildings in ZIP Code 16360 (Townville, PA)](houses-and-apartment-buildings-16360.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16360>
+- [Houses and Apartment Buildings in ZIP Code 16406 (Conneautville, PA)](houses-and-apartment-buildings-16406.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16406>
+- [Houses and Apartment Buildings in ZIP Code 16407 (Corry, PA)](houses-and-apartment-buildings-16407.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16407>
+- [Houses and Apartment Buildings in ZIP Code 16410 (Cranesville, PA)](houses-and-apartment-buildings-16410.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16410>
+- [Houses and Apartment Buildings in ZIP Code 16433 (Saegertown, PA)](houses-and-apartment-buildings-16433.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16433>
+- [Houses and Apartment Buildings in ZIP Code 16434 (Spartansburg, PA)](houses-and-apartment-buildings-16434.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16434>
+- [Houses and Apartment Buildings in ZIP Code 16435 (Springboro, PA)](houses-and-apartment-buildings-16435.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16435>
+- [Houses and Apartment Buildings in ZIP Code 16505 (Erie, PA)](houses-and-apartment-buildings-16505.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16505>
+- [Houses and Apartment Buildings in ZIP Code 16506 (Erie, PA)](houses-and-apartment-buildings-16506.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16506>
+- [Houses and Apartment Buildings in ZIP Code 16507 (Erie, PA)](houses-and-apartment-buildings-16507.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16507>
+- [Houses and Apartment Buildings in ZIP Code 16625 (Claysburg, PA)](houses-and-apartment-buildings-16625.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16625>
+- [Houses and Apartment Buildings in ZIP Code 16627 (Coalport, PA)](houses-and-apartment-buildings-16627.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16627>
+- [Houses and Apartment Buildings in ZIP Code 16630 (Cresson, PA)](houses-and-apartment-buildings-16630.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16630>
+- [Houses and Apartment Buildings in ZIP Code 16651 (Houtzdale, PA)](houses-and-apartment-buildings-16651.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16651>
+- [Houses and Apartment Buildings in ZIP Code 16652 (Huntingdon, PA)](houses-and-apartment-buildings-16652.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16652>
+- [Houses and Apartment Buildings in ZIP Code 16655 (Imler, PA)](houses-and-apartment-buildings-16655.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16655>
+- [Houses and Apartment Buildings in ZIP Code 16678 (Saxton, PA)](houses-and-apartment-buildings-16678.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16678>
+- [Houses and Apartment Buildings in ZIP Code 16686 (Tyrone, PA)](houses-and-apartment-buildings-16686.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16686>
+- [Houses and Apartment Buildings in ZIP Code 16693 (Williamsburg, PA)](houses-and-apartment-buildings-16693.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16693>
+- [Houses and Apartment Buildings in ZIP Code 16749 (Smethport, PA)](houses-and-apartment-buildings-16749.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16749>
+- [Houses and Apartment Buildings in ZIP Code 16801 (State College, PA)](houses-and-apartment-buildings-16801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16801>
+- [Houses and Apartment Buildings in ZIP Code 16803 (State College, PA)](houses-and-apartment-buildings-16803.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16803>
+- [Houses and Apartment Buildings in ZIP Code 16820 (Aaronsburg, PA)](houses-and-apartment-buildings-16820.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16820>
+- [Houses and Apartment Buildings in ZIP Code 16844 (Julian, PA)](houses-and-apartment-buildings-16844.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16844>
+- [Houses and Apartment Buildings in ZIP Code 16858 (Morrisdale, PA)](houses-and-apartment-buildings-16858.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16858>
+- [Houses and Apartment Buildings in ZIP Code 16865 (Pennsylvania Furnace, PA)](houses-and-apartment-buildings-16865.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16865>
+- [Houses and Apartment Buildings in ZIP Code 16901 (Wellsboro, PA)](houses-and-apartment-buildings-16901.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16901>
+- [Houses and Apartment Buildings in ZIP Code 16912 (Blossburg, PA)](houses-and-apartment-buildings-16912.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16912>
+- [Houses and Apartment Buildings in ZIP Code 16914 (Columbia Cross Roads, PA)](houses-and-apartment-buildings-16914.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16914>
+- [Houses and Apartment Buildings in ZIP Code 16930 (Liberty, PA)](houses-and-apartment-buildings-16930.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16930>
+- [Houses and Apartment Buildings in ZIP Code 16933 (Mansfield, PA)](houses-and-apartment-buildings-16933.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16933>
+- [Houses and Apartment Buildings in ZIP Code 16935 (Middlebury Center, PA)](houses-and-apartment-buildings-16935.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16935>
+- [Houses and Apartment Buildings in ZIP Code 17007 (Boiling Springs, PA)](houses-and-apartment-buildings-17007.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17007>
+- [Houses and Apartment Buildings in ZIP Code 17009 (Burnham, PA)](houses-and-apartment-buildings-17009.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17009>
+- [Houses and Apartment Buildings in ZIP Code 17011 (Camp Hill, PA)](houses-and-apartment-buildings-17011.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17011>
+- [Houses and Apartment Buildings in ZIP Code 17015 (Carlisle, PA)](houses-and-apartment-buildings-17015.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17015>
+- [Houses and Apartment Buildings in ZIP Code 17026 (Fredericksburg, PA)](houses-and-apartment-buildings-17026.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17026>
+- [Houses and Apartment Buildings in ZIP Code 17028 (Grantville, PA)](houses-and-apartment-buildings-17028.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17028>
+- [Houses and Apartment Buildings in ZIP Code 17032 (Halifax, PA)](houses-and-apartment-buildings-17032.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17032>
+- [Houses and Apartment Buildings in ZIP Code 17047 (Loysville, PA)](houses-and-apartment-buildings-17047.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17047>
+- [Houses and Apartment Buildings in ZIP Code 17048 (Lykens, PA)](houses-and-apartment-buildings-17048.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17048>
+- [Houses and Apartment Buildings in ZIP Code 17049 (Mc Alisterville, PA)](houses-and-apartment-buildings-17049.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17049>
+- [Houses and Apartment Buildings in ZIP Code 17050 (Mechanicsburg, PA)](houses-and-apartment-buildings-17050.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17050>
+- [Houses and Apartment Buildings in ZIP Code 17055 (Mechanicsburg, PA)](houses-and-apartment-buildings-17055.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17055>
+- [Houses and Apartment Buildings in ZIP Code 17064 (Mount Gretna, PA)](houses-and-apartment-buildings-17064.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17064>
+- [Houses and Apartment Buildings in ZIP Code 17065 (Mount Holly Springs, PA)](houses-and-apartment-buildings-17065.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17065>
+- [Houses and Apartment Buildings in ZIP Code 17066 (Mount Union, PA)](houses-and-apartment-buildings-17066.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17066>
+- [Houses and Apartment Buildings in ZIP Code 17087 (Richland, PA)](houses-and-apartment-buildings-17087.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17087>
+- [Houses and Apartment Buildings in ZIP Code 17090 (Shermans Dale, PA)](houses-and-apartment-buildings-17090.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17090>
+- [Houses and Apartment Buildings in ZIP Code 17094 (Thompsontown, PA)](houses-and-apartment-buildings-17094.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17094>
+- [Houses and Apartment Buildings in ZIP Code 17111 (Harrisburg, PA)](houses-and-apartment-buildings-17111.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17111>
+- [Houses and Apartment Buildings in ZIP Code 17112 (Harrisburg, PA)](houses-and-apartment-buildings-17112.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17112>
+- [Houses and Apartment Buildings in ZIP Code 17201 (Chambersburg, PA)](houses-and-apartment-buildings-17201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17201>
+- [Houses and Apartment Buildings in ZIP Code 17202 (Chambersburg, PA)](houses-and-apartment-buildings-17202.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17202>
+- [Houses and Apartment Buildings in ZIP Code 17214 (Blue Ridge Summit, PA)](houses-and-apartment-buildings-17214.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17214>
+- [Houses and Apartment Buildings in ZIP Code 17240 (Newburg, PA)](houses-and-apartment-buildings-17240.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17240>
+- [Houses and Apartment Buildings in ZIP Code 17241 (Newville, PA)](houses-and-apartment-buildings-17241.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17241>
+- [Houses and Apartment Buildings in ZIP Code 17243 (Orbisonia, PA)](houses-and-apartment-buildings-17243.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17243>
+- [Houses and Apartment Buildings in ZIP Code 17302 (Airville, PA)](houses-and-apartment-buildings-17302.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17302>
+- [Houses and Apartment Buildings in ZIP Code 17304 (Aspers, PA)](houses-and-apartment-buildings-17304.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17304>
+- [Houses and Apartment Buildings in ZIP Code 17307 (Biglerville, PA)](houses-and-apartment-buildings-17307.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17307>
+- [Houses and Apartment Buildings in ZIP Code 17324 (Gardners, PA)](houses-and-apartment-buildings-17324.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17324>
+- [Houses and Apartment Buildings in ZIP Code 17325 (Gettysburg, PA)](houses-and-apartment-buildings-17325.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17325>
+- [Houses and Apartment Buildings in ZIP Code 17327 (Glen Rock, PA)](houses-and-apartment-buildings-17327.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17327>
+- [Houses and Apartment Buildings in ZIP Code 17331 (Hanover, PA)](houses-and-apartment-buildings-17331.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17331>
+- [Houses and Apartment Buildings in ZIP Code 17356 (Red Lion, PA)](houses-and-apartment-buildings-17356.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17356>
+- [Houses and Apartment Buildings in ZIP Code 17360 (Seven Valleys, PA)](houses-and-apartment-buildings-17360.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17360>
+- [Houses and Apartment Buildings in ZIP Code 17361 (Shrewsbury, PA)](houses-and-apartment-buildings-17361.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17361>
+- [Houses and Apartment Buildings in ZIP Code 17402 (York, PA)](houses-and-apartment-buildings-17402.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17402>
+- [Houses and Apartment Buildings in ZIP Code 17406 (York, PA)](houses-and-apartment-buildings-17406.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17406>
+- [Houses and Apartment Buildings in ZIP Code 17407 (York, PA)](houses-and-apartment-buildings-17407.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17407>
+- [Houses and Apartment Buildings in ZIP Code 17408 (York, PA)](houses-and-apartment-buildings-17408.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17408>
+- [Houses and Apartment Buildings in ZIP Code 17522 (Ephrata, PA)](houses-and-apartment-buildings-17522.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17522>
+- [Houses and Apartment Buildings in ZIP Code 17527 (Gap, PA)](houses-and-apartment-buildings-17527.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17527>
+- [Houses and Apartment Buildings in ZIP Code 17529 (Gordonville, PA)](houses-and-apartment-buildings-17529.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17529>
+- [Houses and Apartment Buildings in ZIP Code 17532 (Holtwood, PA)](houses-and-apartment-buildings-17532.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17532>
+- [Houses and Apartment Buildings in ZIP Code 17543 (Lititz, PA)](houses-and-apartment-buildings-17543.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17543>
+- [Houses and Apartment Buildings in ZIP Code 17555 (Narvon, PA)](houses-and-apartment-buildings-17555.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17555>
+- [Houses and Apartment Buildings in ZIP Code 17557 (New Holland, PA)](houses-and-apartment-buildings-17557.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17557>
+- [Houses and Apartment Buildings in ZIP Code 17560 (New Providence, PA)](houses-and-apartment-buildings-17560.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17560>
+- [Houses and Apartment Buildings in ZIP Code 17584 (Willow Street, PA)](houses-and-apartment-buildings-17584.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17584>
+- [Houses and Apartment Buildings in ZIP Code 17603 (Lancaster, PA)](houses-and-apartment-buildings-17603.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17603>
+- [Houses and Apartment Buildings in ZIP Code 17701 (Williamsport, PA)](houses-and-apartment-buildings-17701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17701>
+- [Houses and Apartment Buildings in ZIP Code 17702 (Williamsport, PA)](houses-and-apartment-buildings-17702.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17702>
+- [Houses and Apartment Buildings in ZIP Code 17721 (Avis, PA)](houses-and-apartment-buildings-17721.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17721>
+- [Houses and Apartment Buildings in ZIP Code 17752 (Montgomery, PA)](houses-and-apartment-buildings-17752.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17752>
+- [Houses and Apartment Buildings in ZIP Code 17754 (Montoursville, PA)](houses-and-apartment-buildings-17754.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17754>
+- [Houses and Apartment Buildings in ZIP Code 17756 (Muncy, PA)](houses-and-apartment-buildings-17756.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17756>
+- [Houses and Apartment Buildings in ZIP Code 17813 (Beavertown, PA)](houses-and-apartment-buildings-17813.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17813>
+- [Houses and Apartment Buildings in ZIP Code 17814 (Benton, PA)](houses-and-apartment-buildings-17814.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17814>
+- [Houses and Apartment Buildings in ZIP Code 17815 (Bloomsburg, PA)](houses-and-apartment-buildings-17815.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17815>
+- [Houses and Apartment Buildings in ZIP Code 17844 (Mifflinburg, PA)](houses-and-apartment-buildings-17844.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17844>
+- [Houses and Apartment Buildings in ZIP Code 17845 (Millmont, PA)](houses-and-apartment-buildings-17845.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17845>
+- [Houses and Apartment Buildings in ZIP Code 17846 (Millville, PA)](houses-and-apartment-buildings-17846.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17846>
+- [Houses and Apartment Buildings in ZIP Code 17870 (Selinsgrove, PA)](houses-and-apartment-buildings-17870.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17870>
+- [Houses and Apartment Buildings in ZIP Code 17872 (Shamokin, PA)](houses-and-apartment-buildings-17872.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17872>
+- [Houses and Apartment Buildings in ZIP Code 17876 (Shamokin Dam, PA)](houses-and-apartment-buildings-17876.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17876>
+- [Houses and Apartment Buildings in ZIP Code 17938 (Hegins, PA)](houses-and-apartment-buildings-17938.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17938>
+- [Houses and Apartment Buildings in ZIP Code 17948 (Mahanoy City, PA)](houses-and-apartment-buildings-17948.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17948>
+- [Houses and Apartment Buildings in ZIP Code 17954 (Minersville, PA)](houses-and-apartment-buildings-17954.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17954>
+- [Houses and Apartment Buildings in ZIP Code 17980 (Tower City, PA)](houses-and-apartment-buildings-17980.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17980>
+- [Houses and Apartment Buildings in ZIP Code 17981 (Tremont, PA)](houses-and-apartment-buildings-17981.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17981>
+- [Houses and Apartment Buildings in ZIP Code 17983 (Valley View, PA)](houses-and-apartment-buildings-17983.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/17983>
+- [Houses and Apartment Buildings in ZIP Code 18015 (Bethlehem, PA)](houses-and-apartment-buildings-18015.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18015>
+- [Houses and Apartment Buildings in ZIP Code 18017 (Bethlehem, PA)](houses-and-apartment-buildings-18017.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18017>
+- [Houses and Apartment Buildings in ZIP Code 18036 (Coopersburg, PA)](houses-and-apartment-buildings-18036.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18036>
+- [Houses and Apartment Buildings in ZIP Code 18037 (Coplay, PA)](houses-and-apartment-buildings-18037.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18037>
+- [Houses and Apartment Buildings in ZIP Code 18038 (Danielsville, PA)](houses-and-apartment-buildings-18038.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18038>
+- [Houses and Apartment Buildings in ZIP Code 18042 (Easton, PA)](houses-and-apartment-buildings-18042.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18042>
+- [Houses and Apartment Buildings in ZIP Code 18058 (Kunkletown, PA)](houses-and-apartment-buildings-18058.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18058>
+- [Houses and Apartment Buildings in ZIP Code 18062 (Macungie, PA)](houses-and-apartment-buildings-18062.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18062>
+- [Houses and Apartment Buildings in ZIP Code 18064 (Nazareth, PA)](houses-and-apartment-buildings-18064.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18064>
+- [Houses and Apartment Buildings in ZIP Code 18078 (Schnecksville, PA)](houses-and-apartment-buildings-18078.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18078>
+- [Houses and Apartment Buildings in ZIP Code 18080 (Slatington, PA)](houses-and-apartment-buildings-18080.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18080>
+- [Houses and Apartment Buildings in ZIP Code 18088 (Walnutport, PA)](houses-and-apartment-buildings-18088.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18088>
+- [Houses and Apartment Buildings in ZIP Code 18102 (Allentown, PA)](houses-and-apartment-buildings-18102.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18102>
+- [Houses and Apartment Buildings in ZIP Code 18103 (Allentown, PA)](houses-and-apartment-buildings-18103.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18103>
+- [Houses and Apartment Buildings in ZIP Code 18214 (Barnesville, PA)](houses-and-apartment-buildings-18214.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18214>
+- [Houses and Apartment Buildings in ZIP Code 18216 (Beaver Meadows, PA)](houses-and-apartment-buildings-18216.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18216>
+- [Houses and Apartment Buildings in ZIP Code 18218 (Coaldale, PA)](houses-and-apartment-buildings-18218.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18218>
+- [Houses and Apartment Buildings in ZIP Code 18250 (Summit Hill, PA)](houses-and-apartment-buildings-18250.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18250>
+- [Houses and Apartment Buildings in ZIP Code 18252 (Tamaqua, PA)](houses-and-apartment-buildings-18252.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18252>
+- [Houses and Apartment Buildings in ZIP Code 18255 (Weatherly, PA)](houses-and-apartment-buildings-18255.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18255>
+- [Houses and Apartment Buildings in ZIP Code 18332 (Henryville, PA)](houses-and-apartment-buildings-18332.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18332>
+- [Houses and Apartment Buildings in ZIP Code 18334 (Long Pond, PA)](houses-and-apartment-buildings-18334.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18334>
+- [Houses and Apartment Buildings in ZIP Code 18336 (Matamoras, PA)](houses-and-apartment-buildings-18336.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18336>
+- [Houses and Apartment Buildings in ZIP Code 18371 (Tamiment, PA)](houses-and-apartment-buildings-18371.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18371>
+- [Houses and Apartment Buildings in ZIP Code 18372 (Tannersville, PA)](houses-and-apartment-buildings-18372.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18372>
+- [Houses and Apartment Buildings in ZIP Code 18403 (Archbald, PA)](houses-and-apartment-buildings-18403.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18403>
+- [Houses and Apartment Buildings in ZIP Code 18425 (Greeley, PA)](houses-and-apartment-buildings-18425.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18425>
+- [Houses and Apartment Buildings in ZIP Code 18426 (Greentown, PA)](houses-and-apartment-buildings-18426.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18426>
+- [Houses and Apartment Buildings in ZIP Code 18428 (Hawley, PA)](houses-and-apartment-buildings-18428.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18428>
+- [Houses and Apartment Buildings in ZIP Code 18447 (Olyphant, PA)](houses-and-apartment-buildings-18447.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18447>
+- [Houses and Apartment Buildings in ZIP Code 18452 (Peckville, PA)](houses-and-apartment-buildings-18452.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18452>
+- [Houses and Apartment Buildings in ZIP Code 18453 (Pleasant Mount, PA)](houses-and-apartment-buildings-18453.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18453>
+- [Houses and Apartment Buildings in ZIP Code 18507 (Moosic, PA)](houses-and-apartment-buildings-18507.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18507>
+- [Houses and Apartment Buildings in ZIP Code 18508 (Scranton, PA)](houses-and-apartment-buildings-18508.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18508>
+- [Houses and Apartment Buildings in ZIP Code 18509 (Scranton, PA)](houses-and-apartment-buildings-18509.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18509>
+- [Houses and Apartment Buildings in ZIP Code 18615 (Falls, PA)](houses-and-apartment-buildings-18615.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18615>
+- [Houses and Apartment Buildings in ZIP Code 18616 (Forksville, PA)](houses-and-apartment-buildings-18616.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18616>
+- [Houses and Apartment Buildings in ZIP Code 18617 (Glen Lyon, PA)](houses-and-apartment-buildings-18617.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18617>
+- [Houses and Apartment Buildings in ZIP Code 18636 (Noxen, PA)](houses-and-apartment-buildings-18636.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18636>
+- [Houses and Apartment Buildings in ZIP Code 18640 (Pittston, PA)](houses-and-apartment-buildings-18640.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18640>
+- [Houses and Apartment Buildings in ZIP Code 18641 (Pittston, PA)](houses-and-apartment-buildings-18641.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18641>
+- [Houses and Apartment Buildings in ZIP Code 18701 (Wilkes Barre, PA)](houses-and-apartment-buildings-18701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18701>
+- [Houses and Apartment Buildings in ZIP Code 18702 (Wilkes Barre, PA)](houses-and-apartment-buildings-18702.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18702>
+- [Houses and Apartment Buildings in ZIP Code 18704 (Kingston, PA)](houses-and-apartment-buildings-18704.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18704>
+- [Houses and Apartment Buildings in ZIP Code 18705 (Wilkes Barre, PA)](houses-and-apartment-buildings-18705.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18705>
+- [Houses and Apartment Buildings in ZIP Code 18822 (Hallstead, PA)](houses-and-apartment-buildings-18822.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18822>
+- [Houses and Apartment Buildings in ZIP Code 18824 (Hop Bottom, PA)](houses-and-apartment-buildings-18824.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18824>
+- [Houses and Apartment Buildings in ZIP Code 18826 (Kingsley, PA)](houses-and-apartment-buildings-18826.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18826>
+- [Houses and Apartment Buildings in ZIP Code 18851 (Warren Center, PA)](houses-and-apartment-buildings-18851.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18851>
+- [Houses and Apartment Buildings in ZIP Code 18853 (Wyalusing, PA)](houses-and-apartment-buildings-18853.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18853>
+- [Houses and Apartment Buildings in ZIP Code 18854 (Wysox, PA)](houses-and-apartment-buildings-18854.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18854>
+- [Houses and Apartment Buildings in ZIP Code 18940 (Newtown, PA)](houses-and-apartment-buildings-18940.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18940>
+- [Houses and Apartment Buildings in ZIP Code 18942 (Ottsville, PA)](houses-and-apartment-buildings-18942.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18942>
+- [Houses and Apartment Buildings in ZIP Code 18944 (Perkasie, PA)](houses-and-apartment-buildings-18944.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18944>
+- [Houses and Apartment Buildings in ZIP Code 18951 (Quakertown, PA)](houses-and-apartment-buildings-18951.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/18951>
+- [Houses and Apartment Buildings in ZIP Code 19001 (Abington, PA)](houses-and-apartment-buildings-19001.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19001>
+- [Houses and Apartment Buildings in ZIP Code 19002 (Ambler, PA)](houses-and-apartment-buildings-19002.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19002>
+- [Houses and Apartment Buildings in ZIP Code 19003 (Ardmore, PA)](houses-and-apartment-buildings-19003.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19003>
+- [Houses and Apartment Buildings in ZIP Code 19020 (Bensalem, PA)](houses-and-apartment-buildings-19020.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19020>
+- [Houses and Apartment Buildings in ZIP Code 19021 (Croydon, PA)](houses-and-apartment-buildings-19021.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19021>
+- [Houses and Apartment Buildings in ZIP Code 19022 (Crum Lynne, PA)](houses-and-apartment-buildings-19022.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19022>
+- [Houses and Apartment Buildings in ZIP Code 19023 (Darby, PA)](houses-and-apartment-buildings-19023.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19023>
+- [Houses and Apartment Buildings in ZIP Code 19035 (Gladwyne, PA)](houses-and-apartment-buildings-19035.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19035>
+- [Houses and Apartment Buildings in ZIP Code 19036 (Glenolden, PA)](houses-and-apartment-buildings-19036.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19036>
+- [Houses and Apartment Buildings in ZIP Code 19038 (Glenside, PA)](houses-and-apartment-buildings-19038.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19038>
+- [Houses and Apartment Buildings in ZIP Code 19047 (Langhorne, PA)](houses-and-apartment-buildings-19047.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19047>
+- [Houses and Apartment Buildings in ZIP Code 19056 (Levittown, PA)](houses-and-apartment-buildings-19056.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19056>
+- [Houses and Apartment Buildings in ZIP Code 19057 (Levittown, PA)](houses-and-apartment-buildings-19057.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19057>
+- [Houses and Apartment Buildings in ZIP Code 19060 (Garnet Valley, PA)](houses-and-apartment-buildings-19060.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19060>
+- [Houses and Apartment Buildings in ZIP Code 19063 (Media, PA)](houses-and-apartment-buildings-19063.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19063>
+- [Houses and Apartment Buildings in ZIP Code 19067 (Morrisville, PA)](houses-and-apartment-buildings-19067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19067>
+- [Houses and Apartment Buildings in ZIP Code 19078 (Ridley Park, PA)](houses-and-apartment-buildings-19078.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19078>
+- [Houses and Apartment Buildings in ZIP Code 19079 (Sharon Hill, PA)](houses-and-apartment-buildings-19079.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19079>
+- [Houses and Apartment Buildings in ZIP Code 19081 (Swarthmore, PA)](houses-and-apartment-buildings-19081.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19081>
+- [Houses and Apartment Buildings in ZIP Code 19082 (Upper Darby, PA)](houses-and-apartment-buildings-19082.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19082>
+- [Houses and Apartment Buildings in ZIP Code 19083 (Havertown, PA)](houses-and-apartment-buildings-19083.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19083>
+- [Houses and Apartment Buildings in ZIP Code 19106 (Philadelphia, PA)](houses-and-apartment-buildings-19106.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19106>
+- [Houses and Apartment Buildings in ZIP Code 19107 (Philadelphia, PA)](houses-and-apartment-buildings-19107.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19107>
+- [Houses and Apartment Buildings in ZIP Code 19111 (Philadelphia, PA)](houses-and-apartment-buildings-19111.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19111>
+- [Houses and Apartment Buildings in ZIP Code 19114 (Philadelphia, PA)](houses-and-apartment-buildings-19114.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19114>
+- [Houses and Apartment Buildings in ZIP Code 19115 (Philadelphia, PA)](houses-and-apartment-buildings-19115.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19115>
+- [Houses and Apartment Buildings in ZIP Code 19121 (Philadelphia, PA)](houses-and-apartment-buildings-19121.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19121>
+- [Houses and Apartment Buildings in ZIP Code 19124 (Philadelphia, PA)](houses-and-apartment-buildings-19124.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19124>
+- [Houses and Apartment Buildings in ZIP Code 19128 (Philadelphia, PA)](houses-and-apartment-buildings-19128.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19128>
+- [Houses and Apartment Buildings in ZIP Code 19131 (Philadelphia, PA)](houses-and-apartment-buildings-19131.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19131>
+- [Houses and Apartment Buildings in ZIP Code 19132 (Philadelphia, PA)](houses-and-apartment-buildings-19132.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19132>
+- [Houses and Apartment Buildings in ZIP Code 19133 (Philadelphia, PA)](houses-and-apartment-buildings-19133.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19133>
+- [Houses and Apartment Buildings in ZIP Code 19134 (Philadelphia, PA)](houses-and-apartment-buildings-19134.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19134>
+- [Houses and Apartment Buildings in ZIP Code 19135 (Philadelphia, PA)](houses-and-apartment-buildings-19135.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19135>
+- [Houses and Apartment Buildings in ZIP Code 19137 (Philadelphia, PA)](houses-and-apartment-buildings-19137.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19137>
+- [Houses and Apartment Buildings in ZIP Code 19140 (Philadelphia, PA)](houses-and-apartment-buildings-19140.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19140>
+- [Houses and Apartment Buildings in ZIP Code 19143 (Philadelphia, PA)](houses-and-apartment-buildings-19143.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19143>
+- [Houses and Apartment Buildings in ZIP Code 19146 (Philadelphia, PA)](houses-and-apartment-buildings-19146.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19146>
+- [Houses and Apartment Buildings in ZIP Code 19147 (Philadelphia, PA)](houses-and-apartment-buildings-19147.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19147>
+- [Houses and Apartment Buildings in ZIP Code 19148 (Philadelphia, PA)](houses-and-apartment-buildings-19148.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19148>
+- [Houses and Apartment Buildings in ZIP Code 19149 (Philadelphia, PA)](houses-and-apartment-buildings-19149.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19149>
+- [Houses and Apartment Buildings in ZIP Code 19152 (Philadelphia, PA)](houses-and-apartment-buildings-19152.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19152>
+- [Houses and Apartment Buildings in ZIP Code 19154 (Philadelphia, PA)](houses-and-apartment-buildings-19154.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19154>
+- [Houses and Apartment Buildings in ZIP Code 19312 (Berwyn, PA)](houses-and-apartment-buildings-19312.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19312>
+- [Houses and Apartment Buildings in ZIP Code 19317 (Chadds Ford, PA)](houses-and-apartment-buildings-19317.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19317>
+- [Houses and Apartment Buildings in ZIP Code 19320 (Coatesville, PA)](houses-and-apartment-buildings-19320.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19320>
+- [Houses and Apartment Buildings in ZIP Code 19330 (Cochranville, PA)](houses-and-apartment-buildings-19330.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19330>
+- [Houses and Apartment Buildings in ZIP Code 19362 (Nottingham, PA)](houses-and-apartment-buildings-19362.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19362>
+- [Houses and Apartment Buildings in ZIP Code 19363 (Oxford, PA)](houses-and-apartment-buildings-19363.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19363>
+- [Houses and Apartment Buildings in ZIP Code 19365 (Parkesburg, PA)](houses-and-apartment-buildings-19365.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19365>
+- [Houses and Apartment Buildings in ZIP Code 19380 (West Chester, PA)](houses-and-apartment-buildings-19380.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19380>
+- [Houses and Apartment Buildings in ZIP Code 19382 (West Chester, PA)](houses-and-apartment-buildings-19382.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19382>
+- [Houses and Apartment Buildings in ZIP Code 19440 (Hatfield, PA)](houses-and-apartment-buildings-19440.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19440>
+- [Houses and Apartment Buildings in ZIP Code 19444 (Lafayette Hill, PA)](houses-and-apartment-buildings-19444.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19444>
+- [Houses and Apartment Buildings in ZIP Code 19446 (Lansdale, PA)](houses-and-apartment-buildings-19446.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19446>
+- [Houses and Apartment Buildings in ZIP Code 19453 (Mont Clare, PA)](houses-and-apartment-buildings-19453.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19453>
+- [Houses and Apartment Buildings in ZIP Code 19460 (Phoenixville, PA)](houses-and-apartment-buildings-19460.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19460>
+- [Houses and Apartment Buildings in ZIP Code 19464 (Pottstown, PA)](houses-and-apartment-buildings-19464.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19464>
+- [Houses and Apartment Buildings in ZIP Code 19506 (Bernville, PA)](houses-and-apartment-buildings-19506.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19506>
+- [Houses and Apartment Buildings in ZIP Code 19507 (Bethel, PA)](houses-and-apartment-buildings-19507.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19507>
+- [Houses and Apartment Buildings in ZIP Code 19508 (Birdsboro, PA)](houses-and-apartment-buildings-19508.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19508>
+- [Houses and Apartment Buildings in ZIP Code 19533 (Leesport, PA)](houses-and-apartment-buildings-19533.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19533>
+- [Houses and Apartment Buildings in ZIP Code 19534 (Lenhartsville, PA)](houses-and-apartment-buildings-19534.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19534>
+- [Houses and Apartment Buildings in ZIP Code 19539 (Mertztown, PA)](houses-and-apartment-buildings-19539.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19539>
+- [Houses and Apartment Buildings in ZIP Code 19567 (Womelsdorf, PA)](houses-and-apartment-buildings-19567.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19567>
+- [Houses and Apartment Buildings in ZIP Code 19601 (Reading, PA)](houses-and-apartment-buildings-19601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19601>
+- [Houses and Apartment Buildings in ZIP Code 19602 (Reading, PA)](houses-and-apartment-buildings-19602.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19602>
+- [Houses and Apartment Buildings in ZIP Code 19604 (Reading, PA)](houses-and-apartment-buildings-19604.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19604>
+- [Houses and Apartment Buildings in ZIP Code 19606 (Reading, PA)](houses-and-apartment-buildings-19606.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19606>
+- [Houses and Apartment Buildings in ZIP Code 19701 (Bear, DE)](houses-and-apartment-buildings-19701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19701>
+- [Houses and Apartment Buildings in ZIP Code 19703 (Claymont, DE)](houses-and-apartment-buildings-19703.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19703>
+- [Houses and Apartment Buildings in ZIP Code 19706 (Delaware City, DE)](houses-and-apartment-buildings-19706.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19706>
+- [Houses and Apartment Buildings in ZIP Code 19711 (Newark, DE)](houses-and-apartment-buildings-19711.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19711>
+- [Houses and Apartment Buildings in ZIP Code 19713 (Newark, DE)](houses-and-apartment-buildings-19713.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19713>
+- [Houses and Apartment Buildings in ZIP Code 19720 (New Castle, DE)](houses-and-apartment-buildings-19720.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19720>
+- [Houses and Apartment Buildings in ZIP Code 19734 (Townsend, DE)](houses-and-apartment-buildings-19734.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19734>
+- [Houses and Apartment Buildings in ZIP Code 19801 (Wilmington, DE)](houses-and-apartment-buildings-19801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19801>
+- [Houses and Apartment Buildings in ZIP Code 19802 (Wilmington, DE)](houses-and-apartment-buildings-19802.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19802>
+- [Houses and Apartment Buildings in ZIP Code 19805 (Wilmington, DE)](houses-and-apartment-buildings-19805.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19805>
+- [Houses and Apartment Buildings in ZIP Code 19806 (Wilmington, DE)](houses-and-apartment-buildings-19806.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19806>
+- [Houses and Apartment Buildings in ZIP Code 19809 (Wilmington, DE)](houses-and-apartment-buildings-19809.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19809>
+- [Houses and Apartment Buildings in ZIP Code 19810 (Wilmington, DE)](houses-and-apartment-buildings-19810.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19810>
+- [Houses and Apartment Buildings in ZIP Code 19901 (Dover, DE)](houses-and-apartment-buildings-19901.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19901>
+- [Houses and Apartment Buildings in ZIP Code 19904 (Dover, DE)](houses-and-apartment-buildings-19904.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19904>
+- [Houses and Apartment Buildings in ZIP Code 19930 (Bethany Beach, DE)](houses-and-apartment-buildings-19930.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19930>
+- [Houses and Apartment Buildings in ZIP Code 19933 (Bridgeville, DE)](houses-and-apartment-buildings-19933.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19933>
+- [Houses and Apartment Buildings in ZIP Code 19934 (Camden Wyoming, DE)](houses-and-apartment-buildings-19934.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19934>
+- [Houses and Apartment Buildings in ZIP Code 19939 (Dagsboro, DE)](houses-and-apartment-buildings-19939.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19939>
+- [Houses and Apartment Buildings in ZIP Code 19940 (Delmar, DE)](houses-and-apartment-buildings-19940.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19940>
+- [Houses and Apartment Buildings in ZIP Code 19945 (Frankford, DE)](houses-and-apartment-buildings-19945.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19945>
+- [Houses and Apartment Buildings in ZIP Code 19946 (Frederica, DE)](houses-and-apartment-buildings-19946.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19946>
+- [Houses and Apartment Buildings in ZIP Code 19947 (Georgetown, DE)](houses-and-apartment-buildings-19947.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19947>
+- [Houses and Apartment Buildings in ZIP Code 19950 (Greenwood, DE)](houses-and-apartment-buildings-19950.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19950>
+- [Houses and Apartment Buildings in ZIP Code 19951 (Harbeson, DE)](houses-and-apartment-buildings-19951.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19951>
+- [Houses and Apartment Buildings in ZIP Code 19952 (Harrington, DE)](houses-and-apartment-buildings-19952.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19952>
+- [Houses and Apartment Buildings in ZIP Code 19954 (Houston, DE)](houses-and-apartment-buildings-19954.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19954>
+- [Houses and Apartment Buildings in ZIP Code 19956 (Laurel, DE)](houses-and-apartment-buildings-19956.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19956>
+- [Houses and Apartment Buildings in ZIP Code 19962 (Magnolia, DE)](houses-and-apartment-buildings-19962.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19962>
+- [Houses and Apartment Buildings in ZIP Code 19963 (Milford, DE)](houses-and-apartment-buildings-19963.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19963>
+- [Houses and Apartment Buildings in ZIP Code 19964 (Marydel, DE)](houses-and-apartment-buildings-19964.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19964>
+- [Houses and Apartment Buildings in ZIP Code 19966 (Millsboro, DE)](houses-and-apartment-buildings-19966.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19966>
+- [Houses and Apartment Buildings in ZIP Code 19967 (Millville, DE)](houses-and-apartment-buildings-19967.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19967>
+- [Houses and Apartment Buildings in ZIP Code 19968 (Milton, DE)](houses-and-apartment-buildings-19968.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19968>
+- [Houses and Apartment Buildings in ZIP Code 19973 (Seaford, DE)](houses-and-apartment-buildings-19973.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19973>
+- [Houses and Apartment Buildings in ZIP Code 19975 (Selbyville, DE)](houses-and-apartment-buildings-19975.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19975>
+- [Houses and Apartment Buildings in ZIP Code 20002 (Washington, DC)](houses-and-apartment-buildings-20002.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20002>
+- [Houses and Apartment Buildings in ZIP Code 20003 (Washington, DC)](houses-and-apartment-buildings-20003.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20003>
+- [Houses and Apartment Buildings in ZIP Code 20004 (Washington, DC)](houses-and-apartment-buildings-20004.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20004>
+- [Houses and Apartment Buildings in ZIP Code 20005 (Washington, DC)](houses-and-apartment-buildings-20005.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20005>
+- [Houses and Apartment Buildings in ZIP Code 20006 (Washington, DC)](houses-and-apartment-buildings-20006.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20006>
+- [Houses and Apartment Buildings in ZIP Code 20007 (Washington, DC)](houses-and-apartment-buildings-20007.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20007>
+- [Houses and Apartment Buildings in ZIP Code 20008 (Washington, DC)](houses-and-apartment-buildings-20008.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20008>
+- [Houses and Apartment Buildings in ZIP Code 20010 (Washington, DC)](houses-and-apartment-buildings-20010.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20010>
+- [Houses and Apartment Buildings in ZIP Code 20011 (Washington, DC)](houses-and-apartment-buildings-20011.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20011>
+- [Houses and Apartment Buildings in ZIP Code 20017 (Washington, DC)](houses-and-apartment-buildings-20017.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20017>
+- [Houses and Apartment Buildings in ZIP Code 20018 (Washington, DC)](houses-and-apartment-buildings-20018.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20018>
+- [Houses and Apartment Buildings in ZIP Code 20019 (Washington, DC)](houses-and-apartment-buildings-20019.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20019>
+- [Houses and Apartment Buildings in ZIP Code 20020 (Washington, DC)](houses-and-apartment-buildings-20020.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20020>
+- [Houses and Apartment Buildings in ZIP Code 20024 (Washington, DC)](houses-and-apartment-buildings-20024.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20024>
+- [Houses and Apartment Buildings in ZIP Code 20032 (Washington, DC)](houses-and-apartment-buildings-20032.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20032>
+- [Houses and Apartment Buildings in ZIP Code 20037 (Washington, DC)](houses-and-apartment-buildings-20037.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20037>
+- [Houses and Apartment Buildings in ZIP Code 20105 (Aldie, VA)](houses-and-apartment-buildings-20105.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20105>
+- [Houses and Apartment Buildings in ZIP Code 20111 (Manassas, VA)](houses-and-apartment-buildings-20111.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20111>
+- [Houses and Apartment Buildings in ZIP Code 20117 (Middleburg, VA)](houses-and-apartment-buildings-20117.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20117>
+- [Houses and Apartment Buildings in ZIP Code 20119 (Catlett, VA)](houses-and-apartment-buildings-20119.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20119>
+- [Houses and Apartment Buildings in ZIP Code 20120 (Centreville, VA)](houses-and-apartment-buildings-20120.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20120>
+- [Houses and Apartment Buildings in ZIP Code 20121 (Centreville, VA)](houses-and-apartment-buildings-20121.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20121>
+- [Houses and Apartment Buildings in ZIP Code 20147 (Ashburn, VA)](houses-and-apartment-buildings-20147.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20147>
+- [Houses and Apartment Buildings in ZIP Code 20148 (Ashburn, VA)](houses-and-apartment-buildings-20148.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20148>
+- [Houses and Apartment Buildings in ZIP Code 20152 (Chantilly, VA)](houses-and-apartment-buildings-20152.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20152>
+- [Houses and Apartment Buildings in ZIP Code 20155 (Gainesville, VA)](houses-and-apartment-buildings-20155.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20155>
+- [Houses and Apartment Buildings in ZIP Code 20166 (Sterling, VA)](houses-and-apartment-buildings-20166.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20166>
+- [Houses and Apartment Buildings in ZIP Code 20169 (Haymarket, VA)](houses-and-apartment-buildings-20169.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20169>
+- [Houses and Apartment Buildings in ZIP Code 20170 (Herndon, VA)](houses-and-apartment-buildings-20170.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20170>
+- [Houses and Apartment Buildings in ZIP Code 20171 (Herndon, VA)](houses-and-apartment-buildings-20171.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20171>
+- [Houses and Apartment Buildings in ZIP Code 20180 (Lovettsville, VA)](houses-and-apartment-buildings-20180.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20180>
+- [Houses and Apartment Buildings in ZIP Code 20602 (Waldorf, MD)](houses-and-apartment-buildings-20602.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20602>
+- [Houses and Apartment Buildings in ZIP Code 20603 (Waldorf, MD)](houses-and-apartment-buildings-20603.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20603>
+- [Houses and Apartment Buildings in ZIP Code 20607 (Accokeek, MD)](houses-and-apartment-buildings-20607.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20607>
+- [Houses and Apartment Buildings in ZIP Code 20613 (Brandywine, MD)](houses-and-apartment-buildings-20613.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20613>
+- [Houses and Apartment Buildings in ZIP Code 20636 (Hollywood, MD)](houses-and-apartment-buildings-20636.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20636>
+- [Houses and Apartment Buildings in ZIP Code 20637 (Hughesville, MD)](houses-and-apartment-buildings-20637.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20637>
+- [Houses and Apartment Buildings in ZIP Code 20639 (Huntingtown, MD)](houses-and-apartment-buildings-20639.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20639>
+- [Houses and Apartment Buildings in ZIP Code 20675 (Pomfret, MD)](houses-and-apartment-buildings-20675.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20675>
+- [Houses and Apartment Buildings in ZIP Code 20676 (Port Republic, MD)](houses-and-apartment-buildings-20676.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20676>
+- [Houses and Apartment Buildings in ZIP Code 20677 (Port Tobacco, MD)](houses-and-apartment-buildings-20677.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20677>
+- [Houses and Apartment Buildings in ZIP Code 20706 (Lanham, MD)](houses-and-apartment-buildings-20706.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20706>
+- [Houses and Apartment Buildings in ZIP Code 20707 (Laurel, MD)](houses-and-apartment-buildings-20707.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20707>
+- [Houses and Apartment Buildings in ZIP Code 20711 (Lothian, MD)](houses-and-apartment-buildings-20711.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20711>
+- [Houses and Apartment Buildings in ZIP Code 20712 (Mount Rainier, MD)](houses-and-apartment-buildings-20712.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20712>
+- [Houses and Apartment Buildings in ZIP Code 20714 (North Beach, MD)](houses-and-apartment-buildings-20714.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20714>
+- [Houses and Apartment Buildings in ZIP Code 20721 (Bowie, MD)](houses-and-apartment-buildings-20721.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20721>
+- [Houses and Apartment Buildings in ZIP Code 20723 (Laurel, MD)](houses-and-apartment-buildings-20723.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20723>
+- [Houses and Apartment Buildings in ZIP Code 20735 (Clinton, MD)](houses-and-apartment-buildings-20735.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20735>
+- [Houses and Apartment Buildings in ZIP Code 20740 (College Park, MD)](houses-and-apartment-buildings-20740.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20740>
+- [Houses and Apartment Buildings in ZIP Code 20744 (Fort Washington, MD)](houses-and-apartment-buildings-20744.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20744>
+- [Houses and Apartment Buildings in ZIP Code 20745 (Oxon Hill, MD)](houses-and-apartment-buildings-20745.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20745>
+- [Houses and Apartment Buildings in ZIP Code 20746 (Suitland, MD)](houses-and-apartment-buildings-20746.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20746>
+- [Houses and Apartment Buildings in ZIP Code 20747 (District Heights, MD)](houses-and-apartment-buildings-20747.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20747>
+- [Houses and Apartment Buildings in ZIP Code 20751 (Deale, MD)](houses-and-apartment-buildings-20751.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20751>
+- [Houses and Apartment Buildings in ZIP Code 20777 (Highland, MD)](houses-and-apartment-buildings-20777.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20777>
+- [Houses and Apartment Buildings in ZIP Code 20778 (West River, MD)](houses-and-apartment-buildings-20778.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20778>
+- [Houses and Apartment Buildings in ZIP Code 20781 (Hyattsville, MD)](houses-and-apartment-buildings-20781.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20781>
+- [Houses and Apartment Buildings in ZIP Code 20782 (Hyattsville, MD)](houses-and-apartment-buildings-20782.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20782>
+- [Houses and Apartment Buildings in ZIP Code 20783 (Hyattsville, MD)](houses-and-apartment-buildings-20783.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20783>
+- [Houses and Apartment Buildings in ZIP Code 20784 (Hyattsville, MD)](houses-and-apartment-buildings-20784.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20784>
+- [Houses and Apartment Buildings in ZIP Code 20785 (Hyattsville, MD)](houses-and-apartment-buildings-20785.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20785>
+- [Houses and Apartment Buildings in ZIP Code 20814 (Bethesda, MD)](houses-and-apartment-buildings-20814.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20814>
+- [Houses and Apartment Buildings in ZIP Code 20817 (Bethesda, MD)](houses-and-apartment-buildings-20817.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20817>
+- [Houses and Apartment Buildings in ZIP Code 20851 (Rockville, MD)](houses-and-apartment-buildings-20851.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20851>
+- [Houses and Apartment Buildings in ZIP Code 20852 (Rockville, MD)](houses-and-apartment-buildings-20852.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20852>
+- [Houses and Apartment Buildings in ZIP Code 20853 (Rockville, MD)](houses-and-apartment-buildings-20853.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20853>
+- [Houses and Apartment Buildings in ZIP Code 20855 (Derwood, MD)](houses-and-apartment-buildings-20855.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20855>
+- [Houses and Apartment Buildings in ZIP Code 20860 (Sandy Spring, MD)](houses-and-apartment-buildings-20860.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20860>
+- [Houses and Apartment Buildings in ZIP Code 20877 (Gaithersburg, MD)](houses-and-apartment-buildings-20877.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20877>
+- [Houses and Apartment Buildings in ZIP Code 20878 (Gaithersburg, MD)](houses-and-apartment-buildings-20878.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20878>
+- [Houses and Apartment Buildings in ZIP Code 20886 (Montgomery Village, MD)](houses-and-apartment-buildings-20886.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20886>
+- [Houses and Apartment Buildings in ZIP Code 20901 (Silver Spring, MD)](houses-and-apartment-buildings-20901.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20901>
+- [Houses and Apartment Buildings in ZIP Code 20902 (Silver Spring, MD)](houses-and-apartment-buildings-20902.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20902>
+- [Houses and Apartment Buildings in ZIP Code 20904 (Silver Spring, MD)](houses-and-apartment-buildings-20904.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20904>
+- [Houses and Apartment Buildings in ZIP Code 20905 (Silver Spring, MD)](houses-and-apartment-buildings-20905.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20905>
+- [Houses and Apartment Buildings in ZIP Code 20912 (Takoma Park, MD)](houses-and-apartment-buildings-20912.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20912>
+- [Houses and Apartment Buildings in ZIP Code 21001 (Aberdeen, MD)](houses-and-apartment-buildings-21001.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21001>
+- [Houses and Apartment Buildings in ZIP Code 21009 (Abingdon, MD)](houses-and-apartment-buildings-21009.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21009>
+- [Houses and Apartment Buildings in ZIP Code 21014 (Bel Air, MD)](houses-and-apartment-buildings-21014.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21014>
+- [Houses and Apartment Buildings in ZIP Code 21034 (Darlington, MD)](houses-and-apartment-buildings-21034.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21034>
+- [Houses and Apartment Buildings in ZIP Code 21035 (Davidsonville, MD)](houses-and-apartment-buildings-21035.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21035>
+- [Houses and Apartment Buildings in ZIP Code 21036 (Dayton, MD)](houses-and-apartment-buildings-21036.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21036>
+- [Houses and Apartment Buildings in ZIP Code 21044 (Columbia, MD)](houses-and-apartment-buildings-21044.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21044>
+- [Houses and Apartment Buildings in ZIP Code 21045 (Columbia, MD)](houses-and-apartment-buildings-21045.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21045>
+- [Houses and Apartment Buildings in ZIP Code 21060 (Glen Burnie, MD)](houses-and-apartment-buildings-21060.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21060>
+- [Houses and Apartment Buildings in ZIP Code 21061 (Glen Burnie, MD)](houses-and-apartment-buildings-21061.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21061>
+- [Houses and Apartment Buildings in ZIP Code 21074 (Hampstead, MD)](houses-and-apartment-buildings-21074.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21074>
+- [Houses and Apartment Buildings in ZIP Code 21075 (Elkridge, MD)](houses-and-apartment-buildings-21075.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21075>
+- [Houses and Apartment Buildings in ZIP Code 21076 (Hanover, MD)](houses-and-apartment-buildings-21076.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21076>
+- [Houses and Apartment Buildings in ZIP Code 21078 (Havre De Grace, MD)](houses-and-apartment-buildings-21078.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21078>
+- [Houses and Apartment Buildings in ZIP Code 21093 (Lutherville Timonium, MD)](houses-and-apartment-buildings-21093.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21093>
+- [Houses and Apartment Buildings in ZIP Code 21113 (Odenton, MD)](houses-and-apartment-buildings-21113.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21113>
+- [Houses and Apartment Buildings in ZIP Code 21120 (Parkton, MD)](houses-and-apartment-buildings-21120.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21120>
+- [Houses and Apartment Buildings in ZIP Code 21122 (Pasadena, MD)](houses-and-apartment-buildings-21122.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21122>
+- [Houses and Apartment Buildings in ZIP Code 21128 (Perry Hall, MD)](houses-and-apartment-buildings-21128.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21128>
+- [Houses and Apartment Buildings in ZIP Code 21131 (Phoenix, MD)](houses-and-apartment-buildings-21131.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21131>
+- [Houses and Apartment Buildings in ZIP Code 21133 (Randallstown, MD)](houses-and-apartment-buildings-21133.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21133>
+- [Houses and Apartment Buildings in ZIP Code 21162 (White Marsh, MD)](houses-and-apartment-buildings-21162.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21162>
+- [Houses and Apartment Buildings in ZIP Code 21163 (Woodstock, MD)](houses-and-apartment-buildings-21163.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21163>
+- [Houses and Apartment Buildings in ZIP Code 21201 (Baltimore, MD)](houses-and-apartment-buildings-21201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21201>
+- [Houses and Apartment Buildings in ZIP Code 21206 (Baltimore, MD)](houses-and-apartment-buildings-21206.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21206>
+- [Houses and Apartment Buildings in ZIP Code 21207 (Gwynn Oak, MD)](houses-and-apartment-buildings-21207.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21207>
+- [Houses and Apartment Buildings in ZIP Code 21208 (Pikesville, MD)](houses-and-apartment-buildings-21208.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21208>
+- [Houses and Apartment Buildings in ZIP Code 21212 (Baltimore, MD)](houses-and-apartment-buildings-21212.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21212>
+- [Houses and Apartment Buildings in ZIP Code 21215 (Baltimore, MD)](houses-and-apartment-buildings-21215.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21215>
+- [Houses and Apartment Buildings in ZIP Code 21217 (Baltimore, MD)](houses-and-apartment-buildings-21217.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21217>
+- [Houses and Apartment Buildings in ZIP Code 21218 (Baltimore, MD)](houses-and-apartment-buildings-21218.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21218>
+- [Houses and Apartment Buildings in ZIP Code 21219 (Sparrows Point, MD)](houses-and-apartment-buildings-21219.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21219>
+- [Houses and Apartment Buildings in ZIP Code 21221 (Essex, MD)](houses-and-apartment-buildings-21221.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21221>
+- [Houses and Apartment Buildings in ZIP Code 21222 (Dundalk, MD)](houses-and-apartment-buildings-21222.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21222>
+- [Houses and Apartment Buildings in ZIP Code 21223 (Baltimore, MD)](houses-and-apartment-buildings-21223.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21223>
+- [Houses and Apartment Buildings in ZIP Code 21227 (Halethorpe, MD)](houses-and-apartment-buildings-21227.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21227>
+- [Houses and Apartment Buildings in ZIP Code 21228 (Catonsville, MD)](houses-and-apartment-buildings-21228.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21228>
+- [Houses and Apartment Buildings in ZIP Code 21229 (Baltimore, MD)](houses-and-apartment-buildings-21229.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21229>
+- [Houses and Apartment Buildings in ZIP Code 21230 (Baltimore, MD)](houses-and-apartment-buildings-21230.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21230>
+- [Houses and Apartment Buildings in ZIP Code 21234 (Parkville, MD)](houses-and-apartment-buildings-21234.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21234>
+- [Houses and Apartment Buildings in ZIP Code 21236 (Nottingham, MD)](houses-and-apartment-buildings-21236.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21236>
+- [Houses and Apartment Buildings in ZIP Code 21401 (Annapolis, MD)](houses-and-apartment-buildings-21401.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21401>
+- [Houses and Apartment Buildings in ZIP Code 21403 (Annapolis, MD)](houses-and-apartment-buildings-21403.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21403>
+- [Houses and Apartment Buildings in ZIP Code 21532 (Frostburg, MD)](houses-and-apartment-buildings-21532.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21532>
+- [Houses and Apartment Buildings in ZIP Code 21536 (Grantsville, MD)](houses-and-apartment-buildings-21536.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21536>
+- [Houses and Apartment Buildings in ZIP Code 21539 (Lonaconing, MD)](houses-and-apartment-buildings-21539.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21539>
+- [Houses and Apartment Buildings in ZIP Code 21617 (Centreville, MD)](houses-and-apartment-buildings-21617.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21617>
+- [Houses and Apartment Buildings in ZIP Code 21619 (Chester, MD)](houses-and-apartment-buildings-21619.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21619>
+- [Houses and Apartment Buildings in ZIP Code 21620 (Chestertown, MD)](houses-and-apartment-buildings-21620.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21620>
+- [Houses and Apartment Buildings in ZIP Code 21643 (Hurlock, MD)](houses-and-apartment-buildings-21643.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21643>
+- [Houses and Apartment Buildings in ZIP Code 21645 (Kennedyville, MD)](houses-and-apartment-buildings-21645.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21645>
+- [Houses and Apartment Buildings in ZIP Code 21649 (Marydel, MD)](houses-and-apartment-buildings-21649.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21649>
+- [Houses and Apartment Buildings in ZIP Code 21666 (Stevensville, MD)](houses-and-apartment-buildings-21666.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21666>
+- [Houses and Apartment Buildings in ZIP Code 21668 (Sudlersville, MD)](houses-and-apartment-buildings-21668.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21668>
+- [Houses and Apartment Buildings in ZIP Code 21671 (Tilghman, MD)](houses-and-apartment-buildings-21671.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21671>
+- [Houses and Apartment Buildings in ZIP Code 21702 (Frederick, MD)](houses-and-apartment-buildings-21702.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21702>
+- [Houses and Apartment Buildings in ZIP Code 21703 (Frederick, MD)](houses-and-apartment-buildings-21703.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21703>
+- [Houses and Apartment Buildings in ZIP Code 21734 (Funkstown, MD)](houses-and-apartment-buildings-21734.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21734>
+- [Houses and Apartment Buildings in ZIP Code 21737 (Glenelg, MD)](houses-and-apartment-buildings-21737.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21737>
+- [Houses and Apartment Buildings in ZIP Code 21738 (Glenwood, MD)](houses-and-apartment-buildings-21738.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21738>
+- [Houses and Apartment Buildings in ZIP Code 21740 (Hagerstown, MD)](houses-and-apartment-buildings-21740.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21740>
+- [Houses and Apartment Buildings in ZIP Code 21742 (Hagerstown, MD)](houses-and-apartment-buildings-21742.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21742>
+- [Houses and Apartment Buildings in ZIP Code 21770 (Monrovia, MD)](houses-and-apartment-buildings-21770.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21770>
+- [Houses and Apartment Buildings in ZIP Code 21771 (Mount Airy, MD)](houses-and-apartment-buildings-21771.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21771>
+- [Houses and Apartment Buildings in ZIP Code 21773 (Myersville, MD)](houses-and-apartment-buildings-21773.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21773>
+- [Houses and Apartment Buildings in ZIP Code 21774 (New Market, MD)](houses-and-apartment-buildings-21774.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21774>
+- [Houses and Apartment Buildings in ZIP Code 21784 (Sykesville, MD)](houses-and-apartment-buildings-21784.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21784>
+- [Houses and Apartment Buildings in ZIP Code 21794 (West Friendship, MD)](houses-and-apartment-buildings-21794.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21794>
+- [Houses and Apartment Buildings in ZIP Code 21795 (Williamsport, MD)](houses-and-apartment-buildings-21795.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21795>
+- [Houses and Apartment Buildings in ZIP Code 21797 (Woodbine, MD)](houses-and-apartment-buildings-21797.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21797>
+- [Houses and Apartment Buildings in ZIP Code 21804 (Salisbury, MD)](houses-and-apartment-buildings-21804.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21804>
+- [Houses and Apartment Buildings in ZIP Code 21837 (Mardela Springs, MD)](houses-and-apartment-buildings-21837.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21837>
+- [Houses and Apartment Buildings in ZIP Code 21838 (Marion Station, MD)](houses-and-apartment-buildings-21838.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21838>
+- [Houses and Apartment Buildings in ZIP Code 21842 (Ocean City, MD)](houses-and-apartment-buildings-21842.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21842>
+- [Houses and Apartment Buildings in ZIP Code 21903 (Perryville, MD)](houses-and-apartment-buildings-21903.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21903>
+- [Houses and Apartment Buildings in ZIP Code 21904 (Port Deposit, MD)](houses-and-apartment-buildings-21904.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21904>
+- [Houses and Apartment Buildings in ZIP Code 21911 (Rising Sun, MD)](houses-and-apartment-buildings-21911.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21911>
+- [Houses and Apartment Buildings in ZIP Code 22003 (Annandale, VA)](houses-and-apartment-buildings-22003.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22003>
+- [Houses and Apartment Buildings in ZIP Code 22015 (Burke, VA)](houses-and-apartment-buildings-22015.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22015>
+- [Houses and Apartment Buildings in ZIP Code 22039 (Fairfax Station, VA)](houses-and-apartment-buildings-22039.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22039>
+- [Houses and Apartment Buildings in ZIP Code 22041 (Falls Church, VA)](houses-and-apartment-buildings-22041.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22041>
+- [Houses and Apartment Buildings in ZIP Code 22042 (Falls Church, VA)](houses-and-apartment-buildings-22042.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22042>
+- [Houses and Apartment Buildings in ZIP Code 22043 (Falls Church, VA)](houses-and-apartment-buildings-22043.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22043>
+- [Houses and Apartment Buildings in ZIP Code 22079 (Lorton, VA)](houses-and-apartment-buildings-22079.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22079>
+- [Houses and Apartment Buildings in ZIP Code 22151 (Springfield, VA)](houses-and-apartment-buildings-22151.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22151>
+- [Houses and Apartment Buildings in ZIP Code 22152 (Springfield, VA)](houses-and-apartment-buildings-22152.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22152>
+- [Houses and Apartment Buildings in ZIP Code 22153 (Springfield, VA)](houses-and-apartment-buildings-22153.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22153>
+- [Houses and Apartment Buildings in ZIP Code 22191 (Woodbridge, VA)](houses-and-apartment-buildings-22191.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22191>
+- [Houses and Apartment Buildings in ZIP Code 22192 (Woodbridge, VA)](houses-and-apartment-buildings-22192.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22192>
+- [Houses and Apartment Buildings in ZIP Code 22193 (Woodbridge, VA)](houses-and-apartment-buildings-22193.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22193>
+- [Houses and Apartment Buildings in ZIP Code 22201 (Arlington, VA)](houses-and-apartment-buildings-22201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22201>
+- [Houses and Apartment Buildings in ZIP Code 22207 (Arlington, VA)](houses-and-apartment-buildings-22207.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22207>
+- [Houses and Apartment Buildings in ZIP Code 22213 (Arlington, VA)](houses-and-apartment-buildings-22213.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22213>
+- [Houses and Apartment Buildings in ZIP Code 22301 (Alexandria, VA)](houses-and-apartment-buildings-22301.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22301>
+- [Houses and Apartment Buildings in ZIP Code 22302 (Alexandria, VA)](houses-and-apartment-buildings-22302.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22302>
+- [Houses and Apartment Buildings in ZIP Code 22304 (Alexandria, VA)](houses-and-apartment-buildings-22304.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22304>
+- [Houses and Apartment Buildings in ZIP Code 22401 (Fredericksburg, VA)](houses-and-apartment-buildings-22401.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22401>
+- [Houses and Apartment Buildings in ZIP Code 22405 (Fredericksburg, VA)](houses-and-apartment-buildings-22405.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22405>
+- [Houses and Apartment Buildings in ZIP Code 22406 (Fredericksburg, VA)](houses-and-apartment-buildings-22406.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22406>
+- [Houses and Apartment Buildings in ZIP Code 22407 (Fredericksburg, VA)](houses-and-apartment-buildings-22407.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22407>
+- [Houses and Apartment Buildings in ZIP Code 22408 (Fredericksburg, VA)](houses-and-apartment-buildings-22408.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22408>
+- [Houses and Apartment Buildings in ZIP Code 22485 (King George, VA)](houses-and-apartment-buildings-22485.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22485>
+- [Houses and Apartment Buildings in ZIP Code 22488 (Kinsale, VA)](houses-and-apartment-buildings-22488.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22488>
+- [Houses and Apartment Buildings in ZIP Code 22503 (Lancaster, VA)](houses-and-apartment-buildings-22503.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22503>
+- [Houses and Apartment Buildings in ZIP Code 22553 (Spotsylvania, VA)](houses-and-apartment-buildings-22553.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22553>
+- [Houses and Apartment Buildings in ZIP Code 22554 (Stafford, VA)](houses-and-apartment-buildings-22554.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22554>
+- [Houses and Apartment Buildings in ZIP Code 22556 (Stafford, VA)](houses-and-apartment-buildings-22556.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22556>
+- [Houses and Apartment Buildings in ZIP Code 22560 (Tappahannock, VA)](houses-and-apartment-buildings-22560.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22560>
+- [Houses and Apartment Buildings in ZIP Code 22611 (Berryville, VA)](houses-and-apartment-buildings-22611.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22611>
+- [Houses and Apartment Buildings in ZIP Code 22620 (Boyce, VA)](houses-and-apartment-buildings-22620.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22620>
+- [Houses and Apartment Buildings in ZIP Code 22624 (Clear Brook, VA)](houses-and-apartment-buildings-22624.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22624>
+- [Houses and Apartment Buildings in ZIP Code 22630 (Front Royal, VA)](houses-and-apartment-buildings-22630.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22630>
+- [Houses and Apartment Buildings in ZIP Code 22656 (Stephenson, VA)](houses-and-apartment-buildings-22656.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22656>
+- [Houses and Apartment Buildings in ZIP Code 22657 (Strasburg, VA)](houses-and-apartment-buildings-22657.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22657>
+- [Houses and Apartment Buildings in ZIP Code 22660 (Toms Brook, VA)](houses-and-apartment-buildings-22660.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22660>
+- [Houses and Apartment Buildings in ZIP Code 22701 (Culpeper, VA)](houses-and-apartment-buildings-22701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22701>
+- [Houses and Apartment Buildings in ZIP Code 22733 (Rapidan, VA)](houses-and-apartment-buildings-22733.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22733>
+- [Houses and Apartment Buildings in ZIP Code 22734 (Remington, VA)](houses-and-apartment-buildings-22734.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22734>
+- [Houses and Apartment Buildings in ZIP Code 22735 (Reva, VA)](houses-and-apartment-buildings-22735.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22735>
+- [Houses and Apartment Buildings in ZIP Code 22801 (Harrisonburg, VA)](houses-and-apartment-buildings-22801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22801>
+- [Houses and Apartment Buildings in ZIP Code 22824 (Edinburg, VA)](houses-and-apartment-buildings-22824.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22824>
+- [Houses and Apartment Buildings in ZIP Code 22827 (Elkton, VA)](houses-and-apartment-buildings-22827.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22827>
+- [Houses and Apartment Buildings in ZIP Code 22830 (Fulks Run, VA)](houses-and-apartment-buildings-22830.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22830>
+- [Houses and Apartment Buildings in ZIP Code 22853 (Timberville, VA)](houses-and-apartment-buildings-22853.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22853>
+- [Houses and Apartment Buildings in ZIP Code 22902 (Charlottesville, VA)](houses-and-apartment-buildings-22902.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22902>
+- [Houses and Apartment Buildings in ZIP Code 22911 (Charlottesville, VA)](houses-and-apartment-buildings-22911.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22911>
+- [Houses and Apartment Buildings in ZIP Code 22949 (Lovingston, VA)](houses-and-apartment-buildings-22949.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22949>
+- [Houses and Apartment Buildings in ZIP Code 22952 (Lyndhurst, VA)](houses-and-apartment-buildings-22952.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22952>
+- [Houses and Apartment Buildings in ZIP Code 22958 (Nellysford, VA)](houses-and-apartment-buildings-22958.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22958>
+- [Houses and Apartment Buildings in ZIP Code 22980 (Waynesboro, VA)](houses-and-apartment-buildings-22980.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22980>
+- [Houses and Apartment Buildings in ZIP Code 23002 (Amelia Court House, VA)](houses-and-apartment-buildings-23002.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23002>
+- [Houses and Apartment Buildings in ZIP Code 23005 (Ashland, VA)](houses-and-apartment-buildings-23005.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23005>
+- [Houses and Apartment Buildings in ZIP Code 23043 (Deltaville, VA)](houses-and-apartment-buildings-23043.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23043>
+- [Houses and Apartment Buildings in ZIP Code 23047 (Doswell, VA)](houses-and-apartment-buildings-23047.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23047>
+- [Houses and Apartment Buildings in ZIP Code 23055 (Fork Union, VA)](houses-and-apartment-buildings-23055.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23055>
+- [Houses and Apartment Buildings in ZIP Code 23059 (Glen Allen, VA)](houses-and-apartment-buildings-23059.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23059>
+- [Houses and Apartment Buildings in ZIP Code 23060 (Glen Allen, VA)](houses-and-apartment-buildings-23060.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23060>
+- [Houses and Apartment Buildings in ZIP Code 23083 (Jetersville, VA)](houses-and-apartment-buildings-23083.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23083>
+- [Houses and Apartment Buildings in ZIP Code 23084 (Kents Store, VA)](houses-and-apartment-buildings-23084.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23084>
+- [Houses and Apartment Buildings in ZIP Code 23086 (King William, VA)](houses-and-apartment-buildings-23086.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23086>
+- [Houses and Apartment Buildings in ZIP Code 23116 (Mechanicsville, VA)](houses-and-apartment-buildings-23116.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23116>
+- [Houses and Apartment Buildings in ZIP Code 23123 (New Canton, VA)](houses-and-apartment-buildings-23123.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23123>
+- [Houses and Apartment Buildings in ZIP Code 23124 (New Kent, VA)](houses-and-apartment-buildings-23124.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23124>
+- [Houses and Apartment Buildings in ZIP Code 23138 (Port Haywood, VA)](houses-and-apartment-buildings-23138.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23138>
+- [Houses and Apartment Buildings in ZIP Code 23168 (Toano, VA)](houses-and-apartment-buildings-23168.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23168>
+- [Houses and Apartment Buildings in ZIP Code 23169 (Topping, VA)](houses-and-apartment-buildings-23169.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23169>
+- [Houses and Apartment Buildings in ZIP Code 23175 (Urbanna, VA)](houses-and-apartment-buildings-23175.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23175>
+- [Houses and Apartment Buildings in ZIP Code 23185 (Williamsburg, VA)](houses-and-apartment-buildings-23185.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23185>
+- [Houses and Apartment Buildings in ZIP Code 23188 (Williamsburg, VA)](houses-and-apartment-buildings-23188.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23188>
+- [Houses and Apartment Buildings in ZIP Code 23220 (Richmond, VA)](houses-and-apartment-buildings-23220.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23220>
+- [Houses and Apartment Buildings in ZIP Code 23223 (Richmond, VA)](houses-and-apartment-buildings-23223.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23223>
+- [Houses and Apartment Buildings in ZIP Code 23224 (Richmond, VA)](houses-and-apartment-buildings-23224.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23224>
+- [Houses and Apartment Buildings in ZIP Code 23225 (Richmond, VA)](houses-and-apartment-buildings-23225.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23225>
+- [Houses and Apartment Buildings in ZIP Code 23229 (Henrico, VA)](houses-and-apartment-buildings-23229.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23229>
+- [Houses and Apartment Buildings in ZIP Code 23231 (Henrico, VA)](houses-and-apartment-buildings-23231.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23231>
+- [Houses and Apartment Buildings in ZIP Code 23235 (Richmond, VA)](houses-and-apartment-buildings-23235.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23235>
+- [Houses and Apartment Buildings in ZIP Code 23236 (Richmond, VA)](houses-and-apartment-buildings-23236.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23236>
+- [Houses and Apartment Buildings in ZIP Code 23237 (Richmond, VA)](houses-and-apartment-buildings-23237.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23237>
+- [Houses and Apartment Buildings in ZIP Code 23322 (Chesapeake, VA)](houses-and-apartment-buildings-23322.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23322>
+- [Houses and Apartment Buildings in ZIP Code 23323 (Chesapeake, VA)](houses-and-apartment-buildings-23323.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23323>
+- [Houses and Apartment Buildings in ZIP Code 23325 (Chesapeake, VA)](houses-and-apartment-buildings-23325.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23325>
+- [Houses and Apartment Buildings in ZIP Code 23336 (Chincoteague Island, VA)](houses-and-apartment-buildings-23336.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23336>
+- [Houses and Apartment Buildings in ZIP Code 23350 (Exmore, VA)](houses-and-apartment-buildings-23350.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23350>
+- [Houses and Apartment Buildings in ZIP Code 23432 (Suffolk, VA)](houses-and-apartment-buildings-23432.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23432>
+- [Houses and Apartment Buildings in ZIP Code 23433 (Suffolk, VA)](houses-and-apartment-buildings-23433.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23433>
+- [Houses and Apartment Buildings in ZIP Code 23434 (Suffolk, VA)](houses-and-apartment-buildings-23434.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23434>
+- [Houses and Apartment Buildings in ZIP Code 23435 (Suffolk, VA)](houses-and-apartment-buildings-23435.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23435>
+- [Houses and Apartment Buildings in ZIP Code 23437 (Suffolk, VA)](houses-and-apartment-buildings-23437.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23437>
+- [Houses and Apartment Buildings in ZIP Code 23451 (Virginia Beach, VA)](houses-and-apartment-buildings-23451.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23451>
+- [Houses and Apartment Buildings in ZIP Code 23452 (Virginia Beach, VA)](houses-and-apartment-buildings-23452.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23452>
+- [Houses and Apartment Buildings in ZIP Code 23454 (Virginia Beach, VA)](houses-and-apartment-buildings-23454.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23454>
+- [Houses and Apartment Buildings in ZIP Code 23455 (Virginia Beach, VA)](houses-and-apartment-buildings-23455.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23455>
+- [Houses and Apartment Buildings in ZIP Code 23464 (Virginia Beach, VA)](houses-and-apartment-buildings-23464.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23464>
+- [Houses and Apartment Buildings in ZIP Code 23509 (Norfolk, VA)](houses-and-apartment-buildings-23509.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23509>
+- [Houses and Apartment Buildings in ZIP Code 23510 (Norfolk, VA)](houses-and-apartment-buildings-23510.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23510>
+- [Houses and Apartment Buildings in ZIP Code 23513 (Norfolk, VA)](houses-and-apartment-buildings-23513.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23513>
+- [Houses and Apartment Buildings in ZIP Code 23602 (Newport News, VA)](houses-and-apartment-buildings-23602.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23602>
+- [Houses and Apartment Buildings in ZIP Code 23608 (Newport News, VA)](houses-and-apartment-buildings-23608.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23608>
+- [Houses and Apartment Buildings in ZIP Code 23661 (Hampton, VA)](houses-and-apartment-buildings-23661.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23661>
+- [Houses and Apartment Buildings in ZIP Code 23662 (Poquoson, VA)](houses-and-apartment-buildings-23662.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23662>
+- [Houses and Apartment Buildings in ZIP Code 23663 (Hampton, VA)](houses-and-apartment-buildings-23663.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23663>
+- [Houses and Apartment Buildings in ZIP Code 23666 (Hampton, VA)](houses-and-apartment-buildings-23666.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23666>
+- [Houses and Apartment Buildings in ZIP Code 23669 (Hampton, VA)](houses-and-apartment-buildings-23669.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23669>
+- [Houses and Apartment Buildings in ZIP Code 23704 (Portsmouth, VA)](houses-and-apartment-buildings-23704.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23704>
+- [Houses and Apartment Buildings in ZIP Code 23707 (Portsmouth, VA)](houses-and-apartment-buildings-23707.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23707>
+- [Houses and Apartment Buildings in ZIP Code 23801 (Fort Lee, VA)](houses-and-apartment-buildings-23801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23801>
+- [Houses and Apartment Buildings in ZIP Code 23803 (Petersburg, VA)](houses-and-apartment-buildings-23803.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23803>
+- [Houses and Apartment Buildings in ZIP Code 23837 (Courtland, VA)](houses-and-apartment-buildings-23837.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23837>
+- [Houses and Apartment Buildings in ZIP Code 23838 (Chesterfield, VA)](houses-and-apartment-buildings-23838.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23838>
+- [Houses and Apartment Buildings in ZIP Code 23840 (Dewitt, VA)](houses-and-apartment-buildings-23840.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23840>
+- [Houses and Apartment Buildings in ZIP Code 23872 (Mc Kenney, VA)](houses-and-apartment-buildings-23872.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23872>
+- [Houses and Apartment Buildings in ZIP Code 23875 (Prince George, VA)](houses-and-apartment-buildings-23875.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23875>
+- [Houses and Apartment Buildings in ZIP Code 23878 (Sedley, VA)](houses-and-apartment-buildings-23878.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23878>
+- [Houses and Apartment Buildings in ZIP Code 23917 (Boydton, VA)](houses-and-apartment-buildings-23917.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23917>
+- [Houses and Apartment Buildings in ZIP Code 23919 (Bracey, VA)](houses-and-apartment-buildings-23919.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23919>
+- [Houses and Apartment Buildings in ZIP Code 23920 (Brodnax, VA)](houses-and-apartment-buildings-23920.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23920>
+- [Houses and Apartment Buildings in ZIP Code 23947 (Keysville, VA)](houses-and-apartment-buildings-23947.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23947>
+- [Houses and Apartment Buildings in ZIP Code 23950 (La Crosse, VA)](houses-and-apartment-buildings-23950.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23950>
+- [Houses and Apartment Buildings in ZIP Code 23954 (Meherrin, VA)](houses-and-apartment-buildings-23954.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23954>
+- [Houses and Apartment Buildings in ZIP Code 24012 (Roanoke, VA)](houses-and-apartment-buildings-24012.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24012>
+- [Houses and Apartment Buildings in ZIP Code 24013 (Roanoke, VA)](houses-and-apartment-buildings-24013.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24013>
+- [Houses and Apartment Buildings in ZIP Code 24014 (Roanoke, VA)](houses-and-apartment-buildings-24014.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24014>
+- [Houses and Apartment Buildings in ZIP Code 24018 (Roanoke, VA)](houses-and-apartment-buildings-24018.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24018>
+- [Houses and Apartment Buildings in ZIP Code 24060 (Blacksburg, VA)](houses-and-apartment-buildings-24060.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24060>
+- [Houses and Apartment Buildings in ZIP Code 24066 (Buchanan, VA)](houses-and-apartment-buildings-24066.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24066>
+- [Houses and Apartment Buildings in ZIP Code 24067 (Callaway, VA)](houses-and-apartment-buildings-24067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24067>
+- [Houses and Apartment Buildings in ZIP Code 24069 (Cascade, VA)](houses-and-apartment-buildings-24069.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24069>
+- [Houses and Apartment Buildings in ZIP Code 24088 (Ferrum, VA)](houses-and-apartment-buildings-24088.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24088>
+- [Houses and Apartment Buildings in ZIP Code 24089 (Fieldale, VA)](houses-and-apartment-buildings-24089.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24089>
+- [Houses and Apartment Buildings in ZIP Code 24090 (Fincastle, VA)](houses-and-apartment-buildings-24090.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24090>
+- [Houses and Apartment Buildings in ZIP Code 24122 (Montvale, VA)](houses-and-apartment-buildings-24122.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24122>
+- [Houses and Apartment Buildings in ZIP Code 24124 (Narrows, VA)](houses-and-apartment-buildings-24124.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24124>
+- [Houses and Apartment Buildings in ZIP Code 24127 (New Castle, VA)](houses-and-apartment-buildings-24127.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24127>
+- [Houses and Apartment Buildings in ZIP Code 24149 (Riner, VA)](houses-and-apartment-buildings-24149.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24149>
+- [Houses and Apartment Buildings in ZIP Code 24151 (Rocky Mount, VA)](houses-and-apartment-buildings-24151.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24151>
+- [Houses and Apartment Buildings in ZIP Code 24162 (Shawsville, VA)](houses-and-apartment-buildings-24162.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24162>
+- [Houses and Apartment Buildings in ZIP Code 24202 (Bristol, VA)](houses-and-apartment-buildings-24202.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24202>
+- [Houses and Apartment Buildings in ZIP Code 24210 (Abingdon, VA)](houses-and-apartment-buildings-24210.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24210>
+- [Houses and Apartment Buildings in ZIP Code 24211 (Abingdon, VA)](houses-and-apartment-buildings-24211.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24211>
+- [Houses and Apartment Buildings in ZIP Code 24243 (Dryden, VA)](houses-and-apartment-buildings-24243.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24243>
+- [Houses and Apartment Buildings in ZIP Code 24244 (Duffield, VA)](houses-and-apartment-buildings-24244.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24244>
+- [Houses and Apartment Buildings in ZIP Code 24245 (Dungannon, VA)](houses-and-apartment-buildings-24245.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24245>
+- [Houses and Apartment Buildings in ZIP Code 24273 (Norton, VA)](houses-and-apartment-buildings-24273.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24273>
+- [Houses and Apartment Buildings in ZIP Code 24277 (Pennington Gap, VA)](houses-and-apartment-buildings-24277.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24277>
+- [Houses and Apartment Buildings in ZIP Code 24279 (Pound, VA)](houses-and-apartment-buildings-24279.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24279>
+- [Houses and Apartment Buildings in ZIP Code 24317 (Cana, VA)](houses-and-apartment-buildings-24317.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24317>
+- [Houses and Apartment Buildings in ZIP Code 24319 (Chilhowie, VA)](houses-and-apartment-buildings-24319.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24319>
+- [Houses and Apartment Buildings in ZIP Code 24324 (Draper, VA)](houses-and-apartment-buildings-24324.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24324>
+- [Houses and Apartment Buildings in ZIP Code 24350 (Ivanhoe, VA)](houses-and-apartment-buildings-24350.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24350>
+- [Houses and Apartment Buildings in ZIP Code 24352 (Laurel Fork, VA)](houses-and-apartment-buildings-24352.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24352>
+- [Houses and Apartment Buildings in ZIP Code 24354 (Marion, VA)](houses-and-apartment-buildings-24354.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24354>
+- [Houses and Apartment Buildings in ZIP Code 24382 (Wytheville, VA)](houses-and-apartment-buildings-24382.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24382>
+- [Houses and Apartment Buildings in ZIP Code 24416 (Buena Vista, VA)](houses-and-apartment-buildings-24416.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24416>
+- [Houses and Apartment Buildings in ZIP Code 24421 (Churchville, VA)](houses-and-apartment-buildings-24421.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24421>
+- [Houses and Apartment Buildings in ZIP Code 24445 (Hot Springs, VA)](houses-and-apartment-buildings-24445.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24445>
+- [Houses and Apartment Buildings in ZIP Code 24450 (Lexington, VA)](houses-and-apartment-buildings-24450.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24450>
+- [Houses and Apartment Buildings in ZIP Code 24460 (Millboro, VA)](houses-and-apartment-buildings-24460.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24460>
+- [Houses and Apartment Buildings in ZIP Code 24486 (Weyers Cave, VA)](houses-and-apartment-buildings-24486.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24486>
+- [Houses and Apartment Buildings in ZIP Code 24501 (Lynchburg, VA)](houses-and-apartment-buildings-24501.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24501>
+- [Houses and Apartment Buildings in ZIP Code 24502 (Lynchburg, VA)](houses-and-apartment-buildings-24502.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24502>
+- [Houses and Apartment Buildings in ZIP Code 24503 (Lynchburg, VA)](houses-and-apartment-buildings-24503.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24503>
+- [Houses and Apartment Buildings in ZIP Code 24529 (Buffalo Junction, VA)](houses-and-apartment-buildings-24529.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24529>
+- [Houses and Apartment Buildings in ZIP Code 24531 (Chatham, VA)](houses-and-apartment-buildings-24531.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24531>
+- [Houses and Apartment Buildings in ZIP Code 24534 (Clover, VA)](houses-and-apartment-buildings-24534.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24534>
+- [Houses and Apartment Buildings in ZIP Code 24556 (Goode, VA)](houses-and-apartment-buildings-24556.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24556>
+- [Houses and Apartment Buildings in ZIP Code 24557 (Gretna, VA)](houses-and-apartment-buildings-24557.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24557>
+- [Houses and Apartment Buildings in ZIP Code 24558 (Halifax, VA)](houses-and-apartment-buildings-24558.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24558>
+- [Houses and Apartment Buildings in ZIP Code 24588 (Rustburg, VA)](houses-and-apartment-buildings-24588.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24588>
+- [Houses and Apartment Buildings in ZIP Code 24589 (Scottsburg, VA)](houses-and-apartment-buildings-24589.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24589>
+- [Houses and Apartment Buildings in ZIP Code 24590 (Scottsville, VA)](houses-and-apartment-buildings-24590.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24590>
+- [Houses and Apartment Buildings in ZIP Code 24630 (North Tazewell, VA)](houses-and-apartment-buildings-24630.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24630>
+- [Houses and Apartment Buildings in ZIP Code 24631 (Oakwood, VA)](houses-and-apartment-buildings-24631.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24631>
+- [Houses and Apartment Buildings in ZIP Code 24637 (Pounding Mill, VA)](houses-and-apartment-buildings-24637.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24637>
+- [Houses and Apartment Buildings in ZIP Code 24701 (Bluefield, WV)](houses-and-apartment-buildings-24701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24701>
+- [Houses and Apartment Buildings in ZIP Code 24739 (Princeton, WV)](houses-and-apartment-buildings-24739.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24739>
+- [Houses and Apartment Buildings in ZIP Code 24740 (Princeton, WV)](houses-and-apartment-buildings-24740.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24740>
+- [Houses and Apartment Buildings in ZIP Code 24801 (Welch, WV)](houses-and-apartment-buildings-24801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24801>
+- [Houses and Apartment Buildings in ZIP Code 24817 (Bradshaw, WV)](houses-and-apartment-buildings-24817.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24817>
+- [Houses and Apartment Buildings in ZIP Code 24818 (Brenton, WV)](houses-and-apartment-buildings-24818.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24818>
+- [Houses and Apartment Buildings in ZIP Code 24901 (Lewisburg, WV)](houses-and-apartment-buildings-24901.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24901>
+- [Houses and Apartment Buildings in ZIP Code 24938 (Frankford, WV)](houses-and-apartment-buildings-24938.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24938>
+- [Houses and Apartment Buildings in ZIP Code 24941 (Gap Mills, WV)](houses-and-apartment-buildings-24941.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24941>
+- [Houses and Apartment Buildings in ZIP Code 24946 (Hillsboro, WV)](houses-and-apartment-buildings-24946.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/24946>
+- [Houses and Apartment Buildings in ZIP Code 25033 (Buffalo, WV)](houses-and-apartment-buildings-25033.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25033>
+- [Houses and Apartment Buildings in ZIP Code 25043 (Clay, WV)](houses-and-apartment-buildings-25043.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25043>
+- [Houses and Apartment Buildings in ZIP Code 25045 (Clendenin, WV)](houses-and-apartment-buildings-25045.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25045>
+- [Houses and Apartment Buildings in ZIP Code 25064 (Dunbar, WV)](houses-and-apartment-buildings-25064.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25064>
+- [Houses and Apartment Buildings in ZIP Code 25071 (Elkview, WV)](houses-and-apartment-buildings-25071.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25071>
+- [Houses and Apartment Buildings in ZIP Code 25159 (Poca, WV)](houses-and-apartment-buildings-25159.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25159>
+- [Houses and Apartment Buildings in ZIP Code 25168 (Red House, WV)](houses-and-apartment-buildings-25168.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25168>
+- [Houses and Apartment Buildings in ZIP Code 25177 (Saint Albans, WV)](houses-and-apartment-buildings-25177.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25177>
+- [Houses and Apartment Buildings in ZIP Code 25181 (Seth, WV)](houses-and-apartment-buildings-25181.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25181>
+- [Houses and Apartment Buildings in ZIP Code 25213 (Winfield, WV)](houses-and-apartment-buildings-25213.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25213>
+- [Houses and Apartment Buildings in ZIP Code 25270 (Reedy, WV)](houses-and-apartment-buildings-25270.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25270>
+- [Houses and Apartment Buildings in ZIP Code 25275 (Sandyville, WV)](houses-and-apartment-buildings-25275.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25275>
+- [Houses and Apartment Buildings in ZIP Code 25286 (Walton, WV)](houses-and-apartment-buildings-25286.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25286>
+- [Houses and Apartment Buildings in ZIP Code 25303 (South Charleston, WV)](houses-and-apartment-buildings-25303.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25303>
+- [Houses and Apartment Buildings in ZIP Code 25304 (Charleston, WV)](houses-and-apartment-buildings-25304.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25304>
+- [Houses and Apartment Buildings in ZIP Code 25306 (Charleston, WV)](houses-and-apartment-buildings-25306.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25306>
+- [Houses and Apartment Buildings in ZIP Code 25309 (South Charleston, WV)](houses-and-apartment-buildings-25309.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25309>
+- [Houses and Apartment Buildings in ZIP Code 25311 (Charleston, WV)](houses-and-apartment-buildings-25311.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25311>
+- [Houses and Apartment Buildings in ZIP Code 25312 (Charleston, WV)](houses-and-apartment-buildings-25312.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25312>
+- [Houses and Apartment Buildings in ZIP Code 25314 (Charleston, WV)](houses-and-apartment-buildings-25314.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25314>
+- [Houses and Apartment Buildings in ZIP Code 25401 (Martinsburg, WV)](houses-and-apartment-buildings-25401.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25401>
+- [Houses and Apartment Buildings in ZIP Code 25405 (Martinsburg, WV)](houses-and-apartment-buildings-25405.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25405>
+- [Houses and Apartment Buildings in ZIP Code 25411 (Berkeley Springs, WV)](houses-and-apartment-buildings-25411.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25411>
+- [Houses and Apartment Buildings in ZIP Code 25413 (Bunker Hill, WV)](houses-and-apartment-buildings-25413.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25413>
+- [Houses and Apartment Buildings in ZIP Code 25414 (Charles Town, WV)](houses-and-apartment-buildings-25414.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25414>
+- [Houses and Apartment Buildings in ZIP Code 25419 (Falling Waters, WV)](houses-and-apartment-buildings-25419.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25419>
+- [Houses and Apartment Buildings in ZIP Code 25425 (Harpers Ferry, WV)](houses-and-apartment-buildings-25425.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25425>
+- [Houses and Apartment Buildings in ZIP Code 25430 (Kearneysville, WV)](houses-and-apartment-buildings-25430.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25430>
+- [Houses and Apartment Buildings in ZIP Code 25438 (Ranson, WV)](houses-and-apartment-buildings-25438.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25438>
+- [Houses and Apartment Buildings in ZIP Code 25501 (Alkol, WV)](houses-and-apartment-buildings-25501.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25501>
+- [Houses and Apartment Buildings in ZIP Code 25506 (Branchland, WV)](houses-and-apartment-buildings-25506.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25506>
+- [Houses and Apartment Buildings in ZIP Code 25507 (Ceredo, WV)](houses-and-apartment-buildings-25507.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25507>
+- [Houses and Apartment Buildings in ZIP Code 25508 (Chapmanville, WV)](houses-and-apartment-buildings-25508.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25508>
+- [Houses and Apartment Buildings in ZIP Code 25526 (Hurricane, WV)](houses-and-apartment-buildings-25526.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25526>
+- [Houses and Apartment Buildings in ZIP Code 25530 (Kenova, WV)](houses-and-apartment-buildings-25530.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25530>
+- [Houses and Apartment Buildings in ZIP Code 25537 (Lesage, WV)](houses-and-apartment-buildings-25537.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25537>
+- [Houses and Apartment Buildings in ZIP Code 25541 (Milton, WV)](houses-and-apartment-buildings-25541.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25541>
+- [Houses and Apartment Buildings in ZIP Code 25545 (Ona, WV)](houses-and-apartment-buildings-25545.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25545>
+- [Houses and Apartment Buildings in ZIP Code 25550 (Point Pleasant, WV)](houses-and-apartment-buildings-25550.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25550>
+- [Houses and Apartment Buildings in ZIP Code 25555 (Prichard, WV)](houses-and-apartment-buildings-25555.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25555>
+- [Houses and Apartment Buildings in ZIP Code 25560 (Scott Depot, WV)](houses-and-apartment-buildings-25560.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25560>
+- [Houses and Apartment Buildings in ZIP Code 25570 (Wayne, WV)](houses-and-apartment-buildings-25570.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25570>
+- [Houses and Apartment Buildings in ZIP Code 25652 (Whitman, WV)](houses-and-apartment-buildings-25652.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25652>
+- [Houses and Apartment Buildings in ZIP Code 25661 (Williamson, WV)](houses-and-apartment-buildings-25661.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25661>
+- [Houses and Apartment Buildings in ZIP Code 25670 (Delbarton, WV)](houses-and-apartment-buildings-25670.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25670>
+- [Houses and Apartment Buildings in ZIP Code 25702 (Huntington, WV)](houses-and-apartment-buildings-25702.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25702>
+- [Houses and Apartment Buildings in ZIP Code 25704 (Huntington, WV)](houses-and-apartment-buildings-25704.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25704>
+- [Houses and Apartment Buildings in ZIP Code 25827 (Crab Orchard, WV)](houses-and-apartment-buildings-25827.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25827>
+- [Houses and Apartment Buildings in ZIP Code 25831 (Danese, WV)](houses-and-apartment-buildings-25831.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25831>
+- [Houses and Apartment Buildings in ZIP Code 25832 (Daniels, WV)](houses-and-apartment-buildings-25832.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25832>
+- [Houses and Apartment Buildings in ZIP Code 25840 (Fayetteville, WV)](houses-and-apartment-buildings-25840.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25840>
+- [Houses and Apartment Buildings in ZIP Code 25880 (Mount Hope, WV)](houses-and-apartment-buildings-25880.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25880>
+- [Houses and Apartment Buildings in ZIP Code 25901 (Oak Hill, WV)](houses-and-apartment-buildings-25901.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25901>
+- [Houses and Apartment Buildings in ZIP Code 25962 (Rainelle, WV)](houses-and-apartment-buildings-25962.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25962>
+- [Houses and Apartment Buildings in ZIP Code 25969 (Jumping Branch, WV)](houses-and-apartment-buildings-25969.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25969>
+- [Houses and Apartment Buildings in ZIP Code 25971 (Lerona, WV)](houses-and-apartment-buildings-25971.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25971>
+- [Houses and Apartment Buildings in ZIP Code 26003 (Wheeling, WV)](houses-and-apartment-buildings-26003.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26003>
+- [Houses and Apartment Buildings in ZIP Code 26040 (Mcmechen, WV)](houses-and-apartment-buildings-26040.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26040>
+- [Houses and Apartment Buildings in ZIP Code 26041 (Moundsville, WV)](houses-and-apartment-buildings-26041.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26041>
+- [Houses and Apartment Buildings in ZIP Code 26047 (New Cumberland, WV)](houses-and-apartment-buildings-26047.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26047>
+- [Houses and Apartment Buildings in ZIP Code 26050 (Newell, WV)](houses-and-apartment-buildings-26050.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26050>
+- [Houses and Apartment Buildings in ZIP Code 26062 (Weirton, WV)](houses-and-apartment-buildings-26062.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26062>
+- [Houses and Apartment Buildings in ZIP Code 26101 (Parkersburg, WV)](houses-and-apartment-buildings-26101.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26101>
+- [Houses and Apartment Buildings in ZIP Code 26104 (Parkersburg, WV)](houses-and-apartment-buildings-26104.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26104>
+- [Houses and Apartment Buildings in ZIP Code 26150 (Mineral Wells, WV)](houses-and-apartment-buildings-26150.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26150>
+- [Houses and Apartment Buildings in ZIP Code 26159 (Paden City, WV)](houses-and-apartment-buildings-26159.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26159>
+- [Houses and Apartment Buildings in ZIP Code 26160 (Palestine, WV)](houses-and-apartment-buildings-26160.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26160>
+- [Houses and Apartment Buildings in ZIP Code 26164 (Ravenswood, WV)](houses-and-apartment-buildings-26164.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26164>
+- [Houses and Apartment Buildings in ZIP Code 26181 (Washington, WV)](houses-and-apartment-buildings-26181.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26181>
+- [Houses and Apartment Buildings in ZIP Code 26187 (Williamstown, WV)](houses-and-apartment-buildings-26187.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26187>
+- [Houses and Apartment Buildings in ZIP Code 26201 (Buckhannon, WV)](houses-and-apartment-buildings-26201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26201>
+- [Houses and Apartment Buildings in ZIP Code 26238 (Volga, WV)](houses-and-apartment-buildings-26238.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26238>
+- [Houses and Apartment Buildings in ZIP Code 26241 (Elkins, WV)](houses-and-apartment-buildings-26241.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26241>
+- [Houses and Apartment Buildings in ZIP Code 26250 (Belington, WV)](houses-and-apartment-buildings-26250.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26250>
+- [Houses and Apartment Buildings in ZIP Code 26253 (Beverly, WV)](houses-and-apartment-buildings-26253.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26253>
+- [Houses and Apartment Buildings in ZIP Code 26301 (Clarksburg, WV)](houses-and-apartment-buildings-26301.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26301>
+- [Houses and Apartment Buildings in ZIP Code 26362 (Harrisville, WV)](houses-and-apartment-buildings-26362.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26362>
+- [Houses and Apartment Buildings in ZIP Code 26374 (Independence, WV)](houses-and-apartment-buildings-26374.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26374>
+- [Houses and Apartment Buildings in ZIP Code 26378 (Jane Lew, WV)](houses-and-apartment-buildings-26378.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26378>
+- [Houses and Apartment Buildings in ZIP Code 26416 (Philippi, WV)](houses-and-apartment-buildings-26416.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26416>
+- [Houses and Apartment Buildings in ZIP Code 26426 (Salem, WV)](houses-and-apartment-buildings-26426.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26426>
+- [Houses and Apartment Buildings in ZIP Code 26501 (Morgantown, WV)](houses-and-apartment-buildings-26501.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26501>
+- [Houses and Apartment Buildings in ZIP Code 26505 (Morgantown, WV)](houses-and-apartment-buildings-26505.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26505>
+- [Houses and Apartment Buildings in ZIP Code 26508 (Morgantown, WV)](houses-and-apartment-buildings-26508.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26508>
+- [Houses and Apartment Buildings in ZIP Code 26525 (Bruceton Mills, WV)](houses-and-apartment-buildings-26525.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26525>
+- [Houses and Apartment Buildings in ZIP Code 26537 (Kingwood, WV)](houses-and-apartment-buildings-26537.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26537>
+- [Houses and Apartment Buildings in ZIP Code 26541 (Maidsville, WV)](houses-and-apartment-buildings-26541.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26541>
+- [Houses and Apartment Buildings in ZIP Code 26542 (Masontown, WV)](houses-and-apartment-buildings-26542.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26542>
+- [Houses and Apartment Buildings in ZIP Code 26554 (Fairmont, WV)](houses-and-apartment-buildings-26554.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26554>
+- [Houses and Apartment Buildings in ZIP Code 26610 (Birch River, WV)](houses-and-apartment-buildings-26610.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26610>
+- [Houses and Apartment Buildings in ZIP Code 26623 (Frametown, WV)](houses-and-apartment-buildings-26623.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26623>
+- [Houses and Apartment Buildings in ZIP Code 26624 (Gassaway, WV)](houses-and-apartment-buildings-26624.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26624>
+- [Houses and Apartment Buildings in ZIP Code 26651 (Summersville, WV)](houses-and-apartment-buildings-26651.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26651>
+- [Houses and Apartment Buildings in ZIP Code 26726 (Keyser, WV)](houses-and-apartment-buildings-26726.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26726>
+- [Houses and Apartment Buildings in ZIP Code 26757 (Romney, WV)](houses-and-apartment-buildings-26757.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26757>
+- [Houses and Apartment Buildings in ZIP Code 26763 (Springfield, WV)](houses-and-apartment-buildings-26763.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26763>
+- [Houses and Apartment Buildings in ZIP Code 26764 (Terra Alta, WV)](houses-and-apartment-buildings-26764.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26764>
+- [Houses and Apartment Buildings in ZIP Code 26801 (Baker, WV)](houses-and-apartment-buildings-26801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26801>
+- [Houses and Apartment Buildings in ZIP Code 26866 (Upper Tract, WV)](houses-and-apartment-buildings-26866.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26866>
+- [Houses and Apartment Buildings in ZIP Code 27006 (Advance, NC)](houses-and-apartment-buildings-27006.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27006>
+- [Houses and Apartment Buildings in ZIP Code 27007 (Ararat, NC)](houses-and-apartment-buildings-27007.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27007>
+- [Houses and Apartment Buildings in ZIP Code 27021 (King, NC)](houses-and-apartment-buildings-27021.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27021>
+- [Houses and Apartment Buildings in ZIP Code 27022 (Lawsonville, NC)](houses-and-apartment-buildings-27022.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27022>
+- [Houses and Apartment Buildings in ZIP Code 27023 (Lewisville, NC)](houses-and-apartment-buildings-27023.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27023>
+- [Houses and Apartment Buildings in ZIP Code 27046 (Sandy Ridge, NC)](houses-and-apartment-buildings-27046.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27046>
+- [Houses and Apartment Buildings in ZIP Code 27048 (Stoneville, NC)](houses-and-apartment-buildings-27048.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27048>
+- [Houses and Apartment Buildings in ZIP Code 27050 (Tobaccoville, NC)](houses-and-apartment-buildings-27050.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27050>
+- [Houses and Apartment Buildings in ZIP Code 27105 (Winston-Salem, NC)](houses-and-apartment-buildings-27105.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27105>
+- [Houses and Apartment Buildings in ZIP Code 27205 (Asheboro, NC)](houses-and-apartment-buildings-27205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27205>
