@@ -40021,3 +40021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Homeowner Cost Burden in Port Carbon, PA: 18.2% Spend 30% or More](homeowner-cost-burden-port-carbon-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-carbon-pa>
 - [Homeowner Cost Burden in Port Chester, NY: 49.4% Spend 30% or More](homeowner-cost-burden-port-chester-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-chester-ny>
 - [Homeowner Cost Burden in Port Clinton, OH: 12.4% Spend 30% or More](homeowner-cost-burden-port-clinton-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-clinton-oh>
+- [Homeowner Cost Burden in Port Ewen, NY: 30.4% Spend 30% or More](homeowner-cost-burden-port-ewen-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-ewen-ny>
+- [Homeowner Cost Burden in Port Hadlock-Irondale, WA: 25.1% Spend 30% or More](homeowner-cost-burden-port-hadlock-irondale-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-hadlock-irondale-wa>
+- [Homeowner Cost Burden in Port Huron, MI: 20.2% Spend 30% or More](homeowner-cost-burden-port-huron-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-huron-mi>
+- [Homeowner Cost Burden in Port Isabel, TX: 27.0% Spend 30% or More](homeowner-cost-burden-port-isabel-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-isabel-tx>
+- [Homeowner Cost Burden in Port Jefferson Station, NY: 37.2% Spend 30% or More](homeowner-cost-burden-port-jefferson-station-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-jefferson-station-ny>
+- [Homeowner Cost Burden in Port Lavaca, TX: 12.9% Spend 30% or More](homeowner-cost-burden-port-lavaca-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-lavaca-tx>
+- [Homeowner Cost Burden in Port Ludlow, WA: 29.5% Spend 30% or More](homeowner-cost-burden-port-ludlow-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-ludlow-wa>
+- [Homeowner Cost Burden in Port Monmouth, NJ: 30.2% Spend 30% or More](homeowner-cost-burden-port-monmouth-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-monmouth-nj>
+- [Homeowner Cost Burden in Port Orchard, WA: 31.7% Spend 30% or More](homeowner-cost-burden-port-orchard-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-orchard-wa>
+- [Homeowner Cost Burden in Port Reading, NJ: 25.1% Spend 30% or More](homeowner-cost-burden-port-reading-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-reading-nj>
+- [Homeowner Cost Burden in Port Salerno, FL: 31.1% Spend 30% or More](homeowner-cost-burden-port-salerno-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-salerno-fl>
+- [Homeowner Cost Burden in Port St. John, FL: 22.6% Spend 30% or More](homeowner-cost-burden-port-st-john-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-st-john-fl>
+- [Homeowner Cost Burden in Port St. Lucie, FL: 30.9% Spend 30% or More](homeowner-cost-burden-port-st-lucie-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-st-lucie-fl>
+- [Homeowner Cost Burden in Port Townsend, WA: 35.2% Spend 30% or More](homeowner-cost-burden-port-townsend-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-townsend-wa>
+- [Homeowner Cost Burden in Port Washington North, NY: 32.2% Spend 30% or More](homeowner-cost-burden-port-washington-north-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-washington-north-ny>
+- [Homeowner Cost Burden in Port Washington, NY: 31.2% Spend 30% or More](homeowner-cost-burden-port-washington-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-washington-ny>
+- [Homeowner Cost Burden in Port Washington, WI: 13.7% Spend 30% or More](homeowner-cost-burden-port-washington-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/port-washington-wi>
+- [Homeowner Cost Burden in Portage County, OH: 16.3% Spend 30% or More](homeowner-cost-burden-portage-county-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portage-county-oh>
+- [Homeowner Cost Burden in Portage County, WI: 14.5% Spend 30% or More](homeowner-cost-burden-portage-county-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portage-county-wi>
+- [Homeowner Cost Burden in Portage, IN: 20.9% Spend 30% or More](homeowner-cost-burden-portage-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portage-in>
+- [Homeowner Cost Burden in Portage Lakes, OH: 20.2% Spend 30% or More](homeowner-cost-burden-portage-lakes-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portage-lakes-oh>
+- [Homeowner Cost Burden in Portage, MI: 16.4% Spend 30% or More](homeowner-cost-burden-portage-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portage-mi>
+- [Homeowner Cost Burden in Portage, PA: 13.1% Spend 30% or More](homeowner-cost-burden-portage-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portage-pa>
+- [Homeowner Cost Burden in Portageville, MO: 20.5% Spend 30% or More](homeowner-cost-burden-portageville-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portageville-mo>
+- [Homeowner Cost Burden in Porter, IN: 33.8% Spend 30% or More](homeowner-cost-burden-porter-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/porter-in>
+- [Homeowner Cost Burden in Porterville, CA: 26.4% Spend 30% or More](homeowner-cost-burden-porterville-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/porterville-ca>
+- [Homeowner Cost Burden in Portland, CT: 25.7% Spend 30% or More](homeowner-cost-burden-portland-ct.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portland-ct>
+- [Homeowner Cost Burden in Portland, TN: 25.0% Spend 30% or More](homeowner-cost-burden-portland-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portland-tn>
+- [Homeowner Cost Burden in Portland, TX: 24.1% Spend 30% or More](homeowner-cost-burden-portland-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portland-tx>
+- [Homeowner Cost Burden in Portola, CA: 29.2% Spend 30% or More](homeowner-cost-burden-portola-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portola-ca>
+- [Homeowner Cost Burden in Portola Valley, CA: 27.6% Spend 30% or More](homeowner-cost-burden-portola-valley-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portola-valley-ca>
+- [Homeowner Cost Burden in Portsmouth city, VA: 34.6% Spend 30% or More](homeowner-cost-burden-portsmouth-city-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portsmouth-city-va>
+- [Homeowner Cost Burden in Portsmouth, NH: 28.4% Spend 30% or More](homeowner-cost-burden-portsmouth-nh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portsmouth-nh>
+- [Homeowner Cost Burden in Portsmouth, VA: 34.6% Spend 30% or More](homeowner-cost-burden-portsmouth-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portsmouth-va>
+- [Homeowner Cost Burden in Posen, IL: 28.9% Spend 30% or More](homeowner-cost-burden-posen-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/posen-il>
+- [Homeowner Cost Burden in Posey County, IN: 15.1% Spend 30% or More](homeowner-cost-burden-posey-county-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/posey-county-in>
+- [Homeowner Cost Burden in Post Falls, ID: 26.8% Spend 30% or More](homeowner-cost-burden-post-falls-id.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/post-falls-id>
+- [Homeowner Cost Burden in Post, TX: 11.7% Spend 30% or More](homeowner-cost-burden-post-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/post-tx>
+- [Homeowner Cost Burden in Poteau, OK: 24.8% Spend 30% or More](homeowner-cost-burden-poteau-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/poteau-ok>
+- [Homeowner Cost Burden in Potomac Heights, MD: 10.9% Spend 30% or More](homeowner-cost-burden-potomac-heights-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/potomac-heights-md>
+- [Homeowner Cost Burden in Potomac Park, CA: 37.7% Spend 30% or More](homeowner-cost-burden-potomac-park-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/potomac-park-ca>
+- [Homeowner Cost Burden in Potsdam, NY: 13.5% Spend 30% or More](homeowner-cost-burden-potsdam-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/potsdam-ny>
+- [Homeowner Cost Burden in Pottawatomie County, KS: 13.4% Spend 30% or More](homeowner-cost-burden-pottawatomie-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pottawatomie-county-ks>
+- [Homeowner Cost Burden in Pottawatomie County, OK: 16.6% Spend 30% or More](homeowner-cost-burden-pottawatomie-county-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pottawatomie-county-ok>
+- [Homeowner Cost Burden in Potter County, TX: 23.1% Spend 30% or More](homeowner-cost-burden-potter-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/potter-county-tx>
+- [Homeowner Cost Burden in Potterville, MI: 18.4% Spend 30% or More](homeowner-cost-burden-potterville-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/potterville-mi>
+- [Homeowner Cost Burden in Pottsboro, TX: 37.2% Spend 30% or More](homeowner-cost-burden-pottsboro-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pottsboro-tx>
+- [Homeowner Cost Burden in Pottstown, PA: 22.4% Spend 30% or More](homeowner-cost-burden-pottstown-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pottstown-pa>
+- [Homeowner Cost Burden in Pottsville, AR: 10.9% Spend 30% or More](homeowner-cost-burden-pottsville-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pottsville-ar>
+- [Homeowner Cost Burden in Pottsville, PA: 9.4% Spend 30% or More](homeowner-cost-burden-pottsville-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pottsville-pa>
+- [Homeowner Cost Burden in Poughkeepsie, NY: 32.2% Spend 30% or More](homeowner-cost-burden-poughkeepsie-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/poughkeepsie-ny>
+- [Homeowner Cost Burden in Poulsbo, WA: 24.9% Spend 30% or More](homeowner-cost-burden-poulsbo-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/poulsbo-wa>
+- [Homeowner Cost Burden in Powder River County, MT: 17.5% Spend 30% or More](homeowner-cost-burden-powder-river-county-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/powder-river-county-mt>
+- [Homeowner Cost Burden in Powder Springs, GA: 17.2% Spend 30% or More](homeowner-cost-burden-powder-springs-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/powder-springs-ga>
+- [Homeowner Cost Burden in Powdersville, SC: 12.7% Spend 30% or More](homeowner-cost-burden-powdersville-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/powdersville-sc>
+- [Homeowner Cost Burden in Powell County, MT: 12.7% Spend 30% or More](homeowner-cost-burden-powell-county-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/powell-county-mt>
+- [Homeowner Cost Burden in Powell, TN: 11.7% Spend 30% or More](homeowner-cost-burden-powell-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/powell-tn>
+- [Homeowner Cost Burden in Powells Crossroads, TN: 14.7% Spend 30% or More](homeowner-cost-burden-powells-crossroads-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/powells-crossroads-tn>
+- [Homeowner Cost Burden in Poweshiek County, IA: 20.8% Spend 30% or More](homeowner-cost-burden-poweshiek-county-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/poweshiek-county-ia>
+- [Homeowner Cost Burden in Powhatan County, VA: 17.2% Spend 30% or More](homeowner-cost-burden-powhatan-county-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/powhatan-county-va>
+- [Homeowner Cost Burden in Poynette, WI: 16.4% Spend 30% or More](homeowner-cost-burden-poynette-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/poynette-wi>
+- [Homeowner Cost Burden in Prague, OK: 11.6% Spend 30% or More](homeowner-cost-burden-prague-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prague-ok>
+- [Homeowner Cost Burden in Prairie City, IA: 10.4% Spend 30% or More](homeowner-cost-burden-prairie-city-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prairie-city-ia>
+- [Homeowner Cost Burden in Prairie County, AR: 14.0% Spend 30% or More](homeowner-cost-burden-prairie-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prairie-county-ar>
+- [Homeowner Cost Burden in Prairie du Chien, WI: 20.5% Spend 30% or More](homeowner-cost-burden-prairie-du-chien-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prairie-du-chien-wi>
+- [Homeowner Cost Burden in Prairie du Sac, WI: 14.0% Spend 30% or More](homeowner-cost-burden-prairie-du-sac-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prairie-du-sac-wi>
+- [Homeowner Cost Burden in Prairie Grove, AR: 25.9% Spend 30% or More](homeowner-cost-burden-prairie-grove-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prairie-grove-ar>
+- [Homeowner Cost Burden in Prairie Heights, WA: 19.7% Spend 30% or More](homeowner-cost-burden-prairie-heights-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prairie-heights-wa>
+- [Homeowner Cost Burden in Prairie Village, KS: 20.9% Spend 30% or More](homeowner-cost-burden-prairie-village-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prairie-village-ks>
+- [Homeowner Cost Burden in Pratt, KS: 19.0% Spend 30% or More](homeowner-cost-burden-pratt-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pratt-ks>
+- [Homeowner Cost Burden in Prattville, AL: 14.6% Spend 30% or More](homeowner-cost-burden-prattville-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prattville-al>
+- [Homeowner Cost Burden in Preakness, NJ: 33.4% Spend 30% or More](homeowner-cost-burden-preakness-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/preakness-nj>
+- [Homeowner Cost Burden in Prescott, AZ: 20.6% Spend 30% or More](homeowner-cost-burden-prescott-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prescott-az>
+- [Homeowner Cost Burden in Prescott Valley, AZ: 23.0% Spend 30% or More](homeowner-cost-burden-prescott-valley-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prescott-valley-az>
+- [Homeowner Cost Burden in Prescott, WI: 23.5% Spend 30% or More](homeowner-cost-burden-prescott-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prescott-wi>
+- [Homeowner Cost Burden in Presidential Lakes Estates, NJ](homeowner-cost-burden-presidential-lakes-estates-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/presidential-lakes-estates-nj>
+- [Homeowner Cost Burden in Presidio County, TX: 32.7% Spend 30% or More](homeowner-cost-burden-presidio-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/presidio-county-tx>
+- [Homeowner Cost Burden in Presidio, TX: 26.7% Spend 30% or More](homeowner-cost-burden-presidio-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/presidio-tx>
+- [Homeowner Cost Burden in Presque Isle County, MI: 16.9% Spend 30% or More](homeowner-cost-burden-presque-isle-county-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/presque-isle-county-mi>
+- [Homeowner Cost Burden in Presque Isle, ME: 19.9% Spend 30% or More](homeowner-cost-burden-presque-isle-me.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/presque-isle-me>
+- [Homeowner Cost Burden in Prestbury, IL: 18.4% Spend 30% or More](homeowner-cost-burden-prestbury-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prestbury-il>
+- [Homeowner Cost Burden in Preston County, WV: 16.0% Spend 30% or More](homeowner-cost-burden-preston-county-wv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/preston-county-wv>
+- [Homeowner Cost Burden in Preston Heights, IL: 27.7% Spend 30% or More](homeowner-cost-burden-preston-heights-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/preston-heights-il>
+- [Homeowner Cost Burden in Preston, ID: 28.3% Spend 30% or More](homeowner-cost-burden-preston-id.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/preston-id>
+- [Homeowner Cost Burden in Prestonsburg, KY: 41.0% Spend 30% or More](homeowner-cost-burden-prestonsburg-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prestonsburg-ky>
+- [Homeowner Cost Burden in Price, UT: 22.4% Spend 30% or More](homeowner-cost-burden-price-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/price-ut>
+- [Homeowner Cost Burden in Prichard, AL: 28.0% Spend 30% or More](homeowner-cost-burden-prichard-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prichard-al>
+- [Homeowner Cost Burden in Priest River, ID: 23.1% Spend 30% or More](homeowner-cost-burden-priest-river-id.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/priest-river-id>
+- [Homeowner Cost Burden in Primera, TX: 11.4% Spend 30% or More](homeowner-cost-burden-primera-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/primera-tx>
+- [Homeowner Cost Burden in Prince Frederick, MD: 19.4% Spend 30% or More](homeowner-cost-burden-prince-frederick-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prince-frederick-md>
+- [Homeowner Cost Burden in Prince of Wales-Hyder Census Area, AK](homeowner-cost-burden-prince-of-wales-hyder-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prince-of-wales-hyder-census-area-ak>
+- [Homeowner Cost Burden in Prince William County, VA: 22.3% Spend 30% or More](homeowner-cost-burden-prince-william-county-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prince-william-county-va>
+- [Homeowner Cost Burden in Prince's Lakes, IN: 16.4% Spend 30% or More](homeowner-cost-burden-princes-lakes-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/princes-lakes-in>
+- [Homeowner Cost Burden in Princeton, FL: 42.3% Spend 30% or More](homeowner-cost-burden-princeton-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/princeton-fl>
+- [Homeowner Cost Burden in Princeton, IL: 14.5% Spend 30% or More](homeowner-cost-burden-princeton-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/princeton-il>
+- [Homeowner Cost Burden in Princeton Junction, NJ: 13.4% Spend 30% or More](homeowner-cost-burden-princeton-junction-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/princeton-junction-nj>
+- [Homeowner Cost Burden in Princeton Meadows, NJ: 16.6% Spend 30% or More](homeowner-cost-burden-princeton-meadows-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/princeton-meadows-nj>
+- [Homeowner Cost Burden in Princeton, MN: 19.7% Spend 30% or More](homeowner-cost-burden-princeton-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/princeton-mn>
+- [Homeowner Cost Burden in Princeton, NJ: 23.9% Spend 30% or More](homeowner-cost-burden-princeton-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/princeton-nj>
+- [Homeowner Cost Burden in Princeton, WV: 7.9% Spend 30% or More](homeowner-cost-burden-princeton-wv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/princeton-wv>
+- [Homeowner Cost Burden in Princeville, IL: 10.2% Spend 30% or More](homeowner-cost-burden-princeville-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/princeville-il>
+- [Homeowner Cost Burden in Prineville Lake Acres, OR: 30.5% Spend 30% or More](homeowner-cost-burden-prineville-lake-acres-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prineville-lake-acres-or>
+- [Homeowner Cost Burden in Prineville, OR: 26.6% Spend 30% or More](homeowner-cost-burden-prineville-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prineville-or>
+- [Homeowner Cost Burden in Privateer, SC: 22.8% Spend 30% or More](homeowner-cost-burden-privateer-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/privateer-sc>
+- [Homeowner Cost Burden in Proctor, VT: 29.7% Spend 30% or More](homeowner-cost-burden-proctor-vt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/proctor-vt>
+- [Homeowner Cost Burden in Progreso, TX: 16.9% Spend 30% or More](homeowner-cost-burden-progreso-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/progreso-tx>
+- [Homeowner Cost Burden in Progress Village, FL: 25.0% Spend 30% or More](homeowner-cost-burden-progress-village-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/progress-village-fl>
+- [Homeowner Cost Burden in Prospect Heights, IL: 28.6% Spend 30% or More](homeowner-cost-burden-prospect-heights-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prospect-heights-il>
+- [Homeowner Cost Burden in Prospect Park, PA: 20.1% Spend 30% or More](homeowner-cost-burden-prospect-park-pa-4262792.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prospect-park-pa-4262792>
+- [Homeowner Cost Burden in Prosper, TX: 24.2% Spend 30% or More](homeowner-cost-burden-prosper-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prosper-tx>
+- [Homeowner Cost Burden in Prosser, WA: 21.5% Spend 30% or More](homeowner-cost-burden-prosser-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prosser-wa>
+- [Homeowner Cost Burden in Providence County, RI: 27.9% Spend 30% or More](homeowner-cost-burden-providence-county-ri.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/providence-county-ri>
+- [Homeowner Cost Burden in Providence, RI: 32.9% Spend 30% or More](homeowner-cost-burden-providence-ri.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/providence-ri>
+- [Homeowner Cost Burden in Providence, UT: 17.1% Spend 30% or More](homeowner-cost-burden-providence-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/providence-ut>
+- [Homeowner Cost Burden in Providence Village, TX: 21.3% Spend 30% or More](homeowner-cost-burden-providence-village-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/providence-village-tx>
+- [Homeowner Cost Burden in Prunedale, CA: 39.8% Spend 30% or More](homeowner-cost-burden-prunedale-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prunedale-ca>
+- [Homeowner Cost Burden in Pryor Creek, OK: 21.1% Spend 30% or More](homeowner-cost-burden-pryor-creek-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pryor-creek-ok>
+- [Homeowner Cost Burden in Pueblo, CO: 27.6% Spend 30% or More](homeowner-cost-burden-pueblo-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pueblo-co>
+- [Homeowner Cost Burden in Pueblo County, CO: 25.9% Spend 30% or More](homeowner-cost-burden-pueblo-county-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pueblo-county-co>
+- [Homeowner Cost Burden in Pueblo West, CO: 23.4% Spend 30% or More](homeowner-cost-burden-pueblo-west-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pueblo-west-co>
+- [Homeowner Cost Burden in Pukalani, HI: 26.9% Spend 30% or More](homeowner-cost-burden-pukalani-hi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pukalani-hi>
+- [Homeowner Cost Burden in Pulaski County, AR: 18.3% Spend 30% or More](homeowner-cost-burden-pulaski-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pulaski-county-ar>
+- [Homeowner Cost Burden in Pulaski County, IN: 19.5% Spend 30% or More](homeowner-cost-burden-pulaski-county-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pulaski-county-in>
+- [Homeowner Cost Burden in Pulaski County, KY: 16.8% Spend 30% or More](homeowner-cost-burden-pulaski-county-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pulaski-county-ky>
+- [Homeowner Cost Burden in Pulaski, TN: 14.5% Spend 30% or More](homeowner-cost-burden-pulaski-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pulaski-tn>
+- [Homeowner Cost Burden in Pullman, WA: 20.3% Spend 30% or More](homeowner-cost-burden-pullman-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pullman-wa>
+- [Homeowner Cost Burden in Pumpkin Center, NC: 27.7% Spend 30% or More](homeowner-cost-burden-pumpkin-center-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pumpkin-center-nc>
+- [Homeowner Cost Burden in Punta Gorda, FL: 26.1% Spend 30% or More](homeowner-cost-burden-punta-gorda-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/punta-gorda-fl>
+- [Homeowner Cost Burden in Punxsutawney, PA: 14.6% Spend 30% or More](homeowner-cost-burden-punxsutawney-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/punxsutawney-pa>
+- [Homeowner Cost Burden in Purcell, OK: 16.7% Spend 30% or More](homeowner-cost-burden-purcell-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/purcell-ok>
+- [Homeowner Cost Burden in Purcellville, VA: 18.5% Spend 30% or More](homeowner-cost-burden-purcellville-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/purcellville-va>
+- [Homeowner Cost Burden in Pushmataha County, OK: 18.3% Spend 30% or More](homeowner-cost-burden-pushmataha-county-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pushmataha-county-ok>
+- [Homeowner Cost Burden in Putnam County, FL: 20.8% Spend 30% or More](homeowner-cost-burden-putnam-county-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/putnam-county-fl>
+- [Homeowner Cost Burden in Putnam County, GA: 23.4% Spend 30% or More](homeowner-cost-burden-putnam-county-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/putnam-county-ga>
+- [Homeowner Cost Burden in Putnam County, IL: 12.4% Spend 30% or More](homeowner-cost-burden-putnam-county-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/putnam-county-il>
+- [Homeowner Cost Burden in Putnam County, IN: 14.5% Spend 30% or More](homeowner-cost-burden-putnam-county-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/putnam-county-in>
+- [Homeowner Cost Burden in Putnam County, MO: 19.6% Spend 30% or More](homeowner-cost-burden-putnam-county-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/putnam-county-mo>
+- [Homeowner Cost Burden in Putnam County, OH: 14.4% Spend 30% or More](homeowner-cost-burden-putnam-county-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/putnam-county-oh>
+- [Homeowner Cost Burden in Putnam County, TN: 17.4% Spend 30% or More](homeowner-cost-burden-putnam-county-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/putnam-county-tn>
+- [Homeowner Cost Burden in Putnam Lake, NY: 37.3% Spend 30% or More](homeowner-cost-burden-putnam-lake-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/putnam-lake-ny>
+- [Homeowner Cost Burden in Pymatuning Central, PA: 17.5% Spend 30% or More](homeowner-cost-burden-pymatuning-central-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pymatuning-central-pa>
+- [Homeowner Cost Burden in Quakertown, PA: 23.6% Spend 30% or More](homeowner-cost-burden-quakertown-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quakertown-pa>
+- [Homeowner Cost Burden in Quanah, TX: 18.1% Spend 30% or More](homeowner-cost-burden-quanah-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quanah-tx>
+- [Homeowner Cost Burden in Quarryville, PA: 16.7% Spend 30% or More](homeowner-cost-burden-quarryville-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quarryville-pa>
+- [Homeowner Cost Burden in Quartzsite, AZ: 25.4% Spend 30% or More](homeowner-cost-burden-quartzsite-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quartzsite-az>
+- [Homeowner Cost Burden in Quay County, NM: 25.1% Spend 30% or More](homeowner-cost-burden-quay-county-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quay-county-nm>
+- [Homeowner Cost Burden in Queen Anne, MD: 55.0% Spend 30% or More](homeowner-cost-burden-queen-anne-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/queen-anne-md>
+- [Homeowner Cost Burden in Queen Anne's County, MD: 25.9% Spend 30% or More](homeowner-cost-burden-queen-annes-county-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/queen-annes-county-md>
+- [Homeowner Cost Burden in Queen Creek, AZ: 19.4% Spend 30% or More](homeowner-cost-burden-queen-creek-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/queen-creek-az>
+- [Homeowner Cost Burden in Queens County, NY: 38.0% Spend 30% or More](homeowner-cost-burden-queens-county-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/queens-county-ny>
+- [Homeowner Cost Burden in Questa, NM: 16.1% Spend 30% or More](homeowner-cost-burden-questa-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/questa-nm>
+- [Homeowner Cost Burden in Quincy, IL: 15.4% Spend 30% or More](homeowner-cost-burden-quincy-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quincy-il>
+- [Homeowner Cost Burden in Quincy, MA: 29.6% Spend 30% or More](homeowner-cost-burden-quincy-ma.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quincy-ma>
+- [Homeowner Cost Burden in Quincy, WA: 21.2% Spend 30% or More](homeowner-cost-burden-quincy-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quincy-wa>
+- [Homeowner Cost Burden in Quitman County, MS: 24.2% Spend 30% or More](homeowner-cost-burden-quitman-county-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quitman-county-ms>
+- [Homeowner Cost Burden in Quitman, GA: 62.2% Spend 30% or More](homeowner-cost-burden-quitman-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quitman-ga>
+- [Homeowner Cost Burden in Quitman, MS: 23.7% Spend 30% or More](homeowner-cost-burden-quitman-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quitman-ms>
+- [Homeowner Cost Burden in Quitman, TX: 16.4% Spend 30% or More](homeowner-cost-burden-quitman-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/quitman-tx>
+- [Homeowner Cost Burden in Rabun County, GA: 22.2% Spend 30% or More](homeowner-cost-burden-rabun-county-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rabun-county-ga>
+- [Homeowner Cost Burden in Racine, WI: 26.4% Spend 30% or More](homeowner-cost-burden-racine-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/racine-wi>
+- [Homeowner Cost Burden in Radcliff, KY: 17.9% Spend 30% or More](homeowner-cost-burden-radcliff-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/radcliff-ky>
+- [Homeowner Cost Burden in Radford city, VA: 8.8% Spend 30% or More](homeowner-cost-burden-radford-city-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/radford-city-va>
+- [Homeowner Cost Burden in Radford, VA: 8.8% Spend 30% or More](homeowner-cost-burden-radford-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/radford-va>
+- [Homeowner Cost Burden in Radisson, NY: 20.4% Spend 30% or More](homeowner-cost-burden-radisson-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/radisson-ny>
+- [Homeowner Cost Burden in Radium Springs, NM: 26.4% Spend 30% or More](homeowner-cost-burden-radium-springs-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/radium-springs-nm>
+- [Homeowner Cost Burden in Rahway, NJ: 37.2% Spend 30% or More](homeowner-cost-burden-rahway-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rahway-nj>
+- [Homeowner Cost Burden in Rainbow, CA: 42.4% Spend 30% or More](homeowner-cost-burden-rainbow-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rainbow-ca>
+- [Homeowner Cost Burden in Rainbow Lakes Estates, FL: 25.6% Spend 30% or More](homeowner-cost-burden-rainbow-lakes-estates-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rainbow-lakes-estates-fl>
+- [Homeowner Cost Burden in Rainier, OR: 34.3% Spend 30% or More](homeowner-cost-burden-rainier-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rainier-or>
+- [Homeowner Cost Burden in Rainier, WA: 25.7% Spend 30% or More](homeowner-cost-burden-rainier-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rainier-wa>
+- [Homeowner Cost Burden in Rains County, TX: 23.8% Spend 30% or More](homeowner-cost-burden-rains-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rains-county-tx>
+- [Homeowner Cost Burden in Rainsville, AL: 17.9% Spend 30% or More](homeowner-cost-burden-rainsville-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rainsville-al>
+- [Homeowner Cost Burden in Raleigh Hills, OR: 20.9% Spend 30% or More](homeowner-cost-burden-raleigh-hills-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/raleigh-hills-or>
+- [Homeowner Cost Burden in Ralls County, MO: 16.7% Spend 30% or More](homeowner-cost-burden-ralls-county-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ralls-county-mo>
+- [Homeowner Cost Burden in Ralston, NE: 20.3% Spend 30% or More](homeowner-cost-burden-ralston-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ralston-ne>
+- [Homeowner Cost Burden in Ramblewood, NJ: 21.2% Spend 30% or More](homeowner-cost-burden-ramblewood-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ramblewood-nj>
+- [Homeowner Cost Burden in Ramsey, MN: 21.3% Spend 30% or More](homeowner-cost-burden-ramsey-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ramsey-mn>
+- [Homeowner Cost Burden in Ramsey, NJ: 25.7% Spend 30% or More](homeowner-cost-burden-ramsey-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ramsey-nj>
+- [Homeowner Cost Burden in Ranchettes, WY: 24.9% Spend 30% or More](homeowner-cost-burden-ranchettes-wy.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ranchettes-wy>
+- [Homeowner Cost Burden in Rancho Calaveras, CA: 41.6% Spend 30% or More](homeowner-cost-burden-rancho-calaveras-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rancho-calaveras-ca>
+- [Homeowner Cost Burden in Rancho Cucamonga, CA: 32.7% Spend 30% or More](homeowner-cost-burden-rancho-cucamonga-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rancho-cucamonga-ca>
+- [Homeowner Cost Burden in Rancho Mission Viejo, CA: 31.7% Spend 30% or More](homeowner-cost-burden-rancho-mission-viejo-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rancho-mission-viejo-ca>
+- [Homeowner Cost Burden in Rancho Murieta, CA: 24.2% Spend 30% or More](homeowner-cost-burden-rancho-murieta-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rancho-murieta-ca>
+- [Homeowner Cost Burden in Rancho Palos Verdes, CA: 32.7% Spend 30% or More](homeowner-cost-burden-rancho-palos-verdes-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rancho-palos-verdes-ca>
+- [Homeowner Cost Burden in Rancho Santa Fe, CA: 46.7% Spend 30% or More](homeowner-cost-burden-rancho-santa-fe-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rancho-santa-fe-ca>
+- [Homeowner Cost Burden in Rancho Santa Margarita, CA: 26.4% Spend 30% or More](homeowner-cost-burden-rancho-santa-margarita-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rancho-santa-margarita-ca>
+- [Homeowner Cost Burden in Ranchos de Taos, NM: 26.8% Spend 30% or More](homeowner-cost-burden-ranchos-de-taos-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ranchos-de-taos-nm>
+- [Homeowner Cost Burden in Randall County, TX: 19.3% Spend 30% or More](homeowner-cost-burden-randall-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/randall-county-tx>
+- [Homeowner Cost Burden in Randallstown, MD: 25.8% Spend 30% or More](homeowner-cost-burden-randallstown-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/randallstown-md>
+- [Homeowner Cost Burden in Randolph County, AL: 16.5% Spend 30% or More](homeowner-cost-burden-randolph-county-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/randolph-county-al>
+- [Homeowner Cost Burden in Randolph County, AR: 15.2% Spend 30% or More](homeowner-cost-burden-randolph-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/randolph-county-ar>
+- [Homeowner Cost Burden in Randolph County, IL: 12.8% Spend 30% or More](homeowner-cost-burden-randolph-county-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/randolph-county-il>
+- [Homeowner Cost Burden in Randolph County, IN: 11.9% Spend 30% or More](homeowner-cost-burden-randolph-county-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/randolph-county-in>
+- [Homeowner Cost Burden in Randolph, ME: 24.2% Spend 30% or More](homeowner-cost-burden-randolph-me.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/randolph-me>
+- [Homeowner Cost Burden in Randolph Town, MA: 32.0% Spend 30% or More](homeowner-cost-burden-randolph-town-ma.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/randolph-town-ma>
+- [Homeowner Cost Burden in Rangely, CO: 22.6% Spend 30% or More](homeowner-cost-burden-rangely-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rangely-co>
+- [Homeowner Cost Burden in Ranger, TX: 48.6% Spend 30% or More](homeowner-cost-burden-ranger-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ranger-tx>
+- [Homeowner Cost Burden in Rankin County, MS: 16.8% Spend 30% or More](homeowner-cost-burden-rankin-county-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rankin-county-ms>
+- [Homeowner Cost Burden in Ranlo, NC: 17.9% Spend 30% or More](homeowner-cost-burden-ranlo-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ranlo-nc>
+- [Homeowner Cost Burden in Ransom County, ND: 14.2% Spend 30% or More](homeowner-cost-burden-ransom-county-nd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ransom-county-nd>
+- [Homeowner Cost Burden in Ranson, WV: 21.9% Spend 30% or More](homeowner-cost-burden-ranson-wv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ranson-wv>
+- [Homeowner Cost Burden in Rapid City, MI: 16.0% Spend 30% or More](homeowner-cost-burden-rapid-city-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rapid-city-mi>
+- [Homeowner Cost Burden in Rapid City, SD: 22.5% Spend 30% or More](homeowner-cost-burden-rapid-city-sd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rapid-city-sd>
+- [Homeowner Cost Burden in Rapid Valley, SD: 20.2% Spend 30% or More](homeowner-cost-burden-rapid-valley-sd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rapid-valley-sd>
+- [Homeowner Cost Burden in Rapids, NY: 12.7% Spend 30% or More](homeowner-cost-burden-rapids-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rapids-ny>
+- [Homeowner Cost Burden in Rappahannock County, VA: 20.7% Spend 30% or More](homeowner-cost-burden-rappahannock-county-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rappahannock-county-va>
+- [Homeowner Cost Burden in Rathdrum, ID: 29.1% Spend 30% or More](homeowner-cost-burden-rathdrum-id.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rathdrum-id>
+- [Homeowner Cost Burden in Ravena, NY: 15.0% Spend 30% or More](homeowner-cost-burden-ravena-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ravena-ny>
+- [Homeowner Cost Burden in Ravenna, OH: 10.1% Spend 30% or More](homeowner-cost-burden-ravenna-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ravenna-oh>
+- [Homeowner Cost Burden in Ravenswood, WV: 25.4% Spend 30% or More](homeowner-cost-burden-ravenswood-wv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ravenswood-wv>
+- [Homeowner Cost Burden in Ravensworth, VA: 6.7% Spend 30% or More](homeowner-cost-burden-ravensworth-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ravensworth-va>
+- [Homeowner Cost Burden in Rawlins County, KS: 16.6% Spend 30% or More](homeowner-cost-burden-rawlins-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rawlins-county-ks>
+- [Homeowner Cost Burden in Rawlins, WY: 15.8% Spend 30% or More](homeowner-cost-burden-rawlins-wy.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rawlins-wy>
+- [Homeowner Cost Burden in Ray County, MO: 17.7% Spend 30% or More](homeowner-cost-burden-ray-county-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ray-county-mo>
+- [Homeowner Cost Burden in Raymond, NH: 30.8% Spend 30% or More](homeowner-cost-burden-raymond-nh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/raymond-nh>
+- [Homeowner Cost Burden in Raymondville, TX: 12.9% Spend 30% or More](homeowner-cost-burden-raymondville-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/raymondville-tx>
+- [Homeowner Cost Burden in Raynham Center, MA: 19.3% Spend 30% or More](homeowner-cost-burden-raynham-center-ma.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/raynham-center-ma>
+- [Homeowner Cost Burden in Raytown, MO: 17.6% Spend 30% or More](homeowner-cost-burden-raytown-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/raytown-mo>
+- [Homeowner Cost Burden in Reading, MA: 22.5% Spend 30% or More](homeowner-cost-burden-reading-ma.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reading-ma>
+- [Homeowner Cost Burden in Reading, OH: 18.5% Spend 30% or More](homeowner-cost-burden-reading-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reading-oh>
+- [Homeowner Cost Burden in Real County, TX: 9.8% Spend 30% or More](homeowner-cost-burden-real-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/real-county-tx>
+- [Homeowner Cost Burden in Rector, AR: 14.1% Spend 30% or More](homeowner-cost-burden-rector-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rector-ar>
+- [Homeowner Cost Burden in Red Bank, NJ: 31.9% Spend 30% or More](homeowner-cost-burden-red-bank-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-bank-nj>
+- [Homeowner Cost Burden in Red Bank, SC: 13.5% Spend 30% or More](homeowner-cost-burden-red-bank-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-bank-sc>
+- [Homeowner Cost Burden in Red Bank, TN: 15.1% Spend 30% or More](homeowner-cost-burden-red-bank-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-bank-tn>
+- [Homeowner Cost Burden in Red Bluff, CA: 24.9% Spend 30% or More](homeowner-cost-burden-red-bluff-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-bluff-ca>
+- [Homeowner Cost Burden in Red Bud, IL: 8.6% Spend 30% or More](homeowner-cost-burden-red-bud-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-bud-il>
+- [Homeowner Cost Burden in Red Hill, PA: 19.7% Spend 30% or More](homeowner-cost-burden-red-hill-pa-4263808.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-hill-pa-4263808>
+- [Homeowner Cost Burden in Red Hill, SC: 21.7% Spend 30% or More](homeowner-cost-burden-red-hill-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-hill-sc>
+- [Homeowner Cost Burden in Red Lake County, MN: 15.9% Spend 30% or More](homeowner-cost-burden-red-lake-county-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-lake-county-mn>
+- [Homeowner Cost Burden in Red Lion, PA: 17.7% Spend 30% or More](homeowner-cost-burden-red-lion-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-lion-pa>
+- [Homeowner Cost Burden in Red Lodge, MT: 20.9% Spend 30% or More](homeowner-cost-burden-red-lodge-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-lodge-mt>
+- [Homeowner Cost Burden in Red Oak, IA: 16.9% Spend 30% or More](homeowner-cost-burden-red-oak-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-oak-ia>
+- [Homeowner Cost Burden in Red Oak, NC: 11.0% Spend 30% or More](homeowner-cost-burden-red-oak-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-oak-nc>
+- [Homeowner Cost Burden in Red Oaks Mill, NY: 26.6% Spend 30% or More](homeowner-cost-burden-red-oaks-mill-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-oaks-mill-ny>
+- [Homeowner Cost Burden in Red River Parish, LA: 19.1% Spend 30% or More](homeowner-cost-burden-red-river-parish-la.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-river-parish-la>
+- [Homeowner Cost Burden in Red Rock CDP (Pinal County), AZ](homeowner-cost-burden-red-rock-cdp-pinal-county-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-rock-cdp-pinal-county-az>
+- [Homeowner Cost Burden in Red Willow County, NE: 12.4% Spend 30% or More](homeowner-cost-burden-red-willow-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-willow-county-ne>
+- [Homeowner Cost Burden in Red Wing, MN: 22.5% Spend 30% or More](homeowner-cost-burden-red-wing-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/red-wing-mn>
+- [Homeowner Cost Burden in Redfield, SD: 12.0% Spend 30% or More](homeowner-cost-burden-redfield-sd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/redfield-sd>
+- [Homeowner Cost Burden in Redland, MD: 23.2% Spend 30% or More](homeowner-cost-burden-redland-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/redland-md>
+- [Homeowner Cost Burden in Redlands, CA: 26.3% Spend 30% or More](homeowner-cost-burden-redlands-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/redlands-ca>
+- [Homeowner Cost Burden in Redlands, CO: 26.9% Spend 30% or More](homeowner-cost-burden-redlands-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/redlands-co>
+- [Homeowner Cost Burden in Redmond, WA: 18.6% Spend 30% or More](homeowner-cost-burden-redmond-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/redmond-wa>
+- [Homeowner Cost Burden in Redwood City, CA: 27.7% Spend 30% or More](homeowner-cost-burden-redwood-city-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/redwood-city-ca>
+- [Homeowner Cost Burden in Redwood County, MN: 18.2% Spend 30% or More](homeowner-cost-burden-redwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/redwood-county-mn>
+- [Homeowner Cost Burden in Redwood Falls, MN: 23.5% Spend 30% or More](homeowner-cost-burden-redwood-falls-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/redwood-falls-mn>
+- [Homeowner Cost Burden in Redwood, TX: 18.7% Spend 30% or More](homeowner-cost-burden-redwood-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/redwood-tx>
+- [Homeowner Cost Burden in Reed Creek, GA: 16.3% Spend 30% or More](homeowner-cost-burden-reed-creek-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reed-creek-ga>
+- [Homeowner Cost Burden in Reedsport, OR: 17.2% Spend 30% or More](homeowner-cost-burden-reedsport-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reedsport-or>
+- [Homeowner Cost Burden in Reedurban, OH: 20.4% Spend 30% or More](homeowner-cost-burden-reedurban-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reedurban-oh>
+- [Homeowner Cost Burden in Reeves County, TX: 19.7% Spend 30% or More](homeowner-cost-burden-reeves-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reeves-county-tx>
+- [Homeowner Cost Burden in Refugio County, TX: 19.3% Spend 30% or More](homeowner-cost-burden-refugio-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/refugio-county-tx>
+- [Homeowner Cost Burden in Refugio, TX: 15.2% Spend 30% or More](homeowner-cost-burden-refugio-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/refugio-tx>
+- [Homeowner Cost Burden in Regency at Monroe, NJ: 47.3% Spend 30% or More](homeowner-cost-burden-regency-at-monroe-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/regency-at-monroe-nj>
+- [Homeowner Cost Burden in Rehobeth, AL: 16.1% Spend 30% or More](homeowner-cost-burden-rehobeth-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rehobeth-al>
+- [Homeowner Cost Burden in Reidland, KY: 18.2% Spend 30% or More](homeowner-cost-burden-reidland-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reidland-ky>
+- [Homeowner Cost Burden in Reidsville, GA: 13.0% Spend 30% or More](homeowner-cost-burden-reidsville-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reidsville-ga>
+- [Homeowner Cost Burden in Reidville, SC: 17.4% Spend 30% or More](homeowner-cost-burden-reidville-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reidville-sc>
+- [Homeowner Cost Burden in Reinbeck, IA: 9.7% Spend 30% or More](homeowner-cost-burden-reinbeck-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reinbeck-ia>
+- [Homeowner Cost Burden in Reminderville, OH: 20.1% Spend 30% or More](homeowner-cost-burden-reminderville-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reminderville-oh>
+- [Homeowner Cost Burden in Remington, IN: 13.8% Spend 30% or More](homeowner-cost-burden-remington-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/remington-in>
+- [Homeowner Cost Burden in Remlap, AL: 11.1% Spend 30% or More](homeowner-cost-burden-remlap-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/remlap-al>
+- [Homeowner Cost Burden in Remsenburg-Speonk, NY: 26.9% Spend 30% or More](homeowner-cost-burden-remsenburg-speonk-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/remsenburg-speonk-ny>
+- [Homeowner Cost Burden in Rendon, TX: 16.6% Spend 30% or More](homeowner-cost-burden-rendon-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rendon-tx>
+- [Homeowner Cost Burden in Reno city (Parker and Tarrant Counties), TX](homeowner-cost-burden-reno-city-parker-and-tarrant-counties-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reno-city-parker-and-tarrant-counties-tx>
+- [Homeowner Cost Burden in Reno County, KS: 18.7% Spend 30% or More](homeowner-cost-burden-reno-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reno-county-ks>
+- [Homeowner Cost Burden in Reno, NV: 21.5% Spend 30% or More](homeowner-cost-burden-reno-nv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reno-nv>
+- [Homeowner Cost Burden in Renton, WA: 26.2% Spend 30% or More](homeowner-cost-burden-renton-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/renton-wa>
+- [Homeowner Cost Burden in Renville County, MN: 17.4% Spend 30% or More](homeowner-cost-burden-renville-county-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/renville-county-mn>
+- [Homeowner Cost Burden in Renville County, ND: 16.3% Spend 30% or More](homeowner-cost-burden-renville-county-nd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/renville-county-nd>
+- [Homeowner Cost Burden in Republic County, KS: 14.8% Spend 30% or More](homeowner-cost-burden-republic-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/republic-county-ks>
+- [Homeowner Cost Burden in Republic, MO: 14.9% Spend 30% or More](homeowner-cost-burden-republic-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/republic-mo>
+- [Homeowner Cost Burden in Reserve, LA: 24.8% Spend 30% or More](homeowner-cost-burden-reserve-la.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reserve-la>
+- [Homeowner Cost Burden in Reston, VA: 19.6% Spend 30% or More](homeowner-cost-burden-reston-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reston-va>
+- [Homeowner Cost Burden in Reynolds County, MO: 25.7% Spend 30% or More](homeowner-cost-burden-reynolds-county-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reynolds-county-mo>
+- [Homeowner Cost Burden in Reynoldsburg, OH: 21.0% Spend 30% or More](homeowner-cost-burden-reynoldsburg-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/reynoldsburg-oh>
+- [Homeowner Cost Burden in Rheems, PA: 15.9% Spend 30% or More](homeowner-cost-burden-rheems-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rheems-pa>
+- [Homeowner Cost Burden in Rhinebeck, NY: 40.3% Spend 30% or More](homeowner-cost-burden-rhinebeck-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rhinebeck-ny>
+- [Homeowner Cost Burden in Rhinelander, WI: 20.4% Spend 30% or More](homeowner-cost-burden-rhinelander-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rhinelander-wi>
+- [Homeowner Cost Burden in Rib Mountain, WI: 12.7% Spend 30% or More](homeowner-cost-burden-rib-mountain-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rib-mountain-wi>
+- [Homeowner Cost Burden in Rice County, MN: 23.5% Spend 30% or More](homeowner-cost-burden-rice-county-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rice-county-mn>
+- [Homeowner Cost Burden in Rice Lake, MN: 26.2% Spend 30% or More](homeowner-cost-burden-rice-lake-mn-2754060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rice-lake-mn-2754060>
+- [Homeowner Cost Burden in Rice Lake, WI: 18.2% Spend 30% or More](homeowner-cost-burden-rice-lake-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rice-lake-wi>
+- [Homeowner Cost Burden in Rich County, UT: 17.4% Spend 30% or More](homeowner-cost-burden-rich-county-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rich-county-ut>
+- [Homeowner Cost Burden in Richardson County, NE: 19.9% Spend 30% or More](homeowner-cost-burden-richardson-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richardson-county-ne>
+- [Homeowner Cost Burden in Richardson, TX: 19.3% Spend 30% or More](homeowner-cost-burden-richardson-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richardson-tx>
+- [Homeowner Cost Burden in Richboro, PA: 17.6% Spend 30% or More](homeowner-cost-burden-richboro-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richboro-pa>
+- [Homeowner Cost Burden in Richfield, MN: 24.2% Spend 30% or More](homeowner-cost-burden-richfield-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richfield-mn>
+- [Homeowner Cost Burden in Richfield, OH: 30.8% Spend 30% or More](homeowner-cost-burden-richfield-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richfield-oh>
+- [Homeowner Cost Burden in Richland Center, WI: 21.5% Spend 30% or More](homeowner-cost-burden-richland-center-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richland-center-wi>
+- [Homeowner Cost Burden in Richland County, IL: 12.4% Spend 30% or More](homeowner-cost-burden-richland-county-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richland-county-il>
+- [Homeowner Cost Burden in Richland County, MT: 23.1% Spend 30% or More](homeowner-cost-burden-richland-county-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richland-county-mt>
+- [Homeowner Cost Burden in Richland County, WI: 20.8% Spend 30% or More](homeowner-cost-burden-richland-county-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richland-county-wi>
+- [Homeowner Cost Burden in Richland, MS: 15.2% Spend 30% or More](homeowner-cost-burden-richland-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richland-ms>
+- [Homeowner Cost Burden in Richland Parish, LA: 18.0% Spend 30% or More](homeowner-cost-burden-richland-parish-la.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richland-parish-la>
+- [Homeowner Cost Burden in Richland, WA: 19.0% Spend 30% or More](homeowner-cost-burden-richland-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richland-wa>
+- [Homeowner Cost Burden in Richlands, NC: 20.4% Spend 30% or More](homeowner-cost-burden-richlands-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richlands-nc>
+- [Homeowner Cost Burden in Richlands, VA: 28.2% Spend 30% or More](homeowner-cost-burden-richlands-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richlands-va>
+- [Homeowner Cost Burden in Richmond, CA: 32.9% Spend 30% or More](homeowner-cost-burden-richmond-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-ca>
+- [Homeowner Cost Burden in Richmond city, VA: 26.2% Spend 30% or More](homeowner-cost-burden-richmond-city-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-city-va>
+- [Homeowner Cost Burden in Richmond County, NC: 23.8% Spend 30% or More](homeowner-cost-burden-richmond-county-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-county-nc>
+- [Homeowner Cost Burden in Richmond County, NY: 35.1% Spend 30% or More](homeowner-cost-burden-richmond-county-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-county-ny>
+- [Homeowner Cost Burden in Richmond Heights, FL: 35.1% Spend 30% or More](homeowner-cost-burden-richmond-heights-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-heights-fl>
+- [Homeowner Cost Burden in Richmond Heights, OH: 28.3% Spend 30% or More](homeowner-cost-burden-richmond-heights-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-heights-oh>
+- [Homeowner Cost Burden in Richmond, IL: 21.6% Spend 30% or More](homeowner-cost-burden-richmond-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-il>
+- [Homeowner Cost Burden in Richmond, IN: 21.5% Spend 30% or More](homeowner-cost-burden-richmond-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-in>
+- [Homeowner Cost Burden in Richmond, KY: 19.6% Spend 30% or More](homeowner-cost-burden-richmond-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-ky>
+- [Homeowner Cost Burden in Richmond, MI: 22.6% Spend 30% or More](homeowner-cost-burden-richmond-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-mi>
+- [Homeowner Cost Burden in Richmond, TX: 12.2% Spend 30% or More](homeowner-cost-burden-richmond-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-tx>
+- [Homeowner Cost Burden in Richmond, VA: 26.2% Spend 30% or More](homeowner-cost-burden-richmond-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-va>
+- [Homeowner Cost Burden in Richmond West, FL: 30.4% Spend 30% or More](homeowner-cost-burden-richmond-west-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richmond-west-fl>
+- [Homeowner Cost Burden in Richwood, NJ: 27.8% Spend 30% or More](homeowner-cost-burden-richwood-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richwood-nj>
+- [Homeowner Cost Burden in Richwood, OH: 16.3% Spend 30% or More](homeowner-cost-burden-richwood-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richwood-oh>
+- [Homeowner Cost Burden in Richwood, TX: 26.1% Spend 30% or More](homeowner-cost-burden-richwood-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/richwood-tx>
+- [Homeowner Cost Burden in Ridge Manor, FL: 23.2% Spend 30% or More](homeowner-cost-burden-ridge-manor-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridge-manor-fl>
+- [Homeowner Cost Burden in Ridge, NY: 38.3% Spend 30% or More](homeowner-cost-burden-ridge-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridge-ny>
+- [Homeowner Cost Burden in Ridgebury, CT: 29.9% Spend 30% or More](homeowner-cost-burden-ridgebury-ct.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridgebury-ct>
+- [Homeowner Cost Burden in Ridgecrest, FL: 49.1% Spend 30% or More](homeowner-cost-burden-ridgecrest-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridgecrest-fl>
+- [Homeowner Cost Burden in Ridgefield, CT: 25.2% Spend 30% or More](homeowner-cost-burden-ridgefield-ct.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridgefield-ct>
+- [Homeowner Cost Burden in Ridgefield, WA: 25.6% Spend 30% or More](homeowner-cost-burden-ridgefield-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridgefield-wa>
+- [Homeowner Cost Burden in Ridgeland, MS: 19.0% Spend 30% or More](homeowner-cost-burden-ridgeland-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridgeland-ms>
+- [Homeowner Cost Burden in Ridgemark, CA: 39.1% Spend 30% or More](homeowner-cost-burden-ridgemark-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridgemark-ca>
+- [Homeowner Cost Burden in Ridgetop, TN: 21.6% Spend 30% or More](homeowner-cost-burden-ridgetop-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridgetop-tn>
+- [Homeowner Cost Burden in Ridgewood, IL: 17.7% Spend 30% or More](homeowner-cost-burden-ridgewood-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridgewood-il>
+- [Homeowner Cost Burden in Ridgway, PA: 10.4% Spend 30% or More](homeowner-cost-burden-ridgway-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridgway-pa>
+- [Homeowner Cost Burden in Rifle, CO: 27.9% Spend 30% or More](homeowner-cost-burden-rifle-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rifle-co>
+- [Homeowner Cost Burden in Riley County, KS: 17.4% Spend 30% or More](homeowner-cost-burden-riley-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riley-county-ks>
+- [Homeowner Cost Burden in Rincon Valley, AZ: 22.0% Spend 30% or More](homeowner-cost-burden-rincon-valley-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rincon-valley-az>
+- [Homeowner Cost Burden in Ringgold County, IA: 20.5% Spend 30% or More](homeowner-cost-burden-ringgold-county-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ringgold-county-ia>
+- [Homeowner Cost Burden in Ringwood, NJ: 26.0% Spend 30% or More](homeowner-cost-burden-ringwood-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ringwood-nj>
+- [Homeowner Cost Burden in Rio Bravo, TX: 24.6% Spend 30% or More](homeowner-cost-burden-rio-bravo-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rio-bravo-tx>
+- [Homeowner Cost Burden in Rio Communities, NM: 29.8% Spend 30% or More](homeowner-cost-burden-rio-communities-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rio-communities-nm>
+- [Homeowner Cost Burden in Rio del Mar, CA: 37.9% Spend 30% or More](homeowner-cost-burden-rio-del-mar-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rio-del-mar-ca>
+- [Homeowner Cost Burden in Rio Grande City, TX: 25.0% Spend 30% or More](homeowner-cost-burden-rio-grande-city-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rio-grande-city-tx>
+- [Homeowner Cost Burden in Rio Grande County, CO: 26.8% Spend 30% or More](homeowner-cost-burden-rio-grande-county-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rio-grande-county-co>
+- [Homeowner Cost Burden in Rio Grande, NJ: 33.3% Spend 30% or More](homeowner-cost-burden-rio-grande-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rio-grande-nj>
+- [Homeowner Cost Burden in Rio Pinar, FL: 33.1% Spend 30% or More](homeowner-cost-burden-rio-pinar-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rio-pinar-fl>
+- [Homeowner Cost Burden in Rio Rancho, NM: 18.7% Spend 30% or More](homeowner-cost-burden-rio-rancho-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rio-rancho-nm>
+- [Homeowner Cost Burden in Rio Rico, AZ: 25.2% Spend 30% or More](homeowner-cost-burden-rio-rico-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rio-rico-az>
+- [Homeowner Cost Burden in Rio Vista, CA: 30.8% Spend 30% or More](homeowner-cost-burden-rio-vista-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rio-vista-ca>
+- [Homeowner Cost Burden in Ripley County, IN: 19.0% Spend 30% or More](homeowner-cost-burden-ripley-county-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ripley-county-in>
+- [Homeowner Cost Burden in Ripley County, MO: 21.2% Spend 30% or More](homeowner-cost-burden-ripley-county-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ripley-county-mo>
+- [Homeowner Cost Burden in Ripley, TN: 27.8% Spend 30% or More](homeowner-cost-burden-ripley-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ripley-tn>
+- [Homeowner Cost Burden in Ripon, WI: 11.4% Spend 30% or More](homeowner-cost-burden-ripon-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ripon-wi>
+- [Homeowner Cost Burden in Rising Sun, IN: 5.5% Spend 30% or More](homeowner-cost-burden-rising-sun-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rising-sun-in>
+- [Homeowner Cost Burden in Rising Sun-Lebanon, DE: 17.1% Spend 30% or More](homeowner-cost-burden-rising-sun-lebanon-de.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rising-sun-lebanon-de>
+- [Homeowner Cost Burden in Rising Sun, MD: 20.9% Spend 30% or More](homeowner-cost-burden-rising-sun-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rising-sun-md>
+- [Homeowner Cost Burden in Ritchie County, WV: 12.3% Spend 30% or More](homeowner-cost-burden-ritchie-county-wv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ritchie-county-wv>
+- [Homeowner Cost Burden in Ritzville, WA: 32.6% Spend 30% or More](homeowner-cost-burden-ritzville-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ritzville-wa>
+- [Homeowner Cost Burden in Riva, MD: 20.6% Spend 30% or More](homeowner-cost-burden-riva-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riva-md>
+- [Homeowner Cost Burden in River Bend, NC: 19.9% Spend 30% or More](homeowner-cost-burden-river-bend-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/river-bend-nc>
+- [Homeowner Cost Burden in River Forest, IL: 30.9% Spend 30% or More](homeowner-cost-burden-river-forest-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/river-forest-il>
+- [Homeowner Cost Burden in River Oaks, TX: 27.1% Spend 30% or More](homeowner-cost-burden-river-oaks-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/river-oaks-tx>
+- [Homeowner Cost Burden in River Park, FL: 22.4% Spend 30% or More](homeowner-cost-burden-river-park-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/river-park-fl>
+- [Homeowner Cost Burden in River Ridge, FL: 15.8% Spend 30% or More](homeowner-cost-burden-river-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/river-ridge-fl>
+- [Homeowner Cost Burden in River Road, OR: 20.5% Spend 30% or More](homeowner-cost-burden-river-road-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/river-road-or>
+- [Homeowner Cost Burden in River Rouge, MI: 21.5% Spend 30% or More](homeowner-cost-burden-river-rouge-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/river-rouge-mi>
+- [Homeowner Cost Burden in Riverbend, WA: 22.4% Spend 30% or More](homeowner-cost-burden-riverbend-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverbend-wa>
+- [Homeowner Cost Burden in Riverdale, NJ: 23.2% Spend 30% or More](homeowner-cost-burden-riverdale-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverdale-nj>
+- [Homeowner Cost Burden in Riverhead, NY: 40.6% Spend 30% or More](homeowner-cost-burden-riverhead-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverhead-ny>
+- [Homeowner Cost Burden in Riverside, AL: 15.0% Spend 30% or More](homeowner-cost-burden-riverside-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverside-al>
+- [Homeowner Cost Burden in Riverside, CA: 30.7% Spend 30% or More](homeowner-cost-burden-riverside-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverside-ca>
+- [Homeowner Cost Burden in Riverside County, CA: 33.2% Spend 30% or More](homeowner-cost-burden-riverside-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverside-county-ca>
+- [Homeowner Cost Burden in Riverside, CT: 25.1% Spend 30% or More](homeowner-cost-burden-riverside-ct.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverside-ct>
+- [Homeowner Cost Burden in Riverside, IL: 29.0% Spend 30% or More](homeowner-cost-burden-riverside-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverside-il>
+- [Homeowner Cost Burden in Riverside, MO: 20.3% Spend 30% or More](homeowner-cost-burden-riverside-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverside-mo>
+- [Homeowner Cost Burden in Riverside, NY: 47.4% Spend 30% or More](homeowner-cost-burden-riverside-ny-3662066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverside-ny-3662066>
+- [Homeowner Cost Burden in Riverside, PA: 18.0% Spend 30% or More](homeowner-cost-burden-riverside-pa-4265112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverside-pa-4265112>
+- [Homeowner Cost Burden in Riverton, NJ: 21.6% Spend 30% or More](homeowner-cost-burden-riverton-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverton-nj>
+- [Homeowner Cost Burden in Riverton, UT: 21.7% Spend 30% or More](homeowner-cost-burden-riverton-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverton-ut>
+- [Homeowner Cost Burden in Riverton, WY: 23.5% Spend 30% or More](homeowner-cost-burden-riverton-wy.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverton-wy>
+- [Homeowner Cost Burden in Riverview, DE: 31.7% Spend 30% or More](homeowner-cost-burden-riverview-de.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverview-de>
+- [Homeowner Cost Burden in Riverview Park, PA: 20.7% Spend 30% or More](homeowner-cost-burden-riverview-park-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverview-park-pa>
+- [Homeowner Cost Burden in Riverwoods, IL: 21.0% Spend 30% or More](homeowner-cost-burden-riverwoods-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riverwoods-il>
+- [Homeowner Cost Burden in Riviera Beach, FL: 36.4% Spend 30% or More](homeowner-cost-burden-riviera-beach-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/riviera-beach-fl>
+- [Homeowner Cost Burden in Roaming Shores, OH: 21.6% Spend 30% or More](homeowner-cost-burden-roaming-shores-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roaming-shores-oh>
+- [Homeowner Cost Burden in Roane County, TN: 16.7% Spend 30% or More](homeowner-cost-burden-roane-county-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roane-county-tn>
+- [Homeowner Cost Burden in Roane County, WV: 14.5% Spend 30% or More](homeowner-cost-burden-roane-county-wv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roane-county-wv>
+- [Homeowner Cost Burden in Roanoke, AL: 14.8% Spend 30% or More](homeowner-cost-burden-roanoke-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roanoke-al>
+- [Homeowner Cost Burden in Roanoke, IN: 17.1% Spend 30% or More](homeowner-cost-burden-roanoke-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roanoke-in>
+- [Homeowner Cost Burden in Roanoke, TX: 18.6% Spend 30% or More](homeowner-cost-burden-roanoke-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roanoke-tx>
+- [Homeowner Cost Burden in Roanoke, VA: 23.7% Spend 30% or More](homeowner-cost-burden-roanoke-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roanoke-va>
+- [Homeowner Cost Burden in Robbinsdale, MN: 17.5% Spend 30% or More](homeowner-cost-burden-robbinsdale-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/robbinsdale-mn>
+- [Homeowner Cost Burden in Robbinsville Center, NJ: 36.7% Spend 30% or More](homeowner-cost-burden-robbinsville-center-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/robbinsville-center-nj>
+- [Homeowner Cost Burden in Roberts County, SD: 12.5% Spend 30% or More](homeowner-cost-burden-roberts-county-sd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roberts-county-sd>
+- [Homeowner Cost Burden in Robertsdale, AL: 17.9% Spend 30% or More](homeowner-cost-burden-robertsdale-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/robertsdale-al>
+- [Homeowner Cost Burden in Robertson County, KY: 30.0% Spend 30% or More](homeowner-cost-burden-robertson-county-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/robertson-county-ky>
+- [Homeowner Cost Burden in Robertson County, TN: 18.5% Spend 30% or More](homeowner-cost-burden-robertson-county-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/robertson-county-tn>
+- [Homeowner Cost Burden in Robertson County, TX: 11.2% Spend 30% or More](homeowner-cost-burden-robertson-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/robertson-county-tx>
+- [Homeowner Cost Burden in Robins, IA: 14.0% Spend 30% or More](homeowner-cost-burden-robins-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/robins-ia>
+- [Homeowner Cost Burden in Robinson, IL: 8.6% Spend 30% or More](homeowner-cost-burden-robinson-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/robinson-il>
+- [Homeowner Cost Burden in Robinson, TX: 17.7% Spend 30% or More](homeowner-cost-burden-robinson-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/robinson-tx>
+- [Homeowner Cost Burden in Robinwood, MD: 12.3% Spend 30% or More](homeowner-cost-burden-robinwood-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/robinwood-md>
+- [Homeowner Cost Burden in Rochester Hills, MI: 15.7% Spend 30% or More](homeowner-cost-burden-rochester-hills-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rochester-hills-mi>
+- [Homeowner Cost Burden in Rochester, IN: 12.9% Spend 30% or More](homeowner-cost-burden-rochester-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rochester-in>
+- [Homeowner Cost Burden in Rochester, MI: 10.4% Spend 30% or More](homeowner-cost-burden-rochester-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rochester-mi>
+- [Homeowner Cost Burden in Rochester, MN: 16.0% Spend 30% or More](homeowner-cost-burden-rochester-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rochester-mn>
+- [Homeowner Cost Burden in Rochester, NH: 29.6% Spend 30% or More](homeowner-cost-burden-rochester-nh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rochester-nh>
+- [Homeowner Cost Burden in Rochester, NY: 25.0% Spend 30% or More](homeowner-cost-burden-rochester-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rochester-ny>
+- [Homeowner Cost Burden in Rochester, WA: 23.9% Spend 30% or More](homeowner-cost-burden-rochester-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rochester-wa>
+- [Homeowner Cost Burden in Rock County, MN: 14.6% Spend 30% or More](homeowner-cost-burden-rock-county-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rock-county-mn>
+- [Homeowner Cost Burden in Rock Falls, IL: 18.3% Spend 30% or More](homeowner-cost-burden-rock-falls-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rock-falls-il>
+- [Homeowner Cost Burden in Rock Hill, MO: 30.7% Spend 30% or More](homeowner-cost-burden-rock-hill-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rock-hill-mo>
+- [Homeowner Cost Burden in Rock Hill, NY: 26.0% Spend 30% or More](homeowner-cost-burden-rock-hill-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rock-hill-ny>
+- [Homeowner Cost Burden in Rock Hill, SC: 21.3% Spend 30% or More](homeowner-cost-burden-rock-hill-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rock-hill-sc>
+- [Homeowner Cost Burden in Rock Rapids, IA: 14.8% Spend 30% or More](homeowner-cost-burden-rock-rapids-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rock-rapids-ia>
+- [Homeowner Cost Burden in Rockaway Beach, OR: 36.1% Spend 30% or More](homeowner-cost-burden-rockaway-beach-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockaway-beach-or>
+- [Homeowner Cost Burden in Rockaway, NJ: 22.0% Spend 30% or More](homeowner-cost-burden-rockaway-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockaway-nj>
+- [Homeowner Cost Burden in Rockbridge County, VA: 16.2% Spend 30% or More](homeowner-cost-burden-rockbridge-county-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockbridge-county-va>
+- [Homeowner Cost Burden in Rockcastle County, KY: 17.5% Spend 30% or More](homeowner-cost-burden-rockcastle-county-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockcastle-county-ky>
+- [Homeowner Cost Burden in Rockdale County, GA: 25.0% Spend 30% or More](homeowner-cost-burden-rockdale-county-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockdale-county-ga>
+- [Homeowner Cost Burden in Rockdale, TX: 24.6% Spend 30% or More](homeowner-cost-burden-rockdale-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockdale-tx>
+- [Homeowner Cost Burden in Rockford, IL: 19.4% Spend 30% or More](homeowner-cost-burden-rockford-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockford-il>
+- [Homeowner Cost Burden in Rockford, MI: 9.2% Spend 30% or More](homeowner-cost-burden-rockford-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockford-mi>
+- [Homeowner Cost Burden in Rockford, MN: 18.2% Spend 30% or More](homeowner-cost-burden-rockford-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockford-mn>
+- [Homeowner Cost Burden in Rockingham County, NC: 18.5% Spend 30% or More](homeowner-cost-burden-rockingham-county-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockingham-county-nc>
+- [Homeowner Cost Burden in Rockingham County, VA: 15.7% Spend 30% or More](homeowner-cost-burden-rockingham-county-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockingham-county-va>
+- [Homeowner Cost Burden in Rockland County, NY: 37.6% Spend 30% or More](homeowner-cost-burden-rockland-county-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockland-county-ny>
+- [Homeowner Cost Burden in Rockledge, PA: 28.5% Spend 30% or More](homeowner-cost-burden-rockledge-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockledge-pa>
+- [Homeowner Cost Burden in Rocklin, CA: 24.8% Spend 30% or More](homeowner-cost-burden-rocklin-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rocklin-ca>
+- [Homeowner Cost Burden in Rockmart, GA: 25.4% Spend 30% or More](homeowner-cost-burden-rockmart-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockmart-ga>
+- [Homeowner Cost Burden in Rockport, TX: 24.5% Spend 30% or More](homeowner-cost-burden-rockport-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockport-tx>
+- [Homeowner Cost Burden in Rockvale, TN: 36.0% Spend 30% or More](homeowner-cost-burden-rockvale-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockvale-tn>
+- [Homeowner Cost Burden in Rockville, CT: 22.5% Spend 30% or More](homeowner-cost-burden-rockville-ct.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockville-ct>
+- [Homeowner Cost Burden in Rockville, MD: 20.0% Spend 30% or More](homeowner-cost-burden-rockville-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockville-md>
+- [Homeowner Cost Burden in Rockville, MN: 17.0% Spend 30% or More](homeowner-cost-burden-rockville-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockville-mn>
+- [Homeowner Cost Burden in Rockwall County, TX: 21.4% Spend 30% or More](homeowner-cost-burden-rockwall-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockwall-county-tx>
+- [Homeowner Cost Burden in Rockwell City, IA: 10.9% Spend 30% or More](homeowner-cost-burden-rockwell-city-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockwell-city-ia>
+- [Homeowner Cost Burden in Rockwell, NC: 20.1% Spend 30% or More](homeowner-cost-burden-rockwell-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockwell-nc>
+- [Homeowner Cost Burden in Rockwell Place, TX: 18.9% Spend 30% or More](homeowner-cost-burden-rockwell-place-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockwell-place-tx>
+- [Homeowner Cost Burden in Rockwood, TN: 19.0% Spend 30% or More](homeowner-cost-burden-rockwood-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockwood-tn>
+- [Homeowner Cost Burden in Rockwood, VA: 18.5% Spend 30% or More](homeowner-cost-burden-rockwood-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rockwood-va>
+- [Homeowner Cost Burden in Rocky Mount, NC: 22.2% Spend 30% or More](homeowner-cost-burden-rocky-mount-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rocky-mount-nc>
+- [Homeowner Cost Burden in Rocky Mount, VA: 11.2% Spend 30% or More](homeowner-cost-burden-rocky-mount-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rocky-mount-va>
+- [Homeowner Cost Burden in Rocky Point, NY: 32.5% Spend 30% or More](homeowner-cost-burden-rocky-point-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rocky-point-ny>
+- [Homeowner Cost Burden in Rocky River, OH: 16.7% Spend 30% or More](homeowner-cost-burden-rocky-river-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rocky-river-oh>
+- [Homeowner Cost Burden in Roebuck, SC: 14.0% Spend 30% or More](homeowner-cost-burden-roebuck-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roebuck-sc>
+- [Homeowner Cost Burden in Roeland Park, KS: 23.6% Spend 30% or More](homeowner-cost-burden-roeland-park-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roeland-park-ks>
+- [Homeowner Cost Burden in Roessleville, NY: 16.8% Spend 30% or More](homeowner-cost-burden-roessleville-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roessleville-ny>
+- [Homeowner Cost Burden in Roger Mills County, OK: 15.7% Spend 30% or More](homeowner-cost-burden-roger-mills-county-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roger-mills-county-ok>
+- [Homeowner Cost Burden in Rogers City, MI: 16.3% Spend 30% or More](homeowner-cost-burden-rogers-city-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rogers-city-mi>
+- [Homeowner Cost Burden in Rogersville, MO: 16.2% Spend 30% or More](homeowner-cost-burden-rogersville-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rogersville-mo>
+- [Homeowner Cost Burden in Rogersville, TN: 25.3% Spend 30% or More](homeowner-cost-burden-rogersville-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rogersville-tn>
+- [Homeowner Cost Burden in Rohnert Park, CA: 32.5% Spend 30% or More](homeowner-cost-burden-rohnert-park-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rohnert-park-ca>
+- [Homeowner Cost Burden in Roland, OK: 12.1% Spend 30% or More](homeowner-cost-burden-roland-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roland-ok>
+- [Homeowner Cost Burden in Rolette County, ND: 15.4% Spend 30% or More](homeowner-cost-burden-rolette-county-nd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rolette-county-nd>
+- [Homeowner Cost Burden in Rolla, MO: 11.9% Spend 30% or More](homeowner-cost-burden-rolla-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rolla-mo>
+- [Homeowner Cost Burden in Rolling Hills Estates, CA: 36.5% Spend 30% or More](homeowner-cost-burden-rolling-hills-estates-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rolling-hills-estates-ca>
+- [Homeowner Cost Burden in Rolling Meadows, IL: 26.2% Spend 30% or More](homeowner-cost-burden-rolling-meadows-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rolling-meadows-il>
+- [Homeowner Cost Burden in Rollingwood, CA: 23.0% Spend 30% or More](homeowner-cost-burden-rollingwood-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rollingwood-ca>
+- [Homeowner Cost Burden in Roman Forest, TX: 17.8% Spend 30% or More](homeowner-cost-burden-roman-forest-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roman-forest-tx>
+- [Homeowner Cost Burden in Romancoke, MD: 26.4% Spend 30% or More](homeowner-cost-burden-romancoke-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/romancoke-md>
+- [Homeowner Cost Burden in Romeo, MI: 22.1% Spend 30% or More](homeowner-cost-burden-romeo-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/romeo-mi>
+- [Homeowner Cost Burden in Romeoville, IL: 20.8% Spend 30% or More](homeowner-cost-burden-romeoville-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/romeoville-il>
+- [Homeowner Cost Burden in Romulus, MI: 23.8% Spend 30% or More](homeowner-cost-burden-romulus-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/romulus-mi>
+- [Homeowner Cost Burden in Ronkonkoma, NY: 35.7% Spend 30% or More](homeowner-cost-burden-ronkonkoma-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ronkonkoma-ny>
+- [Homeowner Cost Burden in Rooks County, KS: 14.6% Spend 30% or More](homeowner-cost-burden-rooks-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rooks-county-ks>
+- [Homeowner Cost Burden in Roosevelt County, MT: 14.6% Spend 30% or More](homeowner-cost-burden-roosevelt-county-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roosevelt-county-mt>
+- [Homeowner Cost Burden in Roosevelt County, NM: 23.7% Spend 30% or More](homeowner-cost-burden-roosevelt-county-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roosevelt-county-nm>
+- [Homeowner Cost Burden in Roosevelt Park, MI: 19.2% Spend 30% or More](homeowner-cost-burden-roosevelt-park-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roosevelt-park-mi>
+- [Homeowner Cost Burden in Roosevelt, UT: 18.9% Spend 30% or More](homeowner-cost-burden-roosevelt-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roosevelt-ut>
+- [Homeowner Cost Burden in Rosamond, CA: 34.2% Spend 30% or More](homeowner-cost-burden-rosamond-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rosamond-ca>
+- [Homeowner Cost Burden in Rosaryville, MD: 26.8% Spend 30% or More](homeowner-cost-burden-rosaryville-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rosaryville-md>
+- [Homeowner Cost Burden in Roscoe, IL: 19.0% Spend 30% or More](homeowner-cost-burden-roscoe-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roscoe-il>
+- [Homeowner Cost Burden in Roscommon County, MI: 18.6% Spend 30% or More](homeowner-cost-burden-roscommon-county-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roscommon-county-mi>
+- [Homeowner Cost Burden in Rose Hill, KS: 9.5% Spend 30% or More](homeowner-cost-burden-rose-hill-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rose-hill-ks>
+- [Homeowner Cost Burden in Rose Hills, CA: 29.0% Spend 30% or More](homeowner-cost-burden-rose-hills-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rose-hills-ca>
+- [Homeowner Cost Burden in Rosebud County, MT: 24.7% Spend 30% or More](homeowner-cost-burden-rosebud-county-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rosebud-county-mt>
+- [Homeowner Cost Burden in Roseburg North, OR: 16.7% Spend 30% or More](homeowner-cost-burden-roseburg-north-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roseburg-north-or>
+- [Homeowner Cost Burden in Rosedale, CA: 27.4% Spend 30% or More](homeowner-cost-burden-rosedale-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rosedale-ca>
+- [Homeowner Cost Burden in Roseland, NJ: 25.4% Spend 30% or More](homeowner-cost-burden-roseland-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roseland-nj>
+- [Homeowner Cost Burden in Roselle, IL: 23.2% Spend 30% or More](homeowner-cost-burden-roselle-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roselle-il>
+- [Homeowner Cost Burden in Roselle, NJ: 31.7% Spend 30% or More](homeowner-cost-burden-roselle-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roselle-nj>
+- [Homeowner Cost Burden in Roselle Park, NJ: 30.8% Spend 30% or More](homeowner-cost-burden-roselle-park-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roselle-park-nj>
+- [Homeowner Cost Burden in Rosemont, CA: 27.5% Spend 30% or More](homeowner-cost-burden-rosemont-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rosemont-ca>
+- [Homeowner Cost Burden in Rosemont, PA: 23.6% Spend 30% or More](homeowner-cost-burden-rosemont-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rosemont-pa>
+- [Homeowner Cost Burden in Rosemount, MN: 15.4% Spend 30% or More](homeowner-cost-burden-rosemount-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rosemount-mn>
+- [Homeowner Cost Burden in Rosenberg, TX: 27.0% Spend 30% or More](homeowner-cost-burden-rosenberg-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rosenberg-tx>
+- [Homeowner Cost Burden in Roseville, CA: 26.9% Spend 30% or More](homeowner-cost-burden-roseville-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roseville-ca>
+- [Homeowner Cost Burden in Roseville, MI: 18.8% Spend 30% or More](homeowner-cost-burden-roseville-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roseville-mi>
+- [Homeowner Cost Burden in Roseville, MN: 17.0% Spend 30% or More](homeowner-cost-burden-roseville-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roseville-mn>
+- [Homeowner Cost Burden in Rosita, TX: 14.1% Spend 30% or More](homeowner-cost-burden-rosita-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rosita-tx>
+- [Homeowner Cost Burden in Roslyn, PA: 26.2% Spend 30% or More](homeowner-cost-burden-roslyn-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roslyn-pa>
+- [Homeowner Cost Burden in Ross, CA: 37.8% Spend 30% or More](homeowner-cost-burden-ross-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ross-ca>
+- [Homeowner Cost Burden in Ross County, OH: 17.0% Spend 30% or More](homeowner-cost-burden-ross-county-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ross-county-oh>
+- [Homeowner Cost Burden in Ross, IN: 19.7% Spend 30% or More](homeowner-cost-burden-ross-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ross-in>
+- [Homeowner Cost Burden in Rossford, OH: 14.1% Spend 30% or More](homeowner-cost-burden-rossford-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rossford-oh>
+- [Homeowner Cost Burden in Rossmoor, CA: 28.4% Spend 30% or More](homeowner-cost-burden-rossmoor-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rossmoor-ca>
+- [Homeowner Cost Burden in Rossville, MD: 29.1% Spend 30% or More](homeowner-cost-burden-rossville-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rossville-md>
+- [Homeowner Cost Burden in Roswell, GA: 17.1% Spend 30% or More](homeowner-cost-burden-roswell-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roswell-ga>
+- [Homeowner Cost Burden in Roswell, NM: 24.2% Spend 30% or More](homeowner-cost-burden-roswell-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roswell-nm>
+- [Homeowner Cost Burden in Rotonda, FL: 28.7% Spend 30% or More](homeowner-cost-burden-rotonda-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rotonda-fl>
+- [Homeowner Cost Burden in Round Lake Heights, IL: 27.3% Spend 30% or More](homeowner-cost-burden-round-lake-heights-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/round-lake-heights-il>
+- [Homeowner Cost Burden in Round Lake, IL: 23.6% Spend 30% or More](homeowner-cost-burden-round-lake-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/round-lake-il>
+- [Homeowner Cost Burden in Round Lake Park, IL: 24.1% Spend 30% or More](homeowner-cost-burden-round-lake-park-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/round-lake-park-il>
+- [Homeowner Cost Burden in Rouses Point, NY: 18.5% Spend 30% or More](homeowner-cost-burden-rouses-point-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rouses-point-ny>
+- [Homeowner Cost Burden in Routt County, CO: 30.0% Spend 30% or More](homeowner-cost-burden-routt-county-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/routt-county-co>
+- [Homeowner Cost Burden in Rowan County, KY: 22.8% Spend 30% or More](homeowner-cost-burden-rowan-county-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rowan-county-ky>
+- [Homeowner Cost Burden in Rowan County, NC: 20.3% Spend 30% or More](homeowner-cost-burden-rowan-county-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rowan-county-nc>
+- [Homeowner Cost Burden in Rowland Heights, CA: 40.3% Spend 30% or More](homeowner-cost-burden-rowland-heights-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rowland-heights-ca>
+- [Homeowner Cost Burden in Rowley, MA: 40.7% Spend 30% or More](homeowner-cost-burden-rowley-ma.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rowley-ma>
+- [Homeowner Cost Burden in Roxboro, NC: 18.9% Spend 30% or More](homeowner-cost-burden-roxboro-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roxboro-nc>
+- [Homeowner Cost Burden in Roy, UT: 22.3% Spend 30% or More](homeowner-cost-burden-roy-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/roy-ut>
+- [Homeowner Cost Burden in Royal Kunia, HI: 30.1% Spend 30% or More](homeowner-cost-burden-royal-kunia-hi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/royal-kunia-hi>
+- [Homeowner Cost Burden in Royal Oak, MI: 15.4% Spend 30% or More](homeowner-cost-burden-royal-oak-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/royal-oak-mi>
+- [Homeowner Cost Burden in Royal Pines, NC: 16.0% Spend 30% or More](homeowner-cost-burden-royal-pines-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/royal-pines-nc>
+- [Homeowner Cost Burden in Royersford, PA: 29.8% Spend 30% or More](homeowner-cost-burden-royersford-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/royersford-pa>
+- [Homeowner Cost Burden in Royse City, TX: 21.8% Spend 30% or More](homeowner-cost-burden-royse-city-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/royse-city-tx>
+- [Homeowner Cost Burden in Ruckersville, VA: 18.6% Spend 30% or More](homeowner-cost-burden-ruckersville-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ruckersville-va>
+- [Homeowner Cost Burden in Rugby, ND: 16.7% Spend 30% or More](homeowner-cost-burden-rugby-nd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rugby-nd>
+- [Homeowner Cost Burden in Ruidoso Downs, NM: 12.2% Spend 30% or More](homeowner-cost-burden-ruidoso-downs-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ruidoso-downs-nm>
+- [Homeowner Cost Burden in Runaway Bay, TX: 20.5% Spend 30% or More](homeowner-cost-burden-runaway-bay-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/runaway-bay-tx>
+- [Homeowner Cost Burden in Runnels County, TX: 14.9% Spend 30% or More](homeowner-cost-burden-runnels-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/runnels-county-tx>
+- [Homeowner Cost Burden in Rupert, ID: 27.9% Spend 30% or More](homeowner-cost-burden-rupert-id.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rupert-id>
+- [Homeowner Cost Burden in Rural Hall, NC: 22.7% Spend 30% or More](homeowner-cost-burden-rural-hall-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rural-hall-nc>
+- [Homeowner Cost Burden in Rural Hill, TN: 9.9% Spend 30% or More](homeowner-cost-burden-rural-hill-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rural-hill-tn>
+- [Homeowner Cost Burden in Rural Retreat, VA: 18.1% Spend 30% or More](homeowner-cost-burden-rural-retreat-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rural-retreat-va>
+- [Homeowner Cost Burden in Rushford, MN: 16.1% Spend 30% or More](homeowner-cost-burden-rushford-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rushford-mn>
+- [Homeowner Cost Burden in Rushville, IL: 14.8% Spend 30% or More](homeowner-cost-burden-rushville-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rushville-il>
+- [Homeowner Cost Burden in Rusk County, TX: 16.2% Spend 30% or More](homeowner-cost-burden-rusk-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rusk-county-tx>
+- [Homeowner Cost Burden in Rusk County, WI: 18.1% Spend 30% or More](homeowner-cost-burden-rusk-county-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rusk-county-wi>
+- [Homeowner Cost Burden in Rusk, TX: 20.0% Spend 30% or More](homeowner-cost-burden-rusk-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rusk-tx>
+- [Homeowner Cost Burden in Russell County, AL: 24.2% Spend 30% or More](homeowner-cost-burden-russell-county-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/russell-county-al>
+- [Homeowner Cost Burden in Russell County, KS: 28.0% Spend 30% or More](homeowner-cost-burden-russell-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/russell-county-ks>
+- [Homeowner Cost Burden in Russell County, KY: 17.5% Spend 30% or More](homeowner-cost-burden-russell-county-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/russell-county-ky>
+- [Homeowner Cost Burden in Russell County, VA: 14.1% Spend 30% or More](homeowner-cost-burden-russell-county-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/russell-county-va>
+- [Homeowner Cost Burden in Russell, KS: 33.1% Spend 30% or More](homeowner-cost-burden-russell-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/russell-ks>
+- [Homeowner Cost Burden in Russell Springs, KY: 9.8% Spend 30% or More](homeowner-cost-burden-russell-springs-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/russell-springs-ky>
+- [Homeowner Cost Burden in Russellville, AL: 10.2% Spend 30% or More](homeowner-cost-burden-russellville-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/russellville-al>
+- [Homeowner Cost Burden in Russellville, AR: 18.8% Spend 30% or More](homeowner-cost-burden-russellville-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/russellville-ar>
+- [Homeowner Cost Burden in Rutherford, PA: 11.5% Spend 30% or More](homeowner-cost-burden-rutherford-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rutherford-pa>
+- [Homeowner Cost Burden in Rutherfordton, NC: 15.6% Spend 30% or More](homeowner-cost-burden-rutherfordton-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rutherfordton-nc>
+- [Homeowner Cost Burden in Rutland County, VT: 26.7% Spend 30% or More](homeowner-cost-burden-rutland-county-vt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rutland-county-vt>
+- [Homeowner Cost Burden in Rutland, MA: 16.1% Spend 30% or More](homeowner-cost-burden-rutland-ma.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rutland-ma>
+- [Homeowner Cost Burden in Rutland, VT: 25.8% Spend 30% or More](homeowner-cost-burden-rutland-vt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rutland-vt>
+- [Homeowner Cost Burden in Rye, NY: 22.2% Spend 30% or More](homeowner-cost-burden-rye-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rye-ny>
+- [Homeowner Cost Burden in Sabetha, KS: 8.7% Spend 30% or More](homeowner-cost-burden-sabetha-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sabetha-ks>
+- [Homeowner Cost Burden in Sabine County, TX: 16.6% Spend 30% or More](homeowner-cost-burden-sabine-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sabine-county-tx>
+- [Homeowner Cost Burden in Sabine Parish, LA: 22.7% Spend 30% or More](homeowner-cost-burden-sabine-parish-la.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sabine-parish-la>
+- [Homeowner Cost Burden in Sac City, IA: 9.2% Spend 30% or More](homeowner-cost-burden-sac-city-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sac-city-ia>
+- [Homeowner Cost Burden in Sac County, IA: 14.6% Spend 30% or More](homeowner-cost-burden-sac-county-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sac-county-ia>
+- [Homeowner Cost Burden in Saco, ME: 24.2% Spend 30% or More](homeowner-cost-burden-saco-me.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saco-me>
+- [Homeowner Cost Burden in Sacramento County, CA: 27.3% Spend 30% or More](homeowner-cost-burden-sacramento-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sacramento-county-ca>
+- [Homeowner Cost Burden in Saddle River, NJ: 42.2% Spend 30% or More](homeowner-cost-burden-saddle-river-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saddle-river-nj>
+- [Homeowner Cost Burden in Safety Harbor, FL: 29.5% Spend 30% or More](homeowner-cost-burden-safety-harbor-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/safety-harbor-fl>
+- [Homeowner Cost Burden in Sagadahoc County, ME: 25.9% Spend 30% or More](homeowner-cost-burden-sagadahoc-county-me.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sagadahoc-county-me>
+- [Homeowner Cost Burden in Sage, CA: 21.4% Spend 30% or More](homeowner-cost-burden-sage-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sage-ca>
+- [Homeowner Cost Burden in Saginaw County, MI: 17.8% Spend 30% or More](homeowner-cost-burden-saginaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saginaw-county-mi>
+- [Homeowner Cost Burden in Saginaw, MI: 21.7% Spend 30% or More](homeowner-cost-burden-saginaw-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saginaw-mi>
+- [Homeowner Cost Burden in Saginaw, TX: 21.8% Spend 30% or More](homeowner-cost-burden-saginaw-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saginaw-tx>
+- [Homeowner Cost Burden in Saguache County, CO: 23.0% Spend 30% or More](homeowner-cost-burden-saguache-county-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saguache-county-co>
+- [Homeowner Cost Burden in Sahuarita, AZ: 18.1% Spend 30% or More](homeowner-cost-burden-sahuarita-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sahuarita-az>
+- [Homeowner Cost Burden in Saks, AL: 12.8% Spend 30% or More](homeowner-cost-burden-saks-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saks-al>
+- [Homeowner Cost Burden in Salamanca, NY: 16.7% Spend 30% or More](homeowner-cost-burden-salamanca-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salamanca-ny>
+- [Homeowner Cost Burden in Sale Creek, TN: 19.3% Spend 30% or More](homeowner-cost-burden-sale-creek-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sale-creek-tn>
+- [Homeowner Cost Burden in Salem city, VA: 19.5% Spend 30% or More](homeowner-cost-burden-salem-city-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salem-city-va>
+- [Homeowner Cost Burden in Salem Heights CDP (Hamilton County), OH](homeowner-cost-burden-salem-heights-cdp-hamilton-county-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salem-heights-cdp-hamilton-county-oh>
+- [Homeowner Cost Burden in Salem, IN: 21.8% Spend 30% or More](homeowner-cost-burden-salem-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salem-in>
+- [Homeowner Cost Burden in Salem, NC: 17.7% Spend 30% or More](homeowner-cost-burden-salem-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salem-nc>
+- [Homeowner Cost Burden in Salem, NJ: 41.0% Spend 30% or More](homeowner-cost-burden-salem-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salem-nj>
+- [Homeowner Cost Burden in Salem, OH: 15.5% Spend 30% or More](homeowner-cost-burden-salem-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salem-oh>
+- [Homeowner Cost Burden in Salem, OR: 24.2% Spend 30% or More](homeowner-cost-burden-salem-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salem-or>
+- [Homeowner Cost Burden in Salem, UT: 25.0% Spend 30% or More](homeowner-cost-burden-salem-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salem-ut>
+- [Homeowner Cost Burden in Salida, CO: 22.6% Spend 30% or More](homeowner-cost-burden-salida-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salida-co>
+- [Homeowner Cost Burden in Salida del Sol Estates, TX: 29.3% Spend 30% or More](homeowner-cost-burden-salida-del-sol-estates-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salida-del-sol-estates-tx>
+- [Homeowner Cost Burden in Salinas, CA: 26.8% Spend 30% or More](homeowner-cost-burden-salinas-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salinas-ca>
+- [Homeowner Cost Burden in Saline County, AR: 16.6% Spend 30% or More](homeowner-cost-burden-saline-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saline-county-ar>
+- [Homeowner Cost Burden in Saline County, IL: 16.1% Spend 30% or More](homeowner-cost-burden-saline-county-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saline-county-il>
+- [Homeowner Cost Burden in Saline County, KS: 18.2% Spend 30% or More](homeowner-cost-burden-saline-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saline-county-ks>
+- [Homeowner Cost Burden in Saline County, MO: 15.3% Spend 30% or More](homeowner-cost-burden-saline-county-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saline-county-mo>
+- [Homeowner Cost Burden in Saline County, NE: 12.4% Spend 30% or More](homeowner-cost-burden-saline-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saline-county-ne>
+- [Homeowner Cost Burden in Saline, MI: 18.7% Spend 30% or More](homeowner-cost-burden-saline-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saline-mi>
+- [Homeowner Cost Burden in Salisbury, MD: 26.8% Spend 30% or More](homeowner-cost-burden-salisbury-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salisbury-md>
+- [Homeowner Cost Burden in Salisbury, NY: 28.4% Spend 30% or More](homeowner-cost-burden-salisbury-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salisbury-ny>
+- [Homeowner Cost Burden in Sallisaw, OK: 20.2% Spend 30% or More](homeowner-cost-burden-sallisaw-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sallisaw-ok>
+- [Homeowner Cost Burden in Salmon, ID: 25.5% Spend 30% or More](homeowner-cost-burden-salmon-id.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salmon-id>
+- [Homeowner Cost Burden in Salt Creek Commons, IN: 4.5% Spend 30% or More](homeowner-cost-burden-salt-creek-commons-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salt-creek-commons-in>
+- [Homeowner Cost Burden in Salt Lake City, UT: 20.5% Spend 30% or More](homeowner-cost-burden-salt-lake-city-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salt-lake-city-ut>
+- [Homeowner Cost Burden in Salton City, CA: 34.8% Spend 30% or More](homeowner-cost-burden-salton-city-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salton-city-ca>
+- [Homeowner Cost Burden in Saluda, SC: 12.1% Spend 30% or More](homeowner-cost-burden-saluda-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saluda-sc>
+- [Homeowner Cost Burden in Salunga, PA: 10.1% Spend 30% or More](homeowner-cost-burden-salunga-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salunga-pa>
+- [Homeowner Cost Burden in Sammamish, WA: 18.9% Spend 30% or More](homeowner-cost-burden-sammamish-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sammamish-wa>
+- [Homeowner Cost Burden in Samoset, FL: 24.1% Spend 30% or More](homeowner-cost-burden-samoset-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/samoset-fl>
+- [Homeowner Cost Burden in Sampson County, NC: 18.6% Spend 30% or More](homeowner-cost-burden-sampson-county-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sampson-county-nc>
+- [Homeowner Cost Burden in San Andreas, CA: 53.3% Spend 30% or More](homeowner-cost-burden-san-andreas-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-andreas-ca>
+- [Homeowner Cost Burden in San Angelo, TX: 21.8% Spend 30% or More](homeowner-cost-burden-san-angelo-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-angelo-tx>
+- [Homeowner Cost Burden in San Antonio, TX: 23.7% Spend 30% or More](homeowner-cost-burden-san-antonio-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-antonio-tx>
+- [Homeowner Cost Burden in San Augustine County, TX: 16.6% Spend 30% or More](homeowner-cost-burden-san-augustine-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-augustine-county-tx>
+- [Homeowner Cost Burden in San Benito County, CA: 35.4% Spend 30% or More](homeowner-cost-burden-san-benito-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-benito-county-ca>
+- [Homeowner Cost Burden in San Benito, TX: 16.9% Spend 30% or More](homeowner-cost-burden-san-benito-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-benito-tx>
+- [Homeowner Cost Burden in San Bernardino County, CA: 31.4% Spend 30% or More](homeowner-cost-burden-san-bernardino-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-bernardino-county-ca>
+- [Homeowner Cost Burden in San Bruno, CA: 26.0% Spend 30% or More](homeowner-cost-burden-san-bruno-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-bruno-ca>
+- [Homeowner Cost Burden in San Buenaventura (Ventura), CA](homeowner-cost-burden-san-buenaventura-ventura-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-buenaventura-ventura-ca>
+- [Homeowner Cost Burden in San Carlos, CA: 20.5% Spend 30% or More](homeowner-cost-burden-san-carlos-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-carlos-ca>
+- [Homeowner Cost Burden in San Carlos Park, FL: 23.2% Spend 30% or More](homeowner-cost-burden-san-carlos-park-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-carlos-park-fl>
+- [Homeowner Cost Burden in San Castle, FL: 34.4% Spend 30% or More](homeowner-cost-burden-san-castle-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-castle-fl>
+- [Homeowner Cost Burden in San Diego, CA: 31.0% Spend 30% or More](homeowner-cost-burden-san-diego-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-diego-ca>
+- [Homeowner Cost Burden in San Diego Country Estates, CA](homeowner-cost-burden-san-diego-country-estates-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-diego-country-estates-ca>
+- [Homeowner Cost Burden in San Elizario, TX: 25.2% Spend 30% or More](homeowner-cost-burden-san-elizario-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-elizario-tx>
+- [Homeowner Cost Burden in San Felipe, TX: 34.2% Spend 30% or More](homeowner-cost-burden-san-felipe-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-felipe-tx>
+- [Homeowner Cost Burden in San Fernando, CA: 31.8% Spend 30% or More](homeowner-cost-burden-san-fernando-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-fernando-ca>
+- [Homeowner Cost Burden in San Francisco County, CA: 29.4% Spend 30% or More](homeowner-cost-burden-san-francisco-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-francisco-county-ca>
+- [Homeowner Cost Burden in San Jacinto, CA: 32.7% Spend 30% or More](homeowner-cost-burden-san-jacinto-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-jacinto-ca>
+- [Homeowner Cost Burden in San Jacinto County, TX: 25.9% Spend 30% or More](homeowner-cost-burden-san-jacinto-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-jacinto-county-tx>
+- [Homeowner Cost Burden in San Joaquin County, CA: 30.0% Spend 30% or More](homeowner-cost-burden-san-joaquin-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-joaquin-county-ca>
+- [Homeowner Cost Burden in San Jose, CA: 27.7% Spend 30% or More](homeowner-cost-burden-san-jose-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-jose-ca>
+- [Homeowner Cost Burden in San Juan Bautista, CA: 34.6% Spend 30% or More](homeowner-cost-burden-san-juan-bautista-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-juan-bautista-ca>
+- [Homeowner Cost Burden in San Juan County, NM: 22.8% Spend 30% or More](homeowner-cost-burden-san-juan-county-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-juan-county-nm>
+- [Homeowner Cost Burden in San Juan, TX: 20.8% Spend 30% or More](homeowner-cost-burden-san-juan-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-juan-tx>
+- [Homeowner Cost Burden in San Leon, TX: 20.9% Spend 30% or More](homeowner-cost-burden-san-leon-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-leon-tx>
+- [Homeowner Cost Burden in San Luis, AZ: 31.3% Spend 30% or More](homeowner-cost-burden-san-luis-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-luis-az>
+- [Homeowner Cost Burden in San Luis Obispo County, CA: 30.9% Spend 30% or More](homeowner-cost-burden-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-luis-obispo-county-ca>
+- [Homeowner Cost Burden in San Manuel, AZ: 18.7% Spend 30% or More](homeowner-cost-burden-san-manuel-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-manuel-az>
+- [Homeowner Cost Burden in San Marcos, CA: 32.8% Spend 30% or More](homeowner-cost-burden-san-marcos-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-marcos-ca>
+- [Homeowner Cost Burden in San Marino, CA: 38.6% Spend 30% or More](homeowner-cost-burden-san-marino-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-marino-ca>
+- [Homeowner Cost Burden in San Mateo, CA: 31.2% Spend 30% or More](homeowner-cost-burden-san-mateo-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-mateo-ca>
+- [Homeowner Cost Burden in San Miguel CDP (Contra Costa County), CA](homeowner-cost-burden-san-miguel-cdp-contra-costa-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-miguel-cdp-contra-costa-county-ca>
+- [Homeowner Cost Burden in San Miguel CDP (San Luis Obispo County), CA](homeowner-cost-burden-san-miguel-cdp-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-miguel-cdp-san-luis-obispo-county-ca>
+- [Homeowner Cost Burden in San Miguel County, CO: 28.3% Spend 30% or More](homeowner-cost-burden-san-miguel-county-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-miguel-county-co>
+- [Homeowner Cost Burden in San Miguel County, NM: 19.8% Spend 30% or More](homeowner-cost-burden-san-miguel-county-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-miguel-county-nm>
+- [Homeowner Cost Burden in San Patricio County, TX: 20.4% Spend 30% or More](homeowner-cost-burden-san-patricio-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-patricio-county-tx>
+- [Homeowner Cost Burden in San Rafael, CA: 31.7% Spend 30% or More](homeowner-cost-burden-san-rafael-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-rafael-ca>
+- [Homeowner Cost Burden in San Saba County, TX: 20.1% Spend 30% or More](homeowner-cost-burden-san-saba-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-saba-county-tx>
+- [Homeowner Cost Burden in San Saba, TX: 21.1% Spend 30% or More](homeowner-cost-burden-san-saba-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-saba-tx>
+- [Homeowner Cost Burden in San Tan Valley, AZ: 23.4% Spend 30% or More](homeowner-cost-burden-san-tan-valley-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-tan-valley-az>
+- [Homeowner Cost Burden in Sanborn County, SD: 11.6% Spend 30% or More](homeowner-cost-burden-sanborn-county-sd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sanborn-county-sd>
+- [Homeowner Cost Burden in Sanbornville, NH: 24.4% Spend 30% or More](homeowner-cost-burden-sanbornville-nh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sanbornville-nh>
+- [Homeowner Cost Burden in Sand Hill, PA: 9.2% Spend 30% or More](homeowner-cost-burden-sand-hill-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sand-hill-pa>
+- [Homeowner Cost Burden in Sand Lake, MI: 15.8% Spend 30% or More](homeowner-cost-burden-sand-lake-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sand-lake-mi>
+- [Homeowner Cost Burden in Sanders County, MT: 22.0% Spend 30% or More](homeowner-cost-burden-sanders-county-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sanders-county-mt>
+- [Homeowner Cost Burden in Sandia Heights, NM: 18.8% Spend 30% or More](homeowner-cost-burden-sandia-heights-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sandia-heights-nm>
+- [Homeowner Cost Burden in Sandia Knolls, NM: 20.3% Spend 30% or More](homeowner-cost-burden-sandia-knolls-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sandia-knolls-nm>
+- [Homeowner Cost Burden in Sands Point, NY: 41.2% Spend 30% or More](homeowner-cost-burden-sands-point-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sands-point-ny>
+- [Homeowner Cost Burden in Sandusky, MI: 21.5% Spend 30% or More](homeowner-cost-burden-sandusky-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sandusky-mi>
+- [Homeowner Cost Burden in Sandwich, IL: 18.8% Spend 30% or More](homeowner-cost-burden-sandwich-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sandwich-il>
+- [Homeowner Cost Burden in Sandy Hook, CT: 24.5% Spend 30% or More](homeowner-cost-burden-sandy-hook-ct.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sandy-hook-ct>
+- [Homeowner Cost Burden in Sandy, OR: 21.8% Spend 30% or More](homeowner-cost-burden-sandy-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sandy-or>
+- [Homeowner Cost Burden in Sandy Springs, GA: 20.1% Spend 30% or More](homeowner-cost-burden-sandy-springs-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sandy-springs-ga>
+- [Homeowner Cost Burden in Sandy, UT: 17.5% Spend 30% or More](homeowner-cost-burden-sandy-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sandy-ut>
+- [Homeowner Cost Burden in Sandy Valley, NV: 14.9% Spend 30% or More](homeowner-cost-burden-sandy-valley-nv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sandy-valley-nv>
+- [Homeowner Cost Burden in Sanford, FL: 25.1% Spend 30% or More](homeowner-cost-burden-sanford-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sanford-fl>
+- [Homeowner Cost Burden in Sanford, ME: 31.2% Spend 30% or More](homeowner-cost-burden-sanford-me.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sanford-me>
+- [Homeowner Cost Burden in Sangamon County, IL: 16.2% Spend 30% or More](homeowner-cost-burden-sangamon-county-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sangamon-county-il>
+- [Homeowner Cost Burden in Sangaree, SC: 13.5% Spend 30% or More](homeowner-cost-burden-sangaree-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sangaree-sc>
+- [Homeowner Cost Burden in Sanger, CA: 22.6% Spend 30% or More](homeowner-cost-burden-sanger-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sanger-ca>
+- [Homeowner Cost Burden in Sanger, TX: 15.4% Spend 30% or More](homeowner-cost-burden-sanger-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sanger-tx>
+- [Homeowner Cost Burden in Sans Souci, SC: 24.9% Spend 30% or More](homeowner-cost-burden-sans-souci-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sans-souci-sc>
+- [Homeowner Cost Burden in Sansom Park, TX: 33.4% Spend 30% or More](homeowner-cost-burden-sansom-park-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sansom-park-tx>
+- [Homeowner Cost Burden in Santa Ana, CA: 29.2% Spend 30% or More](homeowner-cost-burden-santa-ana-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-ana-ca>
+- [Homeowner Cost Burden in Santa Barbara County, CA: 30.7% Spend 30% or More](homeowner-cost-burden-santa-barbara-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-barbara-county-ca>
+- [Homeowner Cost Burden in Santa Clara, CA: 20.9% Spend 30% or More](homeowner-cost-burden-santa-clara-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-clara-ca>
+- [Homeowner Cost Burden in Santa Clara County, CA: 27.2% Spend 30% or More](homeowner-cost-burden-santa-clara-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-clara-county-ca>
+- [Homeowner Cost Burden in Santa Clara, OR: 24.7% Spend 30% or More](homeowner-cost-burden-santa-clara-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-clara-or>
+- [Homeowner Cost Burden in Santa Clara, UT: 15.5% Spend 30% or More](homeowner-cost-burden-santa-clara-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-clara-ut>
+- [Homeowner Cost Burden in Santa Clarita, CA: 35.4% Spend 30% or More](homeowner-cost-burden-santa-clarita-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-clarita-ca>
+- [Homeowner Cost Burden in Santa Cruz, CA: 26.5% Spend 30% or More](homeowner-cost-burden-santa-cruz-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-cruz-ca>
+- [Homeowner Cost Burden in Santa Fe County, NM: 23.5% Spend 30% or More](homeowner-cost-burden-santa-fe-county-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-fe-county-nm>
+- [Homeowner Cost Burden in Santa Fe, NM: 26.8% Spend 30% or More](homeowner-cost-burden-santa-fe-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-fe-nm>
+- [Homeowner Cost Burden in Santa Maria, CA: 28.6% Spend 30% or More](homeowner-cost-burden-santa-maria-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-maria-ca>
+- [Homeowner Cost Burden in Santa Monica, CA: 37.5% Spend 30% or More](homeowner-cost-burden-santa-monica-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-monica-ca>
+- [Homeowner Cost Burden in Santa Paula, CA: 34.6% Spend 30% or More](homeowner-cost-burden-santa-paula-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-paula-ca>
+- [Homeowner Cost Burden in Santa Rosa Valley, CA: 35.6% Spend 30% or More](homeowner-cost-burden-santa-rosa-valley-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-rosa-valley-ca>
+- [Homeowner Cost Burden in Santa Teresa, NM: 23.0% Spend 30% or More](homeowner-cost-burden-santa-teresa-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-teresa-nm>
+- [Homeowner Cost Burden in Santa Venetia, CA: 39.1% Spend 30% or More](homeowner-cost-burden-santa-venetia-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-venetia-ca>
+- [Homeowner Cost Burden in Santaquin, UT: 26.0% Spend 30% or More](homeowner-cost-burden-santaquin-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santaquin-ut>
+- [Homeowner Cost Burden in Santee, CA: 29.6% Spend 30% or More](homeowner-cost-burden-santee-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santee-ca>
+- [Homeowner Cost Burden in Sapulpa, OK: 19.9% Spend 30% or More](homeowner-cost-burden-sapulpa-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sapulpa-ok>
+- [Homeowner Cost Burden in Saraland, AL: 22.1% Spend 30% or More](homeowner-cost-burden-saraland-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saraland-al>
+- [Homeowner Cost Burden in Saranac Lake, NY: 26.4% Spend 30% or More](homeowner-cost-burden-saranac-lake-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saranac-lake-ny>
+- [Homeowner Cost Burden in Sarasota County, FL: 26.6% Spend 30% or More](homeowner-cost-burden-sarasota-county-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sarasota-county-fl>
+- [Homeowner Cost Burden in Sarasota Springs, FL: 16.5% Spend 30% or More](homeowner-cost-burden-sarasota-springs-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sarasota-springs-fl>
+- [Homeowner Cost Burden in Saratoga, CA: 30.5% Spend 30% or More](homeowner-cost-burden-saratoga-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saratoga-ca>
+- [Homeowner Cost Burden in Saratoga County, NY: 17.4% Spend 30% or More](homeowner-cost-burden-saratoga-county-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saratoga-county-ny>
+- [Homeowner Cost Burden in Saratoga Springs, NY: 17.2% Spend 30% or More](homeowner-cost-burden-saratoga-springs-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saratoga-springs-ny>
+- [Homeowner Cost Burden in Saratoga, WY: 23.1% Spend 30% or More](homeowner-cost-burden-saratoga-wy.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saratoga-wy>
+- [Homeowner Cost Burden in Sardis, MS: 42.4% Spend 30% or More](homeowner-cost-burden-sardis-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sardis-ms>
+- [Homeowner Cost Burden in Sargent County, ND: 8.8% Spend 30% or More](homeowner-cost-burden-sargent-county-nd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sargent-county-nd>
+- [Homeowner Cost Burden in Sargent, TX: 32.0% Spend 30% or More](homeowner-cost-burden-sargent-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sargent-tx>
+- [Homeowner Cost Burden in Sarpy County, NE: 17.2% Spend 30% or More](homeowner-cost-burden-sarpy-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sarpy-county-ne>
+- [Homeowner Cost Burden in Satellite Beach, FL: 18.9% Spend 30% or More](homeowner-cost-burden-satellite-beach-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/satellite-beach-fl>
+- [Homeowner Cost Burden in Saugatuck, CT: 31.7% Spend 30% or More](homeowner-cost-burden-saugatuck-ct.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saugatuck-ct>
+- [Homeowner Cost Burden in Sauk Centre, MN: 22.3% Spend 30% or More](homeowner-cost-burden-sauk-centre-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sauk-centre-mn>
+- [Homeowner Cost Burden in Sauk City, WI: 22.2% Spend 30% or More](homeowner-cost-burden-sauk-city-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sauk-city-wi>
+- [Homeowner Cost Burden in Sauk Rapids, MN: 19.7% Spend 30% or More](homeowner-cost-burden-sauk-rapids-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sauk-rapids-mn>
+- [Homeowner Cost Burden in Saukville, WI: 28.4% Spend 30% or More](homeowner-cost-burden-saukville-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saukville-wi>
+- [Homeowner Cost Burden in Saunders County, NE: 18.6% Spend 30% or More](homeowner-cost-burden-saunders-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saunders-county-ne>
+- [Homeowner Cost Burden in Sausalito, CA: 41.4% Spend 30% or More](homeowner-cost-burden-sausalito-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sausalito-ca>
+- [Homeowner Cost Burden in Savage, MD: 13.6% Spend 30% or More](homeowner-cost-burden-savage-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/savage-md>
+- [Homeowner Cost Burden in Savage, MN: 20.9% Spend 30% or More](homeowner-cost-burden-savage-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/savage-mn>
+- [Homeowner Cost Burden in Savanna, IL: 26.6% Spend 30% or More](homeowner-cost-burden-savanna-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/savanna-il>
+- [Homeowner Cost Burden in Savannah, GA: 26.8% Spend 30% or More](homeowner-cost-burden-savannah-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/savannah-ga>
+- [Homeowner Cost Burden in Savannah, TN: 17.5% Spend 30% or More](homeowner-cost-burden-savannah-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/savannah-tn>
+- [Homeowner Cost Burden in Savoy, IL: 11.7% Spend 30% or More](homeowner-cost-burden-savoy-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/savoy-il>
+- [Homeowner Cost Burden in Saw Creek, PA: 39.3% Spend 30% or More](homeowner-cost-burden-saw-creek-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saw-creek-pa>
+- [Homeowner Cost Burden in Saxon, SC: 21.6% Spend 30% or More](homeowner-cost-burden-saxon-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saxon-sc>
+- [Homeowner Cost Burden in Saylorville, IA: 9.2% Spend 30% or More](homeowner-cost-burden-saylorville-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/saylorville-ia>
+- [Homeowner Cost Burden in Sayre, PA: 25.5% Spend 30% or More](homeowner-cost-burden-sayre-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sayre-pa>
+- [Homeowner Cost Burden in Sayreville, NJ: 26.9% Spend 30% or More](homeowner-cost-burden-sayreville-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sayreville-nj>
+- [Homeowner Cost Burden in Sayville, NY: 31.9% Spend 30% or More](homeowner-cost-burden-sayville-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sayville-ny>
+- [Homeowner Cost Burden in Scandia, MN: 18.8% Spend 30% or More](homeowner-cost-burden-scandia-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scandia-mn>
+- [Homeowner Cost Burden in Scappoose, OR: 19.9% Spend 30% or More](homeowner-cost-burden-scappoose-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scappoose-or>
+- [Homeowner Cost Burden in Scenic, AZ: 39.7% Spend 30% or More](homeowner-cost-burden-scenic-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scenic-az>
+- [Homeowner Cost Burden in Schenectady, NY: 24.5% Spend 30% or More](homeowner-cost-burden-schenectady-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schenectady-ny>
+- [Homeowner Cost Burden in Schererville, IN: 19.6% Spend 30% or More](homeowner-cost-burden-schererville-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schererville-in>
+- [Homeowner Cost Burden in Schertz, TX: 22.7% Spend 30% or More](homeowner-cost-burden-schertz-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schertz-tx>
+- [Homeowner Cost Burden in Schleicher County, TX: 12.7% Spend 30% or More](homeowner-cost-burden-schleicher-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schleicher-county-tx>
+- [Homeowner Cost Burden in Schley County, GA: 31.9% Spend 30% or More](homeowner-cost-burden-schley-county-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schley-county-ga>
+- [Homeowner Cost Burden in Schnecksville, PA: 16.7% Spend 30% or More](homeowner-cost-burden-schnecksville-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schnecksville-pa>
+- [Homeowner Cost Burden in Schofield, WI: 19.2% Spend 30% or More](homeowner-cost-burden-schofield-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schofield-wi>
+- [Homeowner Cost Burden in Schoharie County, NY: 21.0% Spend 30% or More](homeowner-cost-burden-schoharie-county-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schoharie-county-ny>
+- [Homeowner Cost Burden in Schoolcraft County, MI: 17.5% Spend 30% or More](homeowner-cost-burden-schoolcraft-county-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schoolcraft-county-mi>
+- [Homeowner Cost Burden in Schriever, LA: 20.7% Spend 30% or More](homeowner-cost-burden-schriever-la.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schriever-la>
+- [Homeowner Cost Burden in Schuyler County, NY: 21.9% Spend 30% or More](homeowner-cost-burden-schuyler-county-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schuyler-county-ny>
+- [Homeowner Cost Burden in Schuyler, NE: 8.0% Spend 30% or More](homeowner-cost-burden-schuyler-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schuyler-ne>
+- [Homeowner Cost Burden in Schuylkill Haven, PA: 32.8% Spend 30% or More](homeowner-cost-burden-schuylkill-haven-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schuylkill-haven-pa>
+- [Homeowner Cost Burden in Scissors, TX: 17.5% Spend 30% or More](homeowner-cost-burden-scissors-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scissors-tx>
+- [Homeowner Cost Burden in Scotchtown, NY: 21.0% Spend 30% or More](homeowner-cost-burden-scotchtown-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scotchtown-ny>
+- [Homeowner Cost Burden in Scotland County, MO: 15.6% Spend 30% or More](homeowner-cost-burden-scotland-county-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scotland-county-mo>
+- [Homeowner Cost Burden in Scotland County, NC: 22.4% Spend 30% or More](homeowner-cost-burden-scotland-county-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scotland-county-nc>
+- [Homeowner Cost Burden in Scotland Neck, NC: 29.5% Spend 30% or More](homeowner-cost-burden-scotland-neck-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scotland-neck-nc>
+- [Homeowner Cost Burden in Scott County, AR: 20.3% Spend 30% or More](homeowner-cost-burden-scott-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scott-county-ar>
+- [Homeowner Cost Burden in Scott County, IA: 16.8% Spend 30% or More](homeowner-cost-burden-scott-county-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scott-county-ia>
+- [Homeowner Cost Burden in Scott County, IL: 17.0% Spend 30% or More](homeowner-cost-burden-scott-county-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scott-county-il>
+- [Homeowner Cost Burden in Scott County, IN: 19.5% Spend 30% or More](homeowner-cost-burden-scott-county-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scott-county-in>
+- [Homeowner Cost Burden in Scott County, KS: 26.5% Spend 30% or More](homeowner-cost-burden-scott-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scott-county-ks>
+- [Homeowner Cost Burden in Scott County, MN: 20.1% Spend 30% or More](homeowner-cost-burden-scott-county-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scott-county-mn>
+- [Homeowner Cost Burden in Scott County, MO: 15.2% Spend 30% or More](homeowner-cost-burden-scott-county-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scott-county-mo>
+- [Homeowner Cost Burden in Scott, LA: 18.6% Spend 30% or More](homeowner-cost-burden-scott-la.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scott-la>
+- [Homeowner Cost Burden in Scottdale, GA: 19.3% Spend 30% or More](homeowner-cost-burden-scottdale-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scottdale-ga>
+- [Homeowner Cost Burden in Scottdale, PA: 14.4% Spend 30% or More](homeowner-cost-burden-scottdale-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scottdale-pa>
+- [Homeowner Cost Burden in Scotts Bluff County, NE: 21.6% Spend 30% or More](homeowner-cost-burden-scotts-bluff-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scotts-bluff-county-ne>
+- [Homeowner Cost Burden in Scottsbluff, NE: 23.1% Spend 30% or More](homeowner-cost-burden-scottsbluff-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scottsbluff-ne>
+- [Homeowner Cost Burden in Scottsboro, AL: 19.3% Spend 30% or More](homeowner-cost-burden-scottsboro-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scottsboro-al>
+- [Homeowner Cost Burden in Scottsburg, IN: 27.7% Spend 30% or More](homeowner-cost-burden-scottsburg-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scottsburg-in>
+- [Homeowner Cost Burden in Scottsdale, AZ: 23.8% Spend 30% or More](homeowner-cost-burden-scottsdale-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scottsdale-az>
+- [Homeowner Cost Burden in Scottsville, KY: 17.1% Spend 30% or More](homeowner-cost-burden-scottsville-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scottsville-ky>
+- [Homeowner Cost Burden in Scottsville, NY: 5.4% Spend 30% or More](homeowner-cost-burden-scottsville-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scottsville-ny>
+- [Homeowner Cost Burden in Scranton, PA: 23.3% Spend 30% or More](homeowner-cost-burden-scranton-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scranton-pa>
+- [Homeowner Cost Burden in Scurry County, TX: 15.7% Spend 30% or More](homeowner-cost-burden-scurry-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/scurry-county-tx>
+- [Homeowner Cost Burden in Sea Bright, NJ: 29.2% Spend 30% or More](homeowner-cost-burden-sea-bright-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sea-bright-nj>
+- [Homeowner Cost Burden in Sea Girt, NJ: 24.7% Spend 30% or More](homeowner-cost-burden-sea-girt-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sea-girt-nj>
+- [Homeowner Cost Burden in Seabrook Island, SC: 28.8% Spend 30% or More](homeowner-cost-burden-seabrook-island-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seabrook-island-sc>
+- [Homeowner Cost Burden in Seabrook, MD: 32.4% Spend 30% or More](homeowner-cost-burden-seabrook-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seabrook-md>
+- [Homeowner Cost Burden in Seabrook, TX: 30.2% Spend 30% or More](homeowner-cost-burden-seabrook-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seabrook-tx>
+- [Homeowner Cost Burden in Seacliff, CA: 31.6% Spend 30% or More](homeowner-cost-burden-seacliff-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seacliff-ca>
+- [Homeowner Cost Burden in Seagoville, TX: 30.6% Spend 30% or More](homeowner-cost-burden-seagoville-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seagoville-tx>
+- [Homeowner Cost Burden in Seagraves, TX: 5.6% Spend 30% or More](homeowner-cost-burden-seagraves-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seagraves-tx>
+- [Homeowner Cost Burden in Sealy, TX: 20.9% Spend 30% or More](homeowner-cost-burden-sealy-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sealy-tx>
+- [Homeowner Cost Burden in Searcy County, AR: 22.5% Spend 30% or More](homeowner-cost-burden-searcy-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/searcy-county-ar>
+- [Homeowner Cost Burden in Seaside, CA: 31.2% Spend 30% or More](homeowner-cost-burden-seaside-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seaside-ca>
+- [Homeowner Cost Burden in Seaside, OR: 38.9% Spend 30% or More](homeowner-cost-burden-seaside-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seaside-or>
+- [Homeowner Cost Burden in Seat Pleasant, MD: 27.2% Spend 30% or More](homeowner-cost-burden-seat-pleasant-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seat-pleasant-md>
+- [Homeowner Cost Burden in SeaTac, WA: 27.2% Spend 30% or More](homeowner-cost-burden-seatac-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seatac-wa>
+- [Homeowner Cost Burden in Seattle, WA: 22.9% Spend 30% or More](homeowner-cost-burden-seattle-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seattle-wa>
+- [Homeowner Cost Burden in Seaville, NJ: 15.5% Spend 30% or More](homeowner-cost-burden-seaville-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seaville-nj>
+- [Homeowner Cost Burden in Sebastian County, AR: 16.0% Spend 30% or More](homeowner-cost-burden-sebastian-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sebastian-county-ar>
+- [Homeowner Cost Burden in Sebastian, FL: 24.8% Spend 30% or More](homeowner-cost-burden-sebastian-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sebastian-fl>
+- [Homeowner Cost Burden in Sebewaing, MI: 14.5% Spend 30% or More](homeowner-cost-burden-sebewaing-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sebewaing-mi>
+- [Homeowner Cost Burden in Sebring, FL: 22.0% Spend 30% or More](homeowner-cost-burden-sebring-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sebring-fl>
+- [Homeowner Cost Burden in Secaucus, NJ: 22.5% Spend 30% or More](homeowner-cost-burden-secaucus-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/secaucus-nj>
+- [Homeowner Cost Burden in Sedgwick County, CO: 20.3% Spend 30% or More](homeowner-cost-burden-sedgwick-county-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sedgwick-county-co>
+- [Homeowner Cost Burden in Sedgwick County, KS: 17.1% Spend 30% or More](homeowner-cost-burden-sedgwick-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sedgwick-county-ks>
+- [Homeowner Cost Burden in Sedro-Woolley, WA: 31.1% Spend 30% or More](homeowner-cost-burden-sedro-woolley-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sedro-woolley-wa>
+- [Homeowner Cost Burden in Seffner, FL: 22.0% Spend 30% or More](homeowner-cost-burden-seffner-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seffner-fl>
+- [Homeowner Cost Burden in Selbyville, DE: 17.2% Spend 30% or More](homeowner-cost-burden-selbyville-de.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/selbyville-de>
+- [Homeowner Cost Burden in Selden, NY: 38.8% Spend 30% or More](homeowner-cost-burden-selden-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/selden-ny>
+- [Homeowner Cost Burden in Selinsgrove, PA: 14.9% Spend 30% or More](homeowner-cost-burden-selinsgrove-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/selinsgrove-pa>
+- [Homeowner Cost Burden in Sellersville, PA: 16.0% Spend 30% or More](homeowner-cost-burden-sellersville-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sellersville-pa>
+- [Homeowner Cost Burden in Selma, CA: 33.4% Spend 30% or More](homeowner-cost-burden-selma-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/selma-ca>
+- [Homeowner Cost Burden in Selma, NC: 34.3% Spend 30% or More](homeowner-cost-burden-selma-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/selma-nc>
+- [Homeowner Cost Burden in Selmer, TN: 14.0% Spend 30% or More](homeowner-cost-burden-selmer-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/selmer-tn>
+- [Homeowner Cost Burden in Seminole County, FL: 24.7% Spend 30% or More](homeowner-cost-burden-seminole-county-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seminole-county-fl>
+- [Homeowner Cost Burden in Seminole County, GA: 27.5% Spend 30% or More](homeowner-cost-burden-seminole-county-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seminole-county-ga>
+- [Homeowner Cost Burden in Seminole County, OK: 17.2% Spend 30% or More](homeowner-cost-burden-seminole-county-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seminole-county-ok>
+- [Homeowner Cost Burden in Seminole, FL: 26.7% Spend 30% or More](homeowner-cost-burden-seminole-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seminole-fl>
+- [Homeowner Cost Burden in Seminole, OK: 18.5% Spend 30% or More](homeowner-cost-burden-seminole-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seminole-ok>
+- [Homeowner Cost Burden in Semmes, AL: 27.5% Spend 30% or More](homeowner-cost-burden-semmes-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/semmes-al>
+- [Homeowner Cost Burden in Senatobia, MS: 14.9% Spend 30% or More](homeowner-cost-burden-senatobia-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/senatobia-ms>
+- [Homeowner Cost Burden in Seneca County, OH: 13.4% Spend 30% or More](homeowner-cost-burden-seneca-county-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seneca-county-oh>
+- [Homeowner Cost Burden in Seneca Falls, NY: 14.2% Spend 30% or More](homeowner-cost-burden-seneca-falls-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seneca-falls-ny>
+- [Homeowner Cost Burden in Seneca, IL: 15.6% Spend 30% or More](homeowner-cost-burden-seneca-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seneca-il>
+- [Homeowner Cost Burden in Seneca Knolls, NY: 33.6% Spend 30% or More](homeowner-cost-burden-seneca-knolls-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seneca-knolls-ny>
+- [Homeowner Cost Burden in Seneca, SC: 19.3% Spend 30% or More](homeowner-cost-burden-seneca-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seneca-sc>
+- [Homeowner Cost Burden in Senoia, GA: 18.7% Spend 30% or More](homeowner-cost-burden-senoia-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/senoia-ga>
+- [Homeowner Cost Burden in Sequatchie County, TN: 20.3% Spend 30% or More](homeowner-cost-burden-sequatchie-county-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sequatchie-county-tn>
+- [Homeowner Cost Burden in Serenada, TX: 20.3% Spend 30% or More](homeowner-cost-burden-serenada-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/serenada-tx>
+- [Homeowner Cost Burden in Sesser, IL: 8.6% Spend 30% or More](homeowner-cost-burden-sesser-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sesser-il>
+- [Homeowner Cost Burden in Seven Fields, PA: 15.3% Spend 30% or More](homeowner-cost-burden-seven-fields-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seven-fields-pa>
+- [Homeowner Cost Burden in Seven Hills, OH: 18.4% Spend 30% or More](homeowner-cost-burden-seven-hills-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seven-hills-oh>
+- [Homeowner Cost Burden in Seven Lakes, NC: 12.9% Spend 30% or More](homeowner-cost-burden-seven-lakes-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seven-lakes-nc>
+- [Homeowner Cost Burden in Severna Park, MD: 18.3% Spend 30% or More](homeowner-cost-burden-severna-park-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/severna-park-md>
+- [Homeowner Cost Burden in Sevier County, AR: 18.0% Spend 30% or More](homeowner-cost-burden-sevier-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sevier-county-ar>
+- [Homeowner Cost Burden in Sevier County, TN: 19.5% Spend 30% or More](homeowner-cost-burden-sevier-county-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sevier-county-tn>
+- [Homeowner Cost Burden in Sevier County, UT: 16.4% Spend 30% or More](homeowner-cost-burden-sevier-county-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sevier-county-ut>
+- [Homeowner Cost Burden in Sevierville, TN: 25.3% Spend 30% or More](homeowner-cost-burden-sevierville-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sevierville-tn>
+- [Homeowner Cost Burden in Seville, OH: 16.8% Spend 30% or More](homeowner-cost-burden-seville-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seville-oh>
+- [Homeowner Cost Burden in Sewall's Point, FL: 45.7% Spend 30% or More](homeowner-cost-burden-sewalls-point-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sewalls-point-fl>
+- [Homeowner Cost Burden in Seward County, KS: 17.0% Spend 30% or More](homeowner-cost-burden-seward-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seward-county-ks>
+- [Homeowner Cost Burden in Seward, NE: 8.1% Spend 30% or More](homeowner-cost-burden-seward-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seward-ne>
+- [Homeowner Cost Burden in Sewaren, NJ: 25.5% Spend 30% or More](homeowner-cost-burden-sewaren-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sewaren-nj>
+- [Homeowner Cost Burden in Sewickley, PA: 26.6% Spend 30% or More](homeowner-cost-burden-sewickley-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sewickley-pa>
+- [Homeowner Cost Burden in Seymour, IN: 11.4% Spend 30% or More](homeowner-cost-burden-seymour-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seymour-in>
+- [Homeowner Cost Burden in Seymour, WI: 7.6% Spend 30% or More](homeowner-cost-burden-seymour-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seymour-wi>
+- [Homeowner Cost Burden in Seymour, WI: 17.2% Spend 30% or More](homeowner-cost-burden-seymour-wi-5572725.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/seymour-wi-5572725>
+- [Homeowner Cost Burden in Shackle Island, TN: 8.8% Spend 30% or More](homeowner-cost-burden-shackle-island-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shackle-island-tn>
+- [Homeowner Cost Burden in Shadeland, IN: 12.5% Spend 30% or More](homeowner-cost-burden-shadeland-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shadeland-in>
+- [Homeowner Cost Burden in Shady Cove, OR: 21.9% Spend 30% or More](homeowner-cost-burden-shady-cove-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shady-cove-or>
+- [Homeowner Cost Burden in Shady Hills, FL: 15.6% Spend 30% or More](homeowner-cost-burden-shady-hills-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shady-hills-fl>
+- [Homeowner Cost Burden in Shady Shores, TX: 17.9% Spend 30% or More](homeowner-cost-burden-shady-shores-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shady-shores-tx>
+- [Homeowner Cost Burden in Shady Spring, WV: 21.7% Spend 30% or More](homeowner-cost-burden-shady-spring-wv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shady-spring-wv>
+- [Homeowner Cost Burden in Shadybrook, TX: 32.5% Spend 30% or More](homeowner-cost-burden-shadybrook-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shadybrook-tx>
+- [Homeowner Cost Burden in Shaker Heights, OH: 21.2% Spend 30% or More](homeowner-cost-burden-shaker-heights-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shaker-heights-oh>
+- [Homeowner Cost Burden in Shakopee, MN: 20.7% Spend 30% or More](homeowner-cost-burden-shakopee-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shakopee-mn>
+- [Homeowner Cost Burden in Shallotte, NC: 19.4% Spend 30% or More](homeowner-cost-burden-shallotte-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shallotte-nc>
+- [Homeowner Cost Burden in Shallowater, TX: 18.9% Spend 30% or More](homeowner-cost-burden-shallowater-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shallowater-tx>
+- [Homeowner Cost Burden in Shamokin, PA: 20.6% Spend 30% or More](homeowner-cost-burden-shamokin-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shamokin-pa>
+- [Homeowner Cost Burden in Shannon County, MO: 20.7% Spend 30% or More](homeowner-cost-burden-shannon-county-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shannon-county-mo>
+- [Homeowner Cost Burden in Shannon Hills, AR: 25.6% Spend 30% or More](homeowner-cost-burden-shannon-hills-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shannon-hills-ar>
+- [Homeowner Cost Burden in Shanor-Northvue, PA: 18.6% Spend 30% or More](homeowner-cost-burden-shanor-northvue-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shanor-northvue-pa>
+- [Homeowner Cost Burden in Shark River Hills, NJ: 24.4% Spend 30% or More](homeowner-cost-burden-shark-river-hills-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shark-river-hills-nj>
+- [Homeowner Cost Burden in Sharon, MA: 21.1% Spend 30% or More](homeowner-cost-burden-sharon-ma.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sharon-ma>
+- [Homeowner Cost Burden in Sharon, PA: 17.9% Spend 30% or More](homeowner-cost-burden-sharon-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sharon-pa>
+- [Homeowner Cost Burden in Sharp County, AR: 23.8% Spend 30% or More](homeowner-cost-burden-sharp-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sharp-county-ar>
+- [Homeowner Cost Burden in Sharpsburg, PA: 28.1% Spend 30% or More](homeowner-cost-burden-sharpsburg-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sharpsburg-pa>
+- [Homeowner Cost Burden in Sharpsville, PA: 15.1% Spend 30% or More](homeowner-cost-burden-sharpsville-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sharpsville-pa>
+- [Homeowner Cost Burden in Shasta County, CA: 30.6% Spend 30% or More](homeowner-cost-burden-shasta-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shasta-county-ca>
+- [Homeowner Cost Burden in Shasta Lake, CA: 32.9% Spend 30% or More](homeowner-cost-burden-shasta-lake-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shasta-lake-ca>
+- [Homeowner Cost Burden in Shavertown, PA: 20.2% Spend 30% or More](homeowner-cost-burden-shavertown-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shavertown-pa>
+- [Homeowner Cost Burden in Shaw Heights, CO: 24.8% Spend 30% or More](homeowner-cost-burden-shaw-heights-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shaw-heights-co>
+- [Homeowner Cost Burden in Shawnee Hills, OH: 21.5% Spend 30% or More](homeowner-cost-burden-shawnee-hills-oh-3971983.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shawnee-hills-oh-3971983>
+- [Homeowner Cost Burden in Shawnee, KS: 16.0% Spend 30% or More](homeowner-cost-burden-shawnee-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shawnee-ks>
+- [Homeowner Cost Burden in Shawnee, OK: 20.1% Spend 30% or More](homeowner-cost-burden-shawnee-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shawnee-ok>
+- [Homeowner Cost Burden in Sheboygan County, WI: 15.7% Spend 30% or More](homeowner-cost-burden-sheboygan-county-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheboygan-county-wi>
+- [Homeowner Cost Burden in Sheboygan Falls, WI: 15.0% Spend 30% or More](homeowner-cost-burden-sheboygan-falls-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheboygan-falls-wi>
+- [Homeowner Cost Burden in Sheboygan, WI: 16.9% Spend 30% or More](homeowner-cost-burden-sheboygan-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheboygan-wi>
+- [Homeowner Cost Burden in Sheffield, OH: 12.8% Spend 30% or More](homeowner-cost-burden-sheffield-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheffield-oh>
+- [Homeowner Cost Burden in Shelburne, VT: 18.8% Spend 30% or More](homeowner-cost-burden-shelburne-vt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelburne-vt>
+- [Homeowner Cost Burden in Shelby County, AL: 16.3% Spend 30% or More](homeowner-cost-burden-shelby-county-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelby-county-al>
+- [Homeowner Cost Burden in Shelby County, IA: 18.4% Spend 30% or More](homeowner-cost-burden-shelby-county-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelby-county-ia>
+- [Homeowner Cost Burden in Shelby County, IN: 19.5% Spend 30% or More](homeowner-cost-burden-shelby-county-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelby-county-in>
+- [Homeowner Cost Burden in Shelby County, KY: 20.6% Spend 30% or More](homeowner-cost-burden-shelby-county-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelby-county-ky>
+- [Homeowner Cost Burden in Shelby County, TX: 18.0% Spend 30% or More](homeowner-cost-burden-shelby-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelby-county-tx>
+- [Homeowner Cost Burden in Shelby, MI: 19.1% Spend 30% or More](homeowner-cost-burden-shelby-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelby-mi>
+- [Homeowner Cost Burden in Shelby, MT: 25.2% Spend 30% or More](homeowner-cost-burden-shelby-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelby-mt>
+- [Homeowner Cost Burden in Shelby, NC: 24.7% Spend 30% or More](homeowner-cost-burden-shelby-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelby-nc>
+- [Homeowner Cost Burden in Shelbyville, IL: 23.5% Spend 30% or More](homeowner-cost-burden-shelbyville-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelbyville-il>
+- [Homeowner Cost Burden in Shelbyville, IN: 22.7% Spend 30% or More](homeowner-cost-burden-shelbyville-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelbyville-in>
+- [Homeowner Cost Burden in Shelbyville, KY: 16.5% Spend 30% or More](homeowner-cost-burden-shelbyville-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelbyville-ky>
+- [Homeowner Cost Burden in Shelbyville, TN: 25.1% Spend 30% or More](homeowner-cost-burden-shelbyville-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelbyville-tn>
+- [Homeowner Cost Burden in Sheldon, IA: 19.0% Spend 30% or More](homeowner-cost-burden-sheldon-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheldon-ia>
+- [Homeowner Cost Burden in Shell Point, SC: 20.6% Spend 30% or More](homeowner-cost-burden-shell-point-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shell-point-sc>
+- [Homeowner Cost Burden in Shelley, ID: 7.0% Spend 30% or More](homeowner-cost-burden-shelley-id.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelley-id>
+- [Homeowner Cost Burden in Shelter Island Heights, NY: 29.2% Spend 30% or More](homeowner-cost-burden-shelter-island-heights-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shelter-island-heights-ny>
+- [Homeowner Cost Burden in Shenandoah County, VA: 20.8% Spend 30% or More](homeowner-cost-burden-shenandoah-county-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shenandoah-county-va>
+- [Homeowner Cost Burden in Shenandoah Farms, VA: 29.6% Spend 30% or More](homeowner-cost-burden-shenandoah-farms-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shenandoah-farms-va>
+- [Homeowner Cost Burden in Shenandoah Heights, PA: 12.8% Spend 30% or More](homeowner-cost-burden-shenandoah-heights-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shenandoah-heights-pa>
+- [Homeowner Cost Burden in Shenandoah, IA: 10.7% Spend 30% or More](homeowner-cost-burden-shenandoah-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shenandoah-ia>
+- [Homeowner Cost Burden in Shenandoah, PA: 14.2% Spend 30% or More](homeowner-cost-burden-shenandoah-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shenandoah-pa>
+- [Homeowner Cost Burden in Shenandoah, VA: 29.0% Spend 30% or More](homeowner-cost-burden-shenandoah-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shenandoah-va>
+- [Homeowner Cost Burden in Shenorock, NY: 28.9% Spend 30% or More](homeowner-cost-burden-shenorock-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shenorock-ny>
+- [Homeowner Cost Burden in Sherburne County, MN: 18.5% Spend 30% or More](homeowner-cost-burden-sherburne-county-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sherburne-county-mn>
+- [Homeowner Cost Burden in Sheridan, AR: 18.6% Spend 30% or More](homeowner-cost-burden-sheridan-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheridan-ar>
+- [Homeowner Cost Burden in Sheridan County, KS: 17.0% Spend 30% or More](homeowner-cost-burden-sheridan-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheridan-county-ks>
+- [Homeowner Cost Burden in Sheridan County, MT: 15.9% Spend 30% or More](homeowner-cost-burden-sheridan-county-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheridan-county-mt>
+- [Homeowner Cost Burden in Sheridan County, ND: 13.9% Spend 30% or More](homeowner-cost-burden-sheridan-county-nd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheridan-county-nd>
+- [Homeowner Cost Burden in Sheridan County, NE: 19.8% Spend 30% or More](homeowner-cost-burden-sheridan-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheridan-county-ne>
+- [Homeowner Cost Burden in Sheridan County, WY: 28.0% Spend 30% or More](homeowner-cost-burden-sheridan-county-wy.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheridan-county-wy>
+- [Homeowner Cost Burden in Sheridan, IN: 14.9% Spend 30% or More](homeowner-cost-burden-sheridan-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheridan-in>
+- [Homeowner Cost Burden in Sherman County, NE: 17.2% Spend 30% or More](homeowner-cost-burden-sherman-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sherman-county-ne>
+- [Homeowner Cost Burden in Sherman County, OR: 24.5% Spend 30% or More](homeowner-cost-burden-sherman-county-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sherman-county-or>
+- [Homeowner Cost Burden in Sherrelwood, CO: 36.7% Spend 30% or More](homeowner-cost-burden-sherrelwood-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sherrelwood-co>
+- [Homeowner Cost Burden in Sherrill, NY: 13.0% Spend 30% or More](homeowner-cost-burden-sherrill-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sherrill-ny>
+- [Homeowner Cost Burden in Sherwood, AR: 13.4% Spend 30% or More](homeowner-cost-burden-sherwood-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sherwood-ar>
+- [Homeowner Cost Burden in Sherwood Manor, CT: 23.1% Spend 30% or More](homeowner-cost-burden-sherwood-manor-ct.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sherwood-manor-ct>
+- [Homeowner Cost Burden in Sherwood, OH: 11.0% Spend 30% or More](homeowner-cost-burden-sherwood-oh-3972258.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sherwood-oh-3972258>
+- [Homeowner Cost Burden in Sherwood, OR: 25.4% Spend 30% or More](homeowner-cost-burden-sherwood-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sherwood-or>
+- [Homeowner Cost Burden in Sherwood, WI: 17.0% Spend 30% or More](homeowner-cost-burden-sherwood-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sherwood-wi>
+- [Homeowner Cost Burden in Shiawassee County, MI: 18.2% Spend 30% or More](homeowner-cost-burden-shiawassee-county-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shiawassee-county-mi>
+- [Homeowner Cost Burden in Shillington, PA: 15.3% Spend 30% or More](homeowner-cost-burden-shillington-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shillington-pa>
+- [Homeowner Cost Burden in Shiloh, IL: 21.0% Spend 30% or More](homeowner-cost-burden-shiloh-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shiloh-il>
+- [Homeowner Cost Burden in Shiloh, OH: 27.3% Spend 30% or More](homeowner-cost-burden-shiloh-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shiloh-oh>
+- [Homeowner Cost Burden in Shiner, TX: 6.5% Spend 30% or More](homeowner-cost-burden-shiner-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shiner-tx>
+- [Homeowner Cost Burden in Shingle Springs, CA: 18.3% Spend 30% or More](homeowner-cost-burden-shingle-springs-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shingle-springs-ca>
+- [Homeowner Cost Burden in Shinnecock Hills, NY: 39.8% Spend 30% or More](homeowner-cost-burden-shinnecock-hills-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shinnecock-hills-ny>
+- [Homeowner Cost Burden in Shiprock, NM: 22.5% Spend 30% or More](homeowner-cost-burden-shiprock-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shiprock-nm>
+- [Homeowner Cost Burden in Shirley, NY: 31.9% Spend 30% or More](homeowner-cost-burden-shirley-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shirley-ny>
+- [Homeowner Cost Burden in Shoreacres, TX: 23.0% Spend 30% or More](homeowner-cost-burden-shoreacres-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shoreacres-tx>
+- [Homeowner Cost Burden in Shorewood Forest, IN: 24.7% Spend 30% or More](homeowner-cost-burden-shorewood-forest-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shorewood-forest-in>
+- [Homeowner Cost Burden in Shorewood Hills, WI: 15.5% Spend 30% or More](homeowner-cost-burden-shorewood-hills-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shorewood-hills-wi>
+- [Homeowner Cost Burden in Shorewood, IL: 24.4% Spend 30% or More](homeowner-cost-burden-shorewood-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shorewood-il>
+- [Homeowner Cost Burden in Shorewood, MN: 31.6% Spend 30% or More](homeowner-cost-burden-shorewood-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shorewood-mn>
+- [Homeowner Cost Burden in Shorewood, WI: 19.9% Spend 30% or More](homeowner-cost-burden-shorewood-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shorewood-wi>
+- [Homeowner Cost Burden in Short Hills, NJ: 17.0% Spend 30% or More](homeowner-cost-burden-short-hills-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/short-hills-nj>
+- [Homeowner Cost Burden in Short Pump, VA: 10.5% Spend 30% or More](homeowner-cost-burden-short-pump-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/short-pump-va>
+- [Homeowner Cost Burden in Shortsville, NY: 10.5% Spend 30% or More](homeowner-cost-burden-shortsville-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shortsville-ny>
+- [Homeowner Cost Burden in Shoshone County, ID: 19.6% Spend 30% or More](homeowner-cost-burden-shoshone-county-id.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shoshone-county-id>
+- [Homeowner Cost Burden in Shreveport, LA: 22.2% Spend 30% or More](homeowner-cost-burden-shreveport-la.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shreveport-la>
+- [Homeowner Cost Burden in Shrewsbury, MO: 15.5% Spend 30% or More](homeowner-cost-burden-shrewsbury-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shrewsbury-mo>
+- [Homeowner Cost Burden in Shrewsbury, PA: 26.6% Spend 30% or More](homeowner-cost-burden-shrewsbury-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shrewsbury-pa>
+- [Homeowner Cost Burden in Sicklerville, NJ: 28.5% Spend 30% or More](homeowner-cost-burden-sicklerville-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sicklerville-nj>
+- [Homeowner Cost Burden in Sidney, MT: 34.7% Spend 30% or More](homeowner-cost-burden-sidney-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sidney-mt>
+- [Homeowner Cost Burden in Sidney, NY: 12.9% Spend 30% or More](homeowner-cost-burden-sidney-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sidney-ny>
+- [Homeowner Cost Burden in Sidney, OH: 17.2% Spend 30% or More](homeowner-cost-burden-sidney-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sidney-oh>
+- [Homeowner Cost Burden in Sienna, TX: 22.8% Spend 30% or More](homeowner-cost-burden-sienna-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sienna-tx>
+- [Homeowner Cost Burden in Sierra County, NM: 15.0% Spend 30% or More](homeowner-cost-burden-sierra-county-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sierra-county-nm>
+- [Homeowner Cost Burden in Sierra Ridge, CO: 6.6% Spend 30% or More](homeowner-cost-burden-sierra-ridge-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sierra-ridge-co>
+- [Homeowner Cost Burden in Sierra View, PA: 26.5% Spend 30% or More](homeowner-cost-burden-sierra-view-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sierra-view-pa>
+- [Homeowner Cost Burden in Sierra Vista, AZ: 16.6% Spend 30% or More](homeowner-cost-burden-sierra-vista-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sierra-vista-az>
+- [Homeowner Cost Burden in Sierra Vista Southeast, AZ: 18.3% Spend 30% or More](homeowner-cost-burden-sierra-vista-southeast-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sierra-vista-southeast-az>
+- [Homeowner Cost Burden in Signal Hill, CA: 30.8% Spend 30% or More](homeowner-cost-burden-signal-hill-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/signal-hill-ca>
+- [Homeowner Cost Burden in Signal Mountain, TN: 9.3% Spend 30% or More](homeowner-cost-burden-signal-mountain-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/signal-mountain-tn>
+- [Homeowner Cost Burden in Sikeston, MO: 15.2% Spend 30% or More](homeowner-cost-burden-sikeston-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sikeston-mo>
+- [Homeowner Cost Burden in Siler City, NC: 26.1% Spend 30% or More](homeowner-cost-burden-siler-city-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/siler-city-nc>
+- [Homeowner Cost Burden in Siloam Springs, AR: 17.0% Spend 30% or More](homeowner-cost-burden-siloam-springs-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/siloam-springs-ar>
+- [Homeowner Cost Burden in Silver Bay, MN: 14.8% Spend 30% or More](homeowner-cost-burden-silver-bay-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-bay-mn>
+- [Homeowner Cost Burden in Silver Creek, NY: 21.3% Spend 30% or More](homeowner-cost-burden-silver-creek-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-creek-ny>
+- [Homeowner Cost Burden in Silver Firs, WA: 26.6% Spend 30% or More](homeowner-cost-burden-silver-firs-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-firs-wa>
+- [Homeowner Cost Burden in Silver Lake CDP (Cumberland County), NJ](homeowner-cost-burden-silver-lake-cdp-cumberland-county-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-lake-cdp-cumberland-county-nj>
+- [Homeowner Cost Burden in Silver Lake CDP (Essex County), NJ](homeowner-cost-burden-silver-lake-cdp-essex-county-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-lake-cdp-essex-county-nj>
+- [Homeowner Cost Burden in Silver Lake, KS: 15.3% Spend 30% or More](homeowner-cost-burden-silver-lake-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-lake-ks>
+- [Homeowner Cost Burden in Silver Lake, OH: 13.4% Spend 30% or More](homeowner-cost-burden-silver-lake-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-lake-oh>
+- [Homeowner Cost Burden in Silver Spring, MD: 20.5% Spend 30% or More](homeowner-cost-burden-silver-spring-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-spring-md>
+- [Homeowner Cost Burden in Silver Springs, FL: 8.1% Spend 30% or More](homeowner-cost-burden-silver-springs-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-springs-fl>
+- [Homeowner Cost Burden in Silver Springs, NV: 29.3% Spend 30% or More](homeowner-cost-burden-silver-springs-nv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-springs-nv>
+- [Homeowner Cost Burden in Silver Springs Shores East, FL](homeowner-cost-burden-silver-springs-shores-east-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-springs-shores-east-fl>
+- [Homeowner Cost Burden in Silver Springs Shores, FL: 29.2% Spend 30% or More](homeowner-cost-burden-silver-springs-shores-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-springs-shores-fl>
+- [Homeowner Cost Burden in Silverthorne, CO: 24.9% Spend 30% or More](homeowner-cost-burden-silverthorne-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silverthorne-co>
+- [Homeowner Cost Burden in Silverton, OR: 24.2% Spend 30% or More](homeowner-cost-burden-silverton-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silverton-or>
+- [Homeowner Cost Burden in Simonton Lake, IN: 13.1% Spend 30% or More](homeowner-cost-burden-simonton-lake-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/simonton-lake-in>
+- [Homeowner Cost Burden in Simpson County, KY: 19.4% Spend 30% or More](homeowner-cost-burden-simpson-county-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/simpson-county-ky>
+- [Homeowner Cost Burden in Simpson County, MS: 17.9% Spend 30% or More](homeowner-cost-burden-simpson-county-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/simpson-county-ms>
+- [Homeowner Cost Burden in Simpsonville, SC: 17.3% Spend 30% or More](homeowner-cost-burden-simpsonville-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/simpsonville-sc>
+- [Homeowner Cost Burden in Simsbury Center, CT: 18.9% Spend 30% or More](homeowner-cost-burden-simsbury-center-ct.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/simsbury-center-ct>
+- [Homeowner Cost Burden in Singac, NJ: 45.5% Spend 30% or More](homeowner-cost-burden-singac-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/singac-nj>
+- [Homeowner Cost Burden in Sinking Spring, PA: 13.6% Spend 30% or More](homeowner-cost-burden-sinking-spring-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sinking-spring-pa>
+- [Homeowner Cost Burden in Sioux Center, IA: 13.2% Spend 30% or More](homeowner-cost-burden-sioux-center-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sioux-center-ia>
+- [Homeowner Cost Burden in Sioux City, IA: 17.7% Spend 30% or More](homeowner-cost-burden-sioux-city-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sioux-city-ia>
+- [Homeowner Cost Burden in Sioux County, ND: 15.4% Spend 30% or More](homeowner-cost-burden-sioux-county-nd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sioux-county-nd>
+- [Homeowner Cost Burden in Sisters, OR: 25.8% Spend 30% or More](homeowner-cost-burden-sisters-or.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sisters-or>
+- [Homeowner Cost Burden in Sitka, AK: 18.7% Spend 30% or More](homeowner-cost-burden-sitka-ak.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sitka-ak>
+- [Homeowner Cost Burden in Sitka City and Borough, AK: 18.7% Spend 30% or More](homeowner-cost-burden-sitka-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sitka-city-and-borough-ak>
+- [Homeowner Cost Burden in Six Mile Run, NJ: 19.2% Spend 30% or More](homeowner-cost-burden-six-mile-run-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/six-mile-run-nj>
+- [Homeowner Cost Burden in Sixteen Mile Stand, OH: 11.8% Spend 30% or More](homeowner-cost-burden-sixteen-mile-stand-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sixteen-mile-stand-oh>
+- [Homeowner Cost Burden in Skagit County, WA: 26.4% Spend 30% or More](homeowner-cost-burden-skagit-county-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/skagit-county-wa>
+- [Homeowner Cost Burden in Skamania County, WA: 22.5% Spend 30% or More](homeowner-cost-burden-skamania-county-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/skamania-county-wa>
+- [Homeowner Cost Burden in Skiatook, OK: 21.9% Spend 30% or More](homeowner-cost-burden-skiatook-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/skiatook-ok>
+- [Homeowner Cost Burden in Skidway Lake, MI: 18.7% Spend 30% or More](homeowner-cost-burden-skidway-lake-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/skidway-lake-mi>
+- [Homeowner Cost Burden in Skippack, PA: 15.4% Spend 30% or More](homeowner-cost-burden-skippack-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/skippack-pa>
+- [Homeowner Cost Burden in Skokie, IL: 26.9% Spend 30% or More](homeowner-cost-burden-skokie-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/skokie-il>
+- [Homeowner Cost Burden in Skowhegan, ME: 29.8% Spend 30% or More](homeowner-cost-burden-skowhegan-me.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/skowhegan-me>
+- [Homeowner Cost Burden in Sky Lake, FL: 15.3% Spend 30% or More](homeowner-cost-burden-sky-lake-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sky-lake-fl>
+- [Homeowner Cost Burden in Skyline View, PA: 16.5% Spend 30% or More](homeowner-cost-burden-skyline-view-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/skyline-view-pa>
+- [Homeowner Cost Burden in Slayton, MN: 7.8% Spend 30% or More](homeowner-cost-burden-slayton-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/slayton-mn>
+- [Homeowner Cost Burden in Sleepy Eye, MN: 15.1% Spend 30% or More](homeowner-cost-burden-sleepy-eye-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sleepy-eye-mn>
+- [Homeowner Cost Burden in Sleepy Hollow, CA: 36.1% Spend 30% or More](homeowner-cost-burden-sleepy-hollow-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sleepy-hollow-ca>
+- [Homeowner Cost Burden in Sleepy Hollow Lake, NY: 12.1% Spend 30% or More](homeowner-cost-burden-sleepy-hollow-lake-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sleepy-hollow-lake-ny>
+- [Homeowner Cost Burden in Sleepy Hollow, NY: 30.2% Spend 30% or More](homeowner-cost-burden-sleepy-hollow-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sleepy-hollow-ny>
+- [Homeowner Cost Burden in Slidell, LA: 25.9% Spend 30% or More](homeowner-cost-burden-slidell-la.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/slidell-la>
+- [Homeowner Cost Burden in Slinger, WI: 19.5% Spend 30% or More](homeowner-cost-burden-slinger-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/slinger-wi>
+- [Homeowner Cost Burden in Sloatsburg, NY: 41.0% Spend 30% or More](homeowner-cost-burden-sloatsburg-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sloatsburg-ny>
+- [Homeowner Cost Burden in Smith Center, KS: 10.6% Spend 30% or More](homeowner-cost-burden-smith-center-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smith-center-ks>
+- [Homeowner Cost Burden in Smith County, KS: 13.5% Spend 30% or More](homeowner-cost-burden-smith-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smith-county-ks>
+- [Homeowner Cost Burden in Smith County, MS: 12.5% Spend 30% or More](homeowner-cost-burden-smith-county-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smith-county-ms>
+- [Homeowner Cost Burden in Smith County, TN: 15.5% Spend 30% or More](homeowner-cost-burden-smith-county-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smith-county-tn>
+- [Homeowner Cost Burden in Smith County, TX: 19.9% Spend 30% or More](homeowner-cost-burden-smith-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smith-county-tx>
+- [Homeowner Cost Burden in Smith Mills, MA: 32.8% Spend 30% or More](homeowner-cost-burden-smith-mills-ma.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smith-mills-ma>
+- [Homeowner Cost Burden in Smith Valley, NV: 25.3% Spend 30% or More](homeowner-cost-burden-smith-valley-nv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smith-valley-nv>
+- [Homeowner Cost Burden in Smiths Station, AL: 17.1% Spend 30% or More](homeowner-cost-burden-smiths-station-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smiths-station-al>
+- [Homeowner Cost Burden in Smithsburg, MD: 13.9% Spend 30% or More](homeowner-cost-burden-smithsburg-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smithsburg-md>
+- [Homeowner Cost Burden in Smithtown, NY: 35.5% Spend 30% or More](homeowner-cost-burden-smithtown-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smithtown-ny>
+- [Homeowner Cost Burden in Smithville, NJ: 33.1% Spend 30% or More](homeowner-cost-burden-smithville-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smithville-nj>
+- [Homeowner Cost Burden in Smithville, TN: 31.2% Spend 30% or More](homeowner-cost-burden-smithville-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smithville-tn>
+- [Homeowner Cost Burden in Smyrna, DE: 35.2% Spend 30% or More](homeowner-cost-burden-smyrna-de.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smyrna-de>
+- [Homeowner Cost Burden in Smyth County, VA: 13.8% Spend 30% or More](homeowner-cost-burden-smyth-county-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smyth-county-va>
+- [Homeowner Cost Burden in Sneads Ferry, NC: 31.5% Spend 30% or More](homeowner-cost-burden-sneads-ferry-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sneads-ferry-nc>
+- [Homeowner Cost Burden in Snellville, GA: 20.6% Spend 30% or More](homeowner-cost-burden-snellville-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/snellville-ga>
+- [Homeowner Cost Burden in Snohomish County, WA: 25.9% Spend 30% or More](homeowner-cost-burden-snohomish-county-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/snohomish-county-wa>
+- [Homeowner Cost Burden in Snohomish, WA: 30.2% Spend 30% or More](homeowner-cost-burden-snohomish-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/snohomish-wa>
+- [Homeowner Cost Burden in Snoqualmie, WA: 19.3% Spend 30% or More](homeowner-cost-burden-snoqualmie-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/snoqualmie-wa>
+- [Homeowner Cost Burden in Snow Hill, MD: 45.4% Spend 30% or More](homeowner-cost-burden-snow-hill-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/snow-hill-md>
+- [Homeowner Cost Burden in Snowmass Village, CO: 41.3% Spend 30% or More](homeowner-cost-burden-snowmass-village-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/snowmass-village-co>
+- [Homeowner Cost Burden in Snyder County, PA: 16.7% Spend 30% or More](homeowner-cost-burden-snyder-county-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/snyder-county-pa>
+- [Homeowner Cost Burden in Snyder, TX: 13.4% Spend 30% or More](homeowner-cost-burden-snyder-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/snyder-tx>
+- [Homeowner Cost Burden in Snyderville, UT: 27.2% Spend 30% or More](homeowner-cost-burden-snyderville-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/snyderville-ut>
+- [Homeowner Cost Burden in Social Circle, GA: 26.2% Spend 30% or More](homeowner-cost-burden-social-circle-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/social-circle-ga>
+- [Homeowner Cost Burden in Socorro County, NM: 17.9% Spend 30% or More](homeowner-cost-burden-socorro-county-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/socorro-county-nm>
+- [Homeowner Cost Burden in Socorro, NM: 14.9% Spend 30% or More](homeowner-cost-burden-socorro-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/socorro-nm>
+- [Homeowner Cost Burden in Soda Springs, ID: 24.3% Spend 30% or More](homeowner-cost-burden-soda-springs-id.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/soda-springs-id>
+- [Homeowner Cost Burden in Solana Beach, CA: 40.9% Spend 30% or More](homeowner-cost-burden-solana-beach-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/solana-beach-ca>
+- [Homeowner Cost Burden in Solon, IA: 11.6% Spend 30% or More](homeowner-cost-burden-solon-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/solon-ia>
+- [Homeowner Cost Burden in Solon, OH: 18.1% Spend 30% or More](homeowner-cost-burden-solon-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/solon-oh>
+- [Homeowner Cost Burden in Solvang, CA: 33.2% Spend 30% or More](homeowner-cost-burden-solvang-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/solvang-ca>
+- [Homeowner Cost Burden in Somerdale, NJ: 26.7% Spend 30% or More](homeowner-cost-burden-somerdale-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/somerdale-nj>
+- [Homeowner Cost Burden in Somers, CT: 46.5% Spend 30% or More](homeowner-cost-burden-somers-ct.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/somers-ct>
+- [Homeowner Cost Burden in Somers, WI: 18.5% Spend 30% or More](homeowner-cost-burden-somers-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/somers-wi>
+- [Homeowner Cost Burden in Somerset County, MD: 26.6% Spend 30% or More](homeowner-cost-burden-somerset-county-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/somerset-county-md>
+- [Homeowner Cost Burden in Somerset County, ME: 22.5% Spend 30% or More](homeowner-cost-burden-somerset-county-me.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/somerset-county-me>
+- [Homeowner Cost Burden in Somerset County, NJ: 23.1% Spend 30% or More](homeowner-cost-burden-somerset-county-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/somerset-county-nj>
+- [Homeowner Cost Burden in Somerset County, PA: 17.2% Spend 30% or More](homeowner-cost-burden-somerset-county-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/somerset-county-pa>
