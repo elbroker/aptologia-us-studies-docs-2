@@ -1,0 +1,98 @@
+---
+title: "Household Income Distribution in ZIP Code 06010 (Bristol, CT)"
+description: "In ZIP Code 06010 (Bristol, CT), 9.7% of households earn $200,000 or more. That is 3.6 percentage points below the U.S. share (13.4%). ZIP 06010 has t"
+---
+
+# Household Income Distribution in ZIP Code 06010 (Bristol, CT)
+
+In ZIP Code 06010 (Bristol, CT), 9.7% of households earn $200,000 or more. That is 3.6 percentage points below the U.S. share (13.4%). ZIP 06010 has the 47
+
+In ZIP Code 06010 (Bristol, CT), 9.7% of households earn $200,000 or more. That is 3.6 percentage points below the U.S. share (13.4%). ZIP 06010 has the 47th…
+
+In ZIP Code 06010 (Bristol, CT), 9.7% of households earn $200,000 or more. That is 3.6 percentage points below the U.S. share (13.4%).
+
+ZIP 06010 has the 47th lowest share of 247 Connecticut ZIP codes.
+
+## How it compares
+
+ZIP 06010 9.7% Naugatuck Valley Planning Region 14.3% Connecticut 19.2% United States 13.4%
+
+## The full picture in ZIP 06010
+
+The dark line marks the U.S. share.
+
+Under $25,000 14.9% $25,000–$49,999 16.3% $50,000–$74,999 16.7% $75,000–$99,999 10.8% $100,000–$149,999 19.8% $150,000–$199,999 11.9% $200,000 or more 9.7% Group Households Share Connecticut U.S.
+
+Under $25,000 3,658 14.9% 12.9% 14.6%
+
+$25,000–$49,999 3,984 16.3% 13.7% 16.7%
+
+$50,000–$74,999 4,093 16.7% 13.3% 15.5%
+
+$75,000–$99,999 2,637 10.8% 11.9% 12.6%
+
+$100,000–$149,999 4,843 19.8% 17.7% 17.5%
+
+$150,000–$199,999 2,908 11.9% 11.3% 9.6%
+
+$200,000 or more 2,386 9.7% 19.2% 13.4%
+
+## Where ZIP 06010 falls among Connecticut ZIP codes
+
+Each bar counts Connecticut ZIP codes. The purple bar is where ZIP 06010 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 253 Connecticut ZIP codes with 1,000 or more residents, those with a higher share of homes with four or more bedrooms tend to have a higher share of households earning $200,000 or more (correlation 0.89). ZIP 06010's share of homes with four or more bedrooms is 13.6%. Going by that alone, you would expect its share of households earning $200,000 or more to be about 11.3%. It is 9.7%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (1.7% to 62.6%) Share of homes with four or more bedrooms (0.0% to 70.6%) → Each dot is one of the Connecticut ZIP codes. The purple dot is ZIP 06010. Two things moving together does not mean one causes the other.
+
+## ZIP 06010's statistical twins
+
+We compared ZIP 06010 with 254 other Connecticut ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 06040.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 06010 61,684 9.7%
+
+ZIP 06040 35,813 11.3%
+
+ZIP 06790 35,566 7.7%
+
+ZIP 06118 27,419 6.0%
+
+ZIP 06516 55,351 8.7%
+
+ZIP 06708 29,594 6.6%
+
+## Highest and lowest in Naugatuck Valley Planning Region
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 06482 41.3%
+
+ZIP 06524 36.5%
+
+ZIP 06752 35.5%
+
+ZIP 06410 32.7%
+
+ZIP 06783 30.9%
+
+ZIP 06705 5.9%
+
+ZIP 06706 5.6%
+
+ZIP 06704 3.4%
+
+ZIP 06710 2.5%
+
+ZIP 06702 1.7%
+
+35 ZIP codes in Naugatuck Valley Planning Region have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/06010](https://www.aptologia.com/us/studies/household-income-distribution/06010)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
