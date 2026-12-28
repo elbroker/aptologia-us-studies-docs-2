@@ -1,0 +1,108 @@
+---
+title: "Household Income Distribution in ZIP Code 25670 (Delbarton, WV)"
+description: "In ZIP Code 25670 (Delbarton, WV), 2.1% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Und"
+---
+
+# Household Income Distribution in ZIP Code 25670 (Delbarton, WV)
+
+In ZIP Code 25670 (Delbarton, WV), 2.1% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under…
+
+In ZIP Code 25670 (Delbarton, WV), 2.1% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “Under $25,000”: 43.0%, against 14.6% nationwide.
+
+ZIP 25670 has the 73rd lowest share of 250 West Virginia ZIP codes.
+
+## How it compares
+
+ZIP 25670 2.1% Mingo County 2.7% West Virginia 5.9% United States 13.4%
+
+## The full picture in ZIP 25670
+
+The dark line marks the U.S. share.
+
+Under $25,000 43.0% $25,000–$49,999 17.3% $50,000–$74,999 18.7% $75,000–$99,999 5.2% $100,000–$149,999 10.7% $150,000–$199,999 3.1% $200,000 or more 2.1% Group Households Share West Virginia U.S.
+
+Under $25,000 601 43.0% 21.1% 14.6%
+
+$25,000–$49,999 242 17.3% 21.6% 16.7%
+
+$50,000–$74,999 261 18.7% 17.3% 15.5%
+
+$75,000–$99,999 72 5.2% 12.7% 12.6%
+
+$100,000–$149,999 149 10.7% 15.1% 17.5%
+
+$150,000–$199,999 43 3.1% 6.3% 9.6%
+
+$200,000 or more 29 2.1% 5.9% 13.4%
+
+## Where ZIP 25670 falls among West Virginia ZIP codes
+
+Each bar counts West Virginia ZIP codes. The purple bar is where ZIP 25670 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 285 West Virginia ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.62). ZIP 25670's median home value is $78,000. Going by that alone, you would expect its share of households earning $200,000 or more to be about 1.2%. It is 2.1%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.0% to 20.9%) Median home value ($50,800 to $391,700) → Each dot is one of the West Virginia ZIP codes; 143 of 285 are drawn. The purple dot is ZIP 25670. Two things moving together does not mean one causes the other.
+
+## ZIP 25670's statistical twins
+
+We compared ZIP 25670 with 295 other West Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 25976.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 25670 3,203 2.1%
+
+ZIP 25976 2,469 2.9%
+
+ZIP 24910 4,664 0.2%
+
+ZIP 25508 8,028 4.0%
+
+ZIP 25601 4,380 2.8%
+
+ZIP 24701 17,117 4.1%
+
+## What else is unusual about ZIP 25670
+
+Measure ZIP 25670 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 77.3% higher than about 99%
+
+Median home value $78,000 lower than about 99%
+
+Share of adults with a bachelor's degree 7.5% lower than about 98%
+
+Share of homes heated with electricity 87.9% higher than about 95%
+
+Share of households with only a smartphone 23.9% higher than about 95%
+
+## Highest and lowest in Mingo County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 25661 6.4%
+
+ZIP 25674 3.6%
+
+ZIP 25670 2.1%
+
+ZIP 25621 0.8%
+
+ZIP 25671 0.0%
+
+ZIP 25678 0.0%
+
+ZIP 25692 0.0%
+
+ZIP 25696 0.0%
+
+8 ZIP codes in Mingo County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/25670](https://www.aptologia.com/us/studies/household-income-distribution/25670)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,118 @@
+---
+title: "Household Income Distribution in ZIP Code 20882 (Gaithersburg, MD)"
+description: "In ZIP Code 20882 (Gaithersburg, MD), 43.7% of households earn $200,000 or more. That is 3.3 times the U.S. share (13.4%). It is higher than in about "
+---
+
+# Household Income Distribution in ZIP Code 20882 (Gaithersburg, MD)
+
+In ZIP Code 20882 (Gaithersburg, MD), 43.7% of households earn $200,000 or more. That is 3.3 times the U.S. share (13.4%). It is higher than in about 98% o
+
+In ZIP Code 20882 (Gaithersburg, MD), 43.7% of households earn $200,000 or more. That is 3.3 times the U.S. share (13.4%). It is higher than in about 98% of…
+
+In ZIP Code 20882 (Gaithersburg, MD), 43.7% of households earn $200,000 or more. That is 3.3 times the U.S. share (13.4%).
+
+It is higher than in about 98% of U.S. ZIP codes.
+
+It also stands out on “$25,000–$49,999”: 3.1%, against 16.7% nationwide.
+
+ZIP 20882 has the 26th highest share of 332 Maryland ZIP codes.
+
+## How it compares
+
+ZIP 20882 43.7% Montgomery County 31.1% Maryland 20.3% United States 13.4%
+
+## The full picture in ZIP 20882
+
+The dark line marks the U.S. share.
+
+Under $25,000 8.6% $25,000–$49,999 3.1% $50,000–$74,999 4.9% $75,000–$99,999 7.4% $100,000–$149,999 16.6% $150,000–$199,999 15.8% $200,000 or more 43.7% Group Households Share Maryland U.S.
+
+Under $25,000 404 8.6% 11.2% 14.6%
+
+$25,000–$49,999 145 3.1% 12.4% 16.7%
+
+$50,000–$74,999 229 4.9% 12.8% 15.5%
+
+$75,000–$99,999 346 7.4% 11.9% 12.6%
+
+$100,000–$149,999 779 16.6% 18.9% 17.5%
+
+$150,000–$199,999 741 15.8% 12.5% 9.6%
+
+$200,000 or more 2,049 43.7% 20.3% 13.4%
+
+## Where ZIP 20882 falls among Maryland ZIP codes
+
+Each bar counts Maryland ZIP codes. The purple bar is where ZIP 20882 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 339 Maryland ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.87). ZIP 20882's median home value is $737,400. Going by that alone, you would expect its share of households earning $200,000 or more to be about 40.1%. It is 43.7%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.0% to 63.7%) Median home value ($110,600 to $1,183,600) → Each dot is one of the Maryland ZIP codes; 170 of 339 are drawn. The purple dot is ZIP 20882. Two things moving together does not mean one causes the other.
+
+## ZIP 20882's statistical twins
+
+We compared ZIP 20882 with 348 other Maryland ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 21131.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 20882 13,751 43.7%
+
+ZIP 21131 7,141 49.2%
+
+ZIP 21797 8,643 43.5%
+
+ZIP 21773 5,826 35.2%
+
+ZIP 21140 4,417 42.9%
+
+ZIP 20833 7,860 50.6%
+
+## What else is unusual about ZIP 20882
+
+Measure ZIP 20882 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 97.4% higher than about 99%
+
+Share of homes with nine or more rooms 58.1% higher than about 99%
+
+Share of households that rent 3.7% lower than about 99%
+
+Income gap between owners and renters 3.45 times higher than about 97%
+
+Share of workers who work from home 29.5% higher than about 96%
+
+Share of one-person households 13.4% lower than about 96%
+
+## Highest and lowest in Montgomery County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 20854 64.5%
+
+ZIP 20818 61.9%
+
+ZIP 20817 58.7%
+
+ZIP 20816 56.3%
+
+ZIP 20842 55.7%
+
+ZIP 20904 20.2%
+
+ZIP 20886 18.7%
+
+ZIP 20906 18.1%
+
+ZIP 20877 15.0%
+
+ZIP 20903 11.2%
+
+37 ZIP codes in Montgomery County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/20882](https://www.aptologia.com/us/studies/household-income-distribution/20882)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

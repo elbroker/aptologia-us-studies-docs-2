@@ -1,0 +1,110 @@
+---
+title: "Household Income Distribution in ZIP Code 19601 (Reading, PA)"
+description: "In ZIP Code 19601 (Reading, PA), 2.1% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under"
+---
+
+# Household Income Distribution in ZIP Code 19601 (Reading, PA)
+
+In ZIP Code 19601 (Reading, PA), 2.1% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under…
+
+In ZIP Code 19601 (Reading, PA), 2.1% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “Under $25,000”: 32.6%, against 14.6% nationwide.
+
+ZIP 19601 has the 99th lowest share of 1,090 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 19601 2.1% Berks County 10.1% Pennsylvania 11.8% United States 13.4%
+
+## The full picture in ZIP 19601
+
+The dark line marks the U.S. share.
+
+Under $25,000 32.6% $25,000–$49,999 24.4% $50,000–$74,999 15.2% $75,000–$99,999 13.8% $100,000–$149,999 8.1% $150,000–$199,999 3.9% $200,000 or more 2.1% Group Households Share Pennsylvania U.S.
+
+Under $25,000 4,297 32.6% 15.1% 14.6%
+
+$25,000–$49,999 3,209 24.4% 17.4% 16.7%
+
+$50,000–$74,999 1,999 15.2% 15.9% 15.5%
+
+$75,000–$99,999 1,811 13.8% 12.8% 12.6%
+
+$100,000–$149,999 1,063 8.1% 17.7% 17.5%
+
+$150,000–$199,999 511 3.9% 9.3% 9.6%
+
+$200,000 or more 276 2.1% 11.8% 13.4%
+
+## Where ZIP 19601 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 19601 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,140 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.91). ZIP 19601's median home value is $123,100. Going by that alone, you would expect its share of households earning $200,000 or more to be about 2.1%. It is 2.1%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.5% to 45.8%) Median home value ($64,600 to $735,600) → Each dot is one of the Pennsylvania ZIP codes; 228 of 1,140 are drawn. The purple dot is ZIP 19601. Two things moving together does not mean one causes the other.
+
+## ZIP 19601's statistical twins
+
+We compared ZIP 19601 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 17103.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 19601 36,479 2.1%
+
+ZIP 17103 13,115 3.7%
+
+ZIP 18102 51,001 1.5%
+
+ZIP 19604 30,124 3.1%
+
+ZIP 19602 18,495 1.5%
+
+ZIP 17401 18,570 2.1%
+
+## What else is unusual about ZIP 19601
+
+Measure ZIP 19601 Against U.S. ZIP codes
+
+Share of households without a car 26.0% higher than about 98%
+
+Unemployment rate 13.7% higher than about 97%
+
+Share of households that rent 60.5% higher than about 95%
+
+Share of workers in management, science and arts 21.7% lower than about 94%
+
+## Highest and lowest in Berks County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 19543 26.2%
+
+ZIP 19610 20.0%
+
+ZIP 19608 19.5%
+
+ZIP 19518 19.0%
+
+ZIP 19547 16.7%
+
+ZIP 19505 4.1%
+
+ZIP 19560 3.9%
+
+ZIP 19604 3.1%
+
+ZIP 19601 2.1%
+
+ZIP 19602 1.5%
+
+37 ZIP codes in Berks County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/19601](https://www.aptologia.com/us/studies/household-income-distribution/19601)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
