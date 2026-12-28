@@ -1,0 +1,86 @@
+---
+title: "Homeowner Cost Burden in National Harbor, MD: 40.4% Spend 30% or More"
+description: "In National Harbor, MD, 40.4% of homeowners spend 30% or more of income on housing. That is 17.7 percentage points above the U.S. share (22.7%). Natio"
+---
+
+# Homeowner Cost Burden in National Harbor, MD: 40.4% Spend 30% or More
+
+In National Harbor, MD, 40.4% of homeowners spend 30% or more of income on housing. That is 17.7 percentage points above the U.S. share (22.7%). National…
+
+## Homeowner Cost Burden in National Harbor, MD
+
+In National Harbor, MD, 40.4% of homeowners spend 30% or more of income on housing. That is 17.7 percentage points above the U.S. share (22.7%).
+
+National Harbor has the 9th highest share of 288 Maryland cities and towns.
+
+It is higher than in about 98% of U.S. cities and towns.
+
+It also stands out on “30–49.9%”: 25.4%, against 13.0% nationwide.
+
+## How it compares
+
+National Harbor 40.4% Maryland 22.9% United States 22.7%
+
+## The full picture in National Harbor
+
+The dark line marks the U.S. share.
+
+Under 20% of income 37.1% 20–29.9% 22.5% 30–49.9% 25.4% 50% or more 15.0% Group Owner-occupied homes Share Maryland U.S.
+
+Under 20% of income 500 37.1% 56.8% 58.1%
+
+20–29.9% 303 22.5% 20.3% 19.2%
+
+30–49.9% 343 25.4% 13.3% 13.0%
+
+50% or more 202 15.0% 9.7% 9.7%
+
+## Where National Harbor falls among Maryland cities and towns
+
+Each bar counts Maryland cities and towns. The purple bar is where National Harbor falls. The ends group the lowest and highest 1%.
+
+## National Harbor breaks a Maryland pattern
+
+Across 330 Maryland cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a lower share of homeowners spending 30% or more on housing (correlation -0.43). National Harbor's share of workers in management, science and arts is 55.0%. Going by that alone, you would expect its share of homeowners spending 30% or more on housing to be about 21.7%. It is 40.4%, much higher than expected.
+
+↑ Share of homeowners spending 30% or more on housing (6.3% to 51.9%) Share of workers in management, science and arts (17.9% to 85.2%) → Each dot is one of the Maryland cities and towns; 165 of 330 are drawn. The purple dot is National Harbor. Two things moving together does not mean one causes the other.
+
+## National Harbor's statistical twins
+
+We compared National Harbor with 333 other Maryland cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Largo.
+
+City or town Residents Share of homeowners spending 30% or more on housing
+
+National Harbor 4,454 40.4%
+
+Largo 12,229 31.4%
+
+Lake Arbor 14,335 29.9%
+
+Parole 17,229 20.7%
+
+Annapolis 40,720 20.8%
+
+Odenton 45,002 20.5%
+
+## What else is unusual about National Harbor
+
+Measure National Harbor Against U.S. cities and towns
+
+Share of homes in buildings with 10 or more units 49.1% higher than about 99%
+
+Share of one-person households 52.5% higher than about 99%
+
+Share of homeowners with no mortgage 17.6% lower than about 98%
+
+Share of homes built since 2010 33.1% higher than about 97%
+
+Share of residents who came from another state 8.3% higher than about 97%
+
+Share of remote workers aged 25 to 44 22.1% lower than about 97%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/national-harbor-md](https://www.aptologia.com/us/studies/homeowner-cost-burden/national-harbor-md)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
