@@ -1,0 +1,106 @@
+---
+title: "Household Income Distribution in Westville, IL: 1.5% Earn $200,000 or More"
+description: "In Westville, IL, 1.5% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “$50,000–$74,999”: 26"
+---
+
+# Household Income Distribution in Westville, IL: 1.5% Earn $200,000 or More
+
+In Westville, IL, 1.5% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “$50,000–$74,999”: 26.4%…
+
+## Household Income Distribution in Westville, IL
+
+In Westville, IL, 1.5% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “$50,000–$74,999”: 26.4%, against 15.5% nationwide.
+
+Westville has the 48th lowest share of 635 Illinois cities and towns.
+
+## How it compares
+
+Westville 1.5% Vermilion County 3.8% Illinois 13.8% United States 13.4%
+
+## The full picture in Westville
+
+The dark line marks the U.S. share.
+
+Under $25,000 22.5% $25,000–$49,999 22.5% $50,000–$74,999 26.4% $75,000–$99,999 8.5% $100,000–$149,999 12.2% $150,000–$199,999 6.4% $200,000 or more 1.5% Group Households Share Illinois U.S.
+
+Under $25,000 348 22.5% 14.6% 14.6%
+
+$25,000–$49,999 349 22.5% 16.0% 16.7%
+
+$50,000–$74,999 409 26.4% 14.8% 15.5%
+
+$75,000–$99,999 131 8.5% 12.6% 12.6%
+
+$100,000–$149,999 189 12.2% 18.0% 17.5%
+
+$150,000–$199,999 99 6.4% 10.1% 9.6%
+
+$200,000 or more 23 1.5% 13.8% 13.4%
+
+## Where Westville falls among Illinois cities and towns
+
+Each bar counts Illinois cities and towns. The purple bar is where Westville falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 696 Illinois cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.91). Westville's median home value is $100,000. Going by that alone, you would expect its share of households earning $200,000 or more to be about 3.0%. It is 1.5%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.0% to 57.0%) Median home value ($54,000 to $913,600) → Each dot is one of the Illinois cities and towns; 232 of 696 are drawn. The purple dot is Westville. Two things moving together does not mean one causes the other.
+
+## Westville's statistical twins
+
+We compared Westville with 696 other Illinois cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Decatur.
+
+City or town Residents Share of households earning $200,000 or more
+
+Westville 3,419 1.5%
+
+Decatur 69,815 4.9%
+
+Clinton 6,985 3.7%
+
+Galva 2,454 4.0%
+
+Centralia 11,856 2.5%
+
+Southern View 1,751 2.7%
+
+## What else is unusual about Westville
+
+Measure Westville Against U.S. cities and towns
+
+Share of one-person households 47.9% higher than about 97%
+
+Median home value $100,000 lower than about 95%
+
+Share of homes with four or more bedrooms 7.1% lower than about 94%
+
+Share of homeowners with no mortgage 62.0% higher than about 94%
+
+## Highest and lowest in Vermilion County
+
+City or town Share of households earning $200,000 or more
+
+Danville 2.9%
+
+Oakwood 1.8%
+
+Westville 1.5%
+
+Catlin 1.3%
+
+Georgetown 0.6%
+
+Hoopeston 0.0%
+
+Tilton 0.0%
+
+7 cities and towns in Vermilion County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/westville-il](https://www.aptologia.com/us/studies/household-income-distribution/westville-il)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
