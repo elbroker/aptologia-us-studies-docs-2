@@ -1,0 +1,90 @@
+---
+title: "Household Income Distribution in Colquitt, GA: 3.9% Earn $200,000 or More"
+description: "In Colquitt, GA, 3.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under $25,000”: 48.6%"
+---
+
+# Household Income Distribution in Colquitt, GA: 3.9% Earn $200,000 or More
+
+In Colquitt, GA, 3.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under $25,000”: 48.6%…
+
+## Household Income Distribution in Colquitt, GA
+
+In Colquitt, GA, 3.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “Under $25,000”: 48.6%, against 14.6% nationwide.
+
+Colquitt has the 143rd lowest share of 334 Georgia cities and towns.
+
+## How it compares
+
+Colquitt 3.9% Miller County 3.6% Georgia 11.9% United States 13.4%
+
+## The full picture in Colquitt
+
+The dark line marks the U.S. share.
+
+Under $25,000 48.6% $25,000–$49,999 10.4% $50,000–$74,999 17.0% $75,000–$99,999 5.6% $100,000–$149,999 8.0% $150,000–$199,999 6.4% $200,000 or more 3.9% Group Households Share Georgia U.S.
+
+Under $25,000 382 48.6% 15.4% 14.6%
+
+$25,000–$49,999 82 10.4% 17.5% 16.7%
+
+$50,000–$74,999 134 17.0% 15.9% 15.5%
+
+$75,000–$99,999 44 5.6% 13.0% 12.6%
+
+$100,000–$149,999 63 8.0% 17.3% 17.5%
+
+$150,000–$199,999 50 6.4% 9.2% 9.6%
+
+$200,000 or more 31 3.9% 11.9% 13.4%
+
+## Where Colquitt falls among Georgia cities and towns
+
+Each bar counts Georgia cities and towns. The purple bar is where Colquitt falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 375 Georgia cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.83). Colquitt's median home value is $89,500. Going by that alone, you would expect its share of households earning $200,000 or more to be about 0.1%. It is 3.9%.
+
+↑ Share of households earning $200,000 or more (0.0% to 36.4%) Median home value ($48,500 to $718,300) → Each dot is one of the Georgia cities and towns; 188 of 375 are drawn. The purple dot is Colquitt. Two things moving together does not mean one causes the other.
+
+## Colquitt's statistical twins
+
+We compared Colquitt with 385 other Georgia cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Rochelle.
+
+City or town Residents Share of households earning $200,000 or more
+
+Colquitt 1,898 3.9%
+
+Rochelle 1,243 0.9%
+
+Blakely 5,238 3.5%
+
+Reidsville 2,553 4.2%
+
+Summerville 4,408 1.4%
+
+Tennille 1,650 4.1%
+
+## What else is unusual about Colquitt
+
+Measure Colquitt Against U.S. cities and towns
+
+Share of homeowners with no mortgage 74.3% higher than about 99%
+
+Share of renters spending 30% or more on rent 73.2% higher than about 98%
+
+Median home value $89,500 lower than about 97%
+
+Income gap between owners and renters 3.55 times higher than about 96%
+
+Median rent $699 lower than about 96%
+
+Share of households without internet 19.0% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/colquitt-ga](https://www.aptologia.com/us/studies/household-income-distribution/colquitt-ga)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
