@@ -44021,3 +44021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Household Income Distribution in ZIP Code 11710 (Bellmore, NY)](household-income-distribution-11710.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11710>
 - [Household Income Distribution in ZIP Code 11713 (Bellport, NY)](household-income-distribution-11713.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11713>
 - [Household Income Distribution in ZIP Code 11714 (Bethpage, NY)](household-income-distribution-11714.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11714>
+- [Household Income Distribution in ZIP Code 11716 (Bohemia, NY)](household-income-distribution-11716.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11716>
+- [Household Income Distribution in ZIP Code 11718 (Brightwaters, NY)](household-income-distribution-11718.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11718>
+- [Household Income Distribution in ZIP Code 11720 (Centereach, NY)](household-income-distribution-11720.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11720>
+- [Household Income Distribution in ZIP Code 11722 (Central Islip, NY)](household-income-distribution-11722.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11722>
+- [Household Income Distribution in ZIP Code 11726 (Copiague, NY)](household-income-distribution-11726.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11726>
+- [Household Income Distribution in ZIP Code 11727 (Coram, NY)](household-income-distribution-11727.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11727>
+- [Household Income Distribution in ZIP Code 11729 (Deer Park, NY)](household-income-distribution-11729.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11729>
+- [Household Income Distribution in ZIP Code 11731 (East Northport, NY)](household-income-distribution-11731.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11731>
+- [Household Income Distribution in ZIP Code 11732 (East Norwich, NY)](household-income-distribution-11732.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11732>
+- [Household Income Distribution in ZIP Code 11735 (Farmingdale, NY)](household-income-distribution-11735.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11735>
+- [Household Income Distribution in ZIP Code 11740 (Greenlawn, NY)](household-income-distribution-11740.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11740>
+- [Household Income Distribution in ZIP Code 11743 (Huntington, NY)](household-income-distribution-11743.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11743>
+- [Household Income Distribution in ZIP Code 11747 (Melville, NY)](household-income-distribution-11747.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11747>
+- [Household Income Distribution in ZIP Code 11749 (Islandia, NY)](household-income-distribution-11749.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11749>
+- [Household Income Distribution in ZIP Code 11752 (Islip Terrace, NY)](household-income-distribution-11752.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11752>
+- [Household Income Distribution in ZIP Code 11753 (Jericho, NY)](household-income-distribution-11753.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11753>
+- [Household Income Distribution in ZIP Code 11755 (Lake Grove, NY)](household-income-distribution-11755.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11755>
+- [Household Income Distribution in ZIP Code 11757 (Lindenhurst, NY)](household-income-distribution-11757.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11757>
+- [Household Income Distribution in ZIP Code 11764 (Miller Place, NY)](household-income-distribution-11764.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11764>
+- [Household Income Distribution in ZIP Code 11766 (Mount Sinai, NY)](household-income-distribution-11766.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11766>
+- [Household Income Distribution in ZIP Code 11767 (Nesconset, NY)](household-income-distribution-11767.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11767>
+- [Household Income Distribution in ZIP Code 11769 (Oakdale, NY)](household-income-distribution-11769.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11769>
+- [Household Income Distribution in ZIP Code 11771 (Oyster Bay, NY)](household-income-distribution-11771.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11771>
+- [Household Income Distribution in ZIP Code 11776 (Port Jefferson Station, NY)](household-income-distribution-11776.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11776>
+- [Household Income Distribution in ZIP Code 11778 (Rocky Point, NY)](household-income-distribution-11778.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11778>
+- [Household Income Distribution in ZIP Code 11782 (Sayville, NY)](household-income-distribution-11782.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11782>
+- [Household Income Distribution in ZIP Code 11783 (Seaford, NY)](household-income-distribution-11783.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11783>
+- [Household Income Distribution in ZIP Code 11784 (Selden, NY)](household-income-distribution-11784.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11784>
+- [Household Income Distribution in ZIP Code 11787 (Smithtown, NY)](household-income-distribution-11787.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11787>
+- [Household Income Distribution in ZIP Code 11788 (Hauppauge, NY)](household-income-distribution-11788.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11788>
+- [Household Income Distribution in ZIP Code 11790 (Stony Brook, NY)](household-income-distribution-11790.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11790>
+- [Household Income Distribution in ZIP Code 11792 (Wading River, NY)](household-income-distribution-11792.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11792>
+- [Household Income Distribution in ZIP Code 11796 (West Sayville, NY)](household-income-distribution-11796.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11796>
+- [Household Income Distribution in ZIP Code 11797 (Woodbury, NY)](household-income-distribution-11797.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11797>
+- [Household Income Distribution in ZIP Code 11801 (Hicksville, NY)](household-income-distribution-11801.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11801>
+- [Household Income Distribution in ZIP Code 11804 (Old Bethpage, NY)](household-income-distribution-11804.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11804>
+- [Household Income Distribution in ZIP Code 11901 (Riverhead, NY)](household-income-distribution-11901.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11901>
+- [Household Income Distribution in ZIP Code 11934 (Center Moriches, NY)](household-income-distribution-11934.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11934>
+- [Household Income Distribution in ZIP Code 11937 (East Hampton, NY)](household-income-distribution-11937.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11937>
+- [Household Income Distribution in ZIP Code 11941 (Eastport, NY)](household-income-distribution-11941.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11941>
+- [Household Income Distribution in ZIP Code 11942 (East Quogue, NY)](household-income-distribution-11942.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11942>
+- [Household Income Distribution in ZIP Code 11944 (Greenport, NY)](household-income-distribution-11944.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11944>
+- [Household Income Distribution in ZIP Code 11949 (Manorville, NY)](household-income-distribution-11949.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11949>
+- [Household Income Distribution in ZIP Code 11950 (Mastic, NY)](household-income-distribution-11950.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11950>
+- [Household Income Distribution in ZIP Code 11952 (Mattituck, NY)](household-income-distribution-11952.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11952>
+- [Household Income Distribution in ZIP Code 11954 (Montauk, NY)](household-income-distribution-11954.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11954>
+- [Household Income Distribution in ZIP Code 11961 (Ridge, NY)](household-income-distribution-11961.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11961>
+- [Household Income Distribution in ZIP Code 11963 (Sag Harbor, NY)](household-income-distribution-11963.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11963>
+- [Household Income Distribution in ZIP Code 11964 (Shelter Island, NY)](household-income-distribution-11964.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11964>
+- [Household Income Distribution in ZIP Code 11968 (Southampton, NY)](household-income-distribution-11968.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11968>
+- [Household Income Distribution in ZIP Code 11971 (Southold, NY)](household-income-distribution-11971.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11971>
+- [Household Income Distribution in ZIP Code 11977 (Westhampton, NY)](household-income-distribution-11977.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11977>
+- [Household Income Distribution in ZIP Code 11980 (Yaphank, NY)](household-income-distribution-11980.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11980>
+- [Household Income Distribution in ZIP Code 12015 (Athens, NY)](household-income-distribution-12015.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12015>
+- [Household Income Distribution in ZIP Code 12018 (Averill Park, NY)](household-income-distribution-12018.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12018>
+- [Household Income Distribution in ZIP Code 12019 (Ballston Lake, NY)](household-income-distribution-12019.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12019>
+- [Household Income Distribution in ZIP Code 12023 (Berne, NY)](household-income-distribution-12023.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12023>
+- [Household Income Distribution in ZIP Code 12025 (Broadalbin, NY)](household-income-distribution-12025.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12025>
+- [Household Income Distribution in ZIP Code 12029 (Canaan, NY)](household-income-distribution-12029.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12029>
+- [Household Income Distribution in ZIP Code 12037 (Chatham, NY)](household-income-distribution-12037.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12037>
+- [Household Income Distribution in ZIP Code 12051 (Coxsackie, NY)](household-income-distribution-12051.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12051>
+- [Household Income Distribution in ZIP Code 12052 (Cropseyville, NY)](household-income-distribution-12052.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12052>
+- [Household Income Distribution in ZIP Code 12053 (Delanson, NY)](household-income-distribution-12053.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12053>
+- [Household Income Distribution in ZIP Code 12056 (Duanesburg, NY)](household-income-distribution-12056.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12056>
+- [Household Income Distribution in ZIP Code 12057 (Eagle Bridge, NY)](household-income-distribution-12057.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12057>
+- [Household Income Distribution in ZIP Code 12059 (East Berne, NY)](household-income-distribution-12059.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12059>
+- [Household Income Distribution in ZIP Code 12061 (East Greenbush, NY)](household-income-distribution-12061.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12061>
+- [Household Income Distribution in ZIP Code 12066 (Esperance, NY)](household-income-distribution-12066.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12066>
+- [Household Income Distribution in ZIP Code 12068 (Fonda, NY)](household-income-distribution-12068.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12068>
+- [Household Income Distribution in ZIP Code 12070 (Fort Johnson, NY)](household-income-distribution-12070.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12070>
+- [Household Income Distribution in ZIP Code 12074 (Galway, NY)](household-income-distribution-12074.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12074>
+- [Household Income Distribution in ZIP Code 12075 (Ghent, NY)](household-income-distribution-12075.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12075>
+- [Household Income Distribution in ZIP Code 12077 (Glenmont, NY)](household-income-distribution-12077.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12077>
+- [Household Income Distribution in ZIP Code 12083 (Greenville, NY)](household-income-distribution-12083.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12083>
+- [Household Income Distribution in ZIP Code 12087 (Hannacroix, NY)](household-income-distribution-12087.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12087>
+- [Household Income Distribution in ZIP Code 12090 (Hoosick Falls, NY)](household-income-distribution-12090.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12090>
+- [Household Income Distribution in ZIP Code 12092 (Howes Cave, NY)](household-income-distribution-12092.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12092>
+- [Household Income Distribution in ZIP Code 12094 (Johnsonville, NY)](household-income-distribution-12094.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12094>
+- [Household Income Distribution in ZIP Code 12095 (Johnstown, NY)](household-income-distribution-12095.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12095>
+- [Household Income Distribution in ZIP Code 12110 (Latham, NY)](household-income-distribution-12110.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12110>
+- [Household Income Distribution in ZIP Code 12117 (Mayfield, NY)](household-income-distribution-12117.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12117>
+- [Household Income Distribution in ZIP Code 12122 (Middleburgh, NY)](household-income-distribution-12122.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12122>
+- [Household Income Distribution in ZIP Code 12123 (Nassau, NY)](household-income-distribution-12123.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12123>
+- [Household Income Distribution in ZIP Code 12134 (Northville, NY)](household-income-distribution-12134.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12134>
+- [Household Income Distribution in ZIP Code 12138 (Petersburg, NY)](household-income-distribution-12138.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12138>
+- [Household Income Distribution in ZIP Code 12140 (Poestenkill, NY)](household-income-distribution-12140.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12140>
+- [Household Income Distribution in ZIP Code 12144 (Rensselaer, NY)](household-income-distribution-12144.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12144>
+- [Household Income Distribution in ZIP Code 12149 (Richmondville, NY)](household-income-distribution-12149.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12149>
+- [Household Income Distribution in ZIP Code 12157 (Schoharie, NY)](household-income-distribution-12157.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12157>
+- [Household Income Distribution in ZIP Code 12158 (Selkirk, NY)](household-income-distribution-12158.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12158>
+- [Household Income Distribution in ZIP Code 12159 (Slingerlands, NY)](household-income-distribution-12159.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12159>
+- [Household Income Distribution in ZIP Code 12167 (Stamford, NY)](household-income-distribution-12167.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12167>
+- [Household Income Distribution in ZIP Code 12168 (Stephentown, NY)](household-income-distribution-12168.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12168>
+- [Household Income Distribution in ZIP Code 12173 (Stuyvesant, NY)](household-income-distribution-12173.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12173>
+- [Household Income Distribution in ZIP Code 12182 (Troy, NY)](household-income-distribution-12182.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12182>
+- [Household Income Distribution in ZIP Code 12185 (Valley Falls, NY)](household-income-distribution-12185.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12185>
+- [Household Income Distribution in ZIP Code 12186 (Voorheesville, NY)](household-income-distribution-12186.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12186>
+- [Household Income Distribution in ZIP Code 12188 (Waterford, NY)](household-income-distribution-12188.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12188>
+- [Household Income Distribution in ZIP Code 12193 (Westerlo, NY)](household-income-distribution-12193.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12193>
+- [Household Income Distribution in ZIP Code 12196 (West Sand Lake, NY)](household-income-distribution-12196.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12196>
+- [Household Income Distribution in ZIP Code 12198 (Wynantskill, NY)](household-income-distribution-12198.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12198>
+- [Household Income Distribution in ZIP Code 12203 (Albany, NY)](household-income-distribution-12203.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12203>
+- [Household Income Distribution in ZIP Code 12206 (Albany, NY)](household-income-distribution-12206.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12206>
+- [Household Income Distribution in ZIP Code 12207 (Albany, NY)](household-income-distribution-12207.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12207>
+- [Household Income Distribution in ZIP Code 12208 (Albany, NY)](household-income-distribution-12208.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12208>
+- [Household Income Distribution in ZIP Code 12210 (Albany, NY)](household-income-distribution-12210.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12210>
+- [Household Income Distribution in ZIP Code 12211 (Albany, NY)](household-income-distribution-12211.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12211>
+- [Household Income Distribution in ZIP Code 12303 (Schenectady, NY)](household-income-distribution-12303.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12303>
+- [Household Income Distribution in ZIP Code 12305 (Schenectady, NY)](household-income-distribution-12305.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12305>
+- [Household Income Distribution in ZIP Code 12308 (Schenectady, NY)](household-income-distribution-12308.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12308>
+- [Household Income Distribution in ZIP Code 12309 (Schenectady, NY)](household-income-distribution-12309.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12309>
+- [Household Income Distribution in ZIP Code 12401 (Kingston, NY)](household-income-distribution-12401.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12401>
+- [Household Income Distribution in ZIP Code 12413 (Cairo, NY)](household-income-distribution-12413.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12413>
+- [Household Income Distribution in ZIP Code 12414 (Catskill, NY)](household-income-distribution-12414.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12414>
+- [Household Income Distribution in ZIP Code 12430 (Fleischmanns, NY)](household-income-distribution-12430.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12430>
+- [Household Income Distribution in ZIP Code 12440 (High Falls, NY)](household-income-distribution-12440.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12440>
+- [Household Income Distribution in ZIP Code 12449 (Lake Katrine, NY)](household-income-distribution-12449.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12449>
+- [Household Income Distribution in ZIP Code 12455 (Margaretville, NY)](household-income-distribution-12455.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12455>
+- [Household Income Distribution in ZIP Code 12457 (Mount Tremper, NY)](household-income-distribution-12457.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12457>
+- [Household Income Distribution in ZIP Code 12461 (Olivebridge, NY)](household-income-distribution-12461.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12461>
+- [Household Income Distribution in ZIP Code 12463 (Palenville, NY)](household-income-distribution-12463.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12463>
+- [Household Income Distribution in ZIP Code 12466 (Port Ewen, NY)](household-income-distribution-12466.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12466>
+- [Household Income Distribution in ZIP Code 12472 (Rosendale, NY)](household-income-distribution-12472.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12472>
+- [Household Income Distribution in ZIP Code 12484 (Stone Ridge, NY)](household-income-distribution-12484.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12484>
+- [Household Income Distribution in ZIP Code 12486 (Tillson, NY)](household-income-distribution-12486.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12486>
+- [Household Income Distribution in ZIP Code 12487 (Ulster Park, NY)](household-income-distribution-12487.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12487>
+- [Household Income Distribution in ZIP Code 12496 (Windham, NY)](household-income-distribution-12496.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12496>
+- [Household Income Distribution in ZIP Code 12498 (Woodstock, NY)](household-income-distribution-12498.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12498>
+- [Household Income Distribution in ZIP Code 12508 (Beacon, NY)](household-income-distribution-12508.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12508>
+- [Household Income Distribution in ZIP Code 12515 (Clintondale, NY)](household-income-distribution-12515.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12515>
+- [Household Income Distribution in ZIP Code 12520 (Cornwall On Hudson, NY)](household-income-distribution-12520.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12520>
+- [Household Income Distribution in ZIP Code 12521 (Craryville, NY)](household-income-distribution-12521.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12521>
+- [Household Income Distribution in ZIP Code 12522 (Dover Plains, NY)](household-income-distribution-12522.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12522>
+- [Household Income Distribution in ZIP Code 12524 (Fishkill, NY)](household-income-distribution-12524.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12524>
+- [Household Income Distribution in ZIP Code 12525 (Gardiner, NY)](household-income-distribution-12525.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12525>
+- [Household Income Distribution in ZIP Code 12528 (Highland, NY)](household-income-distribution-12528.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12528>
+- [Household Income Distribution in ZIP Code 12531 (Holmes, NY)](household-income-distribution-12531.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12531>
+- [Household Income Distribution in ZIP Code 12538 (Hyde Park, NY)](household-income-distribution-12538.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12538>
+- [Household Income Distribution in ZIP Code 12540 (Lagrangeville, NY)](household-income-distribution-12540.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12540>
+- [Household Income Distribution in ZIP Code 12542 (Marlboro, NY)](household-income-distribution-12542.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12542>
+- [Household Income Distribution in ZIP Code 12545 (Millbrook, NY)](household-income-distribution-12545.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12545>
+- [Household Income Distribution in ZIP Code 12546 (Millerton, NY)](household-income-distribution-12546.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12546>
+- [Household Income Distribution in ZIP Code 12549 (Montgomery, NY)](household-income-distribution-12549.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12549>
+- [Household Income Distribution in ZIP Code 12550 (Newburgh, NY)](household-income-distribution-12550.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12550>
+- [Household Income Distribution in ZIP Code 12561 (New Paltz, NY)](household-income-distribution-12561.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12561>
+- [Household Income Distribution in ZIP Code 12565 (Philmont, NY)](household-income-distribution-12565.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12565>
+- [Household Income Distribution in ZIP Code 12566 (Pine Bush, NY)](household-income-distribution-12566.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12566>
+- [Household Income Distribution in ZIP Code 12567 (Pine Plains, NY)](household-income-distribution-12567.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12567>
+- [Household Income Distribution in ZIP Code 12570 (Poughquag, NY)](household-income-distribution-12570.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12570>
+- [Household Income Distribution in ZIP Code 12571 (Red Hook, NY)](household-income-distribution-12571.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12571>
+- [Household Income Distribution in ZIP Code 12575 (Rock Tavern, NY)](household-income-distribution-12575.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12575>
+- [Household Income Distribution in ZIP Code 12578 (Salt Point, NY)](household-income-distribution-12578.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12578>
+- [Household Income Distribution in ZIP Code 12582 (Stormville, NY)](household-income-distribution-12582.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12582>
+- [Household Income Distribution in ZIP Code 12583 (Tivoli, NY)](household-income-distribution-12583.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12583>
+- [Household Income Distribution in ZIP Code 12586 (Walden, NY)](household-income-distribution-12586.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12586>
+- [Household Income Distribution in ZIP Code 12590 (Wappingers Falls, NY)](household-income-distribution-12590.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12590>
+- [Household Income Distribution in ZIP Code 12594 (Wingdale, NY)](household-income-distribution-12594.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12594>
+- [Household Income Distribution in ZIP Code 12603 (Poughkeepsie, NY)](household-income-distribution-12603.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12603>
+- [Household Income Distribution in ZIP Code 12719 (Barryville, NY)](household-income-distribution-12719.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12719>
+- [Household Income Distribution in ZIP Code 12726 (Cochecton, NY)](household-income-distribution-12726.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12726>
+- [Household Income Distribution in ZIP Code 12729 (Cuddebackville, NY)](household-income-distribution-12729.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12729>
+- [Household Income Distribution in ZIP Code 12737 (Glen Spey, NY)](household-income-distribution-12737.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12737>
+- [Household Income Distribution in ZIP Code 12747 (Hurleyville, NY)](household-income-distribution-12747.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12747>
+- [Household Income Distribution in ZIP Code 12748 (Jeffersonville, NY)](household-income-distribution-12748.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12748>
+- [Household Income Distribution in ZIP Code 12758 (Livingston Manor, NY)](household-income-distribution-12758.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12758>
+- [Household Income Distribution in ZIP Code 12764 (Narrowsburg, NY)](household-income-distribution-12764.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12764>
+- [Household Income Distribution in ZIP Code 12776 (Roscoe, NY)](household-income-distribution-12776.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12776>
+- [Household Income Distribution in ZIP Code 12779 (South Fallsburg, NY)](household-income-distribution-12779.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12779>
+- [Household Income Distribution in ZIP Code 12780 (Sparrow Bush, NY)](household-income-distribution-12780.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12780>
+- [Household Income Distribution in ZIP Code 12788 (Woodbourne, NY)](household-income-distribution-12788.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12788>
+- [Household Income Distribution in ZIP Code 12789 (Woodridge, NY)](household-income-distribution-12789.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12789>
+- [Household Income Distribution in ZIP Code 12801 (Glens Falls, NY)](household-income-distribution-12801.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12801>
+- [Household Income Distribution in ZIP Code 12804 (Queensbury, NY)](household-income-distribution-12804.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12804>
+- [Household Income Distribution in ZIP Code 12815 (Brant Lake, NY)](household-income-distribution-12815.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12815>
+- [Household Income Distribution in ZIP Code 12816 (Cambridge, NY)](household-income-distribution-12816.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12816>
+- [Household Income Distribution in ZIP Code 12817 (Chestertown, NY)](household-income-distribution-12817.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12817>
+- [Household Income Distribution in ZIP Code 12827 (Fort Ann, NY)](household-income-distribution-12827.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12827>
+- [Household Income Distribution in ZIP Code 12828 (Fort Edward, NY)](household-income-distribution-12828.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12828>
+- [Household Income Distribution in ZIP Code 12832 (Granville, NY)](household-income-distribution-12832.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12832>
+- [Household Income Distribution in ZIP Code 12834 (Greenwich, NY)](household-income-distribution-12834.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12834>
+- [Household Income Distribution in ZIP Code 12842 (Indian Lake, NY)](household-income-distribution-12842.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12842>
+- [Household Income Distribution in ZIP Code 12845 (Lake George, NY)](household-income-distribution-12845.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12845>
+- [Household Income Distribution in ZIP Code 12846 (Lake Luzerne, NY)](household-income-distribution-12846.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12846>
+- [Household Income Distribution in ZIP Code 12853 (North Creek, NY)](household-income-distribution-12853.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12853>
+- [Household Income Distribution in ZIP Code 12859 (Porter Corners, NY)](household-income-distribution-12859.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12859>
+- [Household Income Distribution in ZIP Code 12866 (Saratoga Springs, NY)](household-income-distribution-12866.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12866>
+- [Household Income Distribution in ZIP Code 12871 (Schuylerville, NY)](household-income-distribution-12871.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12871>
+- [Household Income Distribution in ZIP Code 12887 (Whitehall, NY)](household-income-distribution-12887.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12887>
+- [Household Income Distribution in ZIP Code 12901 (Plattsburgh, NY)](household-income-distribution-12901.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12901>
+- [Household Income Distribution in ZIP Code 12903 (Plattsburgh, NY)](household-income-distribution-12903.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12903>
+- [Household Income Distribution in ZIP Code 12912 (Au Sable Forks, NY)](household-income-distribution-12912.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12912>
+- [Household Income Distribution in ZIP Code 12916 (Brushton, NY)](household-income-distribution-12916.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12916>
+- [Household Income Distribution in ZIP Code 12919 (Champlain, NY)](household-income-distribution-12919.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12919>
+- [Household Income Distribution in ZIP Code 12921 (Chazy, NY)](household-income-distribution-12921.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12921>
+- [Household Income Distribution in ZIP Code 12932 (Elizabethtown, NY)](household-income-distribution-12932.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12932>
+- [Household Income Distribution in ZIP Code 12935 (Ellenburg Depot, NY)](household-income-distribution-12935.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12935>
+- [Household Income Distribution in ZIP Code 12937 (Fort Covington, NY)](household-income-distribution-12937.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12937>
+- [Household Income Distribution in ZIP Code 12944 (Keeseville, NY)](household-income-distribution-12944.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12944>
+- [Household Income Distribution in ZIP Code 12946 (Lake Placid, NY)](household-income-distribution-12946.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12946>
+- [Household Income Distribution in ZIP Code 12957 (Moira, NY)](household-income-distribution-12957.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12957>
+- [Household Income Distribution in ZIP Code 12959 (Mooers Forks, NY)](household-income-distribution-12959.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12959>
+- [Household Income Distribution in ZIP Code 12966 (North Bangor, NY)](household-income-distribution-12966.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12966>
+- [Household Income Distribution in ZIP Code 12972 (Peru, NY)](household-income-distribution-12972.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12972>
+- [Household Income Distribution in ZIP Code 12974 (Port Henry, NY)](household-income-distribution-12974.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12974>
+- [Household Income Distribution in ZIP Code 12980 (Saint Regis Falls, NY)](household-income-distribution-12980.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12980>
+- [Household Income Distribution in ZIP Code 12981 (Saranac, NY)](household-income-distribution-12981.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12981>
+- [Household Income Distribution in ZIP Code 12986 (Tupper Lake, NY)](household-income-distribution-12986.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12986>
+- [Household Income Distribution in ZIP Code 12992 (West Chazy, NY)](household-income-distribution-12992.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12992>
+- [Household Income Distribution in ZIP Code 12997 (Wilmington, NY)](household-income-distribution-12997.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/12997>
+- [Household Income Distribution in ZIP Code 13021 (Auburn, NY)](household-income-distribution-13021.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13021>
+- [Household Income Distribution in ZIP Code 13026 (Aurora, NY)](household-income-distribution-13026.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13026>
+- [Household Income Distribution in ZIP Code 13029 (Brewerton, NY)](household-income-distribution-13029.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13029>
+- [Household Income Distribution in ZIP Code 13030 (Bridgeport, NY)](household-income-distribution-13030.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13030>
+- [Household Income Distribution in ZIP Code 13032 (Canastota, NY)](household-income-distribution-13032.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13032>
+- [Household Income Distribution in ZIP Code 13034 (Cayuga, NY)](household-income-distribution-13034.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13034>
+- [Household Income Distribution in ZIP Code 13037 (Chittenango, NY)](household-income-distribution-13037.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13037>
+- [Household Income Distribution in ZIP Code 13039 (Cicero, NY)](household-income-distribution-13039.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13039>
+- [Household Income Distribution in ZIP Code 13040 (Cincinnatus, NY)](household-income-distribution-13040.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13040>
+- [Household Income Distribution in ZIP Code 13042 (Cleveland, NY)](household-income-distribution-13042.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13042>
+- [Household Income Distribution in ZIP Code 13044 (Constantia, NY)](household-income-distribution-13044.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13044>
+- [Household Income Distribution in ZIP Code 13052 (De Ruyter, NY)](household-income-distribution-13052.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13052>
+- [Household Income Distribution in ZIP Code 13057 (East Syracuse, NY)](household-income-distribution-13057.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13057>
+- [Household Income Distribution in ZIP Code 13066 (Fayetteville, NY)](household-income-distribution-13066.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13066>
+- [Household Income Distribution in ZIP Code 13068 (Freeville, NY)](household-income-distribution-13068.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13068>
+- [Household Income Distribution in ZIP Code 13069 (Fulton, NY)](household-income-distribution-13069.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13069>
+- [Household Income Distribution in ZIP Code 13074 (Hannibal, NY)](household-income-distribution-13074.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13074>
+- [Household Income Distribution in ZIP Code 13076 (Hastings, NY)](household-income-distribution-13076.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13076>
+- [Household Income Distribution in ZIP Code 13078 (Jamesville, NY)](household-income-distribution-13078.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13078>
+- [Household Income Distribution in ZIP Code 13081 (King Ferry, NY)](household-income-distribution-13081.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13081>
+- [Household Income Distribution in ZIP Code 13084 (La Fayette, NY)](household-income-distribution-13084.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13084>
+- [Household Income Distribution in ZIP Code 13088 (Liverpool, NY)](household-income-distribution-13088.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13088>
+- [Household Income Distribution in ZIP Code 13090 (Liverpool, NY)](household-income-distribution-13090.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13090>
+- [Household Income Distribution in ZIP Code 13101 (Mc Graw, NY)](household-income-distribution-13101.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13101>
+- [Household Income Distribution in ZIP Code 13104 (Manlius, NY)](household-income-distribution-13104.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13104>
+- [Household Income Distribution in ZIP Code 13110 (Marietta, NY)](household-income-distribution-13110.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13110>
+- [Household Income Distribution in ZIP Code 13112 (Memphis, NY)](household-income-distribution-13112.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13112>
+- [Household Income Distribution in ZIP Code 13118 (Moravia, NY)](household-income-distribution-13118.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13118>
+- [Household Income Distribution in ZIP Code 13120 (Nedrow, NY)](household-income-distribution-13120.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13120>
+- [Household Income Distribution in ZIP Code 13122 (New Woodstock, NY)](household-income-distribution-13122.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13122>
+- [Household Income Distribution in ZIP Code 13131 (Parish, NY)](household-income-distribution-13131.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13131>
+- [Household Income Distribution in ZIP Code 13132 (Pennellville, NY)](household-income-distribution-13132.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13132>
+- [Household Income Distribution in ZIP Code 13140 (Port Byron, NY)](household-income-distribution-13140.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13140>
+- [Household Income Distribution in ZIP Code 13143 (Red Creek, NY)](household-income-distribution-13143.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13143>
+- [Household Income Distribution in ZIP Code 13148 (Seneca Falls, NY)](household-income-distribution-13148.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13148>
+- [Household Income Distribution in ZIP Code 13152 (Skaneateles, NY)](household-income-distribution-13152.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13152>
+- [Household Income Distribution in ZIP Code 13156 (Sterling, NY)](household-income-distribution-13156.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13156>
+- [Household Income Distribution in ZIP Code 13160 (Union Springs, NY)](household-income-distribution-13160.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13160>
+- [Household Income Distribution in ZIP Code 13164 (Warners, NY)](household-income-distribution-13164.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13164>
+- [Household Income Distribution in ZIP Code 13166 (Weedsport, NY)](household-income-distribution-13166.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13166>
+- [Household Income Distribution in ZIP Code 13202 (Syracuse, NY)](household-income-distribution-13202.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13202>
+- [Household Income Distribution in ZIP Code 13205 (Syracuse, NY)](household-income-distribution-13205.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13205>
+- [Household Income Distribution in ZIP Code 13206 (Syracuse, NY)](household-income-distribution-13206.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13206>
+- [Household Income Distribution in ZIP Code 13207 (Syracuse, NY)](household-income-distribution-13207.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13207>
+- [Household Income Distribution in ZIP Code 13209 (Syracuse, NY)](household-income-distribution-13209.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13209>
+- [Household Income Distribution in ZIP Code 13210 (Syracuse, NY)](household-income-distribution-13210.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13210>
+- [Household Income Distribution in ZIP Code 13212 (Syracuse, NY)](household-income-distribution-13212.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13212>
+- [Household Income Distribution in ZIP Code 13215 (Syracuse, NY)](household-income-distribution-13215.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13215>
+- [Household Income Distribution in ZIP Code 13302 (Altmar, NY)](household-income-distribution-13302.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13302>
+- [Household Income Distribution in ZIP Code 13303 (Ava, NY)](household-income-distribution-13303.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13303>
+- [Household Income Distribution in ZIP Code 13304 (Barneveld, NY)](household-income-distribution-13304.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13304>
+- [Household Income Distribution in ZIP Code 13309 (Boonville, NY)](household-income-distribution-13309.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13309>
+- [Household Income Distribution in ZIP Code 13316 (Camden, NY)](household-income-distribution-13316.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13316>
+- [Household Income Distribution in ZIP Code 13320 (Cherry Valley, NY)](household-income-distribution-13320.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13320>
+- [Household Income Distribution in ZIP Code 13324 (Cold Brook, NY)](household-income-distribution-13324.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13324>
+- [Household Income Distribution in ZIP Code 13328 (Deansboro, NY)](household-income-distribution-13328.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13328>
+- [Household Income Distribution in ZIP Code 13329 (Dolgeville, NY)](household-income-distribution-13329.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13329>
+- [Household Income Distribution in ZIP Code 13332 (Earlville, NY)](household-income-distribution-13332.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13332>
+- [Household Income Distribution in ZIP Code 13338 (Forestport, NY)](household-income-distribution-13338.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13338>
+- [Household Income Distribution in ZIP Code 13339 (Fort Plain, NY)](household-income-distribution-13339.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13339>
+- [Household Income Distribution in ZIP Code 13343 (Glenfield, NY)](household-income-distribution-13343.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13343>
+- [Household Income Distribution in ZIP Code 13348 (Hartwick, NY)](household-income-distribution-13348.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13348>
+- [Household Income Distribution in ZIP Code 13357 (Ilion, NY)](household-income-distribution-13357.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13357>
+- [Household Income Distribution in ZIP Code 13363 (Lee Center, NY)](household-income-distribution-13363.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13363>
+- [Household Income Distribution in ZIP Code 13365 (Little Falls, NY)](household-income-distribution-13365.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13365>
+- [Household Income Distribution in ZIP Code 13403 (Marcy, NY)](household-income-distribution-13403.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13403>
+- [Household Income Distribution in ZIP Code 13407 (Mohawk, NY)](household-income-distribution-13407.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13407>
+- [Household Income Distribution in ZIP Code 13409 (Munnsville, NY)](household-income-distribution-13409.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13409>
+- [Household Income Distribution in ZIP Code 13413 (New Hartford, NY)](household-income-distribution-13413.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13413>
+- [Household Income Distribution in ZIP Code 13421 (Oneida, NY)](household-income-distribution-13421.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13421>
+- [Household Income Distribution in ZIP Code 13424 (Oriskany, NY)](household-income-distribution-13424.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13424>
+- [Household Income Distribution in ZIP Code 13425 (Oriskany Falls, NY)](household-income-distribution-13425.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13425>
+- [Household Income Distribution in ZIP Code 13431 (Poland, NY)](household-income-distribution-13431.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13431>
+- [Household Income Distribution in ZIP Code 13433 (Port Leyden, NY)](household-income-distribution-13433.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13433>
+- [Household Income Distribution in ZIP Code 13439 (Richfield Springs, NY)](household-income-distribution-13439.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13439>
+- [Household Income Distribution in ZIP Code 13452 (Saint Johnsville, NY)](household-income-distribution-13452.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13452>
+- [Household Income Distribution in ZIP Code 13460 (Sherburne, NY)](household-income-distribution-13460.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13460>
+- [Household Income Distribution in ZIP Code 13461 (Sherrill, NY)](household-income-distribution-13461.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13461>
+- [Household Income Distribution in ZIP Code 13464 (Smyrna, NY)](household-income-distribution-13464.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13464>
+- [Household Income Distribution in ZIP Code 13476 (Vernon, NY)](household-income-distribution-13476.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13476>
+- [Household Income Distribution in ZIP Code 13477 (Vernon Center, NY)](household-income-distribution-13477.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13477>
+- [Household Income Distribution in ZIP Code 13480 (Waterville, NY)](household-income-distribution-13480.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13480>
+- [Household Income Distribution in ZIP Code 13491 (West Winfield, NY)](household-income-distribution-13491.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13491>
+- [Household Income Distribution in ZIP Code 13495 (Yorkville, NY)](household-income-distribution-13495.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13495>
+- [Household Income Distribution in ZIP Code 13501 (Utica, NY)](household-income-distribution-13501.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13501>
+- [Household Income Distribution in ZIP Code 13502 (Utica, NY)](household-income-distribution-13502.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13502>
+- [Household Income Distribution in ZIP Code 13603 (Watertown, NY)](household-income-distribution-13603.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13603>
+- [Household Income Distribution in ZIP Code 13605 (Adams, NY)](household-income-distribution-13605.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13605>
+- [Household Income Distribution in ZIP Code 13607 (Alexandria Bay, NY)](household-income-distribution-13607.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13607>
+- [Household Income Distribution in ZIP Code 13612 (Black River, NY)](household-income-distribution-13612.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13612>
+- [Household Income Distribution in ZIP Code 13617 (Canton, NY)](household-income-distribution-13617.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13617>
+- [Household Income Distribution in ZIP Code 13618 (Cape Vincent, NY)](household-income-distribution-13618.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13618>
+- [Household Income Distribution in ZIP Code 13619 (Carthage, NY)](household-income-distribution-13619.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13619>
+- [Household Income Distribution in ZIP Code 13622 (Chaumont, NY)](household-income-distribution-13622.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13622>
+- [Household Income Distribution in ZIP Code 13624 (Clayton, NY)](household-income-distribution-13624.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13624>
+- [Household Income Distribution in ZIP Code 13626 (Copenhagen, NY)](household-income-distribution-13626.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13626>
+- [Household Income Distribution in ZIP Code 13637 (Evans Mills, NY)](household-income-distribution-13637.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13637>
+- [Household Income Distribution in ZIP Code 13648 (Harrisville, NY)](household-income-distribution-13648.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13648>
+- [Household Income Distribution in ZIP Code 13650 (Henderson, NY)](household-income-distribution-13650.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13650>
+- [Household Income Distribution in ZIP Code 13652 (Hermon, NY)](household-income-distribution-13652.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13652>
+- [Household Income Distribution in ZIP Code 13655 (Hogansburg, NY)](household-income-distribution-13655.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13655>
+- [Household Income Distribution in ZIP Code 13656 (La Fargeville, NY)](household-income-distribution-13656.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13656>
+- [Household Income Distribution in ZIP Code 13660 (Madrid, NY)](household-income-distribution-13660.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13660>
+- [Household Income Distribution in ZIP Code 13662 (Massena, NY)](household-income-distribution-13662.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13662>
+- [Household Income Distribution in ZIP Code 13669 (Ogdensburg, NY)](household-income-distribution-13669.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13669>
+- [Household Income Distribution in ZIP Code 13673 (Philadelphia, NY)](household-income-distribution-13673.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13673>
+- [Household Income Distribution in ZIP Code 13676 (Potsdam, NY)](household-income-distribution-13676.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13676>
+- [Household Income Distribution in ZIP Code 13691 (Theresa, NY)](household-income-distribution-13691.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13691>
+- [Household Income Distribution in ZIP Code 13694 (Waddington, NY)](household-income-distribution-13694.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13694>
+- [Household Income Distribution in ZIP Code 13730 (Afton, NY)](household-income-distribution-13730.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13730>
+- [Household Income Distribution in ZIP Code 13732 (Apalachin, NY)](household-income-distribution-13732.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13732>
+- [Household Income Distribution in ZIP Code 13736 (Berkshire, NY)](household-income-distribution-13736.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13736>
+- [Household Income Distribution in ZIP Code 13743 (Candor, NY)](household-income-distribution-13743.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13743>
+- [Household Income Distribution in ZIP Code 13746 (Chenango Forks, NY)](household-income-distribution-13746.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13746>
+- [Household Income Distribution in ZIP Code 13753 (Delhi, NY)](household-income-distribution-13753.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13753>
+- [Household Income Distribution in ZIP Code 13754 (Deposit, NY)](household-income-distribution-13754.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13754>
+- [Household Income Distribution in ZIP Code 13760 (Endicott, NY)](household-income-distribution-13760.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13760>
+- [Household Income Distribution in ZIP Code 13778 (Greene, NY)](household-income-distribution-13778.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13778>
+- [Household Income Distribution in ZIP Code 13790 (Johnson City, NY)](household-income-distribution-13790.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13790>
+- [Household Income Distribution in ZIP Code 13795 (Kirkwood, NY)](household-income-distribution-13795.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13795>
+- [Household Income Distribution in ZIP Code 13797 (Lisle, NY)](household-income-distribution-13797.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13797>
+- [Household Income Distribution in ZIP Code 13803 (Marathon, NY)](household-income-distribution-13803.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13803>
+- [Household Income Distribution in ZIP Code 13808 (Morris, NY)](household-income-distribution-13808.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13808>
+- [Household Income Distribution in ZIP Code 13811 (Newark Valley, NY)](household-income-distribution-13811.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13811>
+- [Household Income Distribution in ZIP Code 13815 (Norwich, NY)](household-income-distribution-13815.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13815>
+- [Household Income Distribution in ZIP Code 13827 (Owego, NY)](household-income-distribution-13827.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13827>
+- [Household Income Distribution in ZIP Code 13830 (Oxford, NY)](household-income-distribution-13830.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13830>
+- [Household Income Distribution in ZIP Code 13833 (Port Crane, NY)](household-income-distribution-13833.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13833>
+- [Household Income Distribution in ZIP Code 13838 (Sidney, NY)](household-income-distribution-13838.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13838>
+- [Household Income Distribution in ZIP Code 13839 (Sidney Center, NY)](household-income-distribution-13839.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13839>
+- [Household Income Distribution in ZIP Code 13849 (Unadilla, NY)](household-income-distribution-13849.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13849>
+- [Household Income Distribution in ZIP Code 13856 (Walton, NY)](household-income-distribution-13856.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13856>
+- [Household Income Distribution in ZIP Code 13865 (Windsor, NY)](household-income-distribution-13865.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13865>
+- [Household Income Distribution in ZIP Code 13901 (Binghamton, NY)](household-income-distribution-13901.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13901>
+- [Household Income Distribution in ZIP Code 13903 (Binghamton, NY)](household-income-distribution-13903.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13903>
+- [Household Income Distribution in ZIP Code 13905 (Binghamton, NY)](household-income-distribution-13905.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/13905>
+- [Household Income Distribution in ZIP Code 14001 (Akron, NY)](household-income-distribution-14001.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14001>
+- [Household Income Distribution in ZIP Code 14005 (Alexander, NY)](household-income-distribution-14005.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14005>
+- [Household Income Distribution in ZIP Code 14008 (Appleton, NY)](household-income-distribution-14008.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14008>
+- [Household Income Distribution in ZIP Code 14012 (Barker, NY)](household-income-distribution-14012.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14012>
+- [Household Income Distribution in ZIP Code 14013 (Basom, NY)](household-income-distribution-14013.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14013>
+- [Household Income Distribution in ZIP Code 14020 (Batavia, NY)](household-income-distribution-14020.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14020>
+- [Household Income Distribution in ZIP Code 14025 (Boston, NY)](household-income-distribution-14025.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14025>
+- [Household Income Distribution in ZIP Code 14028 (Burt, NY)](household-income-distribution-14028.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14028>
+- [Household Income Distribution in ZIP Code 14031 (Clarence, NY)](household-income-distribution-14031.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14031>
+- [Household Income Distribution in ZIP Code 14033 (Colden, NY)](household-income-distribution-14033.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14033>
+- [Household Income Distribution in ZIP Code 14040 (Darien Center, NY)](household-income-distribution-14040.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14040>
+- [Household Income Distribution in ZIP Code 14042 (Delevan, NY)](household-income-distribution-14042.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14042>
+- [Household Income Distribution in ZIP Code 14043 (Depew, NY)](household-income-distribution-14043.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14043>
+- [Household Income Distribution in ZIP Code 14048 (Dunkirk, NY)](household-income-distribution-14048.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14048>
+- [Household Income Distribution in ZIP Code 14051 (East Amherst, NY)](household-income-distribution-14051.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14051>
+- [Household Income Distribution in ZIP Code 14054 (East Bethany, NY)](household-income-distribution-14054.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14054>
+- [Household Income Distribution in ZIP Code 14057 (Eden, NY)](household-income-distribution-14057.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14057>
+- [Household Income Distribution in ZIP Code 14062 (Forestville, NY)](household-income-distribution-14062.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14062>
+- [Household Income Distribution in ZIP Code 14063 (Fredonia, NY)](household-income-distribution-14063.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14063>
+- [Household Income Distribution in ZIP Code 14065 (Freedom, NY)](household-income-distribution-14065.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14065>
+- [Household Income Distribution in ZIP Code 14068 (Getzville, NY)](household-income-distribution-14068.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14068>
+- [Household Income Distribution in ZIP Code 14070 (Gowanda, NY)](household-income-distribution-14070.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14070>
+- [Household Income Distribution in ZIP Code 14075 (Hamburg, NY)](household-income-distribution-14075.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14075>
+- [Household Income Distribution in ZIP Code 14081 (Irving, NY)](household-income-distribution-14081.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14081>
+- [Household Income Distribution in ZIP Code 14091 (Lawtons, NY)](household-income-distribution-14091.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14091>
+- [Household Income Distribution in ZIP Code 14092 (Lewiston, NY)](household-income-distribution-14092.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14092>
+- [Household Income Distribution in ZIP Code 14094 (Lockport, NY)](household-income-distribution-14094.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14094>
+- [Household Income Distribution in ZIP Code 14101 (Machias, NY)](household-income-distribution-14101.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14101>
+- [Household Income Distribution in ZIP Code 14102 (Marilla, NY)](household-income-distribution-14102.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14102>
+- [Household Income Distribution in ZIP Code 14105 (Middleport, NY)](household-income-distribution-14105.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14105>
+- [Household Income Distribution in ZIP Code 14111 (North Collins, NY)](household-income-distribution-14111.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14111>
+- [Household Income Distribution in ZIP Code 14127 (Orchard Park, NY)](household-income-distribution-14127.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14127>
+- [Household Income Distribution in ZIP Code 14131 (Ransomville, NY)](household-income-distribution-14131.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14131>
+- [Household Income Distribution in ZIP Code 14132 (Sanborn, NY)](household-income-distribution-14132.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14132>
+- [Household Income Distribution in ZIP Code 14138 (South Dayton, NY)](household-income-distribution-14138.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14138>
+- [Household Income Distribution in ZIP Code 14139 (South Wales, NY)](household-income-distribution-14139.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14139>
+- [Household Income Distribution in ZIP Code 14145 (Strykersville, NY)](household-income-distribution-14145.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14145>
+- [Household Income Distribution in ZIP Code 14167 (Varysburg, NY)](household-income-distribution-14167.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14167>
+- [Household Income Distribution in ZIP Code 14172 (Wilson, NY)](household-income-distribution-14172.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14172>
+- [Household Income Distribution in ZIP Code 14174 (Youngstown, NY)](household-income-distribution-14174.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14174>
+- [Household Income Distribution in ZIP Code 14201 (Buffalo, NY)](household-income-distribution-14201.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14201>
+- [Household Income Distribution in ZIP Code 14203 (Buffalo, NY)](household-income-distribution-14203.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14203>
+- [Household Income Distribution in ZIP Code 14204 (Buffalo, NY)](household-income-distribution-14204.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14204>
+- [Household Income Distribution in ZIP Code 14207 (Buffalo, NY)](household-income-distribution-14207.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14207>
+- [Household Income Distribution in ZIP Code 14209 (Buffalo, NY)](household-income-distribution-14209.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14209>
+- [Household Income Distribution in ZIP Code 14212 (Buffalo, NY)](household-income-distribution-14212.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14212>
+- [Household Income Distribution in ZIP Code 14213 (Buffalo, NY)](household-income-distribution-14213.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14213>
+- [Household Income Distribution in ZIP Code 14214 (Buffalo, NY)](household-income-distribution-14214.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14214>
+- [Household Income Distribution in ZIP Code 14216 (Buffalo, NY)](household-income-distribution-14216.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14216>
+- [Household Income Distribution in ZIP Code 14217 (Buffalo, NY)](household-income-distribution-14217.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14217>
+- [Household Income Distribution in ZIP Code 14219 (Buffalo, NY)](household-income-distribution-14219.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14219>
+- [Household Income Distribution in ZIP Code 14221 (Buffalo, NY)](household-income-distribution-14221.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14221>
+- [Household Income Distribution in ZIP Code 14222 (Buffalo, NY)](household-income-distribution-14222.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14222>
+- [Household Income Distribution in ZIP Code 14225 (Buffalo, NY)](household-income-distribution-14225.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14225>
+- [Household Income Distribution in ZIP Code 14226 (Buffalo, NY)](household-income-distribution-14226.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14226>
+- [Household Income Distribution in ZIP Code 14227 (Buffalo, NY)](household-income-distribution-14227.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14227>
+- [Household Income Distribution in ZIP Code 14301 (Niagara Falls, NY)](household-income-distribution-14301.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14301>
+- [Household Income Distribution in ZIP Code 14303 (Niagara Falls, NY)](household-income-distribution-14303.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14303>
+- [Household Income Distribution in ZIP Code 14305 (Niagara Falls, NY)](household-income-distribution-14305.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14305>
+- [Household Income Distribution in ZIP Code 14414 (Avon, NY)](household-income-distribution-14414.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14414>
+- [Household Income Distribution in ZIP Code 14422 (Byron, NY)](household-income-distribution-14422.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14422>
+- [Household Income Distribution in ZIP Code 14423 (Caledonia, NY)](household-income-distribution-14423.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14423>
+- [Household Income Distribution in ZIP Code 14424 (Canandaigua, NY)](household-income-distribution-14424.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14424>
+- [Household Income Distribution in ZIP Code 14427 (Castile, NY)](household-income-distribution-14427.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14427>
+- [Household Income Distribution in ZIP Code 14428 (Churchville, NY)](household-income-distribution-14428.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14428>
+- [Household Income Distribution in ZIP Code 14433 (Clyde, NY)](household-income-distribution-14433.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14433>
+- [Household Income Distribution in ZIP Code 14437 (Dansville, NY)](household-income-distribution-14437.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14437>
+- [Household Income Distribution in ZIP Code 14454 (Geneseo, NY)](household-income-distribution-14454.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14454>
+- [Household Income Distribution in ZIP Code 14456 (Geneva, NY)](household-income-distribution-14456.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14456>
+- [Household Income Distribution in ZIP Code 14464 (Hamlin, NY)](household-income-distribution-14464.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14464>
+- [Household Income Distribution in ZIP Code 14467 (Henrietta, NY)](household-income-distribution-14467.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14467>
+- [Household Income Distribution in ZIP Code 14468 (Hilton, NY)](household-income-distribution-14468.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14468>
+- [Household Income Distribution in ZIP Code 14470 (Holley, NY)](household-income-distribution-14470.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14470>
+- [Household Income Distribution in ZIP Code 14472 (Honeoye Falls, NY)](household-income-distribution-14472.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14472>
+- [Household Income Distribution in ZIP Code 14481 (Leicester, NY)](household-income-distribution-14481.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14481>
+- [Household Income Distribution in ZIP Code 14482 (Le Roy, NY)](household-income-distribution-14482.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14482>
+- [Household Income Distribution in ZIP Code 14485 (Lima, NY)](household-income-distribution-14485.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14485>
+- [Household Income Distribution in ZIP Code 14489 (Lyons, NY)](household-income-distribution-14489.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14489>
+- [Household Income Distribution in ZIP Code 14502 (Macedon, NY)](household-income-distribution-14502.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14502>
+- [Household Income Distribution in ZIP Code 14505 (Marion, NY)](household-income-distribution-14505.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14505>
+- [Household Income Distribution in ZIP Code 14510 (Mount Morris, NY)](household-income-distribution-14510.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14510>
+- [Household Income Distribution in ZIP Code 14514 (North Chili, NY)](household-income-distribution-14514.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14514>
+- [Household Income Distribution in ZIP Code 14516 (North Rose, NY)](household-income-distribution-14516.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14516>
+- [Household Income Distribution in ZIP Code 14517 (Nunda, NY)](household-income-distribution-14517.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14517>
+- [Household Income Distribution in ZIP Code 14521 (Ovid, NY)](household-income-distribution-14521.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14521>
+- [Household Income Distribution in ZIP Code 14522 (Palmyra, NY)](household-income-distribution-14522.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14522>
+- [Household Income Distribution in ZIP Code 14526 (Penfield, NY)](household-income-distribution-14526.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14526>
+- [Household Income Distribution in ZIP Code 14530 (Perry, NY)](household-income-distribution-14530.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14530>
+- [Household Income Distribution in ZIP Code 14534 (Pittsford, NY)](household-income-distribution-14534.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14534>
+- [Household Income Distribution in ZIP Code 14541 (Romulus, NY)](household-income-distribution-14541.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14541>
+- [Household Income Distribution in ZIP Code 14543 (Rush, NY)](household-income-distribution-14543.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14543>
+- [Household Income Distribution in ZIP Code 14546 (Scottsville, NY)](household-income-distribution-14546.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14546>
+- [Household Income Distribution in ZIP Code 14548 (Shortsville, NY)](household-income-distribution-14548.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14548>
+- [Household Income Distribution in ZIP Code 14551 (Sodus, NY)](household-income-distribution-14551.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14551>
+- [Household Income Distribution in ZIP Code 14559 (Spencerport, NY)](household-income-distribution-14559.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14559>
+- [Household Income Distribution in ZIP Code 14564 (Victor, NY)](household-income-distribution-14564.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14564>
+- [Household Income Distribution in ZIP Code 14568 (Walworth, NY)](household-income-distribution-14568.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14568>
+- [Household Income Distribution in ZIP Code 14569 (Warsaw, NY)](household-income-distribution-14569.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14569>
+- [Household Income Distribution in ZIP Code 14586 (West Henrietta, NY)](household-income-distribution-14586.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14586>
+- [Household Income Distribution in ZIP Code 14589 (Williamson, NY)](household-income-distribution-14589.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14589>
+- [Household Income Distribution in ZIP Code 14591 (Wyoming, NY)](household-income-distribution-14591.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14591>
+- [Household Income Distribution in ZIP Code 14605 (Rochester, NY)](household-income-distribution-14605.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14605>
+- [Household Income Distribution in ZIP Code 14608 (Rochester, NY)](household-income-distribution-14608.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14608>
+- [Household Income Distribution in ZIP Code 14609 (Rochester, NY)](household-income-distribution-14609.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14609>
+- [Household Income Distribution in ZIP Code 14610 (Rochester, NY)](household-income-distribution-14610.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14610>
+- [Household Income Distribution in ZIP Code 14612 (Rochester, NY)](household-income-distribution-14612.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14612>
+- [Household Income Distribution in ZIP Code 14613 (Rochester, NY)](household-income-distribution-14613.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14613>
+- [Household Income Distribution in ZIP Code 14616 (Rochester, NY)](household-income-distribution-14616.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14616>
+- [Household Income Distribution in ZIP Code 14618 (Rochester, NY)](household-income-distribution-14618.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14618>
+- [Household Income Distribution in ZIP Code 14621 (Rochester, NY)](household-income-distribution-14621.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14621>
+- [Household Income Distribution in ZIP Code 14622 (Rochester, NY)](household-income-distribution-14622.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14622>
+- [Household Income Distribution in ZIP Code 14623 (Rochester, NY)](household-income-distribution-14623.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14623>
+- [Household Income Distribution in ZIP Code 14625 (Rochester, NY)](household-income-distribution-14625.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14625>
+- [Household Income Distribution in ZIP Code 14626 (Rochester, NY)](household-income-distribution-14626.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14626>
+- [Household Income Distribution in ZIP Code 14706 (Allegany, NY)](household-income-distribution-14706.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14706>
+- [Household Income Distribution in ZIP Code 14710 (Ashville, NY)](household-income-distribution-14710.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14710>
+- [Household Income Distribution in ZIP Code 14715 (Bolivar, NY)](household-income-distribution-14715.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14715>
+- [Household Income Distribution in ZIP Code 14716 (Brocton, NY)](household-income-distribution-14716.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14716>
+- [Household Income Distribution in ZIP Code 14718 (Cassadaga, NY)](household-income-distribution-14718.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14718>
+- [Household Income Distribution in ZIP Code 14724 (Clymer, NY)](household-income-distribution-14724.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14724>
+- [Household Income Distribution in ZIP Code 14726 (Conewango Valley, NY)](household-income-distribution-14726.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14726>
+- [Household Income Distribution in ZIP Code 14731 (Ellicottville, NY)](household-income-distribution-14731.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14731>
+- [Household Income Distribution in ZIP Code 14735 (Fillmore, NY)](household-income-distribution-14735.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14735>
+- [Household Income Distribution in ZIP Code 14739 (Friendship, NY)](household-income-distribution-14739.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14739>
+- [Household Income Distribution in ZIP Code 14741 (Great Valley, NY)](household-income-distribution-14741.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14741>
+- [Household Income Distribution in ZIP Code 14743 (Hinsdale, NY)](household-income-distribution-14743.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14743>
+- [Household Income Distribution in ZIP Code 14750 (Lakewood, NY)](household-income-distribution-14750.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14750>
+- [Household Income Distribution in ZIP Code 14755 (Little Valley, NY)](household-income-distribution-14755.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14755>
+- [Household Income Distribution in ZIP Code 14760 (Olean, NY)](household-income-distribution-14760.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14760>
+- [Household Income Distribution in ZIP Code 14770 (Portville, NY)](household-income-distribution-14770.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14770>
+- [Household Income Distribution in ZIP Code 14779 (Salamanca, NY)](household-income-distribution-14779.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14779>
+- [Household Income Distribution in ZIP Code 14781 (Sherman, NY)](household-income-distribution-14781.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14781>
+- [Household Income Distribution in ZIP Code 14782 (Sinclairville, NY)](household-income-distribution-14782.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14782>
+- [Household Income Distribution in ZIP Code 14801 (Addison, NY)](household-income-distribution-14801.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14801>
+- [Household Income Distribution in ZIP Code 14802 (Alfred, NY)](household-income-distribution-14802.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14802>
+- [Household Income Distribution in ZIP Code 14804 (Almond, NY)](household-income-distribution-14804.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14804>
+- [Household Income Distribution in ZIP Code 14807 (Arkport, NY)](household-income-distribution-14807.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14807>
+- [Household Income Distribution in ZIP Code 14812 (Beaver Dams, NY)](household-income-distribution-14812.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14812>
+- [Household Income Distribution in ZIP Code 14813 (Belmont, NY)](household-income-distribution-14813.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14813>
+- [Household Income Distribution in ZIP Code 14814 (Big Flats, NY)](household-income-distribution-14814.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14814>
+- [Household Income Distribution in ZIP Code 14818 (Burdett, NY)](household-income-distribution-14818.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14818>
+- [Household Income Distribution in ZIP Code 14821 (Campbell, NY)](household-income-distribution-14821.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14821>
+- [Household Income Distribution in ZIP Code 14826 (Cohocton, NY)](household-income-distribution-14826.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14826>
+- [Household Income Distribution in ZIP Code 14836 (Dalton, NY)](household-income-distribution-14836.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14836>
+- [Household Income Distribution in ZIP Code 14840 (Hammondsport, NY)](household-income-distribution-14840.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14840>
+- [Household Income Distribution in ZIP Code 14843 (Hornell, NY)](household-income-distribution-14843.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14843>
+- [Household Income Distribution in ZIP Code 14845 (Horseheads, NY)](household-income-distribution-14845.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14845>
+- [Household Income Distribution in ZIP Code 14858 (Lindley, NY)](household-income-distribution-14858.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14858>
+- [Household Income Distribution in ZIP Code 14861 (Lowman, NY)](household-income-distribution-14861.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14861>
+- [Household Income Distribution in ZIP Code 14865 (Montour Falls, NY)](household-income-distribution-14865.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14865>
+- [Household Income Distribution in ZIP Code 14870 (Painted Post, NY)](household-income-distribution-14870.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14870>
+- [Household Income Distribution in ZIP Code 14879 (Savona, NY)](household-income-distribution-14879.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14879>
+- [Household Income Distribution in ZIP Code 14880 (Scio, NY)](household-income-distribution-14880.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14880>
+- [Household Income Distribution in ZIP Code 14882 (Lansing, NY)](household-income-distribution-14882.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14882>
+- [Household Income Distribution in ZIP Code 14886 (Trumansburg, NY)](household-income-distribution-14886.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14886>
+- [Household Income Distribution in ZIP Code 14889 (Van Etten, NY)](household-income-distribution-14889.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14889>
+- [Household Income Distribution in ZIP Code 14892 (Waverly, NY)](household-income-distribution-14892.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14892>
+- [Household Income Distribution in ZIP Code 14898 (Woodhull, NY)](household-income-distribution-14898.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14898>
+- [Household Income Distribution in ZIP Code 14904 (Elmira, NY)](household-income-distribution-14904.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14904>
+- [Household Income Distribution in ZIP Code 14905 (Elmira, NY)](household-income-distribution-14905.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/14905>
+- [Household Income Distribution in ZIP Code 15001 (Aliquippa, PA)](household-income-distribution-15001.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15001>
+- [Household Income Distribution in ZIP Code 15005 (Baden, PA)](household-income-distribution-15005.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15005>
+- [Household Income Distribution in ZIP Code 15009 (Beaver, PA)](household-income-distribution-15009.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15009>
+- [Household Income Distribution in ZIP Code 15012 (Belle Vernon, PA)](household-income-distribution-15012.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15012>
+- [Household Income Distribution in ZIP Code 15015 (Bradfordwoods, PA)](household-income-distribution-15015.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15015>
+- [Household Income Distribution in ZIP Code 15021 (Burgettstown, PA)](household-income-distribution-15021.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15021>
+- [Household Income Distribution in ZIP Code 15022 (Charleroi, PA)](household-income-distribution-15022.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15022>
+- [Household Income Distribution in ZIP Code 15024 (Cheswick, PA)](household-income-distribution-15024.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15024>
+- [Household Income Distribution in ZIP Code 15026 (Clinton, PA)](household-income-distribution-15026.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15026>
+- [Household Income Distribution in ZIP Code 15027 (Conway, PA)](household-income-distribution-15027.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15027>
+- [Household Income Distribution in ZIP Code 15034 (Dravosburg, PA)](household-income-distribution-15034.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15034>
+- [Household Income Distribution in ZIP Code 15037 (Elizabeth, PA)](household-income-distribution-15037.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15037>
+- [Household Income Distribution in ZIP Code 15044 (Gibsonia, PA)](household-income-distribution-15044.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15044>
+- [Household Income Distribution in ZIP Code 15045 (Glassport, PA)](household-income-distribution-15045.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15045>
+- [Household Income Distribution in ZIP Code 15046 (Crescent, PA)](household-income-distribution-15046.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15046>
+- [Household Income Distribution in ZIP Code 15050 (Hookstown, PA)](household-income-distribution-15050.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15050>
+- [Household Income Distribution in ZIP Code 15052 (Industry, PA)](household-income-distribution-15052.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15052>
+- [Household Income Distribution in ZIP Code 15056 (Leetsdale, PA)](household-income-distribution-15056.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15056>
+- [Household Income Distribution in ZIP Code 15059 (Midland, PA)](household-income-distribution-15059.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15059>
+- [Household Income Distribution in ZIP Code 15063 (Monongahela, PA)](household-income-distribution-15063.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15063>
+- [Household Income Distribution in ZIP Code 15065 (Natrona Heights, PA)](household-income-distribution-15065.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15065>
+- [Household Income Distribution in ZIP Code 15066 (New Brighton, PA)](household-income-distribution-15066.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15066>
+- [Household Income Distribution in ZIP Code 15068 (New Kensington, PA)](household-income-distribution-15068.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15068>
+- [Household Income Distribution in ZIP Code 15071 (Oakdale, PA)](household-income-distribution-15071.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15071>
+- [Household Income Distribution in ZIP Code 15074 (Rochester, PA)](household-income-distribution-15074.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15074>
+- [Household Income Distribution in ZIP Code 15085 (Trafford, PA)](household-income-distribution-15085.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15085>
+- [Household Income Distribution in ZIP Code 15090 (Wexford, PA)](household-income-distribution-15090.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15090>
+- [Household Income Distribution in ZIP Code 15104 (Braddock, PA)](household-income-distribution-15104.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15104>
+- [Household Income Distribution in ZIP Code 15106 (Carnegie, PA)](household-income-distribution-15106.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15106>
+- [Household Income Distribution in ZIP Code 15108 (Coraopolis, PA)](household-income-distribution-15108.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15108>
+- [Household Income Distribution in ZIP Code 15110 (Duquesne, PA)](household-income-distribution-15110.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15110>
+- [Household Income Distribution in ZIP Code 15116 (Glenshaw, PA)](household-income-distribution-15116.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15116>
+- [Household Income Distribution in ZIP Code 15120 (Homestead, PA)](household-income-distribution-15120.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15120>
+- [Household Income Distribution in ZIP Code 15126 (Imperial, PA)](household-income-distribution-15126.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15126>
+- [Household Income Distribution in ZIP Code 15131 (Mckeesport, PA)](household-income-distribution-15131.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15131>
+- [Household Income Distribution in ZIP Code 15135 (Mckeesport, PA)](household-income-distribution-15135.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15135>
+- [Household Income Distribution in ZIP Code 15136 (Mc Kees Rocks, PA)](household-income-distribution-15136.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15136>
+- [Household Income Distribution in ZIP Code 15137 (North Versailles, PA)](household-income-distribution-15137.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15137>
+- [Household Income Distribution in ZIP Code 15140 (Pitcairn, PA)](household-income-distribution-15140.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15140>
+- [Household Income Distribution in ZIP Code 15142 (Presto, PA)](household-income-distribution-15142.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15142>
+- [Household Income Distribution in ZIP Code 15144 (Springdale, PA)](household-income-distribution-15144.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15144>
+- [Household Income Distribution in ZIP Code 15146 (Monroeville, PA)](household-income-distribution-15146.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15146>
+- [Household Income Distribution in ZIP Code 15201 (Pittsburgh, PA)](household-income-distribution-15201.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15201>
+- [Household Income Distribution in ZIP Code 15202 (Pittsburgh, PA)](household-income-distribution-15202.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15202>
+- [Household Income Distribution in ZIP Code 15203 (Pittsburgh, PA)](household-income-distribution-15203.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15203>
+- [Household Income Distribution in ZIP Code 15205 (Pittsburgh, PA)](household-income-distribution-15205.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15205>
+- [Household Income Distribution in ZIP Code 15206 (Pittsburgh, PA)](household-income-distribution-15206.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15206>
+- [Household Income Distribution in ZIP Code 15208 (Pittsburgh, PA)](household-income-distribution-15208.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15208>
+- [Household Income Distribution in ZIP Code 15210 (Pittsburgh, PA)](household-income-distribution-15210.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15210>
+- [Household Income Distribution in ZIP Code 15213 (Pittsburgh, PA)](household-income-distribution-15213.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15213>
+- [Household Income Distribution in ZIP Code 15214 (Pittsburgh, PA)](household-income-distribution-15214.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15214>
+- [Household Income Distribution in ZIP Code 15215 (Pittsburgh, PA)](household-income-distribution-15215.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15215>
+- [Household Income Distribution in ZIP Code 15217 (Pittsburgh, PA)](household-income-distribution-15217.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15217>
+- [Household Income Distribution in ZIP Code 15218 (Pittsburgh, PA)](household-income-distribution-15218.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15218>
+- [Household Income Distribution in ZIP Code 15220 (Pittsburgh, PA)](household-income-distribution-15220.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15220>
+- [Household Income Distribution in ZIP Code 15222 (Pittsburgh, PA)](household-income-distribution-15222.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15222>
+- [Household Income Distribution in ZIP Code 15225 (Pittsburgh, PA)](household-income-distribution-15225.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15225>
+- [Household Income Distribution in ZIP Code 15226 (Pittsburgh, PA)](household-income-distribution-15226.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15226>
+- [Household Income Distribution in ZIP Code 15227 (Pittsburgh, PA)](household-income-distribution-15227.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15227>
+- [Household Income Distribution in ZIP Code 15229 (Pittsburgh, PA)](household-income-distribution-15229.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15229>
+- [Household Income Distribution in ZIP Code 15232 (Pittsburgh, PA)](household-income-distribution-15232.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15232>
+- [Household Income Distribution in ZIP Code 15234 (Pittsburgh, PA)](household-income-distribution-15234.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15234>
+- [Household Income Distribution in ZIP Code 15235 (Pittsburgh, PA)](household-income-distribution-15235.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15235>
+- [Household Income Distribution in ZIP Code 15237 (Pittsburgh, PA)](household-income-distribution-15237.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15237>
+- [Household Income Distribution in ZIP Code 15238 (Pittsburgh, PA)](household-income-distribution-15238.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15238>
+- [Household Income Distribution in ZIP Code 15243 (Pittsburgh, PA)](household-income-distribution-15243.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15243>
+- [Household Income Distribution in ZIP Code 15301 (Washington, PA)](household-income-distribution-15301.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15301>
+- [Household Income Distribution in ZIP Code 15312 (Avella, PA)](household-income-distribution-15312.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15312>
+- [Household Income Distribution in ZIP Code 15314 (Bentleyville, PA)](household-income-distribution-15314.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15314>
+- [Household Income Distribution in ZIP Code 15317 (Canonsburg, PA)](household-income-distribution-15317.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15317>
+- [Household Income Distribution in ZIP Code 15321 (Cecil, PA)](household-income-distribution-15321.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15321>
+- [Household Income Distribution in ZIP Code 15322 (Clarksville, PA)](household-income-distribution-15322.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15322>
+- [Household Income Distribution in ZIP Code 15329 (Prosperity, PA)](household-income-distribution-15329.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15329>
+- [Household Income Distribution in ZIP Code 15332 (Finleyville, PA)](household-income-distribution-15332.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15332>
+- [Household Income Distribution in ZIP Code 15340 (Hickory, PA)](household-income-distribution-15340.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15340>
+- [Household Income Distribution in ZIP Code 15342 (Houston, PA)](household-income-distribution-15342.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15342>
+- [Household Income Distribution in ZIP Code 15344 (Jefferson, PA)](household-income-distribution-15344.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15344>
+- [Household Income Distribution in ZIP Code 15349 (Mount Morris, PA)](household-income-distribution-15349.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15349>
+- [Household Income Distribution in ZIP Code 15357 (Rices Landing, PA)](household-income-distribution-15357.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15357>
+- [Household Income Distribution in ZIP Code 15367 (Venetia, PA)](household-income-distribution-15367.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15367>
+- [Household Income Distribution in ZIP Code 15376 (West Alexander, PA)](household-income-distribution-15376.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15376>
+- [Household Income Distribution in ZIP Code 15419 (California, PA)](household-income-distribution-15419.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15419>
+- [Household Income Distribution in ZIP Code 15423 (Coal Center, PA)](household-income-distribution-15423.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15423>
+- [Household Income Distribution in ZIP Code 15424 (Confluence, PA)](household-income-distribution-15424.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15424>
+- [Household Income Distribution in ZIP Code 15428 (Dawson, PA)](household-income-distribution-15428.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15428>
+- [Household Income Distribution in ZIP Code 15431 (Dunbar, PA)](household-income-distribution-15431.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15431>
+- [Household Income Distribution in ZIP Code 15437 (Farmington, PA)](household-income-distribution-15437.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15437>
+- [Household Income Distribution in ZIP Code 15442 (Grindstone, PA)](household-income-distribution-15442.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15442>
+- [Household Income Distribution in ZIP Code 15458 (Mc Clellandtown, PA)](household-income-distribution-15458.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15458>
+- [Household Income Distribution in ZIP Code 15459 (Markleysburg, PA)](household-income-distribution-15459.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15459>
+- [Household Income Distribution in ZIP Code 15461 (Masontown, PA)](household-income-distribution-15461.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15461>
+- [Household Income Distribution in ZIP Code 15468 (New Salem, PA)](household-income-distribution-15468.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15468>
+- [Household Income Distribution in ZIP Code 15469 (Normalville, PA)](household-income-distribution-15469.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15469>
+- [Household Income Distribution in ZIP Code 15474 (Point Marion, PA)](household-income-distribution-15474.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15474>
+- [Household Income Distribution in ZIP Code 15479 (Smithton, PA)](household-income-distribution-15479.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15479>
+- [Household Income Distribution in ZIP Code 15501 (Somerset, PA)](household-income-distribution-15501.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15501>
+- [Household Income Distribution in ZIP Code 15521 (Alum Bank, PA)](household-income-distribution-15521.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15521>
+- [Household Income Distribution in ZIP Code 15522 (Bedford, PA)](household-income-distribution-15522.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15522>
+- [Household Income Distribution in ZIP Code 15531 (Boswell, PA)](household-income-distribution-15531.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15531>
+- [Household Income Distribution in ZIP Code 15533 (Breezewood, PA)](household-income-distribution-15533.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15533>
+- [Household Income Distribution in ZIP Code 15537 (Everett, PA)](household-income-distribution-15537.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15537>
+- [Household Income Distribution in ZIP Code 15545 (Hyndman, PA)](household-income-distribution-15545.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15545>
+- [Household Income Distribution in ZIP Code 15554 (New Paris, PA)](household-income-distribution-15554.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15554>
+- [Household Income Distribution in ZIP Code 15557 (Rockwood, PA)](household-income-distribution-15557.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15557>
+- [Household Income Distribution in ZIP Code 15558 (Salisbury, PA)](household-income-distribution-15558.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15558>
+- [Household Income Distribution in ZIP Code 15563 (Stoystown, PA)](household-income-distribution-15563.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15563>
+- [Household Income Distribution in ZIP Code 15601 (Greensburg, PA)](household-income-distribution-15601.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15601>
+- [Household Income Distribution in ZIP Code 15610 (Acme, PA)](household-income-distribution-15610.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15610>
+- [Household Income Distribution in ZIP Code 15618 (Avonmore, PA)](household-income-distribution-15618.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15618>
+- [Household Income Distribution in ZIP Code 15627 (Derry, PA)](household-income-distribution-15627.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15627>
+- [Household Income Distribution in ZIP Code 15637 (Herminie, PA)](household-income-distribution-15637.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15637>
+- [Household Income Distribution in ZIP Code 15639 (Hunker, PA)](household-income-distribution-15639.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15639>
+- [Household Income Distribution in ZIP Code 15644 (Jeannette, PA)](household-income-distribution-15644.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15644>
+- [Household Income Distribution in ZIP Code 15656 (Leechburg, PA)](household-income-distribution-15656.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15656>
+- [Household Income Distribution in ZIP Code 15658 (Ligonier, PA)](household-income-distribution-15658.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15658>
+- [Household Income Distribution in ZIP Code 15666 (Mount Pleasant, PA)](household-income-distribution-15666.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15666>
+- [Household Income Distribution in ZIP Code 15670 (New Alexandria, PA)](household-income-distribution-15670.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15670>
+- [Household Income Distribution in ZIP Code 15679 (Ruffs Dale, PA)](household-income-distribution-15679.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15679>
+- [Household Income Distribution in ZIP Code 15681 (Saltsburg, PA)](household-income-distribution-15681.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15681>
+- [Household Income Distribution in ZIP Code 15683 (Scottdale, PA)](household-income-distribution-15683.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15683>
+- [Household Income Distribution in ZIP Code 15690 (Vandergrift, PA)](household-income-distribution-15690.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15690>
+- [Household Income Distribution in ZIP Code 15697 (Youngwood, PA)](household-income-distribution-15697.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15697>
+- [Household Income Distribution in ZIP Code 15714 (Northern Cambria, PA)](household-income-distribution-15714.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15714>
+- [Household Income Distribution in ZIP Code 15722 (Carrolltown, PA)](household-income-distribution-15722.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15722>
+- [Household Income Distribution in ZIP Code 15732 (Creekside, PA)](household-income-distribution-15732.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15732>
+- [Household Income Distribution in ZIP Code 15747 (Home, PA)](household-income-distribution-15747.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15747>
+- [Household Income Distribution in ZIP Code 15748 (Homer City, PA)](household-income-distribution-15748.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15748>
+- [Household Income Distribution in ZIP Code 15759 (Marion Center, PA)](household-income-distribution-15759.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15759>
+- [Household Income Distribution in ZIP Code 15765 (Penn Run, PA)](household-income-distribution-15765.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15765>
+- [Household Income Distribution in ZIP Code 15772 (Rossiter, PA)](household-income-distribution-15772.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15772>
+- [Household Income Distribution in ZIP Code 15801 (Du Bois, PA)](household-income-distribution-15801.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15801>
+- [Household Income Distribution in ZIP Code 15825 (Brookville, PA)](household-income-distribution-15825.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15825>
+- [Household Income Distribution in ZIP Code 15834 (Emporium, PA)](household-income-distribution-15834.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15834>
+- [Household Income Distribution in ZIP Code 15840 (Falls Creek, PA)](household-income-distribution-15840.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15840>
+- [Household Income Distribution in ZIP Code 15846 (Kersey, PA)](household-income-distribution-15846.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15846>
+- [Household Income Distribution in ZIP Code 15849 (Penfield, PA)](household-income-distribution-15849.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15849>
+- [Household Income Distribution in ZIP Code 15853 (Ridgway, PA)](household-income-distribution-15853.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15853>
+- [Household Income Distribution in ZIP Code 15860 (Sigel, PA)](household-income-distribution-15860.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15860>
+- [Household Income Distribution in ZIP Code 15901 (Johnstown, PA)](household-income-distribution-15901.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15901>
+- [Household Income Distribution in ZIP Code 15902 (Johnstown, PA)](household-income-distribution-15902.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15902>
+- [Household Income Distribution in ZIP Code 15904 (Johnstown, PA)](household-income-distribution-15904.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15904>
+- [Household Income Distribution in ZIP Code 15906 (Johnstown, PA)](household-income-distribution-15906.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15906>
+- [Household Income Distribution in ZIP Code 15909 (Johnstown, PA)](household-income-distribution-15909.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15909>
+- [Household Income Distribution in ZIP Code 15926 (Central City, PA)](household-income-distribution-15926.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15926>
+- [Household Income Distribution in ZIP Code 15931 (Ebensburg, PA)](household-income-distribution-15931.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15931>
+- [Household Income Distribution in ZIP Code 15938 (Lilly, PA)](household-income-distribution-15938.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15938>
+- [Household Income Distribution in ZIP Code 15940 (Loretto, PA)](household-income-distribution-15940.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15940>
+- [Household Income Distribution in ZIP Code 15942 (Mineral Point, PA)](household-income-distribution-15942.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15942>
+- [Household Income Distribution in ZIP Code 15944 (New Florence, PA)](household-income-distribution-15944.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15944>
+- [Household Income Distribution in ZIP Code 15946 (Portage, PA)](household-income-distribution-15946.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15946>
+- [Household Income Distribution in ZIP Code 15955 (Sidman, PA)](household-income-distribution-15955.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15955>
+- [Household Income Distribution in ZIP Code 15958 (Summerhill, PA)](household-income-distribution-15958.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/15958>
+- [Household Income Distribution in ZIP Code 16001 (Butler, PA)](household-income-distribution-16001.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16001>
+- [Household Income Distribution in ZIP Code 16023 (Cabot, PA)](household-income-distribution-16023.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16023>
+- [Household Income Distribution in ZIP Code 16025 (Chicora, PA)](household-income-distribution-16025.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16025>
+- [Household Income Distribution in ZIP Code 16028 (East Brady, PA)](household-income-distribution-16028.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16028>
+- [Household Income Distribution in ZIP Code 16034 (Fenelton, PA)](household-income-distribution-16034.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16034>
+- [Household Income Distribution in ZIP Code 16037 (Harmony, PA)](household-income-distribution-16037.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16037>
+- [Household Income Distribution in ZIP Code 16041 (Karns City, PA)](household-income-distribution-16041.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16041>
+- [Household Income Distribution in ZIP Code 16049 (Parker, PA)](household-income-distribution-16049.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16049>
+- [Household Income Distribution in ZIP Code 16053 (Renfrew, PA)](household-income-distribution-16053.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16053>
+- [Household Income Distribution in ZIP Code 16055 (Sarver, PA)](household-income-distribution-16055.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16055>
+- [Household Income Distribution in ZIP Code 16056 (Saxonburg, PA)](household-income-distribution-16056.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16056>
+- [Household Income Distribution in ZIP Code 16059 (Valencia, PA)](household-income-distribution-16059.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16059>
+- [Household Income Distribution in ZIP Code 16061 (West Sunbury, PA)](household-income-distribution-16061.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16061>
+- [Household Income Distribution in ZIP Code 16066 (Cranberry Township, PA)](household-income-distribution-16066.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16066>
+- [Household Income Distribution in ZIP Code 16101 (New Castle, PA)](household-income-distribution-16101.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16101>
+- [Household Income Distribution in ZIP Code 16105 (New Castle, PA)](household-income-distribution-16105.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16105>
+- [Household Income Distribution in ZIP Code 16116 (Edinburg, PA)](household-income-distribution-16116.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16116>
+- [Household Income Distribution in ZIP Code 16117 (Ellwood City, PA)](household-income-distribution-16117.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16117>
+- [Household Income Distribution in ZIP Code 16120 (Enon Valley, PA)](household-income-distribution-16120.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16120>
+- [Household Income Distribution in ZIP Code 16123 (Fombell, PA)](household-income-distribution-16123.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16123>
+- [Household Income Distribution in ZIP Code 16124 (Fredonia, PA)](household-income-distribution-16124.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16124>
+- [Household Income Distribution in ZIP Code 16127 (Grove City, PA)](household-income-distribution-16127.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16127>
+- [Household Income Distribution in ZIP Code 16133 (Jackson Center, PA)](household-income-distribution-16133.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16133>
+- [Household Income Distribution in ZIP Code 16141 (New Galilee, PA)](household-income-distribution-16141.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16141>
+- [Household Income Distribution in ZIP Code 16142 (New Wilmington, PA)](household-income-distribution-16142.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16142>
+- [Household Income Distribution in ZIP Code 16143 (Pulaski, PA)](household-income-distribution-16143.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16143>
+- [Household Income Distribution in ZIP Code 16146 (Sharon, PA)](household-income-distribution-16146.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16146>
+- [Household Income Distribution in ZIP Code 16148 (Hermitage, PA)](household-income-distribution-16148.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16148>
+- [Household Income Distribution in ZIP Code 16153 (Stoneboro, PA)](household-income-distribution-16153.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16153>
+- [Household Income Distribution in ZIP Code 16156 (Volant, PA)](household-income-distribution-16156.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16156>
+- [Household Income Distribution in ZIP Code 16201 (Kittanning, PA)](household-income-distribution-16201.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16201>
+- [Household Income Distribution in ZIP Code 16214 (Clarion, PA)](household-income-distribution-16214.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16214>
+- [Household Income Distribution in ZIP Code 16222 (Dayton, PA)](household-income-distribution-16222.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16222>
+- [Household Income Distribution in ZIP Code 16229 (Freeport, PA)](household-income-distribution-16229.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16229>
+- [Household Income Distribution in ZIP Code 16232 (Knox, PA)](household-income-distribution-16232.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16232>
+- [Household Income Distribution in ZIP Code 16239 (Marienville, PA)](household-income-distribution-16239.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16239>
+- [Household Income Distribution in ZIP Code 16242 (New Bethlehem, PA)](household-income-distribution-16242.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16242>
+- [Household Income Distribution in ZIP Code 16254 (Shippenville, PA)](household-income-distribution-16254.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16254>
+- [Household Income Distribution in ZIP Code 16255 (Sligo, PA)](household-income-distribution-16255.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16255>
+- [Household Income Distribution in ZIP Code 16258 (Strattanville, PA)](household-income-distribution-16258.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16258>
+- [Household Income Distribution in ZIP Code 16262 (Worthington, PA)](household-income-distribution-16262.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16262>
+- [Household Income Distribution in ZIP Code 16301 (Oil City, PA)](household-income-distribution-16301.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16301>
+- [Household Income Distribution in ZIP Code 16314 (Cochranton, PA)](household-income-distribution-16314.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16314>
+- [Household Income Distribution in ZIP Code 16317 (Cooperstown, PA)](household-income-distribution-16317.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16317>
+- [Household Income Distribution in ZIP Code 16335 (Meadville, PA)](household-income-distribution-16335.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16335>
+- [Household Income Distribution in ZIP Code 16340 (Pittsfield, PA)](household-income-distribution-16340.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16340>
+- [Household Income Distribution in ZIP Code 16341 (Pleasantville, PA)](household-income-distribution-16341.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16341>
+- [Household Income Distribution in ZIP Code 16345 (Russell, PA)](household-income-distribution-16345.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16345>
+- [Household Income Distribution in ZIP Code 16346 (Seneca, PA)](household-income-distribution-16346.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16346>
+- [Household Income Distribution in ZIP Code 16350 (Sugar Grove, PA)](household-income-distribution-16350.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16350>
+- [Household Income Distribution in ZIP Code 16353 (Tionesta, PA)](household-income-distribution-16353.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16353>
+- [Household Income Distribution in ZIP Code 16364 (Venus, PA)](household-income-distribution-16364.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16364>
+- [Household Income Distribution in ZIP Code 16365 (Warren, PA)](household-income-distribution-16365.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16365>
+- [Household Income Distribution in ZIP Code 16371 (Youngsville, PA)](household-income-distribution-16371.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16371>
+- [Household Income Distribution in ZIP Code 16374 (Kennerdell, PA)](household-income-distribution-16374.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16374>
+- [Household Income Distribution in ZIP Code 16401 (Albion, PA)](household-income-distribution-16401.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16401>
+- [Household Income Distribution in ZIP Code 16404 (Centerville, PA)](household-income-distribution-16404.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16404>
+- [Household Income Distribution in ZIP Code 16407 (Corry, PA)](household-income-distribution-16407.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16407>
+- [Household Income Distribution in ZIP Code 16415 (Fairview, PA)](household-income-distribution-16415.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16415>
+- [Household Income Distribution in ZIP Code 16417 (Girard, PA)](household-income-distribution-16417.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16417>
+- [Household Income Distribution in ZIP Code 16421 (Harborcreek, PA)](household-income-distribution-16421.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16421>
+- [Household Income Distribution in ZIP Code 16424 (Linesville, PA)](household-income-distribution-16424.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16424>
+- [Household Income Distribution in ZIP Code 16426 (Mc Kean, PA)](household-income-distribution-16426.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16426>
+- [Household Income Distribution in ZIP Code 16433 (Saegertown, PA)](household-income-distribution-16433.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16433>
+- [Household Income Distribution in ZIP Code 16435 (Springboro, PA)](household-income-distribution-16435.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16435>
+- [Household Income Distribution in ZIP Code 16442 (Wattsburg, PA)](household-income-distribution-16442.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16442>
+- [Household Income Distribution in ZIP Code 16501 (Erie, PA)](household-income-distribution-16501.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16501>
+- [Household Income Distribution in ZIP Code 16502 (Erie, PA)](household-income-distribution-16502.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16502>
+- [Household Income Distribution in ZIP Code 16504 (Erie, PA)](household-income-distribution-16504.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16504>
+- [Household Income Distribution in ZIP Code 16505 (Erie, PA)](household-income-distribution-16505.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16505>
+- [Household Income Distribution in ZIP Code 16507 (Erie, PA)](household-income-distribution-16507.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16507>
+- [Household Income Distribution in ZIP Code 16509 (Erie, PA)](household-income-distribution-16509.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16509>
+- [Household Income Distribution in ZIP Code 16601 (Altoona, PA)](household-income-distribution-16601.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16601>
+- [Household Income Distribution in ZIP Code 16602 (Altoona, PA)](household-income-distribution-16602.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16602>
+- [Household Income Distribution in ZIP Code 16611 (Alexandria, PA)](household-income-distribution-16611.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16611>
+- [Household Income Distribution in ZIP Code 16617 (Bellwood, PA)](household-income-distribution-16617.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16617>
+- [Household Income Distribution in ZIP Code 16625 (Claysburg, PA)](household-income-distribution-16625.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16625>
+- [Household Income Distribution in ZIP Code 16630 (Cresson, PA)](household-income-distribution-16630.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16630>
+- [Household Income Distribution in ZIP Code 16637 (East Freedom, PA)](household-income-distribution-16637.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16637>
+- [Household Income Distribution in ZIP Code 16646 (Hastings, PA)](household-income-distribution-16646.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16646>
+- [Household Income Distribution in ZIP Code 16648 (Hollidaysburg, PA)](household-income-distribution-16648.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16648>
+- [Household Income Distribution in ZIP Code 16650 (Hopewell, PA)](household-income-distribution-16650.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16650>
+- [Household Income Distribution in ZIP Code 16652 (Huntingdon, PA)](household-income-distribution-16652.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16652>
+- [Household Income Distribution in ZIP Code 16655 (Imler, PA)](household-income-distribution-16655.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16655>
+- [Household Income Distribution in ZIP Code 16662 (Martinsburg, PA)](household-income-distribution-16662.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16662>
+- [Household Income Distribution in ZIP Code 16666 (Osceola Mills, PA)](household-income-distribution-16666.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16666>
+- [Household Income Distribution in ZIP Code 16669 (Petersburg, PA)](household-income-distribution-16669.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16669>
+- [Household Income Distribution in ZIP Code 16673 (Roaring Spring, PA)](household-income-distribution-16673.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16673>
+- [Household Income Distribution in ZIP Code 16678 (Saxton, PA)](household-income-distribution-16678.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16678>
+- [Household Income Distribution in ZIP Code 16693 (Williamsburg, PA)](household-income-distribution-16693.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16693>
+- [Household Income Distribution in ZIP Code 16701 (Bradford, PA)](household-income-distribution-16701.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16701>
+- [Household Income Distribution in ZIP Code 16731 (Eldred, PA)](household-income-distribution-16731.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16731>
+- [Household Income Distribution in ZIP Code 16743 (Port Allegany, PA)](household-income-distribution-16743.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16743>
+- [Household Income Distribution in ZIP Code 16749 (Smethport, PA)](household-income-distribution-16749.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16749>
+- [Household Income Distribution in ZIP Code 16803 (State College, PA)](household-income-distribution-16803.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16803>
+- [Household Income Distribution in ZIP Code 16822 (Beech Creek, PA)](household-income-distribution-16822.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16822>
+- [Household Income Distribution in ZIP Code 16827 (Boalsburg, PA)](household-income-distribution-16827.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16827>
+- [Household Income Distribution in ZIP Code 16828 (Centre Hall, PA)](household-income-distribution-16828.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16828>
+- [Household Income Distribution in ZIP Code 16833 (Curwensville, PA)](household-income-distribution-16833.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16833>
+- [Household Income Distribution in ZIP Code 16841 (Howard, PA)](household-income-distribution-16841.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16841>
+- [Household Income Distribution in ZIP Code 16865 (Pennsylvania Furnace, PA)](household-income-distribution-16865.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16865>
+- [Household Income Distribution in ZIP Code 16866 (Philipsburg, PA)](household-income-distribution-16866.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16866>
+- [Household Income Distribution in ZIP Code 16870 (Port Matilda, PA)](household-income-distribution-16870.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16870>
+- [Household Income Distribution in ZIP Code 16877 (Warriors Mark, PA)](household-income-distribution-16877.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16877>
+- [Household Income Distribution in ZIP Code 16878 (West Decatur, PA)](household-income-distribution-16878.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16878>
+- [Household Income Distribution in ZIP Code 16901 (Wellsboro, PA)](household-income-distribution-16901.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16901>
+- [Household Income Distribution in ZIP Code 16914 (Columbia Cross Roads, PA)](household-income-distribution-16914.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16914>
+- [Household Income Distribution in ZIP Code 16920 (Elkland, PA)](household-income-distribution-16920.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16920>
+- [Household Income Distribution in ZIP Code 16922 (Galeton, PA)](household-income-distribution-16922.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16922>
+- [Household Income Distribution in ZIP Code 16923 (Genesee, PA)](household-income-distribution-16923.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16923>
+- [Household Income Distribution in ZIP Code 16928 (Knoxville, PA)](household-income-distribution-16928.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16928>
+- [Household Income Distribution in ZIP Code 16929 (Lawrenceville, PA)](household-income-distribution-16929.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16929>
+- [Household Income Distribution in ZIP Code 16936 (Millerton, PA)](household-income-distribution-16936.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16936>
+- [Household Income Distribution in ZIP Code 16947 (Troy, PA)](household-income-distribution-16947.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/16947>
+- [Household Income Distribution in ZIP Code 17003 (Annville, PA)](household-income-distribution-17003.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17003>
+- [Household Income Distribution in ZIP Code 17004 (Belleville, PA)](household-income-distribution-17004.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17004>
+- [Household Income Distribution in ZIP Code 17007 (Boiling Springs, PA)](household-income-distribution-17007.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17007>
+- [Household Income Distribution in ZIP Code 17015 (Carlisle, PA)](household-income-distribution-17015.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17015>
+- [Household Income Distribution in ZIP Code 17017 (Dalmatia, PA)](household-income-distribution-17017.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17017>
+- [Household Income Distribution in ZIP Code 17019 (Dillsburg, PA)](household-income-distribution-17019.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17019>
+- [Household Income Distribution in ZIP Code 17022 (Elizabethtown, PA)](household-income-distribution-17022.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17022>
+- [Household Income Distribution in ZIP Code 17025 (Enola, PA)](household-income-distribution-17025.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17025>
+- [Household Income Distribution in ZIP Code 17026 (Fredericksburg, PA)](household-income-distribution-17026.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17026>
+- [Household Income Distribution in ZIP Code 17028 (Grantville, PA)](household-income-distribution-17028.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17028>
+- [Household Income Distribution in ZIP Code 17033 (Hershey, PA)](household-income-distribution-17033.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17033>
+- [Household Income Distribution in ZIP Code 17034 (Highspire, PA)](household-income-distribution-17034.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17034>
+- [Household Income Distribution in ZIP Code 17038 (Jonestown, PA)](household-income-distribution-17038.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17038>
+- [Household Income Distribution in ZIP Code 17042 (Lebanon, PA)](household-income-distribution-17042.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17042>
+- [Household Income Distribution in ZIP Code 17043 (Lemoyne, PA)](household-income-distribution-17043.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17043>
+- [Household Income Distribution in ZIP Code 17046 (Lebanon, PA)](household-income-distribution-17046.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17046>
+- [Household Income Distribution in ZIP Code 17047 (Loysville, PA)](household-income-distribution-17047.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17047>
+- [Household Income Distribution in ZIP Code 17048 (Lykens, PA)](household-income-distribution-17048.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17048>
+- [Household Income Distribution in ZIP Code 17050 (Mechanicsburg, PA)](household-income-distribution-17050.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17050>
+- [Household Income Distribution in ZIP Code 17051 (Mc Veytown, PA)](household-income-distribution-17051.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17051>
+- [Household Income Distribution in ZIP Code 17052 (Mapleton Depot, PA)](household-income-distribution-17052.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17052>
+- [Household Income Distribution in ZIP Code 17055 (Mechanicsburg, PA)](household-income-distribution-17055.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17055>
+- [Household Income Distribution in ZIP Code 17057 (Middletown, PA)](household-income-distribution-17057.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17057>
+- [Household Income Distribution in ZIP Code 17059 (Mifflintown, PA)](household-income-distribution-17059.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17059>
+- [Household Income Distribution in ZIP Code 17063 (Milroy, PA)](household-income-distribution-17063.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17063>
+- [Household Income Distribution in ZIP Code 17065 (Mount Holly Springs, PA)](household-income-distribution-17065.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17065>
+- [Household Income Distribution in ZIP Code 17066 (Mount Union, PA)](household-income-distribution-17066.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17066>
+- [Household Income Distribution in ZIP Code 17068 (New Bloomfield, PA)](household-income-distribution-17068.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17068>
+- [Household Income Distribution in ZIP Code 17070 (New Cumberland, PA)](household-income-distribution-17070.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17070>
+- [Household Income Distribution in ZIP Code 17074 (Newport, PA)](household-income-distribution-17074.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17074>
+- [Household Income Distribution in ZIP Code 17082 (Port Royal, PA)](household-income-distribution-17082.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17082>
+- [Household Income Distribution in ZIP Code 17087 (Richland, PA)](household-income-distribution-17087.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17087>
+- [Household Income Distribution in ZIP Code 17090 (Shermans Dale, PA)](household-income-distribution-17090.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17090>
+- [Household Income Distribution in ZIP Code 17094 (Thompsontown, PA)](household-income-distribution-17094.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17094>
+- [Household Income Distribution in ZIP Code 17099 (Yeagertown, PA)](household-income-distribution-17099.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17099>
+- [Household Income Distribution in ZIP Code 17101 (Harrisburg, PA)](household-income-distribution-17101.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17101>
+- [Household Income Distribution in ZIP Code 17103 (Harrisburg, PA)](household-income-distribution-17103.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17103>
+- [Household Income Distribution in ZIP Code 17109 (Harrisburg, PA)](household-income-distribution-17109.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17109>
+- [Household Income Distribution in ZIP Code 17111 (Harrisburg, PA)](household-income-distribution-17111.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17111>
+- [Household Income Distribution in ZIP Code 17112 (Harrisburg, PA)](household-income-distribution-17112.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17112>
+- [Household Income Distribution in ZIP Code 17201 (Chambersburg, PA)](household-income-distribution-17201.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17201>
+- [Household Income Distribution in ZIP Code 17202 (Chambersburg, PA)](household-income-distribution-17202.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17202>
+- [Household Income Distribution in ZIP Code 17214 (Blue Ridge Summit, PA)](household-income-distribution-17214.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17214>
+- [Household Income Distribution in ZIP Code 17224 (Fort Loudon, PA)](household-income-distribution-17224.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17224>
+- [Household Income Distribution in ZIP Code 17225 (Greencastle, PA)](household-income-distribution-17225.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17225>
+- [Household Income Distribution in ZIP Code 17233 (Mc Connellsburg, PA)](household-income-distribution-17233.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17233>
+- [Household Income Distribution in ZIP Code 17237 (Mont Alto, PA)](household-income-distribution-17237.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17237>
+- [Household Income Distribution in ZIP Code 17241 (Newville, PA)](household-income-distribution-17241.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17241>
+- [Household Income Distribution in ZIP Code 17243 (Orbisonia, PA)](household-income-distribution-17243.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17243>
+- [Household Income Distribution in ZIP Code 17244 (Orrstown, PA)](household-income-distribution-17244.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17244>
+- [Household Income Distribution in ZIP Code 17257 (Shippensburg, PA)](household-income-distribution-17257.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17257>
+- [Household Income Distribution in ZIP Code 17264 (Three Springs, PA)](household-income-distribution-17264.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17264>
+- [Household Income Distribution in ZIP Code 17268 (Waynesboro, PA)](household-income-distribution-17268.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17268>
+- [Household Income Distribution in ZIP Code 17302 (Airville, PA)](household-income-distribution-17302.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17302>
+- [Household Income Distribution in ZIP Code 17309 (Brogue, PA)](household-income-distribution-17309.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17309>
+- [Household Income Distribution in ZIP Code 17313 (Dallastown, PA)](household-income-distribution-17313.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17313>
+- [Household Income Distribution in ZIP Code 17314 (Delta, PA)](household-income-distribution-17314.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17314>
+- [Household Income Distribution in ZIP Code 17316 (East Berlin, PA)](household-income-distribution-17316.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17316>
+- [Household Income Distribution in ZIP Code 17319 (Etters, PA)](household-income-distribution-17319.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17319>
+- [Household Income Distribution in ZIP Code 17321 (Fawn Grove, PA)](household-income-distribution-17321.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17321>
+- [Household Income Distribution in ZIP Code 17324 (Gardners, PA)](household-income-distribution-17324.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17324>
+- [Household Income Distribution in ZIP Code 17329 (Glenville, PA)](household-income-distribution-17329.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17329>
+- [Household Income Distribution in ZIP Code 17331 (Hanover, PA)](household-income-distribution-17331.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17331>
+- [Household Income Distribution in ZIP Code 17339 (Lewisberry, PA)](household-income-distribution-17339.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17339>
+- [Household Income Distribution in ZIP Code 17340 (Littlestown, PA)](household-income-distribution-17340.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17340>
+- [Household Income Distribution in ZIP Code 17345 (Manchester, PA)](household-income-distribution-17345.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17345>
+- [Household Income Distribution in ZIP Code 17347 (Mount Wolf, PA)](household-income-distribution-17347.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17347>
+- [Household Income Distribution in ZIP Code 17350 (New Oxford, PA)](household-income-distribution-17350.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17350>
+- [Household Income Distribution in ZIP Code 17356 (Red Lion, PA)](household-income-distribution-17356.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17356>
+- [Household Income Distribution in ZIP Code 17362 (Spring Grove, PA)](household-income-distribution-17362.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17362>
+- [Household Income Distribution in ZIP Code 17363 (Stewartstown, PA)](household-income-distribution-17363.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17363>
+- [Household Income Distribution in ZIP Code 17364 (Thomasville, PA)](household-income-distribution-17364.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17364>
+- [Household Income Distribution in ZIP Code 17366 (Windsor, PA)](household-income-distribution-17366.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17366>
+- [Household Income Distribution in ZIP Code 17368 (Wrightsville, PA)](household-income-distribution-17368.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17368>
+- [Household Income Distribution in ZIP Code 17372 (York Springs, PA)](household-income-distribution-17372.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17372>
+- [Household Income Distribution in ZIP Code 17403 (York, PA)](household-income-distribution-17403.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17403>
+- [Household Income Distribution in ZIP Code 17404 (York, PA)](household-income-distribution-17404.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17404>
+- [Household Income Distribution in ZIP Code 17406 (York, PA)](household-income-distribution-17406.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17406>
+- [Household Income Distribution in ZIP Code 17501 (Akron, PA)](household-income-distribution-17501.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17501>
+- [Household Income Distribution in ZIP Code 17502 (Bainbridge, PA)](household-income-distribution-17502.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17502>
+- [Household Income Distribution in ZIP Code 17505 (Bird In Hand, PA)](household-income-distribution-17505.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17505>
+- [Household Income Distribution in ZIP Code 17512 (Columbia, PA)](household-income-distribution-17512.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17512>
+- [Household Income Distribution in ZIP Code 17516 (Conestoga, PA)](household-income-distribution-17516.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17516>
+- [Household Income Distribution in ZIP Code 17519 (East Earl, PA)](household-income-distribution-17519.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17519>
+- [Household Income Distribution in ZIP Code 17527 (Gap, PA)](household-income-distribution-17527.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17527>
+- [Household Income Distribution in ZIP Code 17535 (Kinzers, PA)](household-income-distribution-17535.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17535>
+- [Household Income Distribution in ZIP Code 17536 (Kirkwood, PA)](household-income-distribution-17536.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17536>
+- [Household Income Distribution in ZIP Code 17538 (Landisville, PA)](household-income-distribution-17538.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17538>
+- [Household Income Distribution in ZIP Code 17545 (Manheim, PA)](household-income-distribution-17545.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17545>
+- [Household Income Distribution in ZIP Code 17547 (Marietta, PA)](household-income-distribution-17547.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17547>
+- [Household Income Distribution in ZIP Code 17552 (Mount Joy, PA)](household-income-distribution-17552.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17552>
+- [Household Income Distribution in ZIP Code 17555 (Narvon, PA)](household-income-distribution-17555.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17555>
+- [Household Income Distribution in ZIP Code 17562 (Paradise, PA)](household-income-distribution-17562.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17562>
+- [Household Income Distribution in ZIP Code 17563 (Peach Bottom, PA)](household-income-distribution-17563.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17563>
+- [Household Income Distribution in ZIP Code 17565 (Pequea, PA)](household-income-distribution-17565.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17565>
+- [Household Income Distribution in ZIP Code 17569 (Reinholds, PA)](household-income-distribution-17569.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17569>
+- [Household Income Distribution in ZIP Code 17572 (Ronks, PA)](household-income-distribution-17572.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17572>
+- [Household Income Distribution in ZIP Code 17579 (Strasburg, PA)](household-income-distribution-17579.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17579>
+- [Household Income Distribution in ZIP Code 17584 (Willow Street, PA)](household-income-distribution-17584.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17584>
+- [Household Income Distribution in ZIP Code 17601 (Lancaster, PA)](household-income-distribution-17601.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17601>
+- [Household Income Distribution in ZIP Code 17602 (Lancaster, PA)](household-income-distribution-17602.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17602>
+- [Household Income Distribution in ZIP Code 17603 (Lancaster, PA)](household-income-distribution-17603.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17603>
+- [Household Income Distribution in ZIP Code 17701 (Williamsport, PA)](household-income-distribution-17701.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17701>
+- [Household Income Distribution in ZIP Code 17724 (Canton, PA)](household-income-distribution-17724.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17724>
+- [Household Income Distribution in ZIP Code 17728 (Cogan Station, PA)](household-income-distribution-17728.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17728>
+- [Household Income Distribution in ZIP Code 17737 (Hughesville, PA)](household-income-distribution-17737.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17737>
+- [Household Income Distribution in ZIP Code 17744 (Linden, PA)](household-income-distribution-17744.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17744>
+- [Household Income Distribution in ZIP Code 17745 (Lock Haven, PA)](household-income-distribution-17745.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17745>
+- [Household Income Distribution in ZIP Code 17751 (Mill Hall, PA)](household-income-distribution-17751.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17751>
+- [Household Income Distribution in ZIP Code 17754 (Montoursville, PA)](household-income-distribution-17754.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17754>
+- [Household Income Distribution in ZIP Code 17771 (Trout Run, PA)](household-income-distribution-17771.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17771>
+- [Household Income Distribution in ZIP Code 17772 (Turbotville, PA)](household-income-distribution-17772.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17772>
+- [Household Income Distribution in ZIP Code 17777 (Watsontown, PA)](household-income-distribution-17777.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17777>
+- [Household Income Distribution in ZIP Code 17810 (Allenwood, PA)](household-income-distribution-17810.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17810>
+- [Household Income Distribution in ZIP Code 17812 (Beaver Springs, PA)](household-income-distribution-17812.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17812>
+- [Household Income Distribution in ZIP Code 17814 (Benton, PA)](household-income-distribution-17814.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17814>
+- [Household Income Distribution in ZIP Code 17820 (Catawissa, PA)](household-income-distribution-17820.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17820>
+- [Household Income Distribution in ZIP Code 17830 (Herndon, PA)](household-income-distribution-17830.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17830>
+- [Household Income Distribution in ZIP Code 17834 (Kulpmont, PA)](household-income-distribution-17834.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17834>
+- [Household Income Distribution in ZIP Code 17837 (Lewisburg, PA)](household-income-distribution-17837.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17837>
+- [Household Income Distribution in ZIP Code 17842 (Middleburg, PA)](household-income-distribution-17842.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17842>
+- [Household Income Distribution in ZIP Code 17844 (Mifflinburg, PA)](household-income-distribution-17844.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17844>
+- [Household Income Distribution in ZIP Code 17846 (Millville, PA)](household-income-distribution-17846.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17846>
+- [Household Income Distribution in ZIP Code 17851 (Mount Carmel, PA)](household-income-distribution-17851.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17851>
+- [Household Income Distribution in ZIP Code 17857 (Northumberland, PA)](household-income-distribution-17857.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17857>
+- [Household Income Distribution in ZIP Code 17859 (Orangeville, PA)](household-income-distribution-17859.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17859>
+- [Household Income Distribution in ZIP Code 17860 (Paxinos, PA)](household-income-distribution-17860.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17860>
+- [Household Income Distribution in ZIP Code 17866 (Coal Township, PA)](household-income-distribution-17866.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17866>
+- [Household Income Distribution in ZIP Code 17870 (Selinsgrove, PA)](household-income-distribution-17870.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17870>
+- [Household Income Distribution in ZIP Code 17876 (Shamokin Dam, PA)](household-income-distribution-17876.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17876>
+- [Household Income Distribution in ZIP Code 17881 (Trevorton, PA)](household-income-distribution-17881.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17881>
+- [Household Income Distribution in ZIP Code 17921 (Ashland, PA)](household-income-distribution-17921.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17921>
+- [Household Income Distribution in ZIP Code 17922 (Auburn, PA)](household-income-distribution-17922.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17922>
+- [Household Income Distribution in ZIP Code 17929 (Cressona, PA)](household-income-distribution-17929.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17929>
+- [Household Income Distribution in ZIP Code 17935 (Girardville, PA)](household-income-distribution-17935.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17935>
+- [Household Income Distribution in ZIP Code 17938 (Hegins, PA)](household-income-distribution-17938.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17938>
+- [Household Income Distribution in ZIP Code 17954 (Minersville, PA)](household-income-distribution-17954.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17954>
+- [Household Income Distribution in ZIP Code 17960 (New Ringgold, PA)](household-income-distribution-17960.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17960>
+- [Household Income Distribution in ZIP Code 17965 (Port Carbon, PA)](household-income-distribution-17965.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17965>
+- [Household Income Distribution in ZIP Code 17967 (Ringtown, PA)](household-income-distribution-17967.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17967>
+- [Household Income Distribution in ZIP Code 17970 (Saint Clair, PA)](household-income-distribution-17970.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17970>
+- [Household Income Distribution in ZIP Code 17976 (Shenandoah, PA)](household-income-distribution-17976.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17976>
+- [Household Income Distribution in ZIP Code 17980 (Tower City, PA)](household-income-distribution-17980.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17980>
+- [Household Income Distribution in ZIP Code 17983 (Valley View, PA)](household-income-distribution-17983.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/17983>
+- [Household Income Distribution in ZIP Code 18011 (Alburtis, PA)](household-income-distribution-18011.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18011>
+- [Household Income Distribution in ZIP Code 18015 (Bethlehem, PA)](household-income-distribution-18015.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18015>
+- [Household Income Distribution in ZIP Code 18017 (Bethlehem, PA)](household-income-distribution-18017.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18017>
+- [Household Income Distribution in ZIP Code 18018 (Bethlehem, PA)](household-income-distribution-18018.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18018>
+- [Household Income Distribution in ZIP Code 18020 (Bethlehem, PA)](household-income-distribution-18020.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18020>
+- [Household Income Distribution in ZIP Code 18031 (Breinigsville, PA)](household-income-distribution-18031.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18031>
+- [Household Income Distribution in ZIP Code 18034 (Center Valley, PA)](household-income-distribution-18034.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18034>
+- [Household Income Distribution in ZIP Code 18036 (Coopersburg, PA)](household-income-distribution-18036.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18036>
+- [Household Income Distribution in ZIP Code 18038 (Danielsville, PA)](household-income-distribution-18038.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18038>
+- [Household Income Distribution in ZIP Code 18041 (East Greenville, PA)](household-income-distribution-18041.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18041>
+- [Household Income Distribution in ZIP Code 18051 (Fogelsville, PA)](household-income-distribution-18051.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18051>
+- [Household Income Distribution in ZIP Code 18052 (Whitehall, PA)](household-income-distribution-18052.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18052>
+- [Household Income Distribution in ZIP Code 18053 (Germansville, PA)](household-income-distribution-18053.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18053>
+- [Household Income Distribution in ZIP Code 18055 (Hellertown, PA)](household-income-distribution-18055.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18055>
+- [Household Income Distribution in ZIP Code 18058 (Kunkletown, PA)](household-income-distribution-18058.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18058>
+- [Household Income Distribution in ZIP Code 18064 (Nazareth, PA)](household-income-distribution-18064.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18064>
+- [Household Income Distribution in ZIP Code 18067 (Northampton, PA)](household-income-distribution-18067.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18067>
+- [Household Income Distribution in ZIP Code 18072 (Pen Argyl, PA)](household-income-distribution-18072.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18072>
+- [Household Income Distribution in ZIP Code 18073 (Pennsburg, PA)](household-income-distribution-18073.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18073>
+- [Household Income Distribution in ZIP Code 18074 (Perkiomenville, PA)](household-income-distribution-18074.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18074>
+- [Household Income Distribution in ZIP Code 18077 (Riegelsville, PA)](household-income-distribution-18077.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18077>
+- [Household Income Distribution in ZIP Code 18078 (Schnecksville, PA)](household-income-distribution-18078.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18078>
+- [Household Income Distribution in ZIP Code 18088 (Walnutport, PA)](household-income-distribution-18088.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18088>
+- [Household Income Distribution in ZIP Code 18092 (Zionsville, PA)](household-income-distribution-18092.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18092>
+- [Household Income Distribution in ZIP Code 18103 (Allentown, PA)](household-income-distribution-18103.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18103>
+- [Household Income Distribution in ZIP Code 18104 (Allentown, PA)](household-income-distribution-18104.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18104>
+- [Household Income Distribution in ZIP Code 18109 (Allentown, PA)](household-income-distribution-18109.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18109>
+- [Household Income Distribution in ZIP Code 18201 (Hazleton, PA)](household-income-distribution-18201.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18201>
+- [Household Income Distribution in ZIP Code 18202 (Hazleton, PA)](household-income-distribution-18202.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18202>
+- [Household Income Distribution in ZIP Code 18211 (Andreas, PA)](household-income-distribution-18211.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18211>
+- [Household Income Distribution in ZIP Code 18214 (Barnesville, PA)](household-income-distribution-18214.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18214>
+- [Household Income Distribution in ZIP Code 18219 (Conyngham, PA)](household-income-distribution-18219.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18219>
+- [Household Income Distribution in ZIP Code 18224 (Freeland, PA)](household-income-distribution-18224.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18224>
+- [Household Income Distribution in ZIP Code 18235 (Lehighton, PA)](household-income-distribution-18235.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18235>
+- [Household Income Distribution in ZIP Code 18237 (Mcadoo, PA)](household-income-distribution-18237.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18237>
+- [Household Income Distribution in ZIP Code 18240 (Nesquehoning, PA)](household-income-distribution-18240.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18240>
+- [Household Income Distribution in ZIP Code 18250 (Summit Hill, PA)](household-income-distribution-18250.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18250>
+- [Household Income Distribution in ZIP Code 18252 (Tamaqua, PA)](household-income-distribution-18252.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18252>
+- [Household Income Distribution in ZIP Code 18301 (East Stroudsburg, PA)](household-income-distribution-18301.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18301>
+- [Household Income Distribution in ZIP Code 18321 (Bartonsville, PA)](household-income-distribution-18321.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18321>
+- [Household Income Distribution in ZIP Code 18325 (Canadensis, PA)](household-income-distribution-18325.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18325>
+- [Household Income Distribution in ZIP Code 18326 (Cresco, PA)](household-income-distribution-18326.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18326>
+- [Household Income Distribution in ZIP Code 18328 (Dingmans Ferry, PA)](household-income-distribution-18328.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18328>
+- [Household Income Distribution in ZIP Code 18332 (Henryville, PA)](household-income-distribution-18332.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18332>
+- [Household Income Distribution in ZIP Code 18334 (Long Pond, PA)](household-income-distribution-18334.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18334>
+- [Household Income Distribution in ZIP Code 18337 (Milford, PA)](household-income-distribution-18337.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18337>
+- [Household Income Distribution in ZIP Code 18344 (Mount Pocono, PA)](household-income-distribution-18344.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18344>
+- [Household Income Distribution in ZIP Code 18353 (Saylorsburg, PA)](household-income-distribution-18353.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18353>
+- [Household Income Distribution in ZIP Code 18355 (Scotrun, PA)](household-income-distribution-18355.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18355>
+- [Household Income Distribution in ZIP Code 18360 (Stroudsburg, PA)](household-income-distribution-18360.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18360>
+- [Household Income Distribution in ZIP Code 18403 (Archbald, PA)](household-income-distribution-18403.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18403>
+- [Household Income Distribution in ZIP Code 18405 (Beach Lake, PA)](household-income-distribution-18405.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18405>
+- [Household Income Distribution in ZIP Code 18411 (Clarks Summit, PA)](household-income-distribution-18411.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18411>
+- [Household Income Distribution in ZIP Code 18417 (Equinunk, PA)](household-income-distribution-18417.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18417>
+- [Household Income Distribution in ZIP Code 18424 (Gouldsboro, PA)](household-income-distribution-18424.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18424>
+- [Household Income Distribution in ZIP Code 18426 (Greentown, PA)](household-income-distribution-18426.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18426>
+- [Household Income Distribution in ZIP Code 18428 (Hawley, PA)](household-income-distribution-18428.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18428>
+- [Household Income Distribution in ZIP Code 18433 (Jermyn, PA)](household-income-distribution-18433.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18433>
+- [Household Income Distribution in ZIP Code 18434 (Jessup, PA)](household-income-distribution-18434.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18434>
+- [Household Income Distribution in ZIP Code 18438 (Lakeville, PA)](household-income-distribution-18438.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18438>
+- [Household Income Distribution in ZIP Code 18445 (Newfoundland, PA)](household-income-distribution-18445.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18445>
+- [Household Income Distribution in ZIP Code 18452 (Peckville, PA)](household-income-distribution-18452.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18452>
+- [Household Income Distribution in ZIP Code 18453 (Pleasant Mount, PA)](household-income-distribution-18453.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18453>
+- [Household Income Distribution in ZIP Code 18458 (Shohola, PA)](household-income-distribution-18458.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18458>
+- [Household Income Distribution in ZIP Code 18465 (Thompson, PA)](household-income-distribution-18465.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18465>
+- [Household Income Distribution in ZIP Code 18466 (Tobyhanna, PA)](household-income-distribution-18466.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18466>
+- [Household Income Distribution in ZIP Code 18472 (Waymart, PA)](household-income-distribution-18472.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18472>
+- [Household Income Distribution in ZIP Code 18504 (Scranton, PA)](household-income-distribution-18504.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18504>
+- [Household Income Distribution in ZIP Code 18508 (Scranton, PA)](household-income-distribution-18508.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18508>
+- [Household Income Distribution in ZIP Code 18509 (Scranton, PA)](household-income-distribution-18509.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18509>
+- [Household Income Distribution in ZIP Code 18510 (Scranton, PA)](household-income-distribution-18510.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18510>
+- [Household Income Distribution in ZIP Code 18517 (Taylor, PA)](household-income-distribution-18517.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18517>
+- [Household Income Distribution in ZIP Code 18518 (Old Forge, PA)](household-income-distribution-18518.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18518>
+- [Household Income Distribution in ZIP Code 18603 (Berwick, PA)](household-income-distribution-18603.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18603>
+- [Household Income Distribution in ZIP Code 18612 (Dallas, PA)](household-income-distribution-18612.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18612>
+- [Household Income Distribution in ZIP Code 18617 (Glen Lyon, PA)](household-income-distribution-18617.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18617>
+- [Household Income Distribution in ZIP Code 18618 (Harveys Lake, PA)](household-income-distribution-18618.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18618>
+- [Household Income Distribution in ZIP Code 18621 (Hunlock Creek, PA)](household-income-distribution-18621.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18621>
+- [Household Income Distribution in ZIP Code 18629 (Mehoopany, PA)](household-income-distribution-18629.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18629>
+- [Household Income Distribution in ZIP Code 18630 (Meshoppen, PA)](household-income-distribution-18630.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18630>
+- [Household Income Distribution in ZIP Code 18634 (Nanticoke, PA)](household-income-distribution-18634.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18634>
+- [Household Income Distribution in ZIP Code 18636 (Noxen, PA)](household-income-distribution-18636.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18636>
+- [Household Income Distribution in ZIP Code 18642 (Duryea, PA)](household-income-distribution-18642.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18642>
+- [Household Income Distribution in ZIP Code 18643 (Pittston, PA)](household-income-distribution-18643.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18643>
+- [Household Income Distribution in ZIP Code 18644 (Wyoming, PA)](household-income-distribution-18644.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18644>

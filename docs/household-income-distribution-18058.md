@@ -1,0 +1,108 @@
+---
+title: "Household Income Distribution in ZIP Code 18058 (Kunkletown, PA)"
+description: "In ZIP Code 18058 (Kunkletown, PA), 7.7% of households earn $200,000 or more. That is 5.6 percentage points below the U.S. share (13.4%). It also stan"
+---
+
+# Household Income Distribution in ZIP Code 18058 (Kunkletown, PA)
+
+In ZIP Code 18058 (Kunkletown, PA), 7.7% of households earn $200,000 or more. That is 5.6 percentage points below the U.S. share (13.4%). It also stands ou
+
+In ZIP Code 18058 (Kunkletown, PA), 7.7% of households earn $200,000 or more. That is 5.6 percentage points below the U.S. share (13.4%). It also stands out…
+
+In ZIP Code 18058 (Kunkletown, PA), 7.7% of households earn $200,000 or more. That is 5.6 percentage points below the U.S. share (13.4%).
+
+It also stands out on “$25,000–$49,999”: 23.6%, against 16.7% nationwide.
+
+ZIP 18058 has the 479th highest share of 1,090 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 18058 7.7% Monroe County 10.0% Pennsylvania 11.8% United States 13.4%
+
+## The full picture in ZIP 18058
+
+The dark line marks the U.S. share.
+
+Under $25,000 15.1% $25,000–$49,999 23.6% $50,000–$74,999 13.3% $75,000–$99,999 13.2% $100,000–$149,999 18.0% $150,000–$199,999 9.0% $200,000 or more 7.7% Group Households Share Pennsylvania U.S.
+
+Under $25,000 577 15.1% 15.1% 14.6%
+
+$25,000–$49,999 899 23.6% 17.4% 16.7%
+
+$50,000–$74,999 506 13.3% 15.9% 15.5%
+
+$75,000–$99,999 503 13.2% 12.8% 12.6%
+
+$100,000–$149,999 688 18.0% 17.7% 17.5%
+
+$150,000–$199,999 344 9.0% 9.3% 9.6%
+
+$200,000 or more 295 7.7% 11.8% 13.4%
+
+## Where ZIP 18058 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 18058 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,140 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.91). ZIP 18058's median home value is $264,000. Going by that alone, you would expect its share of households earning $200,000 or more to be about 11.0%. It is 7.7%.
+
+↑ Share of households earning $200,000 or more (0.5% to 45.8%) Median home value ($64,600 to $735,600) → Each dot is one of the Pennsylvania ZIP codes; 228 of 1,140 are drawn. The purple dot is ZIP 18058. Two things moving together does not mean one causes the other.
+
+## ZIP 18058's statistical twins
+
+We compared ZIP 18058 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 18353.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 18058 9,674 7.7%
+
+ZIP 18353 10,953 10.0%
+
+ZIP 18428 12,634 9.6%
+
+ZIP 18229 9,248 5.7%
+
+ZIP 18424 5,213 7.5%
+
+ZIP 16143 2,100 6.5%
+
+## What else is unusual about ZIP 18058
+
+Measure ZIP 18058 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 25.2% lower than about 96%
+
+Share of homeowners spending 30% or more on housing 34.3% higher than about 94%
+
+## Highest and lowest in Monroe County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 18332 20.8%
+
+ZIP 18330 14.7%
+
+ZIP 18322 13.9%
+
+ZIP 18301 13.5%
+
+ZIP 18344 11.4%
+
+ZIP 18321 6.3%
+
+ZIP 18334 5.8%
+
+ZIP 18466 5.1%
+
+ZIP 18325 2.8%
+
+ZIP 18346 1.8%
+
+19 ZIP codes in Monroe County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/18058](https://www.aptologia.com/us/studies/household-income-distribution/18058)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
