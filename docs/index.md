@@ -74021,3 +74021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Household Size in ZIP Code 87410 (Aztec, NM): 31.1% Live Alone](household-size-87410.md) — source: <https://www.aptologia.com/us/studies/household-size/87410>
 - [Household Size in ZIP Code 87415 (Flora Vista, NM): 13.3% Live Alone](household-size-87415.md) — source: <https://www.aptologia.com/us/studies/household-size/87415>
 - [Household Size in ZIP Code 87417 (Kirtland, NM): 12.4% Live Alone](household-size-87417.md) — source: <https://www.aptologia.com/us/studies/household-size/87417>
+- [Household Size in ZIP Code 87420 (Shiprock, NM): 19.4% Live Alone](household-size-87420.md) — source: <https://www.aptologia.com/us/studies/household-size/87420>
+- [Household Size in ZIP Code 87501 (Santa Fe, NM): 46.2% Live Alone](household-size-87501.md) — source: <https://www.aptologia.com/us/studies/household-size/87501>
+- [Household Size in ZIP Code 87505 (Santa Fe, NM): 47.4% Live Alone](household-size-87505.md) — source: <https://www.aptologia.com/us/studies/household-size/87505>
+- [Household Size in ZIP Code 87506 (Santa Fe, NM): 31.7% Live Alone](household-size-87506.md) — source: <https://www.aptologia.com/us/studies/household-size/87506>
+- [Household Size in ZIP Code 87507 (Santa Fe, NM): 30.7% Live Alone](household-size-87507.md) — source: <https://www.aptologia.com/us/studies/household-size/87507>
+- [Household Size in ZIP Code 87532 (Espanola, NM): 33.7% Live Alone](household-size-87532.md) — source: <https://www.aptologia.com/us/studies/household-size/87532>
+- [Household Size in ZIP Code 87537 (Hernandez, NM): 45.7% Live Alone](household-size-87537.md) — source: <https://www.aptologia.com/us/studies/household-size/87537>
+- [Household Size in ZIP Code 87540 (Lamy, NM): 44.6% Live Alone](household-size-87540.md) — source: <https://www.aptologia.com/us/studies/household-size/87540>
+- [Household Size in ZIP Code 87544 (Los Alamos, NM): 34.5% Live Alone](household-size-87544.md) — source: <https://www.aptologia.com/us/studies/household-size/87544>
+- [Household Size in ZIP Code 87552 (Pecos, NM): 31.3% Live Alone](household-size-87552.md) — source: <https://www.aptologia.com/us/studies/household-size/87552>
+- [Household Size in ZIP Code 87571 (Taos, NM): 45.5% Live Alone](household-size-87571.md) — source: <https://www.aptologia.com/us/studies/household-size/87571>
+- [Household Size in ZIP Code 87701 (Las Vegas, NM): 41.0% Live Alone](household-size-87701.md) — source: <https://www.aptologia.com/us/studies/household-size/87701>
+- [Household Size in ZIP Code 87740 (Raton, NM): 40.2% Live Alone](household-size-87740.md) — source: <https://www.aptologia.com/us/studies/household-size/87740>
+- [Household Size in ZIP Code 87747 (Springer, NM): 38.6% Live Alone](household-size-87747.md) — source: <https://www.aptologia.com/us/studies/household-size/87747>
+- [Household Size in ZIP Code 87801 (Socorro, NM): 38.6% Live Alone](household-size-87801.md) — source: <https://www.aptologia.com/us/studies/household-size/87801>
+- [Household Size in ZIP Code 87825 (Magdalena, NM): 51.7% Live Alone](household-size-87825.md) — source: <https://www.aptologia.com/us/studies/household-size/87825>
+- [Household Size in ZIP Code 87901 (Truth Or Consequences, NM): 49.0% Live Alone](household-size-87901.md) — source: <https://www.aptologia.com/us/studies/household-size/87901>
+- [Household Size in ZIP Code 87935 (Elephant Butte, NM): 41.6% Live Alone](household-size-87935.md) — source: <https://www.aptologia.com/us/studies/household-size/87935>
+- [Household Size in ZIP Code 88001 (Las Cruces, NM): 39.1% Live Alone](household-size-88001.md) — source: <https://www.aptologia.com/us/studies/household-size/88001>
+- [Household Size in ZIP Code 88005 (Las Cruces, NM): 34.7% Live Alone](household-size-88005.md) — source: <https://www.aptologia.com/us/studies/household-size/88005>
+- [Household Size in ZIP Code 88008 (Santa Teresa, NM): 21.0% Live Alone](household-size-88008.md) — source: <https://www.aptologia.com/us/studies/household-size/88008>
+- [Household Size in ZIP Code 88011 (Las Cruces, NM): 35.8% Live Alone](household-size-88011.md) — source: <https://www.aptologia.com/us/studies/household-size/88011>
+- [Household Size in ZIP Code 88061 (Silver City, NM): 35.0% Live Alone](household-size-88061.md) — source: <https://www.aptologia.com/us/studies/household-size/88061>
+- [Household Size in ZIP Code 88063 (Sunland Park, NM): 22.4% Live Alone](household-size-88063.md) — source: <https://www.aptologia.com/us/studies/household-size/88063>
+- [Household Size in ZIP Code 88072 (Vado, NM): 22.9% Live Alone](household-size-88072.md) — source: <https://www.aptologia.com/us/studies/household-size/88072>
+- [Household Size in ZIP Code 88081 (Chaparral, NM): 17.0% Live Alone](household-size-88081.md) — source: <https://www.aptologia.com/us/studies/household-size/88081>
+- [Household Size in ZIP Code 88101 (Clovis, NM): 31.1% Live Alone](household-size-88101.md) — source: <https://www.aptologia.com/us/studies/household-size/88101>
+- [Household Size in ZIP Code 88119 (Fort Sumner, NM): 49.9% Live Alone](household-size-88119.md) — source: <https://www.aptologia.com/us/studies/household-size/88119>
+- [Household Size in ZIP Code 88130 (Portales, NM): 34.2% Live Alone](household-size-88130.md) — source: <https://www.aptologia.com/us/studies/household-size/88130>
+- [Household Size in ZIP Code 88135 (Texico, NM): 25.5% Live Alone](household-size-88135.md) — source: <https://www.aptologia.com/us/studies/household-size/88135>
+- [Household Size in ZIP Code 88201 (Roswell, NM): 26.4% Live Alone](household-size-88201.md) — source: <https://www.aptologia.com/us/studies/household-size/88201>
+- [Household Size in ZIP Code 88210 (Artesia, NM): 24.8% Live Alone](household-size-88210.md) — source: <https://www.aptologia.com/us/studies/household-size/88210>
+- [Household Size in ZIP Code 88220 (Carlsbad, NM): 32.8% Live Alone](household-size-88220.md) — source: <https://www.aptologia.com/us/studies/household-size/88220>
+- [Household Size in ZIP Code 88260 (Lovington, NM): 21.3% Live Alone](household-size-88260.md) — source: <https://www.aptologia.com/us/studies/household-size/88260>
+- [Household Size in ZIP Code 88310 (Alamogordo, NM): 34.9% Live Alone](household-size-88310.md) — source: <https://www.aptologia.com/us/studies/household-size/88310>
+- [Household Size in ZIP Code 88317 (Cloudcroft, NM): 34.2% Live Alone](household-size-88317.md) — source: <https://www.aptologia.com/us/studies/household-size/88317>
+- [Household Size in ZIP Code 88330 (Holloman Air Force Base, NM)](household-size-88330.md) — source: <https://www.aptologia.com/us/studies/household-size/88330>
+- [Household Size in ZIP Code 88337 (La Luz, NM): 48.4% Live Alone](household-size-88337.md) — source: <https://www.aptologia.com/us/studies/household-size/88337>
+- [Household Size in ZIP Code 88340 (Mescalero, NM): 38.2% Live Alone](household-size-88340.md) — source: <https://www.aptologia.com/us/studies/household-size/88340>
+- [Household Size in ZIP Code 88345 (Ruidoso, NM): 36.9% Live Alone](household-size-88345.md) — source: <https://www.aptologia.com/us/studies/household-size/88345>
+- [Household Size in ZIP Code 88401 (Tucumcari, NM): 36.7% Live Alone](household-size-88401.md) — source: <https://www.aptologia.com/us/studies/household-size/88401>
+- [Household Size in ZIP Code 89002 (Henderson, NV): 22.3% Live Alone](household-size-89002.md) — source: <https://www.aptologia.com/us/studies/household-size/89002>
+- [Household Size in ZIP Code 89012 (Henderson, NV): 32.5% Live Alone](household-size-89012.md) — source: <https://www.aptologia.com/us/studies/household-size/89012>
+- [Household Size in ZIP Code 89014 (Henderson, NV): 31.6% Live Alone](household-size-89014.md) — source: <https://www.aptologia.com/us/studies/household-size/89014>
+- [Household Size in ZIP Code 89030 (North Las Vegas, NV): 24.9% Live Alone](household-size-89030.md) — source: <https://www.aptologia.com/us/studies/household-size/89030>
+- [Household Size in ZIP Code 89031 (North Las Vegas, NV): 15.4% Live Alone](household-size-89031.md) — source: <https://www.aptologia.com/us/studies/household-size/89031>
+- [Household Size in ZIP Code 89032 (North Las Vegas, NV): 21.7% Live Alone](household-size-89032.md) — source: <https://www.aptologia.com/us/studies/household-size/89032>
+- [Household Size in ZIP Code 89040 (Overton, NV): 31.0% Live Alone](household-size-89040.md) — source: <https://www.aptologia.com/us/studies/household-size/89040>
+- [Household Size in ZIP Code 89044 (Henderson, NV): 24.5% Live Alone](household-size-89044.md) — source: <https://www.aptologia.com/us/studies/household-size/89044>
+- [Household Size in ZIP Code 89045 (Round Mountain, NV): 31.8% Live Alone](household-size-89045.md) — source: <https://www.aptologia.com/us/studies/household-size/89045>
+- [Household Size in ZIP Code 89048 (Pahrump, NV): 25.5% Live Alone](household-size-89048.md) — source: <https://www.aptologia.com/us/studies/household-size/89048>
+- [Household Size in ZIP Code 89049 (Tonopah, NV): 41.2% Live Alone](household-size-89049.md) — source: <https://www.aptologia.com/us/studies/household-size/89049>
+- [Household Size in ZIP Code 89052 (Henderson, NV): 27.7% Live Alone](household-size-89052.md) — source: <https://www.aptologia.com/us/studies/household-size/89052>
+- [Household Size in ZIP Code 89060 (Pahrump, NV): 28.2% Live Alone](household-size-89060.md) — source: <https://www.aptologia.com/us/studies/household-size/89060>
+- [Household Size in ZIP Code 89081 (North Las Vegas, NV): 18.5% Live Alone](household-size-89081.md) — source: <https://www.aptologia.com/us/studies/household-size/89081>
+- [Household Size in ZIP Code 89084 (North Las Vegas, NV): 22.3% Live Alone](household-size-89084.md) — source: <https://www.aptologia.com/us/studies/household-size/89084>
+- [Household Size in ZIP Code 89104 (Las Vegas, NV): 36.3% Live Alone](household-size-89104.md) — source: <https://www.aptologia.com/us/studies/household-size/89104>
+- [Household Size in ZIP Code 89106 (Las Vegas, NV): 34.9% Live Alone](household-size-89106.md) — source: <https://www.aptologia.com/us/studies/household-size/89106>
+- [Household Size in ZIP Code 89107 (Las Vegas, NV): 30.4% Live Alone](household-size-89107.md) — source: <https://www.aptologia.com/us/studies/household-size/89107>
+- [Household Size in ZIP Code 89108 (Las Vegas, NV): 31.2% Live Alone](household-size-89108.md) — source: <https://www.aptologia.com/us/studies/household-size/89108>
+- [Household Size in ZIP Code 89110 (Las Vegas, NV): 20.8% Live Alone](household-size-89110.md) — source: <https://www.aptologia.com/us/studies/household-size/89110>
+- [Household Size in ZIP Code 89113 (Las Vegas, NV): 31.8% Live Alone](household-size-89113.md) — source: <https://www.aptologia.com/us/studies/household-size/89113>
+- [Household Size in ZIP Code 89117 (Las Vegas, NV): 29.6% Live Alone](household-size-89117.md) — source: <https://www.aptologia.com/us/studies/household-size/89117>
+- [Household Size in ZIP Code 89118 (Las Vegas, NV): 32.2% Live Alone](household-size-89118.md) — source: <https://www.aptologia.com/us/studies/household-size/89118>
+- [Household Size in ZIP Code 89121 (Las Vegas, NV): 31.0% Live Alone](household-size-89121.md) — source: <https://www.aptologia.com/us/studies/household-size/89121>
+- [Household Size in ZIP Code 89122 (Las Vegas, NV): 30.1% Live Alone](household-size-89122.md) — source: <https://www.aptologia.com/us/studies/household-size/89122>
+- [Household Size in ZIP Code 89123 (Las Vegas, NV): 31.0% Live Alone](household-size-89123.md) — source: <https://www.aptologia.com/us/studies/household-size/89123>
+- [Household Size in ZIP Code 89128 (Las Vegas, NV): 30.9% Live Alone](household-size-89128.md) — source: <https://www.aptologia.com/us/studies/household-size/89128>
+- [Household Size in ZIP Code 89129 (Las Vegas, NV): 28.1% Live Alone](household-size-89129.md) — source: <https://www.aptologia.com/us/studies/household-size/89129>
+- [Household Size in ZIP Code 89130 (Las Vegas, NV): 22.9% Live Alone](household-size-89130.md) — source: <https://www.aptologia.com/us/studies/household-size/89130>
+- [Household Size in ZIP Code 89135 (Las Vegas, NV): 30.4% Live Alone](household-size-89135.md) — source: <https://www.aptologia.com/us/studies/household-size/89135>
+- [Household Size in ZIP Code 89138 (Las Vegas, NV): 19.8% Live Alone](household-size-89138.md) — source: <https://www.aptologia.com/us/studies/household-size/89138>
+- [Household Size in ZIP Code 89142 (Las Vegas, NV): 16.7% Live Alone](household-size-89142.md) — source: <https://www.aptologia.com/us/studies/household-size/89142>
+- [Household Size in ZIP Code 89143 (Las Vegas, NV): 17.1% Live Alone](household-size-89143.md) — source: <https://www.aptologia.com/us/studies/household-size/89143>
+- [Household Size in ZIP Code 89144 (Las Vegas, NV): 30.7% Live Alone](household-size-89144.md) — source: <https://www.aptologia.com/us/studies/household-size/89144>
+- [Household Size in ZIP Code 89145 (Las Vegas, NV): 26.8% Live Alone](household-size-89145.md) — source: <https://www.aptologia.com/us/studies/household-size/89145>
+- [Household Size in ZIP Code 89146 (Las Vegas, NV): 32.3% Live Alone](household-size-89146.md) — source: <https://www.aptologia.com/us/studies/household-size/89146>
+- [Household Size in ZIP Code 89147 (Las Vegas, NV): 31.5% Live Alone](household-size-89147.md) — source: <https://www.aptologia.com/us/studies/household-size/89147>
+- [Household Size in ZIP Code 89148 (Las Vegas, NV): 23.9% Live Alone](household-size-89148.md) — source: <https://www.aptologia.com/us/studies/household-size/89148>
+- [Household Size in ZIP Code 89156 (Las Vegas, NV): 19.4% Live Alone](household-size-89156.md) — source: <https://www.aptologia.com/us/studies/household-size/89156>
+- [Household Size in ZIP Code 89166 (Las Vegas, NV): 17.1% Live Alone](household-size-89166.md) — source: <https://www.aptologia.com/us/studies/household-size/89166>
+- [Household Size in ZIP Code 89183 (Las Vegas, NV): 23.1% Live Alone](household-size-89183.md) — source: <https://www.aptologia.com/us/studies/household-size/89183>
+- [Household Size in ZIP Code 89403 (Dayton, NV): 20.7% Live Alone](household-size-89403.md) — source: <https://www.aptologia.com/us/studies/household-size/89403>
+- [Household Size in ZIP Code 89406 (Fallon, NV): 32.2% Live Alone](household-size-89406.md) — source: <https://www.aptologia.com/us/studies/household-size/89406>
+- [Household Size in ZIP Code 89408 (Fernley, NV): 19.4% Live Alone](household-size-89408.md) — source: <https://www.aptologia.com/us/studies/household-size/89408>
+- [Household Size in ZIP Code 89419 (Lovelock, NV): 39.2% Live Alone](household-size-89419.md) — source: <https://www.aptologia.com/us/studies/household-size/89419>
+- [Household Size in ZIP Code 89423 (Minden, NV): 15.8% Live Alone](household-size-89423.md) — source: <https://www.aptologia.com/us/studies/household-size/89423>
+- [Household Size in ZIP Code 89429 (Silver Springs, NV): 32.8% Live Alone](household-size-89429.md) — source: <https://www.aptologia.com/us/studies/household-size/89429>
+- [Household Size in ZIP Code 89431 (Sparks, NV): 31.2% Live Alone](household-size-89431.md) — source: <https://www.aptologia.com/us/studies/household-size/89431>
+- [Household Size in ZIP Code 89433 (Sun Valley, NV): 20.2% Live Alone](household-size-89433.md) — source: <https://www.aptologia.com/us/studies/household-size/89433>
+- [Household Size in ZIP Code 89436 (Sparks, NV): 20.7% Live Alone](household-size-89436.md) — source: <https://www.aptologia.com/us/studies/household-size/89436>
+- [Household Size in ZIP Code 89441 (Sparks, NV): 16.7% Live Alone](household-size-89441.md) — source: <https://www.aptologia.com/us/studies/household-size/89441>
+- [Household Size in ZIP Code 89502 (Reno, NV): 33.8% Live Alone](household-size-89502.md) — source: <https://www.aptologia.com/us/studies/household-size/89502>
+- [Household Size in ZIP Code 89503 (Reno, NV): 37.9% Live Alone](household-size-89503.md) — source: <https://www.aptologia.com/us/studies/household-size/89503>
+- [Household Size in ZIP Code 89506 (Reno, NV): 18.5% Live Alone](household-size-89506.md) — source: <https://www.aptologia.com/us/studies/household-size/89506>
+- [Household Size in ZIP Code 89508 (Reno, NV): 20.9% Live Alone](household-size-89508.md) — source: <https://www.aptologia.com/us/studies/household-size/89508>
+- [Household Size in ZIP Code 89509 (Reno, NV): 39.4% Live Alone](household-size-89509.md) — source: <https://www.aptologia.com/us/studies/household-size/89509>
+- [Household Size in ZIP Code 89511 (Reno, NV): 24.0% Live Alone](household-size-89511.md) — source: <https://www.aptologia.com/us/studies/household-size/89511>
+- [Household Size in ZIP Code 89523 (Reno, NV): 29.0% Live Alone](household-size-89523.md) — source: <https://www.aptologia.com/us/studies/household-size/89523>
+- [Household Size in ZIP Code 89701 (Carson City, NV): 30.7% Live Alone](household-size-89701.md) — source: <https://www.aptologia.com/us/studies/household-size/89701>
+- [Household Size in ZIP Code 89703 (Carson City, NV): 33.7% Live Alone](household-size-89703.md) — source: <https://www.aptologia.com/us/studies/household-size/89703>
+- [Household Size in ZIP Code 89704 (Washoe Valley, NV): 14.6% Live Alone](household-size-89704.md) — source: <https://www.aptologia.com/us/studies/household-size/89704>
+- [Household Size in ZIP Code 89705 (Carson City, NV): 26.6% Live Alone](household-size-89705.md) — source: <https://www.aptologia.com/us/studies/household-size/89705>
+- [Household Size in ZIP Code 89815 (Spring Creek, NV): 21.2% Live Alone](household-size-89815.md) — source: <https://www.aptologia.com/us/studies/household-size/89815>
+- [Household Size in ZIP Code 90003 (Los Angeles, CA): 17.6% Live Alone](household-size-90003.md) — source: <https://www.aptologia.com/us/studies/household-size/90003>
+- [Household Size in ZIP Code 90007 (Los Angeles, CA): 30.4% Live Alone](household-size-90007.md) — source: <https://www.aptologia.com/us/studies/household-size/90007>
+- [Household Size in ZIP Code 90008 (Los Angeles, CA): 45.2% Live Alone](household-size-90008.md) — source: <https://www.aptologia.com/us/studies/household-size/90008>
+- [Household Size in ZIP Code 90010 (Los Angeles, CA): 46.1% Live Alone](household-size-90010.md) — source: <https://www.aptologia.com/us/studies/household-size/90010>
+- [Household Size in ZIP Code 90011 (Los Angeles, CA): 12.2% Live Alone](household-size-90011.md) — source: <https://www.aptologia.com/us/studies/household-size/90011>
+- [Household Size in ZIP Code 90021 (Los Angeles, CA): 65.4% Live Alone](household-size-90021.md) — source: <https://www.aptologia.com/us/studies/household-size/90021>
+- [Household Size in ZIP Code 90022 (Los Angeles, CA): 15.2% Live Alone](household-size-90022.md) — source: <https://www.aptologia.com/us/studies/household-size/90022>
+- [Household Size in ZIP Code 90023 (Los Angeles, CA): 12.4% Live Alone](household-size-90023.md) — source: <https://www.aptologia.com/us/studies/household-size/90023>
+- [Household Size in ZIP Code 90034 (Los Angeles, CA): 42.2% Live Alone](household-size-90034.md) — source: <https://www.aptologia.com/us/studies/household-size/90034>
+- [Household Size in ZIP Code 90035 (Los Angeles, CA): 36.5% Live Alone](household-size-90035.md) — source: <https://www.aptologia.com/us/studies/household-size/90035>
+- [Household Size in ZIP Code 90036 (Los Angeles, CA): 48.2% Live Alone](household-size-90036.md) — source: <https://www.aptologia.com/us/studies/household-size/90036>
+- [Household Size in ZIP Code 90044 (Los Angeles, CA): 21.6% Live Alone](household-size-90044.md) — source: <https://www.aptologia.com/us/studies/household-size/90044>
+- [Household Size in ZIP Code 90047 (Los Angeles, CA): 27.5% Live Alone](household-size-90047.md) — source: <https://www.aptologia.com/us/studies/household-size/90047>
+- [Household Size in ZIP Code 90048 (Los Angeles, CA): 54.2% Live Alone](household-size-90048.md) — source: <https://www.aptologia.com/us/studies/household-size/90048>
+- [Household Size in ZIP Code 90049 (Los Angeles, CA): 34.9% Live Alone](household-size-90049.md) — source: <https://www.aptologia.com/us/studies/household-size/90049>
+- [Household Size in ZIP Code 90066 (Los Angeles, CA): 36.0% Live Alone](household-size-90066.md) — source: <https://www.aptologia.com/us/studies/household-size/90066>
+- [Household Size in ZIP Code 90067 (Los Angeles, CA): 50.8% Live Alone](household-size-90067.md) — source: <https://www.aptologia.com/us/studies/household-size/90067>
+- [Household Size in ZIP Code 90068 (Los Angeles, CA): 52.4% Live Alone](household-size-90068.md) — source: <https://www.aptologia.com/us/studies/household-size/90068>
+- [Household Size in ZIP Code 90201 (Bell Gardens, CA): 13.4% Live Alone](household-size-90201.md) — source: <https://www.aptologia.com/us/studies/household-size/90201>
+- [Household Size in ZIP Code 90230 (Culver City, CA): 35.9% Live Alone](household-size-90230.md) — source: <https://www.aptologia.com/us/studies/household-size/90230>
+- [Household Size in ZIP Code 90232 (Culver City, CA): 36.5% Live Alone](household-size-90232.md) — source: <https://www.aptologia.com/us/studies/household-size/90232>
+- [Household Size in ZIP Code 90240 (Downey, CA): 16.6% Live Alone](household-size-90240.md) — source: <https://www.aptologia.com/us/studies/household-size/90240>
+- [Household Size in ZIP Code 90250 (Hawthorne, CA): 27.2% Live Alone](household-size-90250.md) — source: <https://www.aptologia.com/us/studies/household-size/90250>
+- [Household Size in ZIP Code 90255 (Huntington Park, CA): 14.0% Live Alone](household-size-90255.md) — source: <https://www.aptologia.com/us/studies/household-size/90255>
+- [Household Size in ZIP Code 90265 (Malibu, CA): 25.4% Live Alone](household-size-90265.md) — source: <https://www.aptologia.com/us/studies/household-size/90265>
+- [Household Size in ZIP Code 90266 (Manhattan Beach, CA): 24.0% Live Alone](household-size-90266.md) — source: <https://www.aptologia.com/us/studies/household-size/90266>
+- [Household Size in ZIP Code 90270 (Maywood, CA): 12.0% Live Alone](household-size-90270.md) — source: <https://www.aptologia.com/us/studies/household-size/90270>
+- [Household Size in ZIP Code 90301 (Inglewood, CA): 29.8% Live Alone](household-size-90301.md) — source: <https://www.aptologia.com/us/studies/household-size/90301>
+- [Household Size in ZIP Code 90302 (Inglewood, CA): 29.0% Live Alone](household-size-90302.md) — source: <https://www.aptologia.com/us/studies/household-size/90302>
+- [Household Size in ZIP Code 90303 (Inglewood, CA): 20.9% Live Alone](household-size-90303.md) — source: <https://www.aptologia.com/us/studies/household-size/90303>
+- [Household Size in ZIP Code 90503 (Torrance, CA): 28.6% Live Alone](household-size-90503.md) — source: <https://www.aptologia.com/us/studies/household-size/90503>
+- [Household Size in ZIP Code 90504 (Torrance, CA): 20.0% Live Alone](household-size-90504.md) — source: <https://www.aptologia.com/us/studies/household-size/90504>
+- [Household Size in ZIP Code 90505 (Torrance, CA): 28.4% Live Alone](household-size-90505.md) — source: <https://www.aptologia.com/us/studies/household-size/90505>
+- [Household Size in ZIP Code 90630 (Cypress, CA): 16.9% Live Alone](household-size-90630.md) — source: <https://www.aptologia.com/us/studies/household-size/90630>
+- [Household Size in ZIP Code 90631 (La Habra, CA): 19.4% Live Alone](household-size-90631.md) — source: <https://www.aptologia.com/us/studies/household-size/90631>
+- [Household Size in ZIP Code 90638 (La Mirada, CA): 19.2% Live Alone](household-size-90638.md) — source: <https://www.aptologia.com/us/studies/household-size/90638>
+- [Household Size in ZIP Code 90640 (Montebello, CA): 19.1% Live Alone](household-size-90640.md) — source: <https://www.aptologia.com/us/studies/household-size/90640>
+- [Household Size in ZIP Code 90650 (Norwalk, CA): 15.1% Live Alone](household-size-90650.md) — source: <https://www.aptologia.com/us/studies/household-size/90650>
+- [Household Size in ZIP Code 90715 (Lakewood, CA): 20.0% Live Alone](household-size-90715.md) — source: <https://www.aptologia.com/us/studies/household-size/90715>
+- [Household Size in ZIP Code 90716 (Hawaiian Gardens, CA): 18.8% Live Alone](household-size-90716.md) — source: <https://www.aptologia.com/us/studies/household-size/90716>
+- [Household Size in ZIP Code 90717 (Lomita, CA): 25.7% Live Alone](household-size-90717.md) — source: <https://www.aptologia.com/us/studies/household-size/90717>
+- [Household Size in ZIP Code 90802 (Long Beach, CA): 52.8% Live Alone](household-size-90802.md) — source: <https://www.aptologia.com/us/studies/household-size/90802>
+- [Household Size in ZIP Code 90803 (Long Beach, CA): 44.1% Live Alone](household-size-90803.md) — source: <https://www.aptologia.com/us/studies/household-size/90803>
+- [Household Size in ZIP Code 90804 (Long Beach, CA): 31.3% Live Alone](household-size-90804.md) — source: <https://www.aptologia.com/us/studies/household-size/90804>
+- [Household Size in ZIP Code 91007 (Arcadia, CA): 23.1% Live Alone](household-size-91007.md) — source: <https://www.aptologia.com/us/studies/household-size/91007>
+- [Household Size in ZIP Code 91010 (Duarte, CA): 23.4% Live Alone](household-size-91010.md) — source: <https://www.aptologia.com/us/studies/household-size/91010>
+- [Household Size in ZIP Code 91011 (La Canada Flintridge, CA): 10.4% Live Alone](household-size-91011.md) — source: <https://www.aptologia.com/us/studies/household-size/91011>
+- [Household Size in ZIP Code 91105 (Pasadena, CA): 34.6% Live Alone](household-size-91105.md) — source: <https://www.aptologia.com/us/studies/household-size/91105>
+- [Household Size in ZIP Code 91106 (Pasadena, CA): 34.2% Live Alone](household-size-91106.md) — source: <https://www.aptologia.com/us/studies/household-size/91106>
+- [Household Size in ZIP Code 91107 (Pasadena, CA): 28.3% Live Alone](household-size-91107.md) — source: <https://www.aptologia.com/us/studies/household-size/91107>
+- [Household Size in ZIP Code 91214 (La Crescenta, CA): 19.5% Live Alone](household-size-91214.md) — source: <https://www.aptologia.com/us/studies/household-size/91214>
+- [Household Size in ZIP Code 91301 (Agoura Hills, CA): 21.4% Live Alone](household-size-91301.md) — source: <https://www.aptologia.com/us/studies/household-size/91301>
+- [Household Size in ZIP Code 91302 (Calabasas, CA): 17.3% Live Alone](household-size-91302.md) — source: <https://www.aptologia.com/us/studies/household-size/91302>
+- [Household Size in ZIP Code 91325 (Northridge, CA): 25.2% Live Alone](household-size-91325.md) — source: <https://www.aptologia.com/us/studies/household-size/91325>
+- [Household Size in ZIP Code 91326 (Porter Ranch, CA): 17.4% Live Alone](household-size-91326.md) — source: <https://www.aptologia.com/us/studies/household-size/91326>
+- [Household Size in ZIP Code 91335 (Reseda, CA): 23.2% Live Alone](household-size-91335.md) — source: <https://www.aptologia.com/us/studies/household-size/91335>
+- [Household Size in ZIP Code 91340 (San Fernando, CA): 10.8% Live Alone](household-size-91340.md) — source: <https://www.aptologia.com/us/studies/household-size/91340>
+- [Household Size in ZIP Code 91342 (Sylmar, CA): 13.4% Live Alone](household-size-91342.md) — source: <https://www.aptologia.com/us/studies/household-size/91342>
+- [Household Size in ZIP Code 91360 (Thousand Oaks, CA): 26.5% Live Alone](household-size-91360.md) — source: <https://www.aptologia.com/us/studies/household-size/91360>
+- [Household Size in ZIP Code 91361 (Westlake Village, CA): 28.0% Live Alone](household-size-91361.md) — source: <https://www.aptologia.com/us/studies/household-size/91361>
+- [Household Size in ZIP Code 91362 (Thousand Oaks, CA): 25.1% Live Alone](household-size-91362.md) — source: <https://www.aptologia.com/us/studies/household-size/91362>
+- [Household Size in ZIP Code 91403 (Sherman Oaks, CA): 36.3% Live Alone](household-size-91403.md) — source: <https://www.aptologia.com/us/studies/household-size/91403>
+- [Household Size in ZIP Code 91405 (Van Nuys, CA): 24.4% Live Alone](household-size-91405.md) — source: <https://www.aptologia.com/us/studies/household-size/91405>
+- [Household Size in ZIP Code 91406 (Van Nuys, CA): 26.2% Live Alone](household-size-91406.md) — source: <https://www.aptologia.com/us/studies/household-size/91406>
+- [Household Size in ZIP Code 91602 (North Hollywood, CA): 39.0% Live Alone](household-size-91602.md) — source: <https://www.aptologia.com/us/studies/household-size/91602>
+- [Household Size in ZIP Code 91604 (Studio City, CA): 35.4% Live Alone](household-size-91604.md) — source: <https://www.aptologia.com/us/studies/household-size/91604>
+- [Household Size in ZIP Code 91605 (North Hollywood, CA): 21.7% Live Alone](household-size-91605.md) — source: <https://www.aptologia.com/us/studies/household-size/91605>
+- [Household Size in ZIP Code 91706 (Baldwin Park, CA): 12.6% Live Alone](household-size-91706.md) — source: <https://www.aptologia.com/us/studies/household-size/91706>
+- [Household Size in ZIP Code 91709 (Chino Hills, CA): 11.9% Live Alone](household-size-91709.md) — source: <https://www.aptologia.com/us/studies/household-size/91709>
+- [Household Size in ZIP Code 91710 (Chino, CA): 15.2% Live Alone](household-size-91710.md) — source: <https://www.aptologia.com/us/studies/household-size/91710>
+- [Household Size in ZIP Code 91730 (Rancho Cucamonga, CA): 24.5% Live Alone](household-size-91730.md) — source: <https://www.aptologia.com/us/studies/household-size/91730>
+- [Household Size in ZIP Code 91731 (El Monte, CA): 20.8% Live Alone](household-size-91731.md) — source: <https://www.aptologia.com/us/studies/household-size/91731>
+- [Household Size in ZIP Code 91732 (El Monte, CA): 11.9% Live Alone](household-size-91732.md) — source: <https://www.aptologia.com/us/studies/household-size/91732>
+- [Household Size in ZIP Code 91733 (South El Monte, CA): 11.6% Live Alone](household-size-91733.md) — source: <https://www.aptologia.com/us/studies/household-size/91733>
+- [Household Size in ZIP Code 91754 (Monterey Park, CA): 22.3% Live Alone](household-size-91754.md) — source: <https://www.aptologia.com/us/studies/household-size/91754>
+- [Household Size in ZIP Code 91755 (Monterey Park, CA): 15.8% Live Alone](household-size-91755.md) — source: <https://www.aptologia.com/us/studies/household-size/91755>
+- [Household Size in ZIP Code 91761 (Ontario, CA): 16.1% Live Alone](household-size-91761.md) — source: <https://www.aptologia.com/us/studies/household-size/91761>
+- [Household Size in ZIP Code 91766 (Pomona, CA): 14.4% Live Alone](household-size-91766.md) — source: <https://www.aptologia.com/us/studies/household-size/91766>
+- [Household Size in ZIP Code 91776 (San Gabriel, CA): 15.0% Live Alone](household-size-91776.md) — source: <https://www.aptologia.com/us/studies/household-size/91776>
+- [Household Size in ZIP Code 91780 (Temple City, CA): 16.0% Live Alone](household-size-91780.md) — source: <https://www.aptologia.com/us/studies/household-size/91780>
+- [Household Size in ZIP Code 91784 (Upland, CA): 14.4% Live Alone](household-size-91784.md) — source: <https://www.aptologia.com/us/studies/household-size/91784>
+- [Household Size in ZIP Code 91905 (Boulevard, CA): 17.6% Live Alone](household-size-91905.md) — source: <https://www.aptologia.com/us/studies/household-size/91905>
+- [Household Size in ZIP Code 91906 (Campo, CA): 26.2% Live Alone](household-size-91906.md) — source: <https://www.aptologia.com/us/studies/household-size/91906>
+- [Household Size in ZIP Code 91910 (Chula Vista, CA): 21.4% Live Alone](household-size-91910.md) — source: <https://www.aptologia.com/us/studies/household-size/91910>
+- [Household Size in ZIP Code 91913 (Chula Vista, CA): 12.8% Live Alone](household-size-91913.md) — source: <https://www.aptologia.com/us/studies/household-size/91913>
+- [Household Size in ZIP Code 91962 (Pine Valley, CA): 17.6% Live Alone](household-size-91962.md) — source: <https://www.aptologia.com/us/studies/household-size/91962>
+- [Household Size in ZIP Code 91977 (Spring Valley, CA): 17.4% Live Alone](household-size-91977.md) — source: <https://www.aptologia.com/us/studies/household-size/91977>
+- [Household Size in ZIP Code 91978 (Spring Valley, CA): 15.2% Live Alone](household-size-91978.md) — source: <https://www.aptologia.com/us/studies/household-size/91978>
+- [Household Size in ZIP Code 92020 (El Cajon, CA): 21.3% Live Alone](household-size-92020.md) — source: <https://www.aptologia.com/us/studies/household-size/92020>
+- [Household Size in ZIP Code 92024 (Encinitas, CA): 23.9% Live Alone](household-size-92024.md) — source: <https://www.aptologia.com/us/studies/household-size/92024>
+- [Household Size in ZIP Code 92025 (Escondido, CA): 26.0% Live Alone](household-size-92025.md) — source: <https://www.aptologia.com/us/studies/household-size/92025>
+- [Household Size in ZIP Code 92057 (Oceanside, CA): 19.4% Live Alone](household-size-92057.md) — source: <https://www.aptologia.com/us/studies/household-size/92057>
+- [Household Size in ZIP Code 92058 (Oceanside, CA): 14.2% Live Alone](household-size-92058.md) — source: <https://www.aptologia.com/us/studies/household-size/92058>
+- [Household Size in ZIP Code 92061 (Pauma Valley, CA): 21.9% Live Alone](household-size-92061.md) — source: <https://www.aptologia.com/us/studies/household-size/92061>
+- [Household Size in ZIP Code 92083 (Vista, CA): 17.1% Live Alone](household-size-92083.md) — source: <https://www.aptologia.com/us/studies/household-size/92083>
+- [Household Size in ZIP Code 92084 (Vista, CA): 17.9% Live Alone](household-size-92084.md) — source: <https://www.aptologia.com/us/studies/household-size/92084>
+- [Household Size in ZIP Code 92086 (Warner Springs, CA): 36.1% Live Alone](household-size-92086.md) — source: <https://www.aptologia.com/us/studies/household-size/92086>
+- [Household Size in ZIP Code 92105 (San Diego, CA): 23.5% Live Alone](household-size-92105.md) — source: <https://www.aptologia.com/us/studies/household-size/92105>
+- [Household Size in ZIP Code 92110 (San Diego, CA): 35.9% Live Alone](household-size-92110.md) — source: <https://www.aptologia.com/us/studies/household-size/92110>
+- [Household Size in ZIP Code 92111 (San Diego, CA): 27.8% Live Alone](household-size-92111.md) — source: <https://www.aptologia.com/us/studies/household-size/92111>
+- [Household Size in ZIP Code 92113 (San Diego, CA): 20.7% Live Alone](household-size-92113.md) — source: <https://www.aptologia.com/us/studies/household-size/92113>
+- [Household Size in ZIP Code 92115 (San Diego, CA): 27.5% Live Alone](household-size-92115.md) — source: <https://www.aptologia.com/us/studies/household-size/92115>
+- [Household Size in ZIP Code 92124 (San Diego, CA): 20.5% Live Alone](household-size-92124.md) — source: <https://www.aptologia.com/us/studies/household-size/92124>
+- [Household Size in ZIP Code 92126 (San Diego, CA): 16.9% Live Alone](household-size-92126.md) — source: <https://www.aptologia.com/us/studies/household-size/92126>
+- [Household Size in ZIP Code 92127 (San Diego, CA): 12.5% Live Alone](household-size-92127.md) — source: <https://www.aptologia.com/us/studies/household-size/92127>
+- [Household Size in ZIP Code 92128 (San Diego, CA): 27.3% Live Alone](household-size-92128.md) — source: <https://www.aptologia.com/us/studies/household-size/92128>
+- [Household Size in ZIP Code 92154 (San Diego, CA): 13.7% Live Alone](household-size-92154.md) — source: <https://www.aptologia.com/us/studies/household-size/92154>
+- [Household Size in ZIP Code 92201 (Indio, CA): 27.9% Live Alone](household-size-92201.md) — source: <https://www.aptologia.com/us/studies/household-size/92201>
+- [Household Size in ZIP Code 92223 (Beaumont, CA): 19.7% Live Alone](household-size-92223.md) — source: <https://www.aptologia.com/us/studies/household-size/92223>
+- [Household Size in ZIP Code 92225 (Blythe, CA): 23.8% Live Alone](household-size-92225.md) — source: <https://www.aptologia.com/us/studies/household-size/92225>
+- [Household Size in ZIP Code 92227 (Brawley, CA): 20.9% Live Alone](household-size-92227.md) — source: <https://www.aptologia.com/us/studies/household-size/92227>
+- [Household Size in ZIP Code 92249 (Heber, CA): 15.8% Live Alone](household-size-92249.md) — source: <https://www.aptologia.com/us/studies/household-size/92249>
+- [Household Size in ZIP Code 92250 (Holtville, CA): 17.7% Live Alone](household-size-92250.md) — source: <https://www.aptologia.com/us/studies/household-size/92250>
+- [Household Size in ZIP Code 92251 (Imperial, CA): 18.3% Live Alone](household-size-92251.md) — source: <https://www.aptologia.com/us/studies/household-size/92251>
+- [Household Size in ZIP Code 92274 (Thermal, CA): 27.1% Live Alone](household-size-92274.md) — source: <https://www.aptologia.com/us/studies/household-size/92274>
+- [Household Size in ZIP Code 92276 (Thousand Palms, CA): 29.8% Live Alone](household-size-92276.md) — source: <https://www.aptologia.com/us/studies/household-size/92276>
+- [Household Size in ZIP Code 92277 (Twentynine Palms, CA): 28.2% Live Alone](household-size-92277.md) — source: <https://www.aptologia.com/us/studies/household-size/92277>
+- [Household Size in ZIP Code 92313 (Grand Terrace, CA): 22.4% Live Alone](household-size-92313.md) — source: <https://www.aptologia.com/us/studies/household-size/92313>
+- [Household Size in ZIP Code 92314 (Big Bear City, CA): 33.4% Live Alone](household-size-92314.md) — source: <https://www.aptologia.com/us/studies/household-size/92314>
+- [Household Size in ZIP Code 92315 (Big Bear Lake, CA): 35.9% Live Alone](household-size-92315.md) — source: <https://www.aptologia.com/us/studies/household-size/92315>
+- [Household Size in ZIP Code 92335 (Fontana, CA): 13.5% Live Alone](household-size-92335.md) — source: <https://www.aptologia.com/us/studies/household-size/92335>
+- [Household Size in ZIP Code 92352 (Lake Arrowhead, CA): 23.1% Live Alone](household-size-92352.md) — source: <https://www.aptologia.com/us/studies/household-size/92352>
+- [Household Size in ZIP Code 92354 (Loma Linda, CA): 24.2% Live Alone](household-size-92354.md) — source: <https://www.aptologia.com/us/studies/household-size/92354>
+- [Household Size in ZIP Code 92356 (Lucerne Valley, CA): 33.2% Live Alone](household-size-92356.md) — source: <https://www.aptologia.com/us/studies/household-size/92356>
+- [Household Size in ZIP Code 92376 (Rialto, CA): 14.8% Live Alone](household-size-92376.md) — source: <https://www.aptologia.com/us/studies/household-size/92376>
+- [Household Size in ZIP Code 92386 (Sugarloaf, CA): 35.2% Live Alone](household-size-92386.md) — source: <https://www.aptologia.com/us/studies/household-size/92386>
+- [Household Size in ZIP Code 92391 (Twin Peaks, CA): 20.9% Live Alone](household-size-92391.md) — source: <https://www.aptologia.com/us/studies/household-size/92391>
+- [Household Size in ZIP Code 92392 (Victorville, CA): 11.3% Live Alone](household-size-92392.md) — source: <https://www.aptologia.com/us/studies/household-size/92392>
+- [Household Size in ZIP Code 92407 (San Bernardino, CA): 12.1% Live Alone](household-size-92407.md) — source: <https://www.aptologia.com/us/studies/household-size/92407>
+- [Household Size in ZIP Code 92410 (San Bernardino, CA): 19.7% Live Alone](household-size-92410.md) — source: <https://www.aptologia.com/us/studies/household-size/92410>
+- [Household Size in ZIP Code 92411 (San Bernardino, CA): 14.3% Live Alone](household-size-92411.md) — source: <https://www.aptologia.com/us/studies/household-size/92411>
+- [Household Size in ZIP Code 92501 (Riverside, CA): 23.6% Live Alone](household-size-92501.md) — source: <https://www.aptologia.com/us/studies/household-size/92501>
+- [Household Size in ZIP Code 92539 (Anza, CA): 22.0% Live Alone](household-size-92539.md) — source: <https://www.aptologia.com/us/studies/household-size/92539>
+- [Household Size in ZIP Code 92543 (Hemet, CA): 25.7% Live Alone](household-size-92543.md) — source: <https://www.aptologia.com/us/studies/household-size/92543>
+- [Household Size in ZIP Code 92544 (Hemet, CA): 18.2% Live Alone](household-size-92544.md) — source: <https://www.aptologia.com/us/studies/household-size/92544>
+- [Household Size in ZIP Code 92553 (Moreno Valley, CA): 13.3% Live Alone](household-size-92553.md) — source: <https://www.aptologia.com/us/studies/household-size/92553>
+- [Household Size in ZIP Code 92563 (Murrieta, CA): 13.0% Live Alone](household-size-92563.md) — source: <https://www.aptologia.com/us/studies/household-size/92563>
+- [Household Size in ZIP Code 92570 (Perris, CA): 12.2% Live Alone](household-size-92570.md) — source: <https://www.aptologia.com/us/studies/household-size/92570>
+- [Household Size in ZIP Code 92571 (Perris, CA): 6.7% Live Alone](household-size-92571.md) — source: <https://www.aptologia.com/us/studies/household-size/92571>
+- [Household Size in ZIP Code 92582 (San Jacinto, CA): 4.2% Live Alone](household-size-92582.md) — source: <https://www.aptologia.com/us/studies/household-size/92582>
+- [Household Size in ZIP Code 92592 (Temecula, CA): 12.4% Live Alone](household-size-92592.md) — source: <https://www.aptologia.com/us/studies/household-size/92592>
+- [Household Size in ZIP Code 92602 (Irvine, CA): 19.1% Live Alone](household-size-92602.md) — source: <https://www.aptologia.com/us/studies/household-size/92602>
+- [Household Size in ZIP Code 92603 (Irvine, CA): 20.2% Live Alone](household-size-92603.md) — source: <https://www.aptologia.com/us/studies/household-size/92603>
+- [Household Size in ZIP Code 92604 (Irvine, CA): 20.4% Live Alone](household-size-92604.md) — source: <https://www.aptologia.com/us/studies/household-size/92604>
+- [Household Size in ZIP Code 92618 (Irvine, CA): 26.4% Live Alone](household-size-92618.md) — source: <https://www.aptologia.com/us/studies/household-size/92618>
+- [Household Size in ZIP Code 92627 (Costa Mesa, CA): 28.2% Live Alone](household-size-92627.md) — source: <https://www.aptologia.com/us/studies/household-size/92627>
+- [Household Size in ZIP Code 92629 (Dana Point, CA): 24.5% Live Alone](household-size-92629.md) — source: <https://www.aptologia.com/us/studies/household-size/92629>
+- [Household Size in ZIP Code 92630 (Lake Forest, CA): 19.3% Live Alone](household-size-92630.md) — source: <https://www.aptologia.com/us/studies/household-size/92630>
+- [Household Size in ZIP Code 92637 (Laguna Woods, CA): 57.2% Live Alone](household-size-92637.md) — source: <https://www.aptologia.com/us/studies/household-size/92637>
+- [Household Size in ZIP Code 92660 (Newport Beach, CA): 32.0% Live Alone](household-size-92660.md) — source: <https://www.aptologia.com/us/studies/household-size/92660>
+- [Household Size in ZIP Code 92661 (Newport Beach, CA): 34.3% Live Alone](household-size-92661.md) — source: <https://www.aptologia.com/us/studies/household-size/92661>
+- [Household Size in ZIP Code 92662 (Newport Beach, CA): 37.1% Live Alone](household-size-92662.md) — source: <https://www.aptologia.com/us/studies/household-size/92662>
+- [Household Size in ZIP Code 92683 (Westminster, CA): 19.3% Live Alone](household-size-92683.md) — source: <https://www.aptologia.com/us/studies/household-size/92683>
+- [Household Size in ZIP Code 92692 (Mission Viejo, CA): 21.0% Live Alone](household-size-92692.md) — source: <https://www.aptologia.com/us/studies/household-size/92692>
+- [Household Size in ZIP Code 92694 (Ladera Ranch, CA): 16.9% Live Alone](household-size-92694.md) — source: <https://www.aptologia.com/us/studies/household-size/92694>
+- [Household Size in ZIP Code 92701 (Santa Ana, CA): 18.5% Live Alone](household-size-92701.md) — source: <https://www.aptologia.com/us/studies/household-size/92701>
+- [Household Size in ZIP Code 92704 (Santa Ana, CA): 12.4% Live Alone](household-size-92704.md) — source: <https://www.aptologia.com/us/studies/household-size/92704>
+- [Household Size in ZIP Code 92805 (Anaheim, CA): 19.4% Live Alone](household-size-92805.md) — source: <https://www.aptologia.com/us/studies/household-size/92805>
+- [Household Size in ZIP Code 92806 (Anaheim, CA): 20.6% Live Alone](household-size-92806.md) — source: <https://www.aptologia.com/us/studies/household-size/92806>
+- [Household Size in ZIP Code 92807 (Anaheim, CA): 21.1% Live Alone](household-size-92807.md) — source: <https://www.aptologia.com/us/studies/household-size/92807>
+- [Household Size in ZIP Code 92808 (Anaheim, CA): 20.4% Live Alone](household-size-92808.md) — source: <https://www.aptologia.com/us/studies/household-size/92808>
+- [Household Size in ZIP Code 92844 (Garden Grove, CA): 18.0% Live Alone](household-size-92844.md) — source: <https://www.aptologia.com/us/studies/household-size/92844>
+- [Household Size in ZIP Code 92845 (Garden Grove, CA): 20.6% Live Alone](household-size-92845.md) — source: <https://www.aptologia.com/us/studies/household-size/92845>
+- [Household Size in ZIP Code 92860 (Norco, CA): 15.1% Live Alone](household-size-92860.md) — source: <https://www.aptologia.com/us/studies/household-size/92860>
+- [Household Size in ZIP Code 92880 (Corona, CA): 10.7% Live Alone](household-size-92880.md) — source: <https://www.aptologia.com/us/studies/household-size/92880>
+- [Household Size in ZIP Code 92883 (Corona, CA): 18.9% Live Alone](household-size-92883.md) — source: <https://www.aptologia.com/us/studies/household-size/92883>
+- [Household Size in ZIP Code 92886 (Yorba Linda, CA): 16.6% Live Alone](household-size-92886.md) — source: <https://www.aptologia.com/us/studies/household-size/92886>
+- [Household Size in ZIP Code 92887 (Yorba Linda, CA): 13.0% Live Alone](household-size-92887.md) — source: <https://www.aptologia.com/us/studies/household-size/92887>
+- [Household Size in ZIP Code 93023 (Ojai, CA): 32.1% Live Alone](household-size-93023.md) — source: <https://www.aptologia.com/us/studies/household-size/93023>
+- [Household Size in ZIP Code 93030 (Oxnard, CA): 14.5% Live Alone](household-size-93030.md) — source: <https://www.aptologia.com/us/studies/household-size/93030>
+- [Household Size in ZIP Code 93035 (Oxnard, CA): 23.2% Live Alone](household-size-93035.md) — source: <https://www.aptologia.com/us/studies/household-size/93035>
+- [Household Size in ZIP Code 93108 (Santa Barbara, CA): 28.7% Live Alone](household-size-93108.md) — source: <https://www.aptologia.com/us/studies/household-size/93108>
+- [Household Size in ZIP Code 93109 (Santa Barbara, CA): 30.6% Live Alone](household-size-93109.md) — source: <https://www.aptologia.com/us/studies/household-size/93109>
+- [Household Size in ZIP Code 93110 (Santa Barbara, CA): 29.0% Live Alone](household-size-93110.md) — source: <https://www.aptologia.com/us/studies/household-size/93110>
+- [Household Size in ZIP Code 93215 (Delano, CA): 11.9% Live Alone](household-size-93215.md) — source: <https://www.aptologia.com/us/studies/household-size/93215>
+- [Household Size in ZIP Code 93219 (Earlimart, CA): 11.5% Live Alone](household-size-93219.md) — source: <https://www.aptologia.com/us/studies/household-size/93219>
+- [Household Size in ZIP Code 93221 (Exeter, CA): 23.5% Live Alone](household-size-93221.md) — source: <https://www.aptologia.com/us/studies/household-size/93221>
+- [Household Size in ZIP Code 93230 (Hanford, CA): 21.8% Live Alone](household-size-93230.md) — source: <https://www.aptologia.com/us/studies/household-size/93230>
+- [Household Size in ZIP Code 93242 (Laton, CA): 32.8% Live Alone](household-size-93242.md) — source: <https://www.aptologia.com/us/studies/household-size/93242>
+- [Household Size in ZIP Code 93245 (Lemoore, CA): 15.9% Live Alone](household-size-93245.md) — source: <https://www.aptologia.com/us/studies/household-size/93245>
+- [Household Size in ZIP Code 93247 (Lindsay, CA): 15.9% Live Alone](household-size-93247.md) — source: <https://www.aptologia.com/us/studies/household-size/93247>
+- [Household Size in ZIP Code 93257 (Porterville, CA): 16.9% Live Alone](household-size-93257.md) — source: <https://www.aptologia.com/us/studies/household-size/93257>
+- [Household Size in ZIP Code 93270 (Terra Bella, CA): 13.3% Live Alone](household-size-93270.md) — source: <https://www.aptologia.com/us/studies/household-size/93270>
+- [Household Size in ZIP Code 93271 (Three Rivers, CA): 34.0% Live Alone](household-size-93271.md) — source: <https://www.aptologia.com/us/studies/household-size/93271>
+- [Household Size in ZIP Code 93272 (Tipton, CA): 9.2% Live Alone](household-size-93272.md) — source: <https://www.aptologia.com/us/studies/household-size/93272>
+- [Household Size in ZIP Code 93274 (Tulare, CA): 15.1% Live Alone](household-size-93274.md) — source: <https://www.aptologia.com/us/studies/household-size/93274>
+- [Household Size in ZIP Code 93305 (Bakersfield, CA): 24.1% Live Alone](household-size-93305.md) — source: <https://www.aptologia.com/us/studies/household-size/93305>
+- [Household Size in ZIP Code 93306 (Bakersfield, CA): 18.7% Live Alone](household-size-93306.md) — source: <https://www.aptologia.com/us/studies/household-size/93306>
+- [Household Size in ZIP Code 93307 (Bakersfield, CA): 13.8% Live Alone](household-size-93307.md) — source: <https://www.aptologia.com/us/studies/household-size/93307>
+- [Household Size in ZIP Code 93308 (Bakersfield, CA): 27.8% Live Alone](household-size-93308.md) — source: <https://www.aptologia.com/us/studies/household-size/93308>
+- [Household Size in ZIP Code 93309 (Bakersfield, CA): 25.1% Live Alone](household-size-93309.md) — source: <https://www.aptologia.com/us/studies/household-size/93309>
+- [Household Size in ZIP Code 93426 (Bradley, CA): 27.4% Live Alone](household-size-93426.md) — source: <https://www.aptologia.com/us/studies/household-size/93426>
+- [Household Size in ZIP Code 93427 (Buellton, CA): 20.8% Live Alone](household-size-93427.md) — source: <https://www.aptologia.com/us/studies/household-size/93427>
+- [Household Size in ZIP Code 93428 (Cambria, CA): 34.4% Live Alone](household-size-93428.md) — source: <https://www.aptologia.com/us/studies/household-size/93428>
+- [Household Size in ZIP Code 93446 (Paso Robles, CA): 22.7% Live Alone](household-size-93446.md) — source: <https://www.aptologia.com/us/studies/household-size/93446>
+- [Household Size in ZIP Code 93449 (Pismo Beach, CA): 32.5% Live Alone](household-size-93449.md) — source: <https://www.aptologia.com/us/studies/household-size/93449>
+- [Household Size in ZIP Code 93451 (San Miguel, CA): 13.2% Live Alone](household-size-93451.md) — source: <https://www.aptologia.com/us/studies/household-size/93451>
+- [Household Size in ZIP Code 93510 (Acton, CA): 20.7% Live Alone](household-size-93510.md) — source: <https://www.aptologia.com/us/studies/household-size/93510>
+- [Household Size in ZIP Code 93513 (Big Pine, CA): 37.4% Live Alone](household-size-93513.md) — source: <https://www.aptologia.com/us/studies/household-size/93513>
+- [Household Size in ZIP Code 93514 (Bishop, CA): 35.4% Live Alone](household-size-93514.md) — source: <https://www.aptologia.com/us/studies/household-size/93514>
+- [Household Size in ZIP Code 93535 (Lancaster, CA): 18.9% Live Alone](household-size-93535.md) — source: <https://www.aptologia.com/us/studies/household-size/93535>
+- [Household Size in ZIP Code 93550 (Palmdale, CA): 15.9% Live Alone](household-size-93550.md) — source: <https://www.aptologia.com/us/studies/household-size/93550>
+- [Household Size in ZIP Code 93552 (Palmdale, CA): 12.3% Live Alone](household-size-93552.md) — source: <https://www.aptologia.com/us/studies/household-size/93552>
+- [Household Size in ZIP Code 93553 (Pearblossom, CA): 29.2% Live Alone](household-size-93553.md) — source: <https://www.aptologia.com/us/studies/household-size/93553>
+- [Household Size in ZIP Code 93555 (Ridgecrest, CA): 32.6% Live Alone](household-size-93555.md) — source: <https://www.aptologia.com/us/studies/household-size/93555>
+- [Household Size in ZIP Code 93612 (Clovis, CA): 27.5% Live Alone](household-size-93612.md) — source: <https://www.aptologia.com/us/studies/household-size/93612>
+- [Household Size in ZIP Code 93614 (Coarsegold, CA): 25.2% Live Alone](household-size-93614.md) — source: <https://www.aptologia.com/us/studies/household-size/93614>
+- [Household Size in ZIP Code 93615 (Cutler, CA): 14.0% Live Alone](household-size-93615.md) — source: <https://www.aptologia.com/us/studies/household-size/93615>
+- [Household Size in ZIP Code 93635 (Los Banos, CA): 23.1% Live Alone](household-size-93635.md) — source: <https://www.aptologia.com/us/studies/household-size/93635>
+- [Household Size in ZIP Code 93636 (Madera, CA): 15.7% Live Alone](household-size-93636.md) — source: <https://www.aptologia.com/us/studies/household-size/93636>
+- [Household Size in ZIP Code 93637 (Madera, CA): 18.3% Live Alone](household-size-93637.md) — source: <https://www.aptologia.com/us/studies/household-size/93637>
+- [Household Size in ZIP Code 93654 (Reedley, CA): 15.7% Live Alone](household-size-93654.md) — source: <https://www.aptologia.com/us/studies/household-size/93654>
+- [Household Size in ZIP Code 93656 (Riverdale, CA): 5.1% Live Alone](household-size-93656.md) — source: <https://www.aptologia.com/us/studies/household-size/93656>
+- [Household Size in ZIP Code 93657 (Sanger, CA): 16.0% Live Alone](household-size-93657.md) — source: <https://www.aptologia.com/us/studies/household-size/93657>
+- [Household Size in ZIP Code 93706 (Fresno, CA): 25.4% Live Alone](household-size-93706.md) — source: <https://www.aptologia.com/us/studies/household-size/93706>
+- [Household Size in ZIP Code 93710 (Fresno, CA): 26.9% Live Alone](household-size-93710.md) — source: <https://www.aptologia.com/us/studies/household-size/93710>
+- [Household Size in ZIP Code 93711 (Fresno, CA): 31.5% Live Alone](household-size-93711.md) — source: <https://www.aptologia.com/us/studies/household-size/93711>
+- [Household Size in ZIP Code 93722 (Fresno, CA): 20.8% Live Alone](household-size-93722.md) — source: <https://www.aptologia.com/us/studies/household-size/93722>
+- [Household Size in ZIP Code 93905 (Salinas, CA): 7.5% Live Alone](household-size-93905.md) — source: <https://www.aptologia.com/us/studies/household-size/93905>
+- [Household Size in ZIP Code 93906 (Salinas, CA): 15.7% Live Alone](household-size-93906.md) — source: <https://www.aptologia.com/us/studies/household-size/93906>
+- [Household Size in ZIP Code 93907 (Salinas, CA): 15.4% Live Alone](household-size-93907.md) — source: <https://www.aptologia.com/us/studies/household-size/93907>
+- [Household Size in ZIP Code 93950 (Pacific Grove, CA): 33.8% Live Alone](household-size-93950.md) — source: <https://www.aptologia.com/us/studies/household-size/93950>
+- [Household Size in ZIP Code 93953 (Pebble Beach, CA): 31.8% Live Alone](household-size-93953.md) — source: <https://www.aptologia.com/us/studies/household-size/93953>
+- [Household Size in ZIP Code 93955 (Seaside, CA): 22.3% Live Alone](household-size-93955.md) — source: <https://www.aptologia.com/us/studies/household-size/93955>
+- [Household Size in ZIP Code 94022 (Los Altos, CA): 15.6% Live Alone](household-size-94022.md) — source: <https://www.aptologia.com/us/studies/household-size/94022>
+- [Household Size in ZIP Code 94024 (Los Altos, CA): 13.3% Live Alone](household-size-94024.md) — source: <https://www.aptologia.com/us/studies/household-size/94024>
+- [Household Size in ZIP Code 94025 (Menlo Park, CA): 26.3% Live Alone](household-size-94025.md) — source: <https://www.aptologia.com/us/studies/household-size/94025>
+- [Household Size in ZIP Code 94061 (Redwood City, CA): 21.1% Live Alone](household-size-94061.md) — source: <https://www.aptologia.com/us/studies/household-size/94061>
+- [Household Size in ZIP Code 94062 (Redwood City, CA): 22.7% Live Alone](household-size-94062.md) — source: <https://www.aptologia.com/us/studies/household-size/94062>
+- [Household Size in ZIP Code 94063 (Redwood City, CA): 28.2% Live Alone](household-size-94063.md) — source: <https://www.aptologia.com/us/studies/household-size/94063>
+- [Household Size in ZIP Code 94103 (San Francisco, CA): 51.9% Live Alone](household-size-94103.md) — source: <https://www.aptologia.com/us/studies/household-size/94103>
+- [Household Size in ZIP Code 94105 (San Francisco, CA): 50.7% Live Alone](household-size-94105.md) — source: <https://www.aptologia.com/us/studies/household-size/94105>
+- [Household Size in ZIP Code 94107 (San Francisco, CA): 45.7% Live Alone](household-size-94107.md) — source: <https://www.aptologia.com/us/studies/household-size/94107>
+- [Household Size in ZIP Code 94112 (San Francisco, CA): 16.4% Live Alone](household-size-94112.md) — source: <https://www.aptologia.com/us/studies/household-size/94112>
+- [Household Size in ZIP Code 94122 (San Francisco, CA): 29.0% Live Alone](household-size-94122.md) — source: <https://www.aptologia.com/us/studies/household-size/94122>
+- [Household Size in ZIP Code 94123 (San Francisco, CA): 46.9% Live Alone](household-size-94123.md) — source: <https://www.aptologia.com/us/studies/household-size/94123>
+- [Household Size in ZIP Code 94124 (San Francisco, CA): 23.5% Live Alone](household-size-94124.md) — source: <https://www.aptologia.com/us/studies/household-size/94124>
+- [Household Size in ZIP Code 94303 (Palo Alto, CA): 17.8% Live Alone](household-size-94303.md) — source: <https://www.aptologia.com/us/studies/household-size/94303>
+- [Household Size in ZIP Code 94304 (Palo Alto, CA): 36.6% Live Alone](household-size-94304.md) — source: <https://www.aptologia.com/us/studies/household-size/94304>
+- [Household Size in ZIP Code 94305 (Stanford, CA): 42.5% Live Alone](household-size-94305.md) — source: <https://www.aptologia.com/us/studies/household-size/94305>
+- [Household Size in ZIP Code 94506 (Danville, CA): 11.6% Live Alone](household-size-94506.md) — source: <https://www.aptologia.com/us/studies/household-size/94506>
+- [Household Size in ZIP Code 94507 (Alamo, CA): 12.6% Live Alone](household-size-94507.md) — source: <https://www.aptologia.com/us/studies/household-size/94507>
+- [Household Size in ZIP Code 94508 (Angwin, CA): 22.2% Live Alone](household-size-94508.md) — source: <https://www.aptologia.com/us/studies/household-size/94508>
+- [Household Size in ZIP Code 94509 (Antioch, CA): 19.3% Live Alone](household-size-94509.md) — source: <https://www.aptologia.com/us/studies/household-size/94509>
+- [Household Size in ZIP Code 94513 (Brentwood, CA): 15.9% Live Alone](household-size-94513.md) — source: <https://www.aptologia.com/us/studies/household-size/94513>
+- [Household Size in ZIP Code 94523 (Pleasant Hill, CA): 26.5% Live Alone](household-size-94523.md) — source: <https://www.aptologia.com/us/studies/household-size/94523>
+- [Household Size in ZIP Code 94525 (Crockett, CA): 31.6% Live Alone](household-size-94525.md) — source: <https://www.aptologia.com/us/studies/household-size/94525>
+- [Household Size in ZIP Code 94526 (Danville, CA): 19.1% Live Alone](household-size-94526.md) — source: <https://www.aptologia.com/us/studies/household-size/94526>
+- [Household Size in ZIP Code 94533 (Fairfield, CA): 23.0% Live Alone](household-size-94533.md) — source: <https://www.aptologia.com/us/studies/household-size/94533>
+- [Household Size in ZIP Code 94536 (Fremont, CA): 20.2% Live Alone](household-size-94536.md) — source: <https://www.aptologia.com/us/studies/household-size/94536>
+- [Household Size in ZIP Code 94538 (Fremont, CA): 20.0% Live Alone](household-size-94538.md) — source: <https://www.aptologia.com/us/studies/household-size/94538>
+- [Household Size in ZIP Code 94549 (Lafayette, CA): 18.4% Live Alone](household-size-94549.md) — source: <https://www.aptologia.com/us/studies/household-size/94549>
+- [Household Size in ZIP Code 94550 (Livermore, CA): 18.9% Live Alone](household-size-94550.md) — source: <https://www.aptologia.com/us/studies/household-size/94550>
+- [Household Size in ZIP Code 94551 (Livermore, CA): 23.2% Live Alone](household-size-94551.md) — source: <https://www.aptologia.com/us/studies/household-size/94551>
+- [Household Size in ZIP Code 94564 (Pinole, CA): 19.5% Live Alone](household-size-94564.md) — source: <https://www.aptologia.com/us/studies/household-size/94564>
+- [Household Size in ZIP Code 94565 (Pittsburg, CA): 16.7% Live Alone](household-size-94565.md) — source: <https://www.aptologia.com/us/studies/household-size/94565>
+- [Household Size in ZIP Code 94566 (Pleasanton, CA): 19.5% Live Alone](household-size-94566.md) — source: <https://www.aptologia.com/us/studies/household-size/94566>
+- [Household Size in ZIP Code 94568 (Dublin, CA): 16.7% Live Alone](household-size-94568.md) — source: <https://www.aptologia.com/us/studies/household-size/94568>
+- [Household Size in ZIP Code 94571 (Rio Vista, CA): 38.4% Live Alone](household-size-94571.md) — source: <https://www.aptologia.com/us/studies/household-size/94571>
+- [Household Size in ZIP Code 94588 (Pleasanton, CA): 18.1% Live Alone](household-size-94588.md) — source: <https://www.aptologia.com/us/studies/household-size/94588>
+- [Household Size in ZIP Code 94589 (Vallejo, CA): 19.7% Live Alone](household-size-94589.md) — source: <https://www.aptologia.com/us/studies/household-size/94589>
+- [Household Size in ZIP Code 94590 (Vallejo, CA): 38.6% Live Alone](household-size-94590.md) — source: <https://www.aptologia.com/us/studies/household-size/94590>
+- [Household Size in ZIP Code 94605 (Oakland, CA): 28.2% Live Alone](household-size-94605.md) — source: <https://www.aptologia.com/us/studies/household-size/94605>
+- [Household Size in ZIP Code 94606 (Oakland, CA): 37.0% Live Alone](household-size-94606.md) — source: <https://www.aptologia.com/us/studies/household-size/94606>
+- [Household Size in ZIP Code 94607 (Oakland, CA): 41.9% Live Alone](household-size-94607.md) — source: <https://www.aptologia.com/us/studies/household-size/94607>
+- [Household Size in ZIP Code 94703 (Berkeley, CA): 35.9% Live Alone](household-size-94703.md) — source: <https://www.aptologia.com/us/studies/household-size/94703>
+- [Household Size in ZIP Code 94704 (Berkeley, CA): 41.8% Live Alone](household-size-94704.md) — source: <https://www.aptologia.com/us/studies/household-size/94704>
+- [Household Size in ZIP Code 94705 (Berkeley, CA): 30.6% Live Alone](household-size-94705.md) — source: <https://www.aptologia.com/us/studies/household-size/94705>
+- [Household Size in ZIP Code 94806 (San Pablo, CA): 20.9% Live Alone](household-size-94806.md) — source: <https://www.aptologia.com/us/studies/household-size/94806>
+- [Household Size in ZIP Code 94901 (San Rafael, CA): 31.7% Live Alone](household-size-94901.md) — source: <https://www.aptologia.com/us/studies/household-size/94901>
+- [Household Size in ZIP Code 94903 (San Rafael, CA): 32.9% Live Alone](household-size-94903.md) — source: <https://www.aptologia.com/us/studies/household-size/94903>
+- [Household Size in ZIP Code 94937 (Inverness, CA): 52.3% Live Alone](household-size-94937.md) — source: <https://www.aptologia.com/us/studies/household-size/94937>
+- [Household Size in ZIP Code 94939 (Larkspur, CA): 40.1% Live Alone](household-size-94939.md) — source: <https://www.aptologia.com/us/studies/household-size/94939>
+- [Household Size in ZIP Code 94941 (Mill Valley, CA): 25.5% Live Alone](household-size-94941.md) — source: <https://www.aptologia.com/us/studies/household-size/94941>
+- [Household Size in ZIP Code 94965 (Sausalito, CA): 38.2% Live Alone](household-size-94965.md) — source: <https://www.aptologia.com/us/studies/household-size/94965>
+- [Household Size in ZIP Code 94973 (Woodacre, CA): 26.6% Live Alone](household-size-94973.md) — source: <https://www.aptologia.com/us/studies/household-size/94973>
+- [Household Size in ZIP Code 95002 (Alviso, CA): 30.9% Live Alone](household-size-95002.md) — source: <https://www.aptologia.com/us/studies/household-size/95002>
+- [Household Size in ZIP Code 95019 (Freedom, CA): 23.2% Live Alone](household-size-95019.md) — source: <https://www.aptologia.com/us/studies/household-size/95019>
+- [Household Size in ZIP Code 95023 (Hollister, CA): 15.9% Live Alone](household-size-95023.md) — source: <https://www.aptologia.com/us/studies/household-size/95023>
+- [Household Size in ZIP Code 95030 (Los Gatos, CA): 20.3% Live Alone](household-size-95030.md) — source: <https://www.aptologia.com/us/studies/household-size/95030>
+- [Household Size in ZIP Code 95035 (Milpitas, CA): 14.9% Live Alone](household-size-95035.md) — source: <https://www.aptologia.com/us/studies/household-size/95035>
+- [Household Size in ZIP Code 95062 (Santa Cruz, CA): 29.9% Live Alone](household-size-95062.md) — source: <https://www.aptologia.com/us/studies/household-size/95062>
+- [Household Size in ZIP Code 95065 (Santa Cruz, CA): 21.5% Live Alone](household-size-95065.md) — source: <https://www.aptologia.com/us/studies/household-size/95065>
+- [Household Size in ZIP Code 95066 (Scotts Valley, CA): 25.8% Live Alone](household-size-95066.md) — source: <https://www.aptologia.com/us/studies/household-size/95066>
+- [Household Size in ZIP Code 95076 (Watsonville, CA): 16.5% Live Alone](household-size-95076.md) — source: <https://www.aptologia.com/us/studies/household-size/95076>
+- [Household Size in ZIP Code 95119 (San Jose, CA): 16.3% Live Alone](household-size-95119.md) — source: <https://www.aptologia.com/us/studies/household-size/95119>
+- [Household Size in ZIP Code 95120 (San Jose, CA): 12.9% Live Alone](household-size-95120.md) — source: <https://www.aptologia.com/us/studies/household-size/95120>
+- [Household Size in ZIP Code 95121 (San Jose, CA): 8.0% Live Alone](household-size-95121.md) — source: <https://www.aptologia.com/us/studies/household-size/95121>
+- [Household Size in ZIP Code 95123 (San Jose, CA): 20.6% Live Alone](household-size-95123.md) — source: <https://www.aptologia.com/us/studies/household-size/95123>
+- [Household Size in ZIP Code 95132 (San Jose, CA): 12.3% Live Alone](household-size-95132.md) — source: <https://www.aptologia.com/us/studies/household-size/95132>
+- [Household Size in ZIP Code 95133 (San Jose, CA): 18.8% Live Alone](household-size-95133.md) — source: <https://www.aptologia.com/us/studies/household-size/95133>
+- [Household Size in ZIP Code 95134 (San Jose, CA): 31.0% Live Alone](household-size-95134.md) — source: <https://www.aptologia.com/us/studies/household-size/95134>
+- [Household Size in ZIP Code 95206 (Stockton, CA): 14.2% Live Alone](household-size-95206.md) — source: <https://www.aptologia.com/us/studies/household-size/95206>
+- [Household Size in ZIP Code 95207 (Stockton, CA): 27.8% Live Alone](household-size-95207.md) — source: <https://www.aptologia.com/us/studies/household-size/95207>
+- [Household Size in ZIP Code 95209 (Stockton, CA): 18.0% Live Alone](household-size-95209.md) — source: <https://www.aptologia.com/us/studies/household-size/95209>
+- [Household Size in ZIP Code 95210 (Stockton, CA): 22.5% Live Alone](household-size-95210.md) — source: <https://www.aptologia.com/us/studies/household-size/95210>
+- [Household Size in ZIP Code 95237 (Lockeford, CA): 26.0% Live Alone](household-size-95237.md) — source: <https://www.aptologia.com/us/studies/household-size/95237>
+- [Household Size in ZIP Code 95240 (Lodi, CA): 22.8% Live Alone](household-size-95240.md) — source: <https://www.aptologia.com/us/studies/household-size/95240>
+- [Household Size in ZIP Code 95242 (Lodi, CA): 25.4% Live Alone](household-size-95242.md) — source: <https://www.aptologia.com/us/studies/household-size/95242>
+- [Household Size in ZIP Code 95307 (Ceres, CA): 16.7% Live Alone](household-size-95307.md) — source: <https://www.aptologia.com/us/studies/household-size/95307>
+- [Household Size in ZIP Code 95310 (Columbia, CA): 29.4% Live Alone](household-size-95310.md) — source: <https://www.aptologia.com/us/studies/household-size/95310>
+- [Household Size in ZIP Code 95311 (Coulterville, CA): 40.0% Live Alone](household-size-95311.md) — source: <https://www.aptologia.com/us/studies/household-size/95311>
+- [Household Size in ZIP Code 95329 (La Grange, CA): 22.1% Live Alone](household-size-95329.md) — source: <https://www.aptologia.com/us/studies/household-size/95329>
+- [Household Size in ZIP Code 95330 (Lathrop, CA): 11.0% Live Alone](household-size-95330.md) — source: <https://www.aptologia.com/us/studies/household-size/95330>
+- [Household Size in ZIP Code 95333 (Le Grand, CA): 21.1% Live Alone](household-size-95333.md) — source: <https://www.aptologia.com/us/studies/household-size/95333>
+- [Household Size in ZIP Code 95354 (Modesto, CA): 28.7% Live Alone](household-size-95354.md) — source: <https://www.aptologia.com/us/studies/household-size/95354>
+- [Household Size in ZIP Code 95355 (Modesto, CA): 23.0% Live Alone](household-size-95355.md) — source: <https://www.aptologia.com/us/studies/household-size/95355>
+- [Household Size in ZIP Code 95356 (Modesto, CA): 18.8% Live Alone](household-size-95356.md) — source: <https://www.aptologia.com/us/studies/household-size/95356>
+- [Household Size in ZIP Code 95370 (Sonora, CA): 32.8% Live Alone](household-size-95370.md) — source: <https://www.aptologia.com/us/studies/household-size/95370>
+- [Household Size in ZIP Code 95372 (Soulsbyville, CA): 13.8% Live Alone](household-size-95372.md) — source: <https://www.aptologia.com/us/studies/household-size/95372>
+- [Household Size in ZIP Code 95374 (Stevinson, CA): 16.1% Live Alone](household-size-95374.md) — source: <https://www.aptologia.com/us/studies/household-size/95374>
+- [Household Size in ZIP Code 95401 (Santa Rosa, CA): 27.1% Live Alone](household-size-95401.md) — source: <https://www.aptologia.com/us/studies/household-size/95401>
+- [Household Size in ZIP Code 95403 (Santa Rosa, CA): 27.8% Live Alone](household-size-95403.md) — source: <https://www.aptologia.com/us/studies/household-size/95403>
+- [Household Size in ZIP Code 95404 (Santa Rosa, CA): 31.2% Live Alone](household-size-95404.md) — source: <https://www.aptologia.com/us/studies/household-size/95404>
+- [Household Size in ZIP Code 95436 (Forestville, CA): 40.4% Live Alone](household-size-95436.md) — source: <https://www.aptologia.com/us/studies/household-size/95436>
+- [Household Size in ZIP Code 95437 (Fort Bragg, CA): 37.1% Live Alone](household-size-95437.md) — source: <https://www.aptologia.com/us/studies/household-size/95437>
+- [Household Size in ZIP Code 95441 (Geyserville, CA): 28.2% Live Alone](household-size-95441.md) — source: <https://www.aptologia.com/us/studies/household-size/95441>
+- [Household Size in ZIP Code 95457 (Lower Lake, CA): 35.7% Live Alone](household-size-95457.md) — source: <https://www.aptologia.com/us/studies/household-size/95457>
+- [Household Size in ZIP Code 95458 (Lucerne, CA): 36.5% Live Alone](household-size-95458.md) — source: <https://www.aptologia.com/us/studies/household-size/95458>
+- [Household Size in ZIP Code 95460 (Mendocino, CA): 44.3% Live Alone](household-size-95460.md) — source: <https://www.aptologia.com/us/studies/household-size/95460>
+- [Household Size in ZIP Code 95476 (Sonoma, CA): 31.4% Live Alone](household-size-95476.md) — source: <https://www.aptologia.com/us/studies/household-size/95476>
+- [Household Size in ZIP Code 95482 (Ukiah, CA): 33.0% Live Alone](household-size-95482.md) — source: <https://www.aptologia.com/us/studies/household-size/95482>
+- [Household Size in ZIP Code 95485 (Upper Lake, CA): 36.5% Live Alone](household-size-95485.md) — source: <https://www.aptologia.com/us/studies/household-size/95485>
+- [Household Size in ZIP Code 95528 (Carlotta, CA): 22.4% Live Alone](household-size-95528.md) — source: <https://www.aptologia.com/us/studies/household-size/95528>
+- [Household Size in ZIP Code 95531 (Crescent City, CA): 28.3% Live Alone](household-size-95531.md) — source: <https://www.aptologia.com/us/studies/household-size/95531>
+- [Household Size in ZIP Code 95536 (Ferndale, CA): 27.4% Live Alone](household-size-95536.md) — source: <https://www.aptologia.com/us/studies/household-size/95536>
+- [Household Size in ZIP Code 95589 (Whitethorn, CA): 47.7% Live Alone](household-size-95589.md) — source: <https://www.aptologia.com/us/studies/household-size/95589>
+- [Household Size in ZIP Code 95602 (Auburn, CA): 18.2% Live Alone](household-size-95602.md) — source: <https://www.aptologia.com/us/studies/household-size/95602>
+- [Household Size in ZIP Code 95603 (Auburn, CA): 31.8% Live Alone](household-size-95603.md) — source: <https://www.aptologia.com/us/studies/household-size/95603>
+- [Household Size in ZIP Code 95623 (El Dorado, CA): 16.6% Live Alone](household-size-95623.md) — source: <https://www.aptologia.com/us/studies/household-size/95623>
+- [Household Size in ZIP Code 95624 (Elk Grove, CA): 14.4% Live Alone](household-size-95624.md) — source: <https://www.aptologia.com/us/studies/household-size/95624>
+- [Household Size in ZIP Code 95626 (Elverta, CA): 17.6% Live Alone](household-size-95626.md) — source: <https://www.aptologia.com/us/studies/household-size/95626>
+- [Household Size in ZIP Code 95627 (Esparto, CA): 18.4% Live Alone](household-size-95627.md) — source: <https://www.aptologia.com/us/studies/household-size/95627>
+- [Household Size in ZIP Code 95630 (Folsom, CA): 23.6% Live Alone](household-size-95630.md) — source: <https://www.aptologia.com/us/studies/household-size/95630>
+- [Household Size in ZIP Code 95648 (Lincoln, CA): 23.2% Live Alone](household-size-95648.md) — source: <https://www.aptologia.com/us/studies/household-size/95648>
+- [Household Size in ZIP Code 95650 (Loomis, CA): 26.8% Live Alone](household-size-95650.md) — source: <https://www.aptologia.com/us/studies/household-size/95650>
+- [Household Size in ZIP Code 95655 (Mather, CA): 15.9% Live Alone](household-size-95655.md) — source: <https://www.aptologia.com/us/studies/household-size/95655>
+- [Household Size in ZIP Code 95669 (Plymouth, CA): 30.7% Live Alone](household-size-95669.md) — source: <https://www.aptologia.com/us/studies/household-size/95669>
+- [Household Size in ZIP Code 95670 (Rancho Cordova, CA): 25.8% Live Alone](household-size-95670.md) — source: <https://www.aptologia.com/us/studies/household-size/95670>
+- [Household Size in ZIP Code 95672 (Rescue, CA): 21.3% Live Alone](household-size-95672.md) — source: <https://www.aptologia.com/us/studies/household-size/95672>
+- [Household Size in ZIP Code 95687 (Vacaville, CA): 24.6% Live Alone](household-size-95687.md) — source: <https://www.aptologia.com/us/studies/household-size/95687>
+- [Household Size in ZIP Code 95690 (Walnut Grove, CA): 21.8% Live Alone](household-size-95690.md) — source: <https://www.aptologia.com/us/studies/household-size/95690>
+- [Household Size in ZIP Code 95691 (West Sacramento, CA): 25.1% Live Alone](household-size-95691.md) — source: <https://www.aptologia.com/us/studies/household-size/95691>
+- [Household Size in ZIP Code 95692 (Wheatland, CA): 19.7% Live Alone](household-size-95692.md) — source: <https://www.aptologia.com/us/studies/household-size/95692>
+- [Household Size in ZIP Code 95746 (Granite Bay, CA): 12.6% Live Alone](household-size-95746.md) — source: <https://www.aptologia.com/us/studies/household-size/95746>
+- [Household Size in ZIP Code 95757 (Elk Grove, CA): 12.9% Live Alone](household-size-95757.md) — source: <https://www.aptologia.com/us/studies/household-size/95757>
+- [Household Size in ZIP Code 95758 (Elk Grove, CA): 18.9% Live Alone](household-size-95758.md) — source: <https://www.aptologia.com/us/studies/household-size/95758>
+- [Household Size in ZIP Code 95819 (Sacramento, CA): 38.4% Live Alone](household-size-95819.md) — source: <https://www.aptologia.com/us/studies/household-size/95819>
+- [Household Size in ZIP Code 95820 (Sacramento, CA): 29.3% Live Alone](household-size-95820.md) — source: <https://www.aptologia.com/us/studies/household-size/95820>
+- [Household Size in ZIP Code 95821 (Sacramento, CA): 32.1% Live Alone](household-size-95821.md) — source: <https://www.aptologia.com/us/studies/household-size/95821>
+- [Household Size in ZIP Code 95823 (Sacramento, CA): 19.4% Live Alone](household-size-95823.md) — source: <https://www.aptologia.com/us/studies/household-size/95823>
+- [Household Size in ZIP Code 95833 (Sacramento, CA): 25.4% Live Alone](household-size-95833.md) — source: <https://www.aptologia.com/us/studies/household-size/95833>
+- [Household Size in ZIP Code 95834 (Sacramento, CA): 26.3% Live Alone](household-size-95834.md) — source: <https://www.aptologia.com/us/studies/household-size/95834>
+- [Household Size in ZIP Code 95835 (Sacramento, CA): 23.2% Live Alone](household-size-95835.md) — source: <https://www.aptologia.com/us/studies/household-size/95835>
+- [Household Size in ZIP Code 95918 (Browns Valley, CA): 29.2% Live Alone](household-size-95918.md) — source: <https://www.aptologia.com/us/studies/household-size/95918>
+- [Household Size in ZIP Code 95919 (Brownsville, CA): 32.4% Live Alone](household-size-95919.md) — source: <https://www.aptologia.com/us/studies/household-size/95919>
+- [Household Size in ZIP Code 95926 (Chico, CA): 28.4% Live Alone](household-size-95926.md) — source: <https://www.aptologia.com/us/studies/household-size/95926>
+- [Household Size in ZIP Code 95951 (Hamilton City, CA): 12.1% Live Alone](household-size-95951.md) — source: <https://www.aptologia.com/us/studies/household-size/95951>
+- [Household Size in ZIP Code 95953 (Live Oak, CA): 21.9% Live Alone](household-size-95953.md) — source: <https://www.aptologia.com/us/studies/household-size/95953>
+- [Household Size in ZIP Code 95954 (Magalia, CA): 26.8% Live Alone](household-size-95954.md) — source: <https://www.aptologia.com/us/studies/household-size/95954>
+- [Household Size in ZIP Code 95975 (Rough And Ready, CA): 45.1% Live Alone](household-size-95975.md) — source: <https://www.aptologia.com/us/studies/household-size/95975>
+- [Household Size in ZIP Code 95977 (Smartsville, CA): 26.9% Live Alone](household-size-95977.md) — source: <https://www.aptologia.com/us/studies/household-size/95977>
+- [Household Size in ZIP Code 95982 (Sutter, CA): 28.0% Live Alone](household-size-95982.md) — source: <https://www.aptologia.com/us/studies/household-size/95982>
+- [Household Size in ZIP Code 96019 (Shasta Lake, CA): 24.0% Live Alone](household-size-96019.md) — source: <https://www.aptologia.com/us/studies/household-size/96019>
+- [Household Size in ZIP Code 96020 (Chester, CA): 36.3% Live Alone](household-size-96020.md) — source: <https://www.aptologia.com/us/studies/household-size/96020>
+- [Household Size in ZIP Code 96021 (Corning, CA): 23.7% Live Alone](household-size-96021.md) — source: <https://www.aptologia.com/us/studies/household-size/96021>
+- [Household Size in ZIP Code 96056 (Mcarthur, CA): 25.1% Live Alone](household-size-96056.md) — source: <https://www.aptologia.com/us/studies/household-size/96056>
+- [Household Size in ZIP Code 96057 (Mccloud, CA): 39.8% Live Alone](household-size-96057.md) — source: <https://www.aptologia.com/us/studies/household-size/96057>
+- [Household Size in ZIP Code 96064 (Montague, CA): 25.1% Live Alone](household-size-96064.md) — source: <https://www.aptologia.com/us/studies/household-size/96064>
+- [Household Size in ZIP Code 96103 (Blairsden Graeagle, CA): 24.0% Live Alone](household-size-96103.md) — source: <https://www.aptologia.com/us/studies/household-size/96103>
+- [Household Size in ZIP Code 96109 (Doyle, CA): 37.5% Live Alone](household-size-96109.md) — source: <https://www.aptologia.com/us/studies/household-size/96109>
+- [Household Size in ZIP Code 96114 (Janesville, CA): 21.6% Live Alone](household-size-96114.md) — source: <https://www.aptologia.com/us/studies/household-size/96114>
+- [Household Size in ZIP Code 96150 (South Lake Tahoe, CA): 30.4% Live Alone](household-size-96150.md) — source: <https://www.aptologia.com/us/studies/household-size/96150>
+- [Household Size in ZIP Code 96161 (Truckee, CA): 23.8% Live Alone](household-size-96161.md) — source: <https://www.aptologia.com/us/studies/household-size/96161>
+- [Household Size in ZIP Code 96701 (Aiea, HI): 28.1% Live Alone](household-size-96701.md) — source: <https://www.aptologia.com/us/studies/household-size/96701>
+- [Household Size in ZIP Code 96706 (Ewa Beach, HI): 11.4% Live Alone](household-size-96706.md) — source: <https://www.aptologia.com/us/studies/household-size/96706>
+- [Household Size in ZIP Code 96707 (Kapolei, HI): 16.1% Live Alone](household-size-96707.md) — source: <https://www.aptologia.com/us/studies/household-size/96707>
+- [Household Size in ZIP Code 96708 (Haiku, HI): 19.8% Live Alone](household-size-96708.md) — source: <https://www.aptologia.com/us/studies/household-size/96708>
+- [Household Size in ZIP Code 96712 (Haleiwa, HI): 25.4% Live Alone](household-size-96712.md) — source: <https://www.aptologia.com/us/studies/household-size/96712>
+- [Household Size in ZIP Code 96713 (Hana, HI): 45.3% Live Alone](household-size-96713.md) — source: <https://www.aptologia.com/us/studies/household-size/96713>
+- [Household Size in ZIP Code 96716 (Hanapepe, HI): 13.8% Live Alone](household-size-96716.md) — source: <https://www.aptologia.com/us/studies/household-size/96716>
+- [Household Size in ZIP Code 96719 (Hawi, HI): 23.1% Live Alone](household-size-96719.md) — source: <https://www.aptologia.com/us/studies/household-size/96719>
+- [Household Size in ZIP Code 96720 (Hilo, HI): 28.1% Live Alone](household-size-96720.md) — source: <https://www.aptologia.com/us/studies/household-size/96720>
+- [Household Size in ZIP Code 96727 (Honokaa, HI): 15.0% Live Alone](household-size-96727.md) — source: <https://www.aptologia.com/us/studies/household-size/96727>
+- [Household Size in ZIP Code 96730 (Kaaawa, HI): 23.5% Live Alone](household-size-96730.md) — source: <https://www.aptologia.com/us/studies/household-size/96730>
+- [Household Size in ZIP Code 96731 (Kahuku, HI): 24.0% Live Alone](household-size-96731.md) — source: <https://www.aptologia.com/us/studies/household-size/96731>
+- [Household Size in ZIP Code 96732 (Kahului, HI): 24.7% Live Alone](household-size-96732.md) — source: <https://www.aptologia.com/us/studies/household-size/96732>
+- [Household Size in ZIP Code 96734 (Kailua, HI): 18.2% Live Alone](household-size-96734.md) — source: <https://www.aptologia.com/us/studies/household-size/96734>
+- [Household Size in ZIP Code 96737 (Ocean View, HI): 29.1% Live Alone](household-size-96737.md) — source: <https://www.aptologia.com/us/studies/household-size/96737>
+- [Household Size in ZIP Code 96741 (Kalaheo, HI): 30.2% Live Alone](household-size-96741.md) — source: <https://www.aptologia.com/us/studies/household-size/96741>
+- [Household Size in ZIP Code 96743 (Kamuela, HI): 27.1% Live Alone](household-size-96743.md) — source: <https://www.aptologia.com/us/studies/household-size/96743>
+- [Household Size in ZIP Code 96748 (Kaunakakai, HI): 24.9% Live Alone](household-size-96748.md) — source: <https://www.aptologia.com/us/studies/household-size/96748>
+- [Household Size in ZIP Code 96749 (Keaau, HI): 23.9% Live Alone](household-size-96749.md) — source: <https://www.aptologia.com/us/studies/household-size/96749>
+- [Household Size in ZIP Code 96750 (Kealakekua, HI): 25.4% Live Alone](household-size-96750.md) — source: <https://www.aptologia.com/us/studies/household-size/96750>
+- [Household Size in ZIP Code 96752 (Kekaha, HI): 12.0% Live Alone](household-size-96752.md) — source: <https://www.aptologia.com/us/studies/household-size/96752>
+- [Household Size in ZIP Code 96753 (Kihei, HI): 30.1% Live Alone](household-size-96753.md) — source: <https://www.aptologia.com/us/studies/household-size/96753>
+- [Household Size in ZIP Code 96754 (Kilauea, HI): 15.2% Live Alone](household-size-96754.md) — source: <https://www.aptologia.com/us/studies/household-size/96754>
+- [Household Size in ZIP Code 96755 (Kapaau, HI): 16.1% Live Alone](household-size-96755.md) — source: <https://www.aptologia.com/us/studies/household-size/96755>
+- [Household Size in ZIP Code 96760 (Kurtistown, HI): 25.3% Live Alone](household-size-96760.md) — source: <https://www.aptologia.com/us/studies/household-size/96760>
+- [Household Size in ZIP Code 96761 (Lahaina, HI): 20.5% Live Alone](household-size-96761.md) — source: <https://www.aptologia.com/us/studies/household-size/96761>
+- [Household Size in ZIP Code 96768 (Makawao, HI): 19.1% Live Alone](household-size-96768.md) — source: <https://www.aptologia.com/us/studies/household-size/96768>
+- [Household Size in ZIP Code 96771 (Mountain View, HI): 28.2% Live Alone](household-size-96771.md) — source: <https://www.aptologia.com/us/studies/household-size/96771>
+- [Household Size in ZIP Code 96772 (Naalehu, HI): 35.3% Live Alone](household-size-96772.md) — source: <https://www.aptologia.com/us/studies/household-size/96772>
+- [Household Size in ZIP Code 96776 (Paauilo, HI): 19.8% Live Alone](household-size-96776.md) — source: <https://www.aptologia.com/us/studies/household-size/96776>
+- [Household Size in ZIP Code 96778 (Pahoa, HI): 35.5% Live Alone](household-size-96778.md) — source: <https://www.aptologia.com/us/studies/household-size/96778>
+- [Household Size in ZIP Code 96779 (Paia, HI): 16.8% Live Alone](household-size-96779.md) — source: <https://www.aptologia.com/us/studies/household-size/96779>
+- [Household Size in ZIP Code 96782 (Pearl City, HI): 24.2% Live Alone](household-size-96782.md) — source: <https://www.aptologia.com/us/studies/household-size/96782>
+- [Household Size in ZIP Code 96783 (Pepeekeo, HI): 16.7% Live Alone](household-size-96783.md) — source: <https://www.aptologia.com/us/studies/household-size/96783>
+- [Household Size in ZIP Code 96789 (Mililani, HI): 17.8% Live Alone](household-size-96789.md) — source: <https://www.aptologia.com/us/studies/household-size/96789>
+- [Household Size in ZIP Code 96790 (Kula, HI): 19.6% Live Alone](household-size-96790.md) — source: <https://www.aptologia.com/us/studies/household-size/96790>
+- [Household Size in ZIP Code 96791 (Waialua, HI): 27.0% Live Alone](household-size-96791.md) — source: <https://www.aptologia.com/us/studies/household-size/96791>
+- [Household Size in ZIP Code 96792 (Waianae, HI): 19.2% Live Alone](household-size-96792.md) — source: <https://www.aptologia.com/us/studies/household-size/96792>
+- [Household Size in ZIP Code 96793 (Wailuku, HI): 23.0% Live Alone](household-size-96793.md) — source: <https://www.aptologia.com/us/studies/household-size/96793>
+- [Household Size in ZIP Code 96795 (Waimanalo, HI): 15.3% Live Alone](household-size-96795.md) — source: <https://www.aptologia.com/us/studies/household-size/96795>
+- [Household Size in ZIP Code 96813 (Honolulu, HI): 40.0% Live Alone](household-size-96813.md) — source: <https://www.aptologia.com/us/studies/household-size/96813>
+- [Household Size in ZIP Code 96814 (Honolulu, HI): 41.7% Live Alone](household-size-96814.md) — source: <https://www.aptologia.com/us/studies/household-size/96814>
+- [Household Size in ZIP Code 96817 (Honolulu, HI): 32.0% Live Alone](household-size-96817.md) — source: <https://www.aptologia.com/us/studies/household-size/96817>
+- [Household Size in ZIP Code 96818 (Honolulu, HI): 20.9% Live Alone](household-size-96818.md) — source: <https://www.aptologia.com/us/studies/household-size/96818>
+- [Household Size in ZIP Code 96819 (Honolulu, HI): 18.0% Live Alone](household-size-96819.md) — source: <https://www.aptologia.com/us/studies/household-size/96819>
+- [Household Size in ZIP Code 96821 (Honolulu, HI): 14.5% Live Alone](household-size-96821.md) — source: <https://www.aptologia.com/us/studies/household-size/96821>
+- [Household Size in ZIP Code 96822 (Honolulu, HI): 38.2% Live Alone](household-size-96822.md) — source: <https://www.aptologia.com/us/studies/household-size/96822>
+- [Household Size in ZIP Code 96825 (Honolulu, HI): 16.9% Live Alone](household-size-96825.md) — source: <https://www.aptologia.com/us/studies/household-size/96825>
+- [Household Size in ZIP Code 96826 (Honolulu, HI): 48.3% Live Alone](household-size-96826.md) — source: <https://www.aptologia.com/us/studies/household-size/96826>
+- [Household Size in ZIP Code 97002 (Aurora, OR): 18.0% Live Alone](household-size-97002.md) — source: <https://www.aptologia.com/us/studies/household-size/97002>
+- [Household Size in ZIP Code 97005 (Beaverton, OR): 30.9% Live Alone](household-size-97005.md) — source: <https://www.aptologia.com/us/studies/household-size/97005>
+- [Household Size in ZIP Code 97006 (Beaverton, OR): 25.3% Live Alone](household-size-97006.md) — source: <https://www.aptologia.com/us/studies/household-size/97006>
+- [Household Size in ZIP Code 97015 (Clackamas, OR): 25.9% Live Alone](household-size-97015.md) — source: <https://www.aptologia.com/us/studies/household-size/97015>
+- [Household Size in ZIP Code 97023 (Estacada, OR): 22.5% Live Alone](household-size-97023.md) — source: <https://www.aptologia.com/us/studies/household-size/97023>
+- [Household Size in ZIP Code 97024 (Fairview, OR): 29.1% Live Alone](household-size-97024.md) — source: <https://www.aptologia.com/us/studies/household-size/97024>
+- [Household Size in ZIP Code 97026 (Gervais, OR): 12.0% Live Alone](household-size-97026.md) — source: <https://www.aptologia.com/us/studies/household-size/97026>
+- [Household Size in ZIP Code 97030 (Gresham, OR): 32.2% Live Alone](household-size-97030.md) — source: <https://www.aptologia.com/us/studies/household-size/97030>
+- [Household Size in ZIP Code 97035 (Lake Oswego, OR): 27.4% Live Alone](household-size-97035.md) — source: <https://www.aptologia.com/us/studies/household-size/97035>
+- [Household Size in ZIP Code 97045 (Oregon City, OR): 20.9% Live Alone](household-size-97045.md) — source: <https://www.aptologia.com/us/studies/household-size/97045>
+- [Household Size in ZIP Code 97049 (Rhododendron, OR): 49.8% Live Alone](household-size-97049.md) — source: <https://www.aptologia.com/us/studies/household-size/97049>
+- [Household Size in ZIP Code 97051 (Saint Helens, OR): 22.0% Live Alone](household-size-97051.md) — source: <https://www.aptologia.com/us/studies/household-size/97051>
+- [Household Size in ZIP Code 97053 (Warren, OR): 22.1% Live Alone](household-size-97053.md) — source: <https://www.aptologia.com/us/studies/household-size/97053>
+- [Household Size in ZIP Code 97060 (Troutdale, OR): 23.9% Live Alone](household-size-97060.md) — source: <https://www.aptologia.com/us/studies/household-size/97060>
+- [Household Size in ZIP Code 97062 (Tualatin, OR): 22.5% Live Alone](household-size-97062.md) — source: <https://www.aptologia.com/us/studies/household-size/97062>
+- [Household Size in ZIP Code 97070 (Wilsonville, OR): 28.7% Live Alone](household-size-97070.md) — source: <https://www.aptologia.com/us/studies/household-size/97070>
+- [Household Size in ZIP Code 97071 (Woodburn, OR): 24.3% Live Alone](household-size-97071.md) — source: <https://www.aptologia.com/us/studies/household-size/97071>
+- [Household Size in ZIP Code 97086 (Happy Valley, OR): 20.4% Live Alone](household-size-97086.md) — source: <https://www.aptologia.com/us/studies/household-size/97086>
+- [Household Size in ZIP Code 97103 (Astoria, OR): 31.5% Live Alone](household-size-97103.md) — source: <https://www.aptologia.com/us/studies/household-size/97103>
+- [Household Size in ZIP Code 97106 (Banks, OR): 24.9% Live Alone](household-size-97106.md) — source: <https://www.aptologia.com/us/studies/household-size/97106>
+- [Household Size in ZIP Code 97107 (Bay City, OR): 19.9% Live Alone](household-size-97107.md) — source: <https://www.aptologia.com/us/studies/household-size/97107>
+- [Household Size in ZIP Code 97116 (Forest Grove, OR): 23.1% Live Alone](household-size-97116.md) — source: <https://www.aptologia.com/us/studies/household-size/97116>
+- [Household Size in ZIP Code 97123 (Hillsboro, OR): 19.3% Live Alone](household-size-97123.md) — source: <https://www.aptologia.com/us/studies/household-size/97123>
+- [Household Size in ZIP Code 97124 (Hillsboro, OR): 22.3% Live Alone](household-size-97124.md) — source: <https://www.aptologia.com/us/studies/household-size/97124>
+- [Household Size in ZIP Code 97128 (Mcminnville, OR): 27.1% Live Alone](household-size-97128.md) — source: <https://www.aptologia.com/us/studies/household-size/97128>
+- [Household Size in ZIP Code 97131 (Nehalem, OR): 32.0% Live Alone](household-size-97131.md) — source: <https://www.aptologia.com/us/studies/household-size/97131>
+- [Household Size in ZIP Code 97132 (Newberg, OR): 21.5% Live Alone](household-size-97132.md) — source: <https://www.aptologia.com/us/studies/household-size/97132>
+- [Household Size in ZIP Code 97133 (North Plains, OR): 26.0% Live Alone](household-size-97133.md) — source: <https://www.aptologia.com/us/studies/household-size/97133>
+- [Household Size in ZIP Code 97135 (Pacific City, OR): 24.1% Live Alone](household-size-97135.md) — source: <https://www.aptologia.com/us/studies/household-size/97135>
+- [Household Size in ZIP Code 97203 (Portland, OR): 37.3% Live Alone](household-size-97203.md) — source: <https://www.aptologia.com/us/studies/household-size/97203>
+- [Household Size in ZIP Code 97206 (Portland, OR): 28.2% Live Alone](household-size-97206.md) — source: <https://www.aptologia.com/us/studies/household-size/97206>
+- [Household Size in ZIP Code 97212 (Portland, OR): 25.8% Live Alone](household-size-97212.md) — source: <https://www.aptologia.com/us/studies/household-size/97212>
+- [Household Size in ZIP Code 97213 (Portland, OR): 32.6% Live Alone](household-size-97213.md) — source: <https://www.aptologia.com/us/studies/household-size/97213>
+- [Household Size in ZIP Code 97214 (Portland, OR): 48.5% Live Alone](household-size-97214.md) — source: <https://www.aptologia.com/us/studies/household-size/97214>
+- [Household Size in ZIP Code 97216 (Portland, OR): 36.7% Live Alone](household-size-97216.md) — source: <https://www.aptologia.com/us/studies/household-size/97216>
+- [Household Size in ZIP Code 97217 (Portland, OR): 36.2% Live Alone](household-size-97217.md) — source: <https://www.aptologia.com/us/studies/household-size/97217>
+- [Household Size in ZIP Code 97218 (Portland, OR): 32.0% Live Alone](household-size-97218.md) — source: <https://www.aptologia.com/us/studies/household-size/97218>
+- [Household Size in ZIP Code 97219 (Portland, OR): 30.5% Live Alone](household-size-97219.md) — source: <https://www.aptologia.com/us/studies/household-size/97219>
+- [Household Size in ZIP Code 97220 (Portland, OR): 33.0% Live Alone](household-size-97220.md) — source: <https://www.aptologia.com/us/studies/household-size/97220>
+- [Household Size in ZIP Code 97221 (Portland, OR): 20.2% Live Alone](household-size-97221.md) — source: <https://www.aptologia.com/us/studies/household-size/97221>
+- [Household Size in ZIP Code 97222 (Portland, OR): 31.8% Live Alone](household-size-97222.md) — source: <https://www.aptologia.com/us/studies/household-size/97222>
+- [Household Size in ZIP Code 97224 (Portland, OR): 30.9% Live Alone](household-size-97224.md) — source: <https://www.aptologia.com/us/studies/household-size/97224>
+- [Household Size in ZIP Code 97225 (Portland, OR): 33.3% Live Alone](household-size-97225.md) — source: <https://www.aptologia.com/us/studies/household-size/97225>
+- [Household Size in ZIP Code 97236 (Portland, OR): 25.5% Live Alone](household-size-97236.md) — source: <https://www.aptologia.com/us/studies/household-size/97236>
+- [Household Size in ZIP Code 97266 (Portland, OR): 26.2% Live Alone](household-size-97266.md) — source: <https://www.aptologia.com/us/studies/household-size/97266>
+- [Household Size in ZIP Code 97267 (Portland, OR): 27.2% Live Alone](household-size-97267.md) — source: <https://www.aptologia.com/us/studies/household-size/97267>
+- [Household Size in ZIP Code 97301 (Salem, OR): 30.6% Live Alone](household-size-97301.md) — source: <https://www.aptologia.com/us/studies/household-size/97301>
+- [Household Size in ZIP Code 97302 (Salem, OR): 31.7% Live Alone](household-size-97302.md) — source: <https://www.aptologia.com/us/studies/household-size/97302>
+- [Household Size in ZIP Code 97303 (Salem, OR): 24.4% Live Alone](household-size-97303.md) — source: <https://www.aptologia.com/us/studies/household-size/97303>
+- [Household Size in ZIP Code 97305 (Salem, OR): 22.1% Live Alone](household-size-97305.md) — source: <https://www.aptologia.com/us/studies/household-size/97305>
+- [Household Size in ZIP Code 97306 (Salem, OR): 29.4% Live Alone](household-size-97306.md) — source: <https://www.aptologia.com/us/studies/household-size/97306>
+- [Household Size in ZIP Code 97322 (Albany, OR): 29.2% Live Alone](household-size-97322.md) — source: <https://www.aptologia.com/us/studies/household-size/97322>
+- [Household Size in ZIP Code 97330 (Corvallis, OR): 33.1% Live Alone](household-size-97330.md) — source: <https://www.aptologia.com/us/studies/household-size/97330>
+- [Household Size in ZIP Code 97333 (Corvallis, OR): 33.1% Live Alone](household-size-97333.md) — source: <https://www.aptologia.com/us/studies/household-size/97333>
+- [Household Size in ZIP Code 97338 (Dallas, OR): 24.6% Live Alone](household-size-97338.md) — source: <https://www.aptologia.com/us/studies/household-size/97338>
+- [Household Size in ZIP Code 97347 (Grand Ronde, OR): 19.1% Live Alone](household-size-97347.md) — source: <https://www.aptologia.com/us/studies/household-size/97347>
+- [Household Size in ZIP Code 97348 (Halsey, OR): 14.5% Live Alone](household-size-97348.md) — source: <https://www.aptologia.com/us/studies/household-size/97348>
+- [Household Size in ZIP Code 97351 (Independence, OR): 19.3% Live Alone](household-size-97351.md) — source: <https://www.aptologia.com/us/studies/household-size/97351>
+- [Household Size in ZIP Code 97355 (Lebanon, OR): 24.8% Live Alone](household-size-97355.md) — source: <https://www.aptologia.com/us/studies/household-size/97355>
+- [Household Size in ZIP Code 97370 (Philomath, OR): 29.5% Live Alone](household-size-97370.md) — source: <https://www.aptologia.com/us/studies/household-size/97370>
+- [Household Size in ZIP Code 97374 (Scio, OR): 20.4% Live Alone](household-size-97374.md) — source: <https://www.aptologia.com/us/studies/household-size/97374>
+- [Household Size in ZIP Code 97376 (Seal Rock, OR): 37.5% Live Alone](household-size-97376.md) — source: <https://www.aptologia.com/us/studies/household-size/97376>
+- [Household Size in ZIP Code 97392 (Turner, OR): 15.9% Live Alone](household-size-97392.md) — source: <https://www.aptologia.com/us/studies/household-size/97392>
+- [Household Size in ZIP Code 97394 (Waldport, OR): 35.2% Live Alone](household-size-97394.md) — source: <https://www.aptologia.com/us/studies/household-size/97394>
+- [Household Size in ZIP Code 97396 (Willamina, OR): 31.4% Live Alone](household-size-97396.md) — source: <https://www.aptologia.com/us/studies/household-size/97396>
+- [Household Size in ZIP Code 97401 (Eugene, OR): 41.7% Live Alone](household-size-97401.md) — source: <https://www.aptologia.com/us/studies/household-size/97401>
+- [Household Size in ZIP Code 97405 (Eugene, OR): 26.9% Live Alone](household-size-97405.md) — source: <https://www.aptologia.com/us/studies/household-size/97405>
+- [Household Size in ZIP Code 97420 (Coos Bay, OR): 33.6% Live Alone](household-size-97420.md) — source: <https://www.aptologia.com/us/studies/household-size/97420>
+- [Household Size in ZIP Code 97435 (Drain, OR): 22.3% Live Alone](household-size-97435.md) — source: <https://www.aptologia.com/us/studies/household-size/97435>
+- [Household Size in ZIP Code 97437 (Elmira, OR): 22.0% Live Alone](household-size-97437.md) — source: <https://www.aptologia.com/us/studies/household-size/97437>
+- [Household Size in ZIP Code 97439 (Florence, OR): 33.2% Live Alone](household-size-97439.md) — source: <https://www.aptologia.com/us/studies/household-size/97439>
+- [Household Size in ZIP Code 97457 (Myrtle Creek, OR): 28.4% Live Alone](household-size-97457.md) — source: <https://www.aptologia.com/us/studies/household-size/97457>
+- [Household Size in ZIP Code 97458 (Myrtle Point, OR): 28.9% Live Alone](household-size-97458.md) — source: <https://www.aptologia.com/us/studies/household-size/97458>
+- [Household Size in ZIP Code 97459 (North Bend, OR): 23.7% Live Alone](household-size-97459.md) — source: <https://www.aptologia.com/us/studies/household-size/97459>
+- [Household Size in ZIP Code 97478 (Springfield, OR): 19.9% Live Alone](household-size-97478.md) — source: <https://www.aptologia.com/us/studies/household-size/97478>
+- [Household Size in ZIP Code 97496 (Winston, OR): 27.2% Live Alone](household-size-97496.md) — source: <https://www.aptologia.com/us/studies/household-size/97496>
+- [Household Size in ZIP Code 97497 (Wolf Creek, OR): 42.0% Live Alone](household-size-97497.md) — source: <https://www.aptologia.com/us/studies/household-size/97497>
+- [Household Size in ZIP Code 97498 (Yachats, OR): 42.7% Live Alone](household-size-97498.md) — source: <https://www.aptologia.com/us/studies/household-size/97498>
+- [Household Size in ZIP Code 97501 (Medford, OR): 31.7% Live Alone](household-size-97501.md) — source: <https://www.aptologia.com/us/studies/household-size/97501>
+- [Household Size in ZIP Code 97502 (Central Point, OR): 24.1% Live Alone](household-size-97502.md) — source: <https://www.aptologia.com/us/studies/household-size/97502>
+- [Household Size in ZIP Code 97504 (Medford, OR): 28.4% Live Alone](household-size-97504.md) — source: <https://www.aptologia.com/us/studies/household-size/97504>
+- [Household Size in ZIP Code 97520 (Ashland, OR): 38.9% Live Alone](household-size-97520.md) — source: <https://www.aptologia.com/us/studies/household-size/97520>
+- [Household Size in ZIP Code 97526 (Grants Pass, OR): 27.4% Live Alone](household-size-97526.md) — source: <https://www.aptologia.com/us/studies/household-size/97526>
+- [Household Size in ZIP Code 97527 (Grants Pass, OR): 25.5% Live Alone](household-size-97527.md) — source: <https://www.aptologia.com/us/studies/household-size/97527>
+- [Household Size in ZIP Code 97537 (Rogue River, OR): 24.7% Live Alone](household-size-97537.md) — source: <https://www.aptologia.com/us/studies/household-size/97537>
+- [Household Size in ZIP Code 97538 (Selma, OR): 33.0% Live Alone](household-size-97538.md) — source: <https://www.aptologia.com/us/studies/household-size/97538>
+- [Household Size in ZIP Code 97539 (Shady Cove, OR): 32.7% Live Alone](household-size-97539.md) — source: <https://www.aptologia.com/us/studies/household-size/97539>
+- [Household Size in ZIP Code 97603 (Klamath Falls, OR): 25.8% Live Alone](household-size-97603.md) — source: <https://www.aptologia.com/us/studies/household-size/97603>
+- [Household Size in ZIP Code 97701 (Bend, OR): 29.4% Live Alone](household-size-97701.md) — source: <https://www.aptologia.com/us/studies/household-size/97701>
+- [Household Size in ZIP Code 97720 (Burns, OR): 42.0% Live Alone](household-size-97720.md) — source: <https://www.aptologia.com/us/studies/household-size/97720>
+- [Household Size in ZIP Code 97734 (Culver, OR): 24.2% Live Alone](household-size-97734.md) — source: <https://www.aptologia.com/us/studies/household-size/97734>
+- [Household Size in ZIP Code 97738 (Hines, OR): 26.3% Live Alone](household-size-97738.md) — source: <https://www.aptologia.com/us/studies/household-size/97738>
+- [Household Size in ZIP Code 97756 (Redmond, OR): 22.1% Live Alone](household-size-97756.md) — source: <https://www.aptologia.com/us/studies/household-size/97756>
+- [Household Size in ZIP Code 97818 (Boardman, OR): 13.5% Live Alone](household-size-97818.md) — source: <https://www.aptologia.com/us/studies/household-size/97818>
+- [Household Size in ZIP Code 97820 (Canyon City, OR): 18.4% Live Alone](household-size-97820.md) — source: <https://www.aptologia.com/us/studies/household-size/97820>
+- [Household Size in ZIP Code 97823 (Condon, OR): 45.1% Live Alone](household-size-97823.md) — source: <https://www.aptologia.com/us/studies/household-size/97823>
+- [Household Size in ZIP Code 97838 (Hermiston, OR): 19.7% Live Alone](household-size-97838.md) — source: <https://www.aptologia.com/us/studies/household-size/97838>
+- [Household Size in ZIP Code 97862 (Milton Freewater, OR): 25.4% Live Alone](household-size-97862.md) — source: <https://www.aptologia.com/us/studies/household-size/97862>
+- [Household Size in ZIP Code 97868 (Pilot Rock, OR): 22.5% Live Alone](household-size-97868.md) — source: <https://www.aptologia.com/us/studies/household-size/97868>
+- [Household Size in ZIP Code 97875 (Stanfield, OR): 26.1% Live Alone](household-size-97875.md) — source: <https://www.aptologia.com/us/studies/household-size/97875>
+- [Household Size in ZIP Code 98001 (Auburn, WA): 19.0% Live Alone](household-size-98001.md) — source: <https://www.aptologia.com/us/studies/household-size/98001>
+- [Household Size in ZIP Code 98002 (Auburn, WA): 29.7% Live Alone](household-size-98002.md) — source: <https://www.aptologia.com/us/studies/household-size/98002>
+- [Household Size in ZIP Code 98003 (Federal Way, WA): 31.4% Live Alone](household-size-98003.md) — source: <https://www.aptologia.com/us/studies/household-size/98003>
+- [Household Size in ZIP Code 98004 (Bellevue, WA): 39.7% Live Alone](household-size-98004.md) — source: <https://www.aptologia.com/us/studies/household-size/98004>
+- [Household Size in ZIP Code 98010 (Black Diamond, WA): 16.7% Live Alone](household-size-98010.md) — source: <https://www.aptologia.com/us/studies/household-size/98010>
+- [Household Size in ZIP Code 98011 (Bothell, WA): 29.0% Live Alone](household-size-98011.md) — source: <https://www.aptologia.com/us/studies/household-size/98011>
+- [Household Size in ZIP Code 98012 (Bothell, WA): 18.8% Live Alone](household-size-98012.md) — source: <https://www.aptologia.com/us/studies/household-size/98012>
+- [Household Size in ZIP Code 98014 (Carnation, WA): 14.8% Live Alone](household-size-98014.md) — source: <https://www.aptologia.com/us/studies/household-size/98014>
+- [Household Size in ZIP Code 98021 (Bothell, WA): 16.7% Live Alone](household-size-98021.md) — source: <https://www.aptologia.com/us/studies/household-size/98021>
+- [Household Size in ZIP Code 98030 (Kent, WA): 23.6% Live Alone](household-size-98030.md) — source: <https://www.aptologia.com/us/studies/household-size/98030>
+- [Household Size in ZIP Code 98031 (Kent, WA): 21.7% Live Alone](household-size-98031.md) — source: <https://www.aptologia.com/us/studies/household-size/98031>
+- [Household Size in ZIP Code 98032 (Kent, WA): 31.5% Live Alone](household-size-98032.md) — source: <https://www.aptologia.com/us/studies/household-size/98032>
+- [Household Size in ZIP Code 98033 (Kirkland, WA): 30.9% Live Alone](household-size-98033.md) — source: <https://www.aptologia.com/us/studies/household-size/98033>
+- [Household Size in ZIP Code 98034 (Kirkland, WA): 26.4% Live Alone](household-size-98034.md) — source: <https://www.aptologia.com/us/studies/household-size/98034>
+- [Household Size in ZIP Code 98036 (Lynnwood, WA): 26.9% Live Alone](household-size-98036.md) — source: <https://www.aptologia.com/us/studies/household-size/98036>
+- [Household Size in ZIP Code 98040 (Mercer Island, WA): 24.0% Live Alone](household-size-98040.md) — source: <https://www.aptologia.com/us/studies/household-size/98040>
+- [Household Size in ZIP Code 98043 (Mountlake Terrace, WA): 30.3% Live Alone](household-size-98043.md) — source: <https://www.aptologia.com/us/studies/household-size/98043>
+- [Household Size in ZIP Code 98045 (North Bend, WA): 14.1% Live Alone](household-size-98045.md) — source: <https://www.aptologia.com/us/studies/household-size/98045>
+- [Household Size in ZIP Code 98052 (Redmond, WA): 30.5% Live Alone](household-size-98052.md) — source: <https://www.aptologia.com/us/studies/household-size/98052>
+- [Household Size in ZIP Code 98056 (Renton, WA): 27.2% Live Alone](household-size-98056.md) — source: <https://www.aptologia.com/us/studies/household-size/98056>
+- [Household Size in ZIP Code 98075 (Sammamish, WA): 5.6% Live Alone](household-size-98075.md) — source: <https://www.aptologia.com/us/studies/household-size/98075>
+- [Household Size in ZIP Code 98077 (Woodinville, WA): 8.9% Live Alone](household-size-98077.md) — source: <https://www.aptologia.com/us/studies/household-size/98077>
+- [Household Size in ZIP Code 98087 (Lynnwood, WA): 27.1% Live Alone](household-size-98087.md) — source: <https://www.aptologia.com/us/studies/household-size/98087>
+- [Household Size in ZIP Code 98092 (Auburn, WA): 16.3% Live Alone](household-size-98092.md) — source: <https://www.aptologia.com/us/studies/household-size/98092>
+- [Household Size in ZIP Code 98101 (Seattle, WA): 65.0% Live Alone](household-size-98101.md) — source: <https://www.aptologia.com/us/studies/household-size/98101>
+- [Household Size in ZIP Code 98103 (Seattle, WA): 43.3% Live Alone](household-size-98103.md) — source: <https://www.aptologia.com/us/studies/household-size/98103>
+- [Household Size in ZIP Code 98105 (Seattle, WA): 44.6% Live Alone](household-size-98105.md) — source: <https://www.aptologia.com/us/studies/household-size/98105>
+- [Household Size in ZIP Code 98109 (Seattle, WA): 58.9% Live Alone](household-size-98109.md) — source: <https://www.aptologia.com/us/studies/household-size/98109>
+- [Household Size in ZIP Code 98115 (Seattle, WA): 31.4% Live Alone](household-size-98115.md) — source: <https://www.aptologia.com/us/studies/household-size/98115>
+- [Household Size in ZIP Code 98117 (Seattle, WA): 25.7% Live Alone](household-size-98117.md) — source: <https://www.aptologia.com/us/studies/household-size/98117>
+- [Household Size in ZIP Code 98121 (Seattle, WA): 60.5% Live Alone](household-size-98121.md) — source: <https://www.aptologia.com/us/studies/household-size/98121>
+- [Household Size in ZIP Code 98122 (Seattle, WA): 52.6% Live Alone](household-size-98122.md) — source: <https://www.aptologia.com/us/studies/household-size/98122>
+- [Household Size in ZIP Code 98125 (Seattle, WA): 38.6% Live Alone](household-size-98125.md) — source: <https://www.aptologia.com/us/studies/household-size/98125>
+- [Household Size in ZIP Code 98126 (Seattle, WA): 38.4% Live Alone](household-size-98126.md) — source: <https://www.aptologia.com/us/studies/household-size/98126>
+- [Household Size in ZIP Code 98136 (Seattle, WA): 32.4% Live Alone](household-size-98136.md) — source: <https://www.aptologia.com/us/studies/household-size/98136>
+- [Household Size in ZIP Code 98168 (Seattle, WA): 25.5% Live Alone](household-size-98168.md) — source: <https://www.aptologia.com/us/studies/household-size/98168>
+- [Household Size in ZIP Code 98198 (Seattle, WA): 27.1% Live Alone](household-size-98198.md) — source: <https://www.aptologia.com/us/studies/household-size/98198>
+- [Household Size in ZIP Code 98203 (Everett, WA): 28.5% Live Alone](household-size-98203.md) — source: <https://www.aptologia.com/us/studies/household-size/98203>
+- [Household Size in ZIP Code 98204 (Everett, WA): 32.8% Live Alone](household-size-98204.md) — source: <https://www.aptologia.com/us/studies/household-size/98204>
+- [Household Size in ZIP Code 98208 (Everett, WA): 17.9% Live Alone](household-size-98208.md) — source: <https://www.aptologia.com/us/studies/household-size/98208>
+- [Household Size in ZIP Code 98223 (Arlington, WA): 23.9% Live Alone](household-size-98223.md) — source: <https://www.aptologia.com/us/studies/household-size/98223>
+- [Household Size in ZIP Code 98226 (Bellingham, WA): 26.3% Live Alone](household-size-98226.md) — source: <https://www.aptologia.com/us/studies/household-size/98226>
+- [Household Size in ZIP Code 98229 (Bellingham, WA): 24.6% Live Alone](household-size-98229.md) — source: <https://www.aptologia.com/us/studies/household-size/98229>
+- [Household Size in ZIP Code 98230 (Blaine, WA): 30.8% Live Alone](household-size-98230.md) — source: <https://www.aptologia.com/us/studies/household-size/98230>
+- [Household Size in ZIP Code 98232 (Bow, WA): 13.3% Live Alone](household-size-98232.md) — source: <https://www.aptologia.com/us/studies/household-size/98232>
+- [Household Size in ZIP Code 98248 (Ferndale, WA): 20.1% Live Alone](household-size-98248.md) — source: <https://www.aptologia.com/us/studies/household-size/98248>
+- [Household Size in ZIP Code 98249 (Freeland, WA): 35.0% Live Alone](household-size-98249.md) — source: <https://www.aptologia.com/us/studies/household-size/98249>
+- [Household Size in ZIP Code 98250 (Friday Harbor, WA): 30.2% Live Alone](household-size-98250.md) — source: <https://www.aptologia.com/us/studies/household-size/98250>
+- [Household Size in ZIP Code 98258 (Lake Stevens, WA): 17.8% Live Alone](household-size-98258.md) — source: <https://www.aptologia.com/us/studies/household-size/98258>
+- [Household Size in ZIP Code 98272 (Monroe, WA): 15.8% Live Alone](household-size-98272.md) — source: <https://www.aptologia.com/us/studies/household-size/98272>
+- [Household Size in ZIP Code 98273 (Mount Vernon, WA): 29.0% Live Alone](household-size-98273.md) — source: <https://www.aptologia.com/us/studies/household-size/98273>
+- [Household Size in ZIP Code 98274 (Mount Vernon, WA): 20.8% Live Alone](household-size-98274.md) — source: <https://www.aptologia.com/us/studies/household-size/98274>
+- [Household Size in ZIP Code 98290 (Snohomish, WA): 19.7% Live Alone](household-size-98290.md) — source: <https://www.aptologia.com/us/studies/household-size/98290>
+- [Household Size in ZIP Code 98303 (Anderson Island, WA): 31.4% Live Alone](household-size-98303.md) — source: <https://www.aptologia.com/us/studies/household-size/98303>
+- [Household Size in ZIP Code 98310 (Bremerton, WA): 28.2% Live Alone](household-size-98310.md) — source: <https://www.aptologia.com/us/studies/household-size/98310>
+- [Household Size in ZIP Code 98311 (Bremerton, WA): 20.2% Live Alone](household-size-98311.md) — source: <https://www.aptologia.com/us/studies/household-size/98311>
+- [Household Size in ZIP Code 98312 (Bremerton, WA): 28.1% Live Alone](household-size-98312.md) — source: <https://www.aptologia.com/us/studies/household-size/98312>
+- [Household Size in ZIP Code 98333 (Fox Island, WA): 14.1% Live Alone](household-size-98333.md) — source: <https://www.aptologia.com/us/studies/household-size/98333>
+- [Household Size in ZIP Code 98335 (Gig Harbor, WA): 22.3% Live Alone](household-size-98335.md) — source: <https://www.aptologia.com/us/studies/household-size/98335>
+- [Household Size in ZIP Code 98337 (Bremerton, WA): 48.7% Live Alone](household-size-98337.md) — source: <https://www.aptologia.com/us/studies/household-size/98337>
+- [Household Size in ZIP Code 98358 (Nordland, WA): 21.2% Live Alone](household-size-98358.md) — source: <https://www.aptologia.com/us/studies/household-size/98358>
+- [Household Size in ZIP Code 98359 (Olalla, WA): 21.3% Live Alone](household-size-98359.md) — source: <https://www.aptologia.com/us/studies/household-size/98359>
+- [Household Size in ZIP Code 98360 (Orting, WA): 18.2% Live Alone](household-size-98360.md) — source: <https://www.aptologia.com/us/studies/household-size/98360>
+- [Household Size in ZIP Code 98366 (Port Orchard, WA): 23.2% Live Alone](household-size-98366.md) — source: <https://www.aptologia.com/us/studies/household-size/98366>
+- [Household Size in ZIP Code 98374 (Puyallup, WA): 19.1% Live Alone](household-size-98374.md) — source: <https://www.aptologia.com/us/studies/household-size/98374>
+- [Household Size in ZIP Code 98375 (Puyallup, WA): 14.6% Live Alone](household-size-98375.md) — source: <https://www.aptologia.com/us/studies/household-size/98375>
+- [Household Size in ZIP Code 98376 (Quilcene, WA): 37.9% Live Alone](household-size-98376.md) — source: <https://www.aptologia.com/us/studies/household-size/98376>
+- [Household Size in ZIP Code 98377 (Randle, WA): 25.9% Live Alone](household-size-98377.md) — source: <https://www.aptologia.com/us/studies/household-size/98377>
+- [Household Size in ZIP Code 98387 (Spanaway, WA): 18.0% Live Alone](household-size-98387.md) — source: <https://www.aptologia.com/us/studies/household-size/98387>
+- [Household Size in ZIP Code 98391 (Bonney Lake, WA): 16.5% Live Alone](household-size-98391.md) — source: <https://www.aptologia.com/us/studies/household-size/98391>
+- [Household Size in ZIP Code 98406 (Tacoma, WA): 32.8% Live Alone](household-size-98406.md) — source: <https://www.aptologia.com/us/studies/household-size/98406>
+- [Household Size in ZIP Code 98407 (Tacoma, WA): 34.7% Live Alone](household-size-98407.md) — source: <https://www.aptologia.com/us/studies/household-size/98407>
+- [Household Size in ZIP Code 98408 (Tacoma, WA): 25.2% Live Alone](household-size-98408.md) — source: <https://www.aptologia.com/us/studies/household-size/98408>
+- [Household Size in ZIP Code 98445 (Tacoma, WA): 19.3% Live Alone](household-size-98445.md) — source: <https://www.aptologia.com/us/studies/household-size/98445>
+- [Household Size in ZIP Code 98466 (Tacoma, WA): 28.6% Live Alone](household-size-98466.md) — source: <https://www.aptologia.com/us/studies/household-size/98466>
+- [Household Size in ZIP Code 98467 (University Place, WA): 27.1% Live Alone](household-size-98467.md) — source: <https://www.aptologia.com/us/studies/household-size/98467>
+- [Household Size in ZIP Code 98498 (Lakewood, WA): 32.9% Live Alone](household-size-98498.md) — source: <https://www.aptologia.com/us/studies/household-size/98498>
+- [Household Size in ZIP Code 98501 (Olympia, WA): 28.3% Live Alone](household-size-98501.md) — source: <https://www.aptologia.com/us/studies/household-size/98501>
+- [Household Size in ZIP Code 98513 (Olympia, WA): 17.7% Live Alone](household-size-98513.md) — source: <https://www.aptologia.com/us/studies/household-size/98513>
+- [Household Size in ZIP Code 98537 (Cosmopolis, WA): 25.6% Live Alone](household-size-98537.md) — source: <https://www.aptologia.com/us/studies/household-size/98537>
+- [Household Size in ZIP Code 98541 (Elma, WA): 27.0% Live Alone](household-size-98541.md) — source: <https://www.aptologia.com/us/studies/household-size/98541>
+- [Household Size in ZIP Code 98546 (Grapeview, WA): 19.0% Live Alone](household-size-98546.md) — source: <https://www.aptologia.com/us/studies/household-size/98546>
+- [Household Size in ZIP Code 98576 (Rainier, WA): 20.6% Live Alone](household-size-98576.md) — source: <https://www.aptologia.com/us/studies/household-size/98576>
+- [Household Size in ZIP Code 98577 (Raymond, WA): 31.4% Live Alone](household-size-98577.md) — source: <https://www.aptologia.com/us/studies/household-size/98577>
+- [Household Size in ZIP Code 98579 (Rochester, WA): 19.2% Live Alone](household-size-98579.md) — source: <https://www.aptologia.com/us/studies/household-size/98579>
+- [Household Size in ZIP Code 98584 (Shelton, WA): 25.6% Live Alone](household-size-98584.md) — source: <https://www.aptologia.com/us/studies/household-size/98584>
+- [Household Size in ZIP Code 98597 (Yelm, WA): 21.2% Live Alone](household-size-98597.md) — source: <https://www.aptologia.com/us/studies/household-size/98597>
+- [Household Size in ZIP Code 98601 (Amboy, WA): 22.0% Live Alone](household-size-98601.md) — source: <https://www.aptologia.com/us/studies/household-size/98601>
+- [Household Size in ZIP Code 98604 (Battle Ground, WA): 16.2% Live Alone](household-size-98604.md) — source: <https://www.aptologia.com/us/studies/household-size/98604>
+- [Household Size in ZIP Code 98606 (Brush Prairie, WA): 16.1% Live Alone](household-size-98606.md) — source: <https://www.aptologia.com/us/studies/household-size/98606>
+- [Household Size in ZIP Code 98607 (Camas, WA): 16.2% Live Alone](household-size-98607.md) — source: <https://www.aptologia.com/us/studies/household-size/98607>
+- [Household Size in ZIP Code 98631 (Long Beach, WA): 41.4% Live Alone](household-size-98631.md) — source: <https://www.aptologia.com/us/studies/household-size/98631>
+- [Household Size in ZIP Code 98632 (Longview, WA): 31.9% Live Alone](household-size-98632.md) — source: <https://www.aptologia.com/us/studies/household-size/98632>
+- [Household Size in ZIP Code 98635 (Lyle, WA): 30.7% Live Alone](household-size-98635.md) — source: <https://www.aptologia.com/us/studies/household-size/98635>
+- [Household Size in ZIP Code 98638 (Naselle, WA): 35.4% Live Alone](household-size-98638.md) — source: <https://www.aptologia.com/us/studies/household-size/98638>
+- [Household Size in ZIP Code 98661 (Vancouver, WA): 31.8% Live Alone](household-size-98661.md) — source: <https://www.aptologia.com/us/studies/household-size/98661>
+- [Household Size in ZIP Code 98662 (Vancouver, WA): 27.2% Live Alone](household-size-98662.md) — source: <https://www.aptologia.com/us/studies/household-size/98662>
+- [Household Size in ZIP Code 98671 (Washougal, WA): 18.5% Live Alone](household-size-98671.md) — source: <https://www.aptologia.com/us/studies/household-size/98671>
+- [Household Size in ZIP Code 98672 (White Salmon, WA): 24.0% Live Alone](household-size-98672.md) — source: <https://www.aptologia.com/us/studies/household-size/98672>
+- [Household Size in ZIP Code 98674 (Woodland, WA): 23.9% Live Alone](household-size-98674.md) — source: <https://www.aptologia.com/us/studies/household-size/98674>
+- [Household Size in ZIP Code 98684 (Vancouver, WA): 25.3% Live Alone](household-size-98684.md) — source: <https://www.aptologia.com/us/studies/household-size/98684>
+- [Household Size in ZIP Code 98801 (Wenatchee, WA): 28.6% Live Alone](household-size-98801.md) — source: <https://www.aptologia.com/us/studies/household-size/98801>
+- [Household Size in ZIP Code 98822 (Entiat, WA): 19.4% Live Alone](household-size-98822.md) — source: <https://www.aptologia.com/us/studies/household-size/98822>
+- [Household Size in ZIP Code 98823 (Ephrata, WA): 23.8% Live Alone](household-size-98823.md) — source: <https://www.aptologia.com/us/studies/household-size/98823>
+- [Household Size in ZIP Code 98826 (Leavenworth, WA): 31.5% Live Alone](household-size-98826.md) — source: <https://www.aptologia.com/us/studies/household-size/98826>
+- [Household Size in ZIP Code 98850 (Rock Island, WA): 12.7% Live Alone](household-size-98850.md) — source: <https://www.aptologia.com/us/studies/household-size/98850>
+- [Household Size in ZIP Code 98851 (Soap Lake, WA): 31.2% Live Alone](household-size-98851.md) — source: <https://www.aptologia.com/us/studies/household-size/98851>
+- [Household Size in ZIP Code 98855 (Tonasket, WA): 25.4% Live Alone](household-size-98855.md) — source: <https://www.aptologia.com/us/studies/household-size/98855>
+- [Household Size in ZIP Code 98926 (Ellensburg, WA): 24.1% Live Alone](household-size-98926.md) — source: <https://www.aptologia.com/us/studies/household-size/98926>
+- [Household Size in ZIP Code 98932 (Granger, WA): 8.2% Live Alone](household-size-98932.md) — source: <https://www.aptologia.com/us/studies/household-size/98932>
+- [Household Size in ZIP Code 98935 (Mabton, WA): 9.0% Live Alone](household-size-98935.md) — source: <https://www.aptologia.com/us/studies/household-size/98935>
+- [Household Size in ZIP Code 98936 (Moxee, WA): 16.0% Live Alone](household-size-98936.md) — source: <https://www.aptologia.com/us/studies/household-size/98936>
+- [Household Size in ZIP Code 99003 (Chattaroy, WA): 18.2% Live Alone](household-size-99003.md) — source: <https://www.aptologia.com/us/studies/household-size/99003>
+- [Household Size in ZIP Code 99004 (Cheney, WA): 22.4% Live Alone](household-size-99004.md) — source: <https://www.aptologia.com/us/studies/household-size/99004>
+- [Household Size in ZIP Code 99005 (Colbert, WA): 12.9% Live Alone](household-size-99005.md) — source: <https://www.aptologia.com/us/studies/household-size/99005>
+- [Household Size in ZIP Code 99026 (Nine Mile Falls, WA): 16.3% Live Alone](household-size-99026.md) — source: <https://www.aptologia.com/us/studies/household-size/99026>
+- [Household Size in ZIP Code 99027 (Otis Orchards, WA): 21.9% Live Alone](household-size-99027.md) — source: <https://www.aptologia.com/us/studies/household-size/99027>
+- [Household Size in ZIP Code 99029 (Reardan, WA): 12.4% Live Alone](household-size-99029.md) — source: <https://www.aptologia.com/us/studies/household-size/99029>
+- [Household Size in ZIP Code 99119 (Cusick, WA): 29.9% Live Alone](household-size-99119.md) — source: <https://www.aptologia.com/us/studies/household-size/99119>
+- [Household Size in ZIP Code 99122 (Davenport, WA): 28.4% Live Alone](household-size-99122.md) — source: <https://www.aptologia.com/us/studies/household-size/99122>
+- [Household Size in ZIP Code 99133 (Grand Coulee, WA): 36.6% Live Alone](household-size-99133.md) — source: <https://www.aptologia.com/us/studies/household-size/99133>
+- [Household Size in ZIP Code 99163 (Pullman, WA): 34.2% Live Alone](household-size-99163.md) — source: <https://www.aptologia.com/us/studies/household-size/99163>
+- [Household Size in ZIP Code 99185 (Wilbur, WA): 30.1% Live Alone](household-size-99185.md) — source: <https://www.aptologia.com/us/studies/household-size/99185>
+- [Household Size in ZIP Code 99201 (Spokane, WA): 55.6% Live Alone](household-size-99201.md) — source: <https://www.aptologia.com/us/studies/household-size/99201>
+- [Household Size in ZIP Code 99202 (Spokane, WA): 40.8% Live Alone](household-size-99202.md) — source: <https://www.aptologia.com/us/studies/household-size/99202>
+- [Household Size in ZIP Code 99205 (Spokane, WA): 29.8% Live Alone](household-size-99205.md) — source: <https://www.aptologia.com/us/studies/household-size/99205>
+- [Household Size in ZIP Code 99206 (Spokane, WA): 27.0% Live Alone](household-size-99206.md) — source: <https://www.aptologia.com/us/studies/household-size/99206>
+- [Household Size in ZIP Code 99208 (Spokane, WA): 27.6% Live Alone](household-size-99208.md) — source: <https://www.aptologia.com/us/studies/household-size/99208>
+- [Household Size in ZIP Code 99223 (Spokane, WA): 29.9% Live Alone](household-size-99223.md) — source: <https://www.aptologia.com/us/studies/household-size/99223>
+- [Household Size in ZIP Code 99323 (Burbank, WA): 13.4% Live Alone](household-size-99323.md) — source: <https://www.aptologia.com/us/studies/household-size/99323>
+- [Household Size in ZIP Code 99324 (College Place, WA): 36.0% Live Alone](household-size-99324.md) — source: <https://www.aptologia.com/us/studies/household-size/99324>
+- [Household Size in ZIP Code 99326 (Connell, WA): 19.1% Live Alone](household-size-99326.md) — source: <https://www.aptologia.com/us/studies/household-size/99326>
+- [Household Size in ZIP Code 99336 (Kennewick, WA): 34.4% Live Alone](household-size-99336.md) — source: <https://www.aptologia.com/us/studies/household-size/99336>
+- [Household Size in ZIP Code 99352 (Richland, WA): 27.7% Live Alone](household-size-99352.md) — source: <https://www.aptologia.com/us/studies/household-size/99352>
+- [Household Size in ZIP Code 99353 (West Richland, WA): 18.6% Live Alone](household-size-99353.md) — source: <https://www.aptologia.com/us/studies/household-size/99353>
+- [Household Size in ZIP Code 99354 (Richland, WA): 31.8% Live Alone](household-size-99354.md) — source: <https://www.aptologia.com/us/studies/household-size/99354>
+- [Household Size in ZIP Code 99357 (Royal City, WA): 10.7% Live Alone](household-size-99357.md) — source: <https://www.aptologia.com/us/studies/household-size/99357>
+- [Household Size in ZIP Code 99502 (Anchorage, AK): 21.1% Live Alone](household-size-99502.md) — source: <https://www.aptologia.com/us/studies/household-size/99502>
+- [Household Size in ZIP Code 99503 (Anchorage, AK): 46.3% Live Alone](household-size-99503.md) — source: <https://www.aptologia.com/us/studies/household-size/99503>
+- [Household Size in ZIP Code 99504 (Anchorage, AK): 30.1% Live Alone](household-size-99504.md) — source: <https://www.aptologia.com/us/studies/household-size/99504>
+- [Household Size in ZIP Code 99505 (Jber, AK): 8.6% Live Alone](household-size-99505.md) — source: <https://www.aptologia.com/us/studies/household-size/99505>
+- [Household Size in ZIP Code 99506 (Jber, AK): 16.9% Live Alone](household-size-99506.md) — source: <https://www.aptologia.com/us/studies/household-size/99506>
+- [Household Size in ZIP Code 99507 (Anchorage, AK): 23.1% Live Alone](household-size-99507.md) — source: <https://www.aptologia.com/us/studies/household-size/99507>
+- [Household Size in ZIP Code 99516 (Anchorage, AK): 17.0% Live Alone](household-size-99516.md) — source: <https://www.aptologia.com/us/studies/household-size/99516>
+- [Household Size in ZIP Code 99517 (Anchorage, AK): 33.5% Live Alone](household-size-99517.md) — source: <https://www.aptologia.com/us/studies/household-size/99517>
+- [Household Size in ZIP Code 99559 (Bethel, AK): 25.5% Live Alone](household-size-99559.md) — source: <https://www.aptologia.com/us/studies/household-size/99559>
+- [Household Size in ZIP Code 99567 (Chugiak, AK): 28.2% Live Alone](household-size-99567.md) — source: <https://www.aptologia.com/us/studies/household-size/99567>
+- [Household Size in ZIP Code 99574 (Cordova, AK): 24.4% Live Alone](household-size-99574.md) — source: <https://www.aptologia.com/us/studies/household-size/99574>
+- [Household Size in ZIP Code 99576 (Dillingham, AK): 24.6% Live Alone](household-size-99576.md) — source: <https://www.aptologia.com/us/studies/household-size/99576>
+- [Household Size in ZIP Code 99577 (Eagle River, AK): 20.4% Live Alone](household-size-99577.md) — source: <https://www.aptologia.com/us/studies/household-size/99577>
+- [Household Size in ZIP Code 99587 (Girdwood, AK): 27.0% Live Alone](household-size-99587.md) — source: <https://www.aptologia.com/us/studies/household-size/99587>
+- [Household Size in ZIP Code 99603 (Homer, AK): 34.4% Live Alone](household-size-99603.md) — source: <https://www.aptologia.com/us/studies/household-size/99603>
+- [Household Size in ZIP Code 99611 (Kenai, AK): 26.7% Live Alone](household-size-99611.md) — source: <https://www.aptologia.com/us/studies/household-size/99611>
+- [Household Size in ZIP Code 99615 (Kodiak, AK): 25.2% Live Alone](household-size-99615.md) — source: <https://www.aptologia.com/us/studies/household-size/99615>
+- [Household Size in ZIP Code 99652 (Big Lake, AK): 27.6% Live Alone](household-size-99652.md) — source: <https://www.aptologia.com/us/studies/household-size/99652>
+- [Household Size in ZIP Code 99654 (Wasilla, AK): 24.9% Live Alone](household-size-99654.md) — source: <https://www.aptologia.com/us/studies/household-size/99654>
+- [Household Size in ZIP Code 99664 (Seward, AK): 37.4% Live Alone](household-size-99664.md) — source: <https://www.aptologia.com/us/studies/household-size/99664>
+- [Household Size in ZIP Code 99669 (Soldotna, AK): 29.4% Live Alone](household-size-99669.md) — source: <https://www.aptologia.com/us/studies/household-size/99669>
+- [Household Size in ZIP Code 99672 (Sterling, AK): 37.2% Live Alone](household-size-99672.md) — source: <https://www.aptologia.com/us/studies/household-size/99672>
+- [Household Size in ZIP Code 99674 (Sutton, AK): 31.6% Live Alone](household-size-99674.md) — source: <https://www.aptologia.com/us/studies/household-size/99674>
+- [Household Size in ZIP Code 99685 (Unalaska, AK): 31.2% Live Alone](household-size-99685.md) — source: <https://www.aptologia.com/us/studies/household-size/99685>
+- [Household Size in ZIP Code 99686 (Valdez, AK): 30.6% Live Alone](household-size-99686.md) — source: <https://www.aptologia.com/us/studies/household-size/99686>
+- [Household Size in ZIP Code 99701 (Fairbanks, AK): 38.0% Live Alone](household-size-99701.md) — source: <https://www.aptologia.com/us/studies/household-size/99701>
+- [Household Size in ZIP Code 99702 (Eielson Afb, AK): 9.8% Live Alone](household-size-99702.md) — source: <https://www.aptologia.com/us/studies/household-size/99702>
+- [Household Size in ZIP Code 99703 (Fort Wainwright, AK): 9.7% Live Alone](household-size-99703.md) — source: <https://www.aptologia.com/us/studies/household-size/99703>
+- [Household Size in ZIP Code 99705 (North Pole, AK): 27.5% Live Alone](household-size-99705.md) — source: <https://www.aptologia.com/us/studies/household-size/99705>
+- [Household Size in ZIP Code 99709 (Fairbanks, AK): 35.0% Live Alone](household-size-99709.md) — source: <https://www.aptologia.com/us/studies/household-size/99709>
+- [Household Size in ZIP Code 99712 (Fairbanks, AK): 22.0% Live Alone](household-size-99712.md) — source: <https://www.aptologia.com/us/studies/household-size/99712>
+- [Household Size in ZIP Code 99752 (Kotzebue, AK): 23.0% Live Alone](household-size-99752.md) — source: <https://www.aptologia.com/us/studies/household-size/99752>
+- [Household Size in ZIP Code 99762 (Nome, AK): 30.2% Live Alone](household-size-99762.md) — source: <https://www.aptologia.com/us/studies/household-size/99762>
+- [Household Size in ZIP Code 99824 (Douglas, AK): 38.0% Live Alone](household-size-99824.md) — source: <https://www.aptologia.com/us/studies/household-size/99824>
+- [Household Size in ZIP Code 99827 (Haines, AK): 35.8% Live Alone](household-size-99827.md) — source: <https://www.aptologia.com/us/studies/household-size/99827>
+- [Household Size in ZIP Code 99833 (Petersburg, AK): 29.1% Live Alone](household-size-99833.md) — source: <https://www.aptologia.com/us/studies/household-size/99833>
+- [Household Size in ZIP Code 99835 (Sitka, AK): 27.6% Live Alone](household-size-99835.md) — source: <https://www.aptologia.com/us/studies/household-size/99835>
+- [Household Size in ZIP Code 99901 (Ketchikan, AK): 32.0% Live Alone](household-size-99901.md) — source: <https://www.aptologia.com/us/studies/household-size/99901>
+- [Household Size in ZIP Code 99921 (Craig, AK): 44.8% Live Alone](household-size-99921.md) — source: <https://www.aptologia.com/us/studies/household-size/99921>
+- [Household Size in ZIP Code 99929 (Wrangell, AK): 36.7% Live Alone](household-size-99929.md) — source: <https://www.aptologia.com/us/studies/household-size/99929>
+- [Household Size in Abbeville, LA: 30.6% Live Alone](household-size-abbeville-la.md) — source: <https://www.aptologia.com/us/studies/household-size/abbeville-la>
+- [Household Size in Aberdeen, MS: 36.0% Live Alone](household-size-aberdeen-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/aberdeen-ms>
+- [Household Size in Aberdeen, NC: 37.6% Live Alone](household-size-aberdeen-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/aberdeen-nc>
+- [Household Size in Aberdeen, OH: 32.8% Live Alone](household-size-aberdeen-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/aberdeen-oh>
+- [Household Size in Aberdeen, SD: 41.2% Live Alone](household-size-aberdeen-sd.md) — source: <https://www.aptologia.com/us/studies/household-size/aberdeen-sd>
+- [Household Size in Absecon, NJ: 26.1% Live Alone](household-size-absecon-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/absecon-nj>
+- [Household Size in Accokeek, MD: 13.7% Live Alone](household-size-accokeek-md.md) — source: <https://www.aptologia.com/us/studies/household-size/accokeek-md>
+- [Household Size in Accomack County, VA: 33.9% Live Alone](household-size-accomack-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/accomack-county-va>
+- [Household Size in Ackerman, MS: 31.7% Live Alone](household-size-ackerman-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/ackerman-ms>
+- [Household Size in Acworth, GA: 33.4% Live Alone](household-size-acworth-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/acworth-ga>
+- [Household Size in Ada County, ID: 25.0% Live Alone](household-size-ada-county-id.md) — source: <https://www.aptologia.com/us/studies/household-size/ada-county-id>
+- [Household Size in Ada, OK: 36.3% Live Alone](household-size-ada-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/ada-ok>
+- [Household Size in Adair County, IA: 35.9% Live Alone](household-size-adair-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/adair-county-ia>
+- [Household Size in Adair County, KY: 30.4% Live Alone](household-size-adair-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/adair-county-ky>
+- [Household Size in Adair County, OK: 30.3% Live Alone](household-size-adair-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/adair-county-ok>
+- [Household Size in Adairsville, GA: 17.0% Live Alone](household-size-adairsville-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/adairsville-ga>
+- [Household Size in Adams County, ID: 28.5% Live Alone](household-size-adams-county-id.md) — source: <https://www.aptologia.com/us/studies/household-size/adams-county-id>
+- [Household Size in Adams County, IL: 35.2% Live Alone](household-size-adams-county-il.md) — source: <https://www.aptologia.com/us/studies/household-size/adams-county-il>
+- [Household Size in Adams County, IN: 25.6% Live Alone](household-size-adams-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/adams-county-in>
+- [Household Size in Adams County, MS: 34.5% Live Alone](household-size-adams-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/adams-county-ms>
+- [Household Size in Adams County, ND: 41.7% Live Alone](household-size-adams-county-nd.md) — source: <https://www.aptologia.com/us/studies/household-size/adams-county-nd>
+- [Household Size in Adams County, NE: 29.4% Live Alone](household-size-adams-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/adams-county-ne>
+- [Household Size in Adams County, WA: 23.1% Live Alone](household-size-adams-county-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/adams-county-wa>
+- [Household Size in Adams County, WI: 31.4% Live Alone](household-size-adams-county-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/adams-county-wi>
+- [Household Size in Adamstown, PA: 14.6% Live Alone](household-size-adamstown-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/adamstown-pa>
+- [Household Size in Adamsville, AL: 31.4% Live Alone](household-size-adamsville-al.md) — source: <https://www.aptologia.com/us/studies/household-size/adamsville-al>
+- [Household Size in Adamsville, TN: 24.8% Live Alone](household-size-adamsville-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/adamsville-tn>
+- [Household Size in Addison, IL: 21.2% Live Alone](household-size-addison-il.md) — source: <https://www.aptologia.com/us/studies/household-size/addison-il>
+- [Household Size in Addison, TX: 59.2% Live Alone](household-size-addison-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/addison-tx>
+- [Household Size in Adrian, MI: 38.8% Live Alone](household-size-adrian-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/adrian-mi>
+- [Household Size in Affton, MO: 37.4% Live Alone](household-size-affton-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/affton-mo>
+- [Household Size in Afton, MN: 25.2% Live Alone](household-size-afton-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/afton-mn>
+- [Household Size in Afton, WY: 31.8% Live Alone](household-size-afton-wy.md) — source: <https://www.aptologia.com/us/studies/household-size/afton-wy>
+- [Household Size in Agawam Town, MA: 31.2% Live Alone](household-size-agawam-town-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/agawam-town-ma>
+- [Household Size in Agoura Hills, CA: 18.6% Live Alone](household-size-agoura-hills-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/agoura-hills-ca>
+- [Household Size in Agua Dulce, CA: 26.8% Live Alone](household-size-agua-dulce-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/agua-dulce-ca>
+- [Household Size in Ahuimanu, HI: 17.7% Live Alone](household-size-ahuimanu-hi.md) — source: <https://www.aptologia.com/us/studies/household-size/ahuimanu-hi>
+- [Household Size in Aiken County, SC: 27.1% Live Alone](household-size-aiken-county-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/aiken-county-sc>
+- [Household Size in Aiken, SC: 33.5% Live Alone](household-size-aiken-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/aiken-sc>
+- [Household Size in Airway Heights, WA: 33.2% Live Alone](household-size-airway-heights-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/airway-heights-wa>
+- [Household Size in Aitkin, MN: 45.8% Live Alone](household-size-aitkin-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/aitkin-mn>
+- [Household Size in Akron, CO: 44.0% Live Alone](household-size-akron-co.md) — source: <https://www.aptologia.com/us/studies/household-size/akron-co>
+- [Household Size in Akron, OH: 38.9% Live Alone](household-size-akron-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/akron-oh>
+- [Household Size in Alabaster, AL: 22.1% Live Alone](household-size-alabaster-al.md) — source: <https://www.aptologia.com/us/studies/household-size/alabaster-al>
+- [Household Size in Alachua County, FL: 33.5% Live Alone](household-size-alachua-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/alachua-county-fl>
+- [Household Size in Alafaya, FL: 21.6% Live Alone](household-size-alafaya-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/alafaya-fl>
+- [Household Size in Alamance County, NC: 30.2% Live Alone](household-size-alamance-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/alamance-county-nc>
+- [Household Size in Alameda County, CA: 25.5% Live Alone](household-size-alameda-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/alameda-county-ca>
+- [Household Size in Alamo, TX: 20.4% Live Alone](household-size-alamo-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/alamo-tx>
+- [Household Size in Alamosa, CO: 39.8% Live Alone](household-size-alamosa-co.md) — source: <https://www.aptologia.com/us/studies/household-size/alamosa-co>
+- [Household Size in Alamosa County, CO: 32.3% Live Alone](household-size-alamosa-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/alamosa-county-co>
+- [Household Size in Alamosa East, CO: 10.3% Live Alone](household-size-alamosa-east-co.md) — source: <https://www.aptologia.com/us/studies/household-size/alamosa-east-co>
+- [Household Size in Albany County, NY: 36.0% Live Alone](household-size-albany-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/albany-county-ny>
+- [Household Size in Albany, NY: 43.9% Live Alone](household-size-albany-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/albany-ny>
+- [Household Size in Albany, OR: 27.5% Live Alone](household-size-albany-or.md) — source: <https://www.aptologia.com/us/studies/household-size/albany-or>
+- [Household Size in Albemarle County, VA: 29.3% Live Alone](household-size-albemarle-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/albemarle-county-va>
+- [Household Size in Albertson, NY: 16.2% Live Alone](household-size-albertson-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/albertson-ny>
+- [Household Size in Albertville, AL: 26.1% Live Alone](household-size-albertville-al.md) — source: <https://www.aptologia.com/us/studies/household-size/albertville-al>
+- [Household Size in Albertville, MN: 24.1% Live Alone](household-size-albertville-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/albertville-mn>
+- [Household Size in Albia, IA: 37.3% Live Alone](household-size-albia-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/albia-ia>
+- [Household Size in Albuquerque, NM: 37.9% Live Alone](household-size-albuquerque-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/albuquerque-nm>
+- [Household Size in Alcoa, TN: 33.7% Live Alone](household-size-alcoa-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/alcoa-tn>
+- [Household Size in Alderson, WV: 46.6% Live Alone](household-size-alderson-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/alderson-wv>
+- [Household Size in Alderton, WA: 19.6% Live Alone](household-size-alderton-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/alderton-wa>
+- [Household Size in Alderwood Manor, WA: 23.3% Live Alone](household-size-alderwood-manor-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/alderwood-manor-wa>
+- [Household Size in Aleutians East Borough, AK: 36.1% Live Alone](household-size-aleutians-east-borough-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/aleutians-east-borough-ak>
+- [Household Size in Aleutians West Census Area, AK: 30.9% Live Alone](household-size-aleutians-west-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/aleutians-west-census-area-ak>
+- [Household Size in Alexander County, NC: 27.5% Live Alone](household-size-alexander-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/alexander-county-nc>
+- [Household Size in Alexandria city, VA: 44.4% Live Alone](household-size-alexandria-city-va.md) — source: <https://www.aptologia.com/us/studies/household-size/alexandria-city-va>
+- [Household Size in Alexandria, KY: 20.3% Live Alone](household-size-alexandria-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/alexandria-ky>
+- [Household Size in Alexandria, LA: 35.0% Live Alone](household-size-alexandria-la.md) — source: <https://www.aptologia.com/us/studies/household-size/alexandria-la>
+- [Household Size in Alexandria, VA: 44.4% Live Alone](household-size-alexandria-va.md) — source: <https://www.aptologia.com/us/studies/household-size/alexandria-va>
+- [Household Size in Alfalfa County, OK: 29.7% Live Alone](household-size-alfalfa-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/alfalfa-county-ok>
+- [Household Size in Alger County, MI: 27.6% Live Alone](household-size-alger-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/alger-county-mi>
+- [Household Size in Algodones, NM: 22.5% Live Alone](household-size-algodones-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/algodones-nm>
+- [Household Size in Algoma, WI: 32.5% Live Alone](household-size-algoma-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/algoma-wi>
+- [Household Size in Algona, WA: 10.2% Live Alone](household-size-algona-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/algona-wa>
+- [Household Size in Allamakee County, IA: 29.5% Live Alone](household-size-allamakee-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/allamakee-county-ia>
+- [Household Size in Allegan County, MI: 21.6% Live Alone](household-size-allegan-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/allegan-county-mi>
+- [Household Size in Allegan, MI: 22.5% Live Alone](household-size-allegan-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/allegan-mi>
+- [Household Size in Allegany, NY: 35.6% Live Alone](household-size-allegany-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/allegany-ny>
+- [Household Size in Alleghany County, VA: 36.8% Live Alone](household-size-alleghany-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/alleghany-county-va>
+- [Household Size in Allegheny County, PA: 36.8% Live Alone](household-size-allegheny-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/allegheny-county-pa>
+- [Household Size in Allen County, IN: 30.8% Live Alone](household-size-allen-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/allen-county-in>
+- [Household Size in Allen County, KS: 30.2% Live Alone](household-size-allen-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/allen-county-ks>
+- [Household Size in Allen County, KY: 26.2% Live Alone](household-size-allen-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/allen-county-ky>
+- [Household Size in Allen County, OH: 32.8% Live Alone](household-size-allen-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/allen-county-oh>
+- [Household Size in Allen Park, MI: 31.9% Live Alone](household-size-allen-park-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/allen-park-mi>
+- [Household Size in Allen, TX: 18.3% Live Alone](household-size-allen-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/allen-tx>
+- [Household Size in Allendale, CA: 13.5% Live Alone](household-size-allendale-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/allendale-ca>
+- [Household Size in Allentown, PA: 31.4% Live Alone](household-size-allentown-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/allentown-pa>
+- [Household Size in Alliance, NE: 33.2% Live Alone](household-size-alliance-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/alliance-ne>
+- [Household Size in Allison Park, PA: 28.4% Live Alone](household-size-allison-park-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/allison-park-pa>
+- [Household Size in Alma, AR: 17.5% Live Alone](household-size-alma-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/alma-ar>
+- [Household Size in Almedia, PA: 31.9% Live Alone](household-size-almedia-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/almedia-pa>
+- [Household Size in Almont, MI: 29.3% Live Alone](household-size-almont-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/almont-mi>
+- [Household Size in Aloha, OR: 17.7% Live Alone](household-size-aloha-or.md) — source: <https://www.aptologia.com/us/studies/household-size/aloha-or>
+- [Household Size in Alondra Park, CA: 23.7% Live Alone](household-size-alondra-park-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/alondra-park-ca>
+- [Household Size in Alpena County, MI: 34.9% Live Alone](household-size-alpena-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/alpena-county-mi>
+- [Household Size in Alpine, TX: 42.8% Live Alone](household-size-alpine-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/alpine-tx>
+- [Household Size in Altamont, IL: 31.5% Live Alone](household-size-altamont-il.md) — source: <https://www.aptologia.com/us/studies/household-size/altamont-il>
+- [Household Size in Altamont, NY: 34.8% Live Alone](household-size-altamont-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/altamont-ny>
+- [Household Size in Altamonte Springs, FL: 38.3% Live Alone](household-size-altamonte-springs-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/altamonte-springs-fl>
+- [Household Size in Altoona, PA: 37.1% Live Alone](household-size-altoona-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/altoona-pa>
+- [Household Size in Altus, OK: 34.0% Live Alone](household-size-altus-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/altus-ok>
+- [Household Size in Alva, FL: 22.9% Live Alone](household-size-alva-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/alva-fl>
+- [Household Size in Alva, OK: 36.3% Live Alone](household-size-alva-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/alva-ok>
+- [Household Size in Alvarado, TX: 13.1% Live Alone](household-size-alvarado-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/alvarado-tx>
+- [Household Size in Amador County, CA: 28.3% Live Alone](household-size-amador-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/amador-county-ca>
+- [Household Size in Amarillo, TX: 32.4% Live Alone](household-size-amarillo-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/amarillo-tx>
+- [Household Size in Amelia County, VA: 20.4% Live Alone](household-size-amelia-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/amelia-county-va>
+- [Household Size in Amelia, OH: 32.5% Live Alone](household-size-amelia-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/amelia-oh>
+- [Household Size in American Canyon, CA: 10.8% Live Alone](household-size-american-canyon-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/american-canyon-ca>
+- [Household Size in American Falls, ID: 25.5% Live Alone](household-size-american-falls-id.md) — source: <https://www.aptologia.com/us/studies/household-size/american-falls-id>
+- [Household Size in American Fork, UT: 15.7% Live Alone](household-size-american-fork-ut.md) — source: <https://www.aptologia.com/us/studies/household-size/american-fork-ut>
+- [Household Size in Americus, GA: 42.1% Live Alone](household-size-americus-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/americus-ga>
+- [Household Size in Amherst County, VA: 31.1% Live Alone](household-size-amherst-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/amherst-county-va>
+- [Household Size in Amherst Town, MA: 35.8% Live Alone](household-size-amherst-town-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/amherst-town-ma>
+- [Household Size in Amory, MS: 24.1% Live Alone](household-size-amory-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/amory-ms>
+- [Household Size in Ampere North, NJ: 31.3% Live Alone](household-size-ampere-north-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/ampere-north-nj>
+- [Household Size in Amsterdam, NY: 34.6% Live Alone](household-size-amsterdam-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/amsterdam-ny>
+- [Household Size in Anaconda-Deer Lodge County, MT: 43.9% Live Alone](household-size-anaconda-deer-lodge-county-mt.md) — source: <https://www.aptologia.com/us/studies/household-size/anaconda-deer-lodge-county-mt>
+- [Household Size in Anacortes, WA: 30.1% Live Alone](household-size-anacortes-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/anacortes-wa>
+- [Household Size in Anaheim, CA: 20.1% Live Alone](household-size-anaheim-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/anaheim-ca>
+- [Household Size in Anchor Point, AK: 33.5% Live Alone](household-size-anchor-point-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/anchor-point-ak>
+- [Household Size in Anchorage, AK: 28.5% Live Alone](household-size-anchorage-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/anchorage-ak>
+- [Household Size in Anchorage Municipality, AK: 28.5% Live Alone](household-size-anchorage-municipality-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/anchorage-municipality-ak>
+- [Household Size in Anderson County, KS: 29.6% Live Alone](household-size-anderson-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/anderson-county-ks>
+- [Household Size in Anderson County, KY: 22.8% Live Alone](household-size-anderson-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/anderson-county-ky>
+- [Household Size in Anderson County, TX: 25.4% Live Alone](household-size-anderson-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/anderson-county-tx>
+- [Household Size in Anderson, IN: 39.8% Live Alone](household-size-anderson-in.md) — source: <https://www.aptologia.com/us/studies/household-size/anderson-in>
+- [Household Size in Anderson Island, WA: 31.4% Live Alone](household-size-anderson-island-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/anderson-island-wa>
+- [Household Size in Anderson, MO: 19.1% Live Alone](household-size-anderson-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/anderson-mo>
+- [Household Size in Anderson, SC: 38.4% Live Alone](household-size-anderson-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/anderson-sc>
+- [Household Size in Andover, KS: 17.2% Live Alone](household-size-andover-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/andover-ks>
+- [Household Size in Andover, MA: 30.6% Live Alone](household-size-andover-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/andover-ma>
+- [Household Size in Andover, MN: 12.5% Live Alone](household-size-andover-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/andover-mn>
+- [Household Size in Andrew County, MO: 25.2% Live Alone](household-size-andrew-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/andrew-county-mo>
+- [Household Size in Androscoggin County, ME: 31.6% Live Alone](household-size-androscoggin-county-me.md) — source: <https://www.aptologia.com/us/studies/household-size/androscoggin-county-me>
+- [Household Size in Angelina County, TX: 25.9% Live Alone](household-size-angelina-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/angelina-county-tx>
+- [Household Size in Angola on the Lake, NY: 38.9% Live Alone](household-size-angola-on-the-lake-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/angola-on-the-lake-ny>
+- [Household Size in Angustura, NM: 10.5% Live Alone](household-size-angustura-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/angustura-nm>
+- [Household Size in Angwin, CA: 26.5% Live Alone](household-size-angwin-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/angwin-ca>
+- [Household Size in Anna, IL: 48.5% Live Alone](household-size-anna-il.md) — source: <https://www.aptologia.com/us/studies/household-size/anna-il>
+- [Household Size in Annandale, VA: 23.1% Live Alone](household-size-annandale-va.md) — source: <https://www.aptologia.com/us/studies/household-size/annandale-va>
+- [Household Size in Annapolis, MD: 39.9% Live Alone](household-size-annapolis-md.md) — source: <https://www.aptologia.com/us/studies/household-size/annapolis-md>
+- [Household Size in Anne Arundel County, MD: 25.4% Live Alone](household-size-anne-arundel-county-md.md) — source: <https://www.aptologia.com/us/studies/household-size/anne-arundel-county-md>
+- [Household Size in Anniston, AL: 40.0% Live Alone](household-size-anniston-al.md) — source: <https://www.aptologia.com/us/studies/household-size/anniston-al>
+- [Household Size in Anoka County, MN: 22.8% Live Alone](household-size-anoka-county-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/anoka-county-mn>
+- [Household Size in Anson County, NC: 36.5% Live Alone](household-size-anson-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/anson-county-nc>
+- [Household Size in Antelope, CA: 18.2% Live Alone](household-size-antelope-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/antelope-ca>
+- [Household Size in Antelope County, NE: 33.6% Live Alone](household-size-antelope-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/antelope-county-ne>
+- [Household Size in Anthem, AZ: 19.3% Live Alone](household-size-anthem-az.md) — source: <https://www.aptologia.com/us/studies/household-size/anthem-az>
+- [Household Size in Anthony, KS: 41.7% Live Alone](household-size-anthony-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/anthony-ks>
+- [Household Size in Anthony, TX: 18.1% Live Alone](household-size-anthony-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/anthony-tx>
+- [Household Size in Apache County, AZ: 29.4% Live Alone](household-size-apache-county-az.md) — source: <https://www.aptologia.com/us/studies/household-size/apache-county-az>
+- [Household Size in Apache Junction, AZ: 32.5% Live Alone](household-size-apache-junction-az.md) — source: <https://www.aptologia.com/us/studies/household-size/apache-junction-az>
+- [Household Size in Apalachicola, FL: 47.6% Live Alone](household-size-apalachicola-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/apalachicola-fl>
+- [Household Size in Apex, NC: 17.7% Live Alone](household-size-apex-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/apex-nc>
+- [Household Size in Apison, TN: 13.9% Live Alone](household-size-apison-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/apison-tn>
+- [Household Size in Apopka, FL: 16.7% Live Alone](household-size-apopka-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/apopka-fl>
+- [Household Size in Appalachia, VA: 31.0% Live Alone](household-size-appalachia-va.md) — source: <https://www.aptologia.com/us/studies/household-size/appalachia-va>
+- [Household Size in Appanoose County, IA: 31.9% Live Alone](household-size-appanoose-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/appanoose-county-ia>
+- [Household Size in Apple Mountain Lake, VA: 4.1% Live Alone](household-size-apple-mountain-lake-va.md) — source: <https://www.aptologia.com/us/studies/household-size/apple-mountain-lake-va>
+- [Household Size in Appleton, WI: 33.0% Live Alone](household-size-appleton-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/appleton-wi>
+- [Household Size in Appling County, GA: 29.1% Live Alone](household-size-appling-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/appling-county-ga>
+- [Household Size in Aquia Harbour, VA: 22.5% Live Alone](household-size-aquia-harbour-va.md) — source: <https://www.aptologia.com/us/studies/household-size/aquia-harbour-va>
+- [Household Size in Arab, AL: 30.1% Live Alone](household-size-arab-al.md) — source: <https://www.aptologia.com/us/studies/household-size/arab-al>
+- [Household Size in Arabi, LA: 39.8% Live Alone](household-size-arabi-la.md) — source: <https://www.aptologia.com/us/studies/household-size/arabi-la>
+- [Household Size in Arapahoe County, CO: 27.2% Live Alone](household-size-arapahoe-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/arapahoe-county-co>
+- [Household Size in Arcadia, IN: 27.2% Live Alone](household-size-arcadia-in.md) — source: <https://www.aptologia.com/us/studies/household-size/arcadia-in>
+- [Household Size in Arcadia, LA: 55.6% Live Alone](household-size-arcadia-la.md) — source: <https://www.aptologia.com/us/studies/household-size/arcadia-la>
+- [Household Size in Arcadia, SC: 27.9% Live Alone](household-size-arcadia-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/arcadia-sc>
+- [Household Size in Arcadia, WI: 33.9% Live Alone](household-size-arcadia-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/arcadia-wi>
+- [Household Size in Archer County, TX: 26.2% Live Alone](household-size-archer-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/archer-county-tx>
+- [Household Size in Archuleta County, CO: 23.0% Live Alone](household-size-archuleta-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/archuleta-county-co>
+- [Household Size in Arcola, VA: 9.7% Live Alone](household-size-arcola-va.md) — source: <https://www.aptologia.com/us/studies/household-size/arcola-va>
+- [Household Size in Arden-Arcade, CA: 32.6% Live Alone](household-size-arden-arcade-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/arden-arcade-ca>
+- [Household Size in Arden Hills, MN: 17.5% Live Alone](household-size-arden-hills-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/arden-hills-mn>
+- [Household Size in Ardmore, OK: 32.7% Live Alone](household-size-ardmore-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/ardmore-ok>
+- [Household Size in Ardmore, PA: 38.9% Live Alone](household-size-ardmore-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/ardmore-pa>
+- [Household Size in Arial, SC: 28.3% Live Alone](household-size-arial-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/arial-sc>
+- [Household Size in Aristocrat Ranchettes, CO: 15.6% Live Alone](household-size-aristocrat-ranchettes-co.md) — source: <https://www.aptologia.com/us/studies/household-size/aristocrat-ranchettes-co>
+- [Household Size in Arizona City, AZ: 28.4% Live Alone](household-size-arizona-city-az.md) — source: <https://www.aptologia.com/us/studies/household-size/arizona-city-az>
+- [Household Size in Arkansas City, KS: 39.4% Live Alone](household-size-arkansas-city-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/arkansas-city-ks>
+- [Household Size in Arkansas County, AR: 29.5% Live Alone](household-size-arkansas-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/arkansas-county-ar>
+- [Household Size in Arlington, MA: 31.6% Live Alone](household-size-arlington-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/arlington-ma>
+- [Household Size in Arlington, TN: 12.4% Live Alone](household-size-arlington-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/arlington-tn>
+- [Household Size in Arlington, TX: 26.7% Live Alone](household-size-arlington-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/arlington-tx>
+- [Household Size in Arlington, VA: 41.6% Live Alone](household-size-arlington-va.md) — source: <https://www.aptologia.com/us/studies/household-size/arlington-va>
+- [Household Size in Arma, KS: 40.3% Live Alone](household-size-arma-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/arma-ks>
+- [Household Size in Armada, MI: 25.9% Live Alone](household-size-armada-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/armada-mi>
+- [Household Size in Armona, CA: 18.2% Live Alone](household-size-armona-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/armona-ca>
+- [Household Size in Armstrong County, PA: 28.4% Live Alone](household-size-armstrong-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/armstrong-county-pa>
+- [Household Size in Armstrong County, TX: 22.9% Live Alone](household-size-armstrong-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/armstrong-county-tx>
+- [Household Size in Arnold, MD: 20.2% Live Alone](household-size-arnold-md.md) — source: <https://www.aptologia.com/us/studies/household-size/arnold-md>
