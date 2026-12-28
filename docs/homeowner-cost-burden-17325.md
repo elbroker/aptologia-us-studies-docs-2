@@ -1,0 +1,84 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 17325 (Gettysburg, PA)"
+description: "In ZIP Code 17325 (Gettysburg, PA), 23.2% of homeowners spend 30% or more of income on housing. That is about the same as the U.S. share (22.7%). ZIP "
+---
+
+# Homeowner Cost Burden in ZIP Code 17325 (Gettysburg, PA)
+
+In ZIP Code 17325 (Gettysburg, PA), 23.2% of homeowners spend 30% or more of income on housing. That is about the same as the U.S. share (22.7%). ZIP 17325
+
+In ZIP Code 17325 (Gettysburg, PA), 23.2% of homeowners spend 30% or more of income on housing. That is about the same as the U.S. share (22.7%).
+
+ZIP 17325 has the 209th highest share of 1,019 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 17325 23.2% Adams County 21.2% Pennsylvania 19.8% United States 22.7%
+
+## The full picture in ZIP 17325
+
+The dark line marks the U.S. share.
+
+Under 20% of income 55.7% 20–29.9% 21.2% 30–49.9% 16.1% 50% or more 7.1% Group Owner-occupied homes Share Pennsylvania U.S.
+
+Under 20% of income 4,568 55.7% 61.7% 58.1%
+
+20–29.9% 1,736 21.2% 18.5% 19.2%
+
+30–49.9% 1,320 16.1% 11.6% 13.0%
+
+50% or more 584 7.1% 8.2% 9.7%
+
+## Where ZIP 17325 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 17325 falls. The ends group the lowest and highest 1%.
+
+## ZIP 17325's statistical twins
+
+We compared ZIP 17325 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 18612.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 17325 30,373 23.2%
+
+ZIP 18612 17,739 20.1%
+
+ZIP 18064 26,970 18.5%
+
+ZIP 18067 19,590 18.9%
+
+ZIP 17003 12,534 18.2%
+
+ZIP 17331 56,443 22.3%
+
+## Highest and lowest in Adams County
+
+ZIP code Share of homeowners spending 30% or more on housing
+
+ZIP 17320 28.3%
+
+ZIP 17372 25.6%
+
+ZIP 17325 23.2%
+
+ZIP 17350 23.0%
+
+ZIP 17340 21.3%
+
+ZIP 17316 18.6%
+
+ZIP 17344 18.5%
+
+ZIP 17301 17.2%
+
+ZIP 17304 17.0%
+
+ZIP 17307 16.0%
+
+11 ZIP codes in Adams County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/17325](https://www.aptologia.com/us/studies/homeowner-cost-burden/17325)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

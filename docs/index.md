@@ -20021,3 +20021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Homeowner Cost Burden in ZIP Code 14710 (Ashville, NY)](homeowner-cost-burden-14710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14710>
 - [Homeowner Cost Burden in ZIP Code 14711 (Belfast, NY): 16.7% Spend 30% or More](homeowner-cost-burden-14711.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14711>
 - [Homeowner Cost Burden in ZIP Code 14712 (Bemus Point, NY)](homeowner-cost-burden-14712.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14712>
+- [Homeowner Cost Burden in ZIP Code 14715 (Bolivar, NY): 17.6% Spend 30% or More](homeowner-cost-burden-14715.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14715>
+- [Homeowner Cost Burden in ZIP Code 14716 (Brocton, NY): 17.3% Spend 30% or More](homeowner-cost-burden-14716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14716>
+- [Homeowner Cost Burden in ZIP Code 14718 (Cassadaga, NY)](homeowner-cost-burden-14718.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14718>
+- [Homeowner Cost Burden in ZIP Code 14719 (Cattaraugus, NY)](homeowner-cost-burden-14719.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14719>
+- [Homeowner Cost Burden in ZIP Code 14724 (Clymer, NY): 19.5% Spend 30% or More](homeowner-cost-burden-14724.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14724>
+- [Homeowner Cost Burden in ZIP Code 14727 (Cuba, NY): 18.9% Spend 30% or More](homeowner-cost-burden-14727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14727>
+- [Homeowner Cost Burden in ZIP Code 14733 (Falconer, NY)](homeowner-cost-burden-14733.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14733>
+- [Homeowner Cost Burden in ZIP Code 14735 (Fillmore, NY)](homeowner-cost-burden-14735.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14735>
+- [Homeowner Cost Burden in ZIP Code 14737 (Franklinville, NY)](homeowner-cost-burden-14737.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14737>
+- [Homeowner Cost Burden in ZIP Code 14738 (Frewsburg, NY)](homeowner-cost-burden-14738.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14738>
+- [Homeowner Cost Burden in ZIP Code 14739 (Friendship, NY)](homeowner-cost-burden-14739.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14739>
+- [Homeowner Cost Burden in ZIP Code 14741 (Great Valley, NY)](homeowner-cost-burden-14741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14741>
+- [Homeowner Cost Burden in ZIP Code 14743 (Hinsdale, NY)](homeowner-cost-burden-14743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14743>
+- [Homeowner Cost Burden in ZIP Code 14747 (Kennedy, NY): 15.9% Spend 30% or More](homeowner-cost-burden-14747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14747>
+- [Homeowner Cost Burden in ZIP Code 14750 (Lakewood, NY)](homeowner-cost-burden-14750.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14750>
+- [Homeowner Cost Burden in ZIP Code 14755 (Little Valley, NY)](homeowner-cost-burden-14755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14755>
+- [Homeowner Cost Burden in ZIP Code 14757 (Mayville, NY)](homeowner-cost-burden-14757.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14757>
+- [Homeowner Cost Burden in ZIP Code 14760 (Olean, NY): 16.3% Spend 30% or More](homeowner-cost-burden-14760.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14760>
+- [Homeowner Cost Burden in ZIP Code 14767 (Panama, NY): 9.3% Spend 30% or More](homeowner-cost-burden-14767.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14767>
+- [Homeowner Cost Burden in ZIP Code 14770 (Portville, NY)](homeowner-cost-burden-14770.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14770>
+- [Homeowner Cost Burden in ZIP Code 14772 (Randolph, NY)](homeowner-cost-burden-14772.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14772>
+- [Homeowner Cost Burden in ZIP Code 14775 (Ripley, NY): 18.1% Spend 30% or More](homeowner-cost-burden-14775.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14775>
+- [Homeowner Cost Burden in ZIP Code 14779 (Salamanca, NY)](homeowner-cost-burden-14779.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14779>
+- [Homeowner Cost Burden in ZIP Code 14781 (Sherman, NY): 16.3% Spend 30% or More](homeowner-cost-burden-14781.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14781>
+- [Homeowner Cost Burden in ZIP Code 14782 (Sinclairville, NY)](homeowner-cost-burden-14782.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14782>
+- [Homeowner Cost Burden in ZIP Code 14787 (Westfield, NY)](homeowner-cost-burden-14787.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14787>
+- [Homeowner Cost Burden in ZIP Code 14801 (Addison, NY): 19.5% Spend 30% or More](homeowner-cost-burden-14801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14801>
+- [Homeowner Cost Burden in ZIP Code 14806 (Andover, NY): 9.3% Spend 30% or More](homeowner-cost-burden-14806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14806>
+- [Homeowner Cost Burden in ZIP Code 14807 (Arkport, NY): 22.7% Spend 30% or More](homeowner-cost-burden-14807.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14807>
+- [Homeowner Cost Burden in ZIP Code 14809 (Avoca, NY): 19.4% Spend 30% or More](homeowner-cost-burden-14809.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14809>
+- [Homeowner Cost Burden in ZIP Code 14810 (Bath, NY): 18.1% Spend 30% or More](homeowner-cost-burden-14810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14810>
+- [Homeowner Cost Burden in ZIP Code 14812 (Beaver Dams, NY)](homeowner-cost-burden-14812.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14812>
+- [Homeowner Cost Burden in ZIP Code 14813 (Belmont, NY): 8.3% Spend 30% or More](homeowner-cost-burden-14813.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14813>
+- [Homeowner Cost Burden in ZIP Code 14814 (Big Flats, NY)](homeowner-cost-burden-14814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14814>
+- [Homeowner Cost Burden in ZIP Code 14817 (Brooktondale, NY)](homeowner-cost-burden-14817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14817>
+- [Homeowner Cost Burden in ZIP Code 14818 (Burdett, NY): 27.3% Spend 30% or More](homeowner-cost-burden-14818.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14818>
+- [Homeowner Cost Burden in ZIP Code 14821 (Campbell, NY)](homeowner-cost-burden-14821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14821>
+- [Homeowner Cost Burden in ZIP Code 14823 (Canisteo, NY)](homeowner-cost-burden-14823.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14823>
+- [Homeowner Cost Burden in ZIP Code 14826 (Cohocton, NY)](homeowner-cost-burden-14826.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14826>
+- [Homeowner Cost Burden in ZIP Code 14830 (Corning, NY): 15.2% Spend 30% or More](homeowner-cost-burden-14830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14830>
+- [Homeowner Cost Burden in ZIP Code 14837 (Dundee, NY): 24.3% Spend 30% or More](homeowner-cost-burden-14837.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14837>
+- [Homeowner Cost Burden in ZIP Code 14838 (Erin, NY): 18.4% Spend 30% or More](homeowner-cost-burden-14838.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14838>
+- [Homeowner Cost Burden in ZIP Code 14840 (Hammondsport, NY)](homeowner-cost-burden-14840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14840>
+- [Homeowner Cost Burden in ZIP Code 14843 (Hornell, NY): 19.2% Spend 30% or More](homeowner-cost-burden-14843.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14843>
+- [Homeowner Cost Burden in ZIP Code 14845 (Horseheads, NY)](homeowner-cost-burden-14845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14845>
+- [Homeowner Cost Burden in ZIP Code 14847 (Interlaken, NY)](homeowner-cost-burden-14847.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14847>
+- [Homeowner Cost Burden in ZIP Code 14865 (Montour Falls, NY)](homeowner-cost-burden-14865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14865>
+- [Homeowner Cost Burden in ZIP Code 14867 (Newfield, NY)](homeowner-cost-burden-14867.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14867>
+- [Homeowner Cost Burden in ZIP Code 14870 (Painted Post, NY)](homeowner-cost-burden-14870.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14870>
+- [Homeowner Cost Burden in ZIP Code 14871 (Pine City, NY)](homeowner-cost-burden-14871.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14871>
+- [Homeowner Cost Burden in ZIP Code 14873 (Prattsburgh, NY)](homeowner-cost-burden-14873.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14873>
+- [Homeowner Cost Burden in ZIP Code 14879 (Savona, NY): 21.9% Spend 30% or More](homeowner-cost-burden-14879.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14879>
+- [Homeowner Cost Burden in ZIP Code 14880 (Scio, NY): 29.3% Spend 30% or More](homeowner-cost-burden-14880.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14880>
+- [Homeowner Cost Burden in ZIP Code 14882 (Lansing, NY): 29.9% Spend 30% or More](homeowner-cost-burden-14882.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14882>
+- [Homeowner Cost Burden in ZIP Code 14883 (Spencer, NY): 17.7% Spend 30% or More](homeowner-cost-burden-14883.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14883>
+- [Homeowner Cost Burden in ZIP Code 14886 (Trumansburg, NY)](homeowner-cost-burden-14886.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14886>
+- [Homeowner Cost Burden in ZIP Code 14891 (Watkins Glen, NY)](homeowner-cost-burden-14891.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14891>
+- [Homeowner Cost Burden in ZIP Code 14892 (Waverly, NY): 18.0% Spend 30% or More](homeowner-cost-burden-14892.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14892>
+- [Homeowner Cost Burden in ZIP Code 14895 (Wellsville, NY)](homeowner-cost-burden-14895.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14895>
+- [Homeowner Cost Burden in ZIP Code 14901 (Elmira, NY): 23.9% Spend 30% or More](homeowner-cost-burden-14901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14901>
+- [Homeowner Cost Burden in ZIP Code 14903 (Elmira, NY): 20.9% Spend 30% or More](homeowner-cost-burden-14903.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14903>
+- [Homeowner Cost Burden in ZIP Code 14904 (Elmira, NY): 18.7% Spend 30% or More](homeowner-cost-burden-14904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14904>
+- [Homeowner Cost Burden in ZIP Code 14905 (Elmira, NY): 13.6% Spend 30% or More](homeowner-cost-burden-14905.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/14905>
+- [Homeowner Cost Burden in ZIP Code 15001 (Aliquippa, PA)](homeowner-cost-burden-15001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15001>
+- [Homeowner Cost Burden in ZIP Code 15003 (Ambridge, PA)](homeowner-cost-burden-15003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15003>
+- [Homeowner Cost Burden in ZIP Code 15005 (Baden, PA): 12.8% Spend 30% or More](homeowner-cost-burden-15005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15005>
+- [Homeowner Cost Burden in ZIP Code 15009 (Beaver, PA): 14.9% Spend 30% or More](homeowner-cost-burden-15009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15009>
+- [Homeowner Cost Burden in ZIP Code 15010 (Beaver Falls, PA)](homeowner-cost-burden-15010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15010>
+- [Homeowner Cost Burden in ZIP Code 15012 (Belle Vernon, PA)](homeowner-cost-burden-15012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15012>
+- [Homeowner Cost Burden in ZIP Code 15014 (Brackenridge, PA)](homeowner-cost-burden-15014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15014>
+- [Homeowner Cost Burden in ZIP Code 15015 (Bradfordwoods, PA)](homeowner-cost-burden-15015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15015>
+- [Homeowner Cost Burden in ZIP Code 15017 (Bridgeville, PA)](homeowner-cost-burden-15017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15017>
+- [Homeowner Cost Burden in ZIP Code 15021 (Burgettstown, PA)](homeowner-cost-burden-15021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15021>
+- [Homeowner Cost Burden in ZIP Code 15022 (Charleroi, PA)](homeowner-cost-burden-15022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15022>
+- [Homeowner Cost Burden in ZIP Code 15024 (Cheswick, PA)](homeowner-cost-burden-15024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15024>
+- [Homeowner Cost Burden in ZIP Code 15025 (Clairton, PA)](homeowner-cost-burden-15025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15025>
+- [Homeowner Cost Burden in ZIP Code 15026 (Clinton, PA): 14.4% Spend 30% or More](homeowner-cost-burden-15026.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15026>
+- [Homeowner Cost Burden in ZIP Code 15027 (Conway, PA): 26.2% Spend 30% or More](homeowner-cost-burden-15027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15027>
+- [Homeowner Cost Burden in ZIP Code 15033 (Donora, PA): 18.6% Spend 30% or More](homeowner-cost-burden-15033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15033>
+- [Homeowner Cost Burden in ZIP Code 15035 (East Mc Keesport, PA)](homeowner-cost-burden-15035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15035>
+- [Homeowner Cost Burden in ZIP Code 15037 (Elizabeth, PA)](homeowner-cost-burden-15037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15037>
+- [Homeowner Cost Burden in ZIP Code 15042 (Freedom, PA): 25.7% Spend 30% or More](homeowner-cost-burden-15042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15042>
+- [Homeowner Cost Burden in ZIP Code 15043 (Georgetown, PA)](homeowner-cost-burden-15043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15043>
+- [Homeowner Cost Burden in ZIP Code 15044 (Gibsonia, PA)](homeowner-cost-burden-15044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15044>
+- [Homeowner Cost Burden in ZIP Code 15045 (Glassport, PA)](homeowner-cost-burden-15045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15045>
+- [Homeowner Cost Burden in ZIP Code 15046 (Crescent, PA)](homeowner-cost-burden-15046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15046>
+- [Homeowner Cost Burden in ZIP Code 15050 (Hookstown, PA)](homeowner-cost-burden-15050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15050>
+- [Homeowner Cost Burden in ZIP Code 15052 (Industry, PA)](homeowner-cost-burden-15052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15052>
+- [Homeowner Cost Burden in ZIP Code 15055 (Lawrence, PA)](homeowner-cost-burden-15055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15055>
+- [Homeowner Cost Burden in ZIP Code 15057 (Mc Donald, PA)](homeowner-cost-burden-15057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15057>
+- [Homeowner Cost Burden in ZIP Code 15059 (Midland, PA): 11.3% Spend 30% or More](homeowner-cost-burden-15059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15059>
+- [Homeowner Cost Burden in ZIP Code 15061 (Monaca, PA): 19.1% Spend 30% or More](homeowner-cost-burden-15061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15061>
+- [Homeowner Cost Burden in ZIP Code 15062 (Monessen, PA)](homeowner-cost-burden-15062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15062>
+- [Homeowner Cost Burden in ZIP Code 15063 (Monongahela, PA)](homeowner-cost-burden-15063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15063>
+- [Homeowner Cost Burden in ZIP Code 15065 (Natrona Heights, PA)](homeowner-cost-burden-15065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15065>
+- [Homeowner Cost Burden in ZIP Code 15066 (New Brighton, PA)](homeowner-cost-burden-15066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15066>
+- [Homeowner Cost Burden in ZIP Code 15067 (New Eagle, PA)](homeowner-cost-burden-15067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15067>
+- [Homeowner Cost Burden in ZIP Code 15071 (Oakdale, PA): 17.2% Spend 30% or More](homeowner-cost-burden-15071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15071>
+- [Homeowner Cost Burden in ZIP Code 15074 (Rochester, PA)](homeowner-cost-burden-15074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15074>
+- [Homeowner Cost Burden in ZIP Code 15084 (Tarentum, PA)](homeowner-cost-burden-15084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15084>
+- [Homeowner Cost Burden in ZIP Code 15085 (Trafford, PA)](homeowner-cost-burden-15085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15085>
+- [Homeowner Cost Burden in ZIP Code 15089 (West Newton, PA)](homeowner-cost-burden-15089.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15089>
+- [Homeowner Cost Burden in ZIP Code 15090 (Wexford, PA): 15.4% Spend 30% or More](homeowner-cost-burden-15090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15090>
+- [Homeowner Cost Burden in ZIP Code 15101 (Allison Park, PA)](homeowner-cost-burden-15101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15101>
+- [Homeowner Cost Burden in ZIP Code 15102 (Bethel Park, PA)](homeowner-cost-burden-15102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15102>
+- [Homeowner Cost Burden in ZIP Code 15104 (Braddock, PA)](homeowner-cost-burden-15104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15104>
+- [Homeowner Cost Burden in ZIP Code 15106 (Carnegie, PA)](homeowner-cost-burden-15106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15106>
+- [Homeowner Cost Burden in ZIP Code 15108 (Coraopolis, PA)](homeowner-cost-burden-15108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15108>
+- [Homeowner Cost Burden in ZIP Code 15110 (Duquesne, PA): 8.9% Spend 30% or More](homeowner-cost-burden-15110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15110>
+- [Homeowner Cost Burden in ZIP Code 15112 (East Pittsburgh, PA)](homeowner-cost-burden-15112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15112>
+- [Homeowner Cost Burden in ZIP Code 15116 (Glenshaw, PA)](homeowner-cost-burden-15116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15116>
+- [Homeowner Cost Burden in ZIP Code 15120 (Homestead, PA)](homeowner-cost-burden-15120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15120>
+- [Homeowner Cost Burden in ZIP Code 15122 (West Mifflin, PA)](homeowner-cost-burden-15122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15122>
+- [Homeowner Cost Burden in ZIP Code 15126 (Imperial, PA)](homeowner-cost-burden-15126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15126>
+- [Homeowner Cost Burden in ZIP Code 15129 (South Park, PA)](homeowner-cost-burden-15129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15129>
+- [Homeowner Cost Burden in ZIP Code 15131 (Mckeesport, PA)](homeowner-cost-burden-15131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15131>
+- [Homeowner Cost Burden in ZIP Code 15132 (Mckeesport, PA)](homeowner-cost-burden-15132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15132>
+- [Homeowner Cost Burden in ZIP Code 15133 (Mckeesport, PA)](homeowner-cost-burden-15133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15133>
+- [Homeowner Cost Burden in ZIP Code 15135 (Mckeesport, PA)](homeowner-cost-burden-15135.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15135>
+- [Homeowner Cost Burden in ZIP Code 15136 (Mc Kees Rocks, PA)](homeowner-cost-burden-15136.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15136>
+- [Homeowner Cost Burden in ZIP Code 15137 (North Versailles, PA)](homeowner-cost-burden-15137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15137>
+- [Homeowner Cost Burden in ZIP Code 15139 (Oakmont, PA): 17.6% Spend 30% or More](homeowner-cost-burden-15139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15139>
+- [Homeowner Cost Burden in ZIP Code 15140 (Pitcairn, PA)](homeowner-cost-burden-15140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15140>
+- [Homeowner Cost Burden in ZIP Code 15143 (Sewickley, PA)](homeowner-cost-burden-15143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15143>
+- [Homeowner Cost Burden in ZIP Code 15144 (Springdale, PA)](homeowner-cost-burden-15144.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15144>
+- [Homeowner Cost Burden in ZIP Code 15145 (Turtle Creek, PA)](homeowner-cost-burden-15145.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15145>
+- [Homeowner Cost Burden in ZIP Code 15146 (Monroeville, PA)](homeowner-cost-burden-15146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15146>
+- [Homeowner Cost Burden in ZIP Code 15147 (Verona, PA): 23.6% Spend 30% or More](homeowner-cost-burden-15147.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15147>
+- [Homeowner Cost Burden in ZIP Code 15201 (Pittsburgh, PA)](homeowner-cost-burden-15201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15201>
+- [Homeowner Cost Burden in ZIP Code 15202 (Pittsburgh, PA)](homeowner-cost-burden-15202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15202>
+- [Homeowner Cost Burden in ZIP Code 15203 (Pittsburgh, PA)](homeowner-cost-burden-15203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15203>
+- [Homeowner Cost Burden in ZIP Code 15204 (Pittsburgh, PA)](homeowner-cost-burden-15204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15204>
+- [Homeowner Cost Burden in ZIP Code 15205 (Pittsburgh, PA)](homeowner-cost-burden-15205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15205>
+- [Homeowner Cost Burden in ZIP Code 15206 (Pittsburgh, PA)](homeowner-cost-burden-15206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15206>
+- [Homeowner Cost Burden in ZIP Code 15207 (Pittsburgh, PA)](homeowner-cost-burden-15207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15207>
+- [Homeowner Cost Burden in ZIP Code 15208 (Pittsburgh, PA)](homeowner-cost-burden-15208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15208>
+- [Homeowner Cost Burden in ZIP Code 15209 (Pittsburgh, PA)](homeowner-cost-burden-15209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15209>
+- [Homeowner Cost Burden in ZIP Code 15210 (Pittsburgh, PA)](homeowner-cost-burden-15210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15210>
+- [Homeowner Cost Burden in ZIP Code 15211 (Pittsburgh, PA)](homeowner-cost-burden-15211.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15211>
+- [Homeowner Cost Burden in ZIP Code 15212 (Pittsburgh, PA)](homeowner-cost-burden-15212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15212>
+- [Homeowner Cost Burden in ZIP Code 15213 (Pittsburgh, PA)](homeowner-cost-burden-15213.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15213>
+- [Homeowner Cost Burden in ZIP Code 15214 (Pittsburgh, PA)](homeowner-cost-burden-15214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15214>
+- [Homeowner Cost Burden in ZIP Code 15215 (Pittsburgh, PA)](homeowner-cost-burden-15215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15215>
+- [Homeowner Cost Burden in ZIP Code 15216 (Pittsburgh, PA)](homeowner-cost-burden-15216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15216>
+- [Homeowner Cost Burden in ZIP Code 15217 (Pittsburgh, PA)](homeowner-cost-burden-15217.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15217>
+- [Homeowner Cost Burden in ZIP Code 15218 (Pittsburgh, PA)](homeowner-cost-burden-15218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15218>
+- [Homeowner Cost Burden in ZIP Code 15219 (Pittsburgh, PA)](homeowner-cost-burden-15219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15219>
+- [Homeowner Cost Burden in ZIP Code 15220 (Pittsburgh, PA)](homeowner-cost-burden-15220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15220>
+- [Homeowner Cost Burden in ZIP Code 15221 (Pittsburgh, PA)](homeowner-cost-burden-15221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15221>
+- [Homeowner Cost Burden in ZIP Code 15223 (Pittsburgh, PA)](homeowner-cost-burden-15223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15223>
+- [Homeowner Cost Burden in ZIP Code 15224 (Pittsburgh, PA)](homeowner-cost-burden-15224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15224>
+- [Homeowner Cost Burden in ZIP Code 15226 (Pittsburgh, PA)](homeowner-cost-burden-15226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15226>
+- [Homeowner Cost Burden in ZIP Code 15227 (Pittsburgh, PA)](homeowner-cost-burden-15227.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15227>
+- [Homeowner Cost Burden in ZIP Code 15228 (Pittsburgh, PA)](homeowner-cost-burden-15228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15228>
+- [Homeowner Cost Burden in ZIP Code 15229 (Pittsburgh, PA)](homeowner-cost-burden-15229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15229>
+- [Homeowner Cost Burden in ZIP Code 15232 (Pittsburgh, PA)](homeowner-cost-burden-15232.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15232>
+- [Homeowner Cost Burden in ZIP Code 15233 (Pittsburgh, PA)](homeowner-cost-burden-15233.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15233>
+- [Homeowner Cost Burden in ZIP Code 15234 (Pittsburgh, PA)](homeowner-cost-burden-15234.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15234>
+- [Homeowner Cost Burden in ZIP Code 15235 (Pittsburgh, PA)](homeowner-cost-burden-15235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15235>
+- [Homeowner Cost Burden in ZIP Code 15236 (Pittsburgh, PA)](homeowner-cost-burden-15236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15236>
+- [Homeowner Cost Burden in ZIP Code 15237 (Pittsburgh, PA)](homeowner-cost-burden-15237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15237>
+- [Homeowner Cost Burden in ZIP Code 15238 (Pittsburgh, PA)](homeowner-cost-burden-15238.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15238>
+- [Homeowner Cost Burden in ZIP Code 15239 (Pittsburgh, PA)](homeowner-cost-burden-15239.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15239>
+- [Homeowner Cost Burden in ZIP Code 15241 (Pittsburgh, PA)](homeowner-cost-burden-15241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15241>
+- [Homeowner Cost Burden in ZIP Code 15243 (Pittsburgh, PA)](homeowner-cost-burden-15243.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15243>
+- [Homeowner Cost Burden in ZIP Code 15301 (Washington, PA)](homeowner-cost-burden-15301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15301>
+- [Homeowner Cost Burden in ZIP Code 15312 (Avella, PA): 16.0% Spend 30% or More](homeowner-cost-burden-15312.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15312>
+- [Homeowner Cost Burden in ZIP Code 15314 (Bentleyville, PA)](homeowner-cost-burden-15314.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15314>
+- [Homeowner Cost Burden in ZIP Code 15317 (Canonsburg, PA)](homeowner-cost-burden-15317.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15317>
+- [Homeowner Cost Burden in ZIP Code 15320 (Carmichaels, PA)](homeowner-cost-burden-15320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15320>
+- [Homeowner Cost Burden in ZIP Code 15321 (Cecil, PA): 16.8% Spend 30% or More](homeowner-cost-burden-15321.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15321>
+- [Homeowner Cost Burden in ZIP Code 15322 (Clarksville, PA)](homeowner-cost-burden-15322.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15322>
+- [Homeowner Cost Burden in ZIP Code 15323 (Claysville, PA)](homeowner-cost-burden-15323.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15323>
+- [Homeowner Cost Burden in ZIP Code 15330 (Eighty Four, PA)](homeowner-cost-burden-15330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15330>
+- [Homeowner Cost Burden in ZIP Code 15332 (Finleyville, PA)](homeowner-cost-burden-15332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15332>
+- [Homeowner Cost Burden in ZIP Code 15333 (Fredericktown, PA)](homeowner-cost-burden-15333.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15333>
+- [Homeowner Cost Burden in ZIP Code 15340 (Hickory, PA): 19.3% Spend 30% or More](homeowner-cost-burden-15340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15340>
+- [Homeowner Cost Burden in ZIP Code 15342 (Houston, PA): 16.6% Spend 30% or More](homeowner-cost-burden-15342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15342>
+- [Homeowner Cost Burden in ZIP Code 15344 (Jefferson, PA)](homeowner-cost-burden-15344.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15344>
+- [Homeowner Cost Burden in ZIP Code 15345 (Marianna, PA): 7.1% Spend 30% or More](homeowner-cost-burden-15345.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15345>
+- [Homeowner Cost Burden in ZIP Code 15349 (Mount Morris, PA)](homeowner-cost-burden-15349.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15349>
+- [Homeowner Cost Burden in ZIP Code 15357 (Rices Landing, PA)](homeowner-cost-burden-15357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15357>
+- [Homeowner Cost Burden in ZIP Code 15360 (Scenery Hill, PA)](homeowner-cost-burden-15360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15360>
+- [Homeowner Cost Burden in ZIP Code 15367 (Venetia, PA): 18.7% Spend 30% or More](homeowner-cost-burden-15367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15367>
+- [Homeowner Cost Burden in ZIP Code 15370 (Waynesburg, PA)](homeowner-cost-burden-15370.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15370>
+- [Homeowner Cost Burden in ZIP Code 15401 (Uniontown, PA)](homeowner-cost-burden-15401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15401>
+- [Homeowner Cost Burden in ZIP Code 15417 (Brownsville, PA)](homeowner-cost-burden-15417.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15417>
+- [Homeowner Cost Burden in ZIP Code 15423 (Coal Center, PA)](homeowner-cost-burden-15423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15423>
+- [Homeowner Cost Burden in ZIP Code 15424 (Confluence, PA)](homeowner-cost-burden-15424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15424>
+- [Homeowner Cost Burden in ZIP Code 15425 (Connellsville, PA)](homeowner-cost-burden-15425.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15425>
+- [Homeowner Cost Burden in ZIP Code 15428 (Dawson, PA): 18.9% Spend 30% or More](homeowner-cost-burden-15428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15428>
+- [Homeowner Cost Burden in ZIP Code 15431 (Dunbar, PA): 19.4% Spend 30% or More](homeowner-cost-burden-15431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15431>
+- [Homeowner Cost Burden in ZIP Code 15436 (Fairchance, PA)](homeowner-cost-burden-15436.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15436>
+- [Homeowner Cost Burden in ZIP Code 15437 (Farmington, PA)](homeowner-cost-burden-15437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15437>
+- [Homeowner Cost Burden in ZIP Code 15438 (Fayette City, PA)](homeowner-cost-burden-15438.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15438>
+- [Homeowner Cost Burden in ZIP Code 15442 (Grindstone, PA)](homeowner-cost-burden-15442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15442>
+- [Homeowner Cost Burden in ZIP Code 15445 (Hopwood, PA): 23.9% Spend 30% or More](homeowner-cost-burden-15445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15445>
+- [Homeowner Cost Burden in ZIP Code 15456 (Lemont Furnace, PA)](homeowner-cost-burden-15456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15456>
+- [Homeowner Cost Burden in ZIP Code 15458 (Mc Clellandtown, PA)](homeowner-cost-burden-15458.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15458>
+- [Homeowner Cost Burden in ZIP Code 15461 (Masontown, PA)](homeowner-cost-burden-15461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15461>
+- [Homeowner Cost Burden in ZIP Code 15464 (Mill Run, PA)](homeowner-cost-burden-15464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15464>
+- [Homeowner Cost Burden in ZIP Code 15468 (New Salem, PA)](homeowner-cost-burden-15468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15468>
+- [Homeowner Cost Burden in ZIP Code 15469 (Normalville, PA)](homeowner-cost-burden-15469.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15469>
+- [Homeowner Cost Burden in ZIP Code 15473 (Perryopolis, PA)](homeowner-cost-burden-15473.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15473>
+- [Homeowner Cost Burden in ZIP Code 15474 (Point Marion, PA)](homeowner-cost-burden-15474.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15474>
+- [Homeowner Cost Burden in ZIP Code 15478 (Smithfield, PA)](homeowner-cost-burden-15478.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15478>
+- [Homeowner Cost Burden in ZIP Code 15479 (Smithton, PA)](homeowner-cost-burden-15479.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15479>
+- [Homeowner Cost Burden in ZIP Code 15480 (Smock, PA): 16.2% Spend 30% or More](homeowner-cost-burden-15480.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15480>
+- [Homeowner Cost Burden in ZIP Code 15486 (Vanderbilt, PA)](homeowner-cost-burden-15486.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15486>
+- [Homeowner Cost Burden in ZIP Code 15501 (Somerset, PA)](homeowner-cost-burden-15501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15501>
+- [Homeowner Cost Burden in ZIP Code 15521 (Alum Bank, PA)](homeowner-cost-burden-15521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15521>
+- [Homeowner Cost Burden in ZIP Code 15522 (Bedford, PA): 16.5% Spend 30% or More](homeowner-cost-burden-15522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15522>
+- [Homeowner Cost Burden in ZIP Code 15530 (Berlin, PA): 12.7% Spend 30% or More](homeowner-cost-burden-15530.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15530>
+- [Homeowner Cost Burden in ZIP Code 15531 (Boswell, PA): 27.4% Spend 30% or More](homeowner-cost-burden-15531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15531>
+- [Homeowner Cost Burden in ZIP Code 15535 (Clearville, PA)](homeowner-cost-burden-15535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15535>
+- [Homeowner Cost Burden in ZIP Code 15537 (Everett, PA): 21.0% Spend 30% or More](homeowner-cost-burden-15537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15537>
+- [Homeowner Cost Burden in ZIP Code 15541 (Friedens, PA)](homeowner-cost-burden-15541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15541>
+- [Homeowner Cost Burden in ZIP Code 15545 (Hyndman, PA): 17.2% Spend 30% or More](homeowner-cost-burden-15545.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15545>
+- [Homeowner Cost Burden in ZIP Code 15550 (Manns Choice, PA)](homeowner-cost-burden-15550.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15550>
+- [Homeowner Cost Burden in ZIP Code 15552 (Meyersdale, PA)](homeowner-cost-burden-15552.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15552>
+- [Homeowner Cost Burden in ZIP Code 15554 (New Paris, PA)](homeowner-cost-burden-15554.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15554>
+- [Homeowner Cost Burden in ZIP Code 15557 (Rockwood, PA)](homeowner-cost-burden-15557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15557>
+- [Homeowner Cost Burden in ZIP Code 15558 (Salisbury, PA)](homeowner-cost-burden-15558.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15558>
+- [Homeowner Cost Burden in ZIP Code 15559 (Schellsburg, PA)](homeowner-cost-burden-15559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15559>
+- [Homeowner Cost Burden in ZIP Code 15563 (Stoystown, PA)](homeowner-cost-burden-15563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15563>
+- [Homeowner Cost Burden in ZIP Code 15601 (Greensburg, PA)](homeowner-cost-burden-15601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15601>
+- [Homeowner Cost Burden in ZIP Code 15610 (Acme, PA): 16.7% Spend 30% or More](homeowner-cost-burden-15610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15610>
+- [Homeowner Cost Burden in ZIP Code 15613 (Apollo, PA): 13.9% Spend 30% or More](homeowner-cost-burden-15613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15613>
+- [Homeowner Cost Burden in ZIP Code 15618 (Avonmore, PA)](homeowner-cost-burden-15618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15618>
+- [Homeowner Cost Burden in ZIP Code 15626 (Delmont, PA): 18.8% Spend 30% or More](homeowner-cost-burden-15626.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15626>
+- [Homeowner Cost Burden in ZIP Code 15627 (Derry, PA): 13.8% Spend 30% or More](homeowner-cost-burden-15627.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15627>
+- [Homeowner Cost Burden in ZIP Code 15632 (Export, PA): 16.6% Spend 30% or More](homeowner-cost-burden-15632.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15632>
+- [Homeowner Cost Burden in ZIP Code 15636 (Harrison City, PA)](homeowner-cost-burden-15636.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15636>
+- [Homeowner Cost Burden in ZIP Code 15637 (Herminie, PA)](homeowner-cost-burden-15637.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15637>
+- [Homeowner Cost Burden in ZIP Code 15639 (Hunker, PA): 17.1% Spend 30% or More](homeowner-cost-burden-15639.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15639>
+- [Homeowner Cost Burden in ZIP Code 15644 (Jeannette, PA)](homeowner-cost-burden-15644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15644>
+- [Homeowner Cost Burden in ZIP Code 15650 (Latrobe, PA): 15.9% Spend 30% or More](homeowner-cost-burden-15650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15650>
+- [Homeowner Cost Burden in ZIP Code 15656 (Leechburg, PA)](homeowner-cost-burden-15656.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15656>
+- [Homeowner Cost Burden in ZIP Code 15658 (Ligonier, PA)](homeowner-cost-burden-15658.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15658>
+- [Homeowner Cost Burden in ZIP Code 15665 (Manor, PA): 7.5% Spend 30% or More](homeowner-cost-burden-15665.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15665>
+- [Homeowner Cost Burden in ZIP Code 15666 (Mount Pleasant, PA)](homeowner-cost-burden-15666.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15666>
+- [Homeowner Cost Burden in ZIP Code 15668 (Murrysville, PA)](homeowner-cost-burden-15668.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15668>
+- [Homeowner Cost Burden in ZIP Code 15670 (New Alexandria, PA)](homeowner-cost-burden-15670.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15670>
+- [Homeowner Cost Burden in ZIP Code 15672 (New Stanton, PA)](homeowner-cost-burden-15672.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15672>
+- [Homeowner Cost Burden in ZIP Code 15679 (Ruffs Dale, PA)](homeowner-cost-burden-15679.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15679>
+- [Homeowner Cost Burden in ZIP Code 15681 (Saltsburg, PA)](homeowner-cost-burden-15681.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15681>
+- [Homeowner Cost Burden in ZIP Code 15683 (Scottdale, PA)](homeowner-cost-burden-15683.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15683>
+- [Homeowner Cost Burden in ZIP Code 15690 (Vandergrift, PA)](homeowner-cost-burden-15690.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15690>
+- [Homeowner Cost Burden in ZIP Code 15697 (Youngwood, PA)](homeowner-cost-burden-15697.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15697>
+- [Homeowner Cost Burden in ZIP Code 15701 (Indiana, PA): 16.3% Spend 30% or More](homeowner-cost-burden-15701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15701>
+- [Homeowner Cost Burden in ZIP Code 15714 (Northern Cambria, PA)](homeowner-cost-burden-15714.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15714>
+- [Homeowner Cost Burden in ZIP Code 15717 (Blairsville, PA)](homeowner-cost-burden-15717.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15717>
+- [Homeowner Cost Burden in ZIP Code 15722 (Carrolltown, PA)](homeowner-cost-burden-15722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15722>
+- [Homeowner Cost Burden in ZIP Code 15724 (Cherry Tree, PA)](homeowner-cost-burden-15724.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15724>
+- [Homeowner Cost Burden in ZIP Code 15728 (Clymer, PA): 18.1% Spend 30% or More](homeowner-cost-burden-15728.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15728>
+- [Homeowner Cost Burden in ZIP Code 15732 (Creekside, PA)](homeowner-cost-burden-15732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15732>
+- [Homeowner Cost Burden in ZIP Code 15747 (Home, PA): 24.3% Spend 30% or More](homeowner-cost-burden-15747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15747>
+- [Homeowner Cost Burden in ZIP Code 15748 (Homer City, PA)](homeowner-cost-burden-15748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15748>
+- [Homeowner Cost Burden in ZIP Code 15759 (Marion Center, PA)](homeowner-cost-burden-15759.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15759>
+- [Homeowner Cost Burden in ZIP Code 15767 (Punxsutawney, PA)](homeowner-cost-burden-15767.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15767>
+- [Homeowner Cost Burden in ZIP Code 15774 (Shelocta, PA)](homeowner-cost-burden-15774.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15774>
+- [Homeowner Cost Burden in ZIP Code 15801 (Du Bois, PA): 12.1% Spend 30% or More](homeowner-cost-burden-15801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15801>
+- [Homeowner Cost Burden in ZIP Code 15824 (Brockway, PA)](homeowner-cost-burden-15824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15824>
+- [Homeowner Cost Burden in ZIP Code 15825 (Brookville, PA)](homeowner-cost-burden-15825.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15825>
+- [Homeowner Cost Burden in ZIP Code 15834 (Emporium, PA)](homeowner-cost-burden-15834.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15834>
+- [Homeowner Cost Burden in ZIP Code 15840 (Falls Creek, PA)](homeowner-cost-burden-15840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15840>
+- [Homeowner Cost Burden in ZIP Code 15845 (Johnsonburg, PA)](homeowner-cost-burden-15845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15845>
+- [Homeowner Cost Burden in ZIP Code 15846 (Kersey, PA): 9.8% Spend 30% or More](homeowner-cost-burden-15846.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15846>
+- [Homeowner Cost Burden in ZIP Code 15851 (Reynoldsville, PA)](homeowner-cost-burden-15851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15851>
+- [Homeowner Cost Burden in ZIP Code 15853 (Ridgway, PA): 9.7% Spend 30% or More](homeowner-cost-burden-15853.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15853>
+- [Homeowner Cost Burden in ZIP Code 15857 (Saint Marys, PA)](homeowner-cost-burden-15857.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15857>
+- [Homeowner Cost Burden in ZIP Code 15864 (Summerville, PA)](homeowner-cost-burden-15864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15864>
+- [Homeowner Cost Burden in ZIP Code 15901 (Johnstown, PA)](homeowner-cost-burden-15901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15901>
+- [Homeowner Cost Burden in ZIP Code 15902 (Johnstown, PA)](homeowner-cost-burden-15902.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15902>
+- [Homeowner Cost Burden in ZIP Code 15904 (Johnstown, PA)](homeowner-cost-burden-15904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15904>
+- [Homeowner Cost Burden in ZIP Code 15905 (Johnstown, PA)](homeowner-cost-burden-15905.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15905>
+- [Homeowner Cost Burden in ZIP Code 15906 (Johnstown, PA)](homeowner-cost-burden-15906.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15906>
+- [Homeowner Cost Burden in ZIP Code 15909 (Johnstown, PA)](homeowner-cost-burden-15909.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15909>
+- [Homeowner Cost Burden in ZIP Code 15923 (Bolivar, PA): 17.6% Spend 30% or More](homeowner-cost-burden-15923.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15923>
+- [Homeowner Cost Burden in ZIP Code 15926 (Central City, PA)](homeowner-cost-burden-15926.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15926>
+- [Homeowner Cost Burden in ZIP Code 15928 (Davidsville, PA)](homeowner-cost-burden-15928.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15928>
+- [Homeowner Cost Burden in ZIP Code 15931 (Ebensburg, PA)](homeowner-cost-burden-15931.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15931>
+- [Homeowner Cost Burden in ZIP Code 15935 (Hollsopple, PA)](homeowner-cost-burden-15935.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15935>
+- [Homeowner Cost Burden in ZIP Code 15936 (Hooversville, PA)](homeowner-cost-burden-15936.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15936>
+- [Homeowner Cost Burden in ZIP Code 15938 (Lilly, PA): 11.6% Spend 30% or More](homeowner-cost-burden-15938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15938>
+- [Homeowner Cost Burden in ZIP Code 15940 (Loretto, PA): 8.2% Spend 30% or More](homeowner-cost-burden-15940.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15940>
+- [Homeowner Cost Burden in ZIP Code 15942 (Mineral Point, PA)](homeowner-cost-burden-15942.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15942>
+- [Homeowner Cost Burden in ZIP Code 15943 (Nanty Glo, PA)](homeowner-cost-burden-15943.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15943>
+- [Homeowner Cost Burden in ZIP Code 15944 (New Florence, PA)](homeowner-cost-burden-15944.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15944>
+- [Homeowner Cost Burden in ZIP Code 15946 (Portage, PA): 13.3% Spend 30% or More](homeowner-cost-burden-15946.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15946>
+- [Homeowner Cost Burden in ZIP Code 15954 (Seward, PA): 21.7% Spend 30% or More](homeowner-cost-burden-15954.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15954>
+- [Homeowner Cost Burden in ZIP Code 15955 (Sidman, PA): 15.6% Spend 30% or More](homeowner-cost-burden-15955.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15955>
+- [Homeowner Cost Burden in ZIP Code 15956 (South Fork, PA)](homeowner-cost-burden-15956.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15956>
+- [Homeowner Cost Burden in ZIP Code 15958 (Summerhill, PA)](homeowner-cost-burden-15958.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15958>
+- [Homeowner Cost Burden in ZIP Code 15963 (Windber, PA): 14.1% Spend 30% or More](homeowner-cost-burden-15963.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/15963>
+- [Homeowner Cost Burden in ZIP Code 16002 (Butler, PA): 17.9% Spend 30% or More](homeowner-cost-burden-16002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16002>
+- [Homeowner Cost Burden in ZIP Code 16023 (Cabot, PA): 13.9% Spend 30% or More](homeowner-cost-burden-16023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16023>
+- [Homeowner Cost Burden in ZIP Code 16025 (Chicora, PA): 14.9% Spend 30% or More](homeowner-cost-burden-16025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16025>
+- [Homeowner Cost Burden in ZIP Code 16028 (East Brady, PA)](homeowner-cost-burden-16028.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16028>
+- [Homeowner Cost Burden in ZIP Code 16033 (Evans City, PA)](homeowner-cost-burden-16033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16033>
+- [Homeowner Cost Burden in ZIP Code 16034 (Fenelton, PA)](homeowner-cost-burden-16034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16034>
+- [Homeowner Cost Burden in ZIP Code 16037 (Harmony, PA): 24.3% Spend 30% or More](homeowner-cost-burden-16037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16037>
+- [Homeowner Cost Burden in ZIP Code 16038 (Harrisville, PA)](homeowner-cost-burden-16038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16038>
+- [Homeowner Cost Burden in ZIP Code 16041 (Karns City, PA)](homeowner-cost-burden-16041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16041>
+- [Homeowner Cost Burden in ZIP Code 16046 (Mars, PA): 12.4% Spend 30% or More](homeowner-cost-burden-16046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16046>
+- [Homeowner Cost Burden in ZIP Code 16049 (Parker, PA): 16.0% Spend 30% or More](homeowner-cost-burden-16049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16049>
+- [Homeowner Cost Burden in ZIP Code 16051 (Portersville, PA)](homeowner-cost-burden-16051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16051>
+- [Homeowner Cost Burden in ZIP Code 16052 (Prospect, PA)](homeowner-cost-burden-16052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16052>
+- [Homeowner Cost Burden in ZIP Code 16053 (Renfrew, PA): 23.2% Spend 30% or More](homeowner-cost-burden-16053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16053>
+- [Homeowner Cost Burden in ZIP Code 16055 (Sarver, PA): 17.7% Spend 30% or More](homeowner-cost-burden-16055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16055>
+- [Homeowner Cost Burden in ZIP Code 16056 (Saxonburg, PA)](homeowner-cost-burden-16056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16056>
+- [Homeowner Cost Burden in ZIP Code 16057 (Slippery Rock, PA)](homeowner-cost-burden-16057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16057>
+- [Homeowner Cost Burden in ZIP Code 16059 (Valencia, PA)](homeowner-cost-burden-16059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16059>
+- [Homeowner Cost Burden in ZIP Code 16061 (West Sunbury, PA)](homeowner-cost-burden-16061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16061>
+- [Homeowner Cost Burden in ZIP Code 16063 (Zelienople, PA)](homeowner-cost-burden-16063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16063>
+- [Homeowner Cost Burden in ZIP Code 16066 (Cranberry Township, PA)](homeowner-cost-burden-16066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16066>
+- [Homeowner Cost Burden in ZIP Code 16101 (New Castle, PA)](homeowner-cost-burden-16101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16101>
+- [Homeowner Cost Burden in ZIP Code 16102 (New Castle, PA)](homeowner-cost-burden-16102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16102>
+- [Homeowner Cost Burden in ZIP Code 16105 (New Castle, PA)](homeowner-cost-burden-16105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16105>
+- [Homeowner Cost Burden in ZIP Code 16115 (Darlington, PA)](homeowner-cost-burden-16115.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16115>
+- [Homeowner Cost Burden in ZIP Code 16116 (Edinburg, PA)](homeowner-cost-burden-16116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16116>
+- [Homeowner Cost Burden in ZIP Code 16117 (Ellwood City, PA)](homeowner-cost-burden-16117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16117>
+- [Homeowner Cost Burden in ZIP Code 16120 (Enon Valley, PA)](homeowner-cost-burden-16120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16120>
+- [Homeowner Cost Burden in ZIP Code 16121 (Farrell, PA): 14.3% Spend 30% or More](homeowner-cost-burden-16121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16121>
+- [Homeowner Cost Burden in ZIP Code 16123 (Fombell, PA): 8.4% Spend 30% or More](homeowner-cost-burden-16123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16123>
+- [Homeowner Cost Burden in ZIP Code 16125 (Greenville, PA)](homeowner-cost-burden-16125.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16125>
+- [Homeowner Cost Burden in ZIP Code 16127 (Grove City, PA)](homeowner-cost-burden-16127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16127>
+- [Homeowner Cost Burden in ZIP Code 16130 (Hadley, PA): 14.0% Spend 30% or More](homeowner-cost-burden-16130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16130>
+- [Homeowner Cost Burden in ZIP Code 16134 (Jamestown, PA)](homeowner-cost-burden-16134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16134>
+- [Homeowner Cost Burden in ZIP Code 16137 (Mercer, PA): 16.0% Spend 30% or More](homeowner-cost-burden-16137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16137>
+- [Homeowner Cost Burden in ZIP Code 16141 (New Galilee, PA)](homeowner-cost-burden-16141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16141>
+- [Homeowner Cost Burden in ZIP Code 16142 (New Wilmington, PA)](homeowner-cost-burden-16142.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16142>
+- [Homeowner Cost Burden in ZIP Code 16143 (Pulaski, PA): 21.6% Spend 30% or More](homeowner-cost-burden-16143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16143>
+- [Homeowner Cost Burden in ZIP Code 16145 (Sandy Lake, PA)](homeowner-cost-burden-16145.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16145>
+- [Homeowner Cost Burden in ZIP Code 16146 (Sharon, PA): 17.9% Spend 30% or More](homeowner-cost-burden-16146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16146>
+- [Homeowner Cost Burden in ZIP Code 16148 (Hermitage, PA)](homeowner-cost-burden-16148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16148>
+- [Homeowner Cost Burden in ZIP Code 16150 (Sharpsville, PA)](homeowner-cost-burden-16150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16150>
+- [Homeowner Cost Burden in ZIP Code 16153 (Stoneboro, PA)](homeowner-cost-burden-16153.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16153>
+- [Homeowner Cost Burden in ZIP Code 16154 (Transfer, PA)](homeowner-cost-burden-16154.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16154>
+- [Homeowner Cost Burden in ZIP Code 16156 (Volant, PA): 18.3% Spend 30% or More](homeowner-cost-burden-16156.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16156>
+- [Homeowner Cost Burden in ZIP Code 16157 (Wampum, PA): 20.1% Spend 30% or More](homeowner-cost-burden-16157.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16157>
+- [Homeowner Cost Burden in ZIP Code 16159 (West Middlesex, PA)](homeowner-cost-burden-16159.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16159>
+- [Homeowner Cost Burden in ZIP Code 16201 (Kittanning, PA)](homeowner-cost-burden-16201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16201>
+- [Homeowner Cost Burden in ZIP Code 16214 (Clarion, PA): 13.0% Spend 30% or More](homeowner-cost-burden-16214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16214>
+- [Homeowner Cost Burden in ZIP Code 16222 (Dayton, PA): 23.1% Spend 30% or More](homeowner-cost-burden-16222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16222>
+- [Homeowner Cost Burden in ZIP Code 16226 (Ford City, PA)](homeowner-cost-burden-16226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16226>
+- [Homeowner Cost Burden in ZIP Code 16229 (Freeport, PA)](homeowner-cost-burden-16229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16229>
+- [Homeowner Cost Burden in ZIP Code 16232 (Knox, PA): 10.5% Spend 30% or More](homeowner-cost-burden-16232.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16232>
+- [Homeowner Cost Burden in ZIP Code 16235 (Lucinda, PA): 8.9% Spend 30% or More](homeowner-cost-burden-16235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16235>
+- [Homeowner Cost Burden in ZIP Code 16242 (New Bethlehem, PA)](homeowner-cost-burden-16242.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16242>
+- [Homeowner Cost Burden in ZIP Code 16248 (Rimersburg, PA)](homeowner-cost-burden-16248.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16248>
+- [Homeowner Cost Burden in ZIP Code 16249 (Rural Valley, PA)](homeowner-cost-burden-16249.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16249>
+- [Homeowner Cost Burden in ZIP Code 16254 (Shippenville, PA)](homeowner-cost-burden-16254.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16254>
+- [Homeowner Cost Burden in ZIP Code 16255 (Sligo, PA): 13.8% Spend 30% or More](homeowner-cost-burden-16255.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16255>
+- [Homeowner Cost Burden in ZIP Code 16258 (Strattanville, PA)](homeowner-cost-burden-16258.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16258>
+- [Homeowner Cost Burden in ZIP Code 16259 (Templeton, PA)](homeowner-cost-burden-16259.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16259>
+- [Homeowner Cost Burden in ZIP Code 16262 (Worthington, PA)](homeowner-cost-burden-16262.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16262>
+- [Homeowner Cost Burden in ZIP Code 16301 (Oil City, PA)](homeowner-cost-burden-16301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16301>
+- [Homeowner Cost Burden in ZIP Code 16313 (Clarendon, PA)](homeowner-cost-burden-16313.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16313>
+- [Homeowner Cost Burden in ZIP Code 16314 (Cochranton, PA)](homeowner-cost-burden-16314.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16314>
+- [Homeowner Cost Burden in ZIP Code 16316 (Conneaut Lake, PA)](homeowner-cost-burden-16316.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16316>
+- [Homeowner Cost Burden in ZIP Code 16323 (Franklin, PA)](homeowner-cost-burden-16323.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16323>
+- [Homeowner Cost Burden in ZIP Code 16327 (Guys Mills, PA)](homeowner-cost-burden-16327.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16327>
+- [Homeowner Cost Burden in ZIP Code 16335 (Meadville, PA)](homeowner-cost-burden-16335.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16335>
+- [Homeowner Cost Burden in ZIP Code 16340 (Pittsfield, PA)](homeowner-cost-burden-16340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16340>
+- [Homeowner Cost Burden in ZIP Code 16341 (Pleasantville, PA)](homeowner-cost-burden-16341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16341>
+- [Homeowner Cost Burden in ZIP Code 16342 (Polk, PA): 19.9% Spend 30% or More](homeowner-cost-burden-16342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16342>
+- [Homeowner Cost Burden in ZIP Code 16345 (Russell, PA): 10.4% Spend 30% or More](homeowner-cost-burden-16345.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16345>
+- [Homeowner Cost Burden in ZIP Code 16346 (Seneca, PA): 17.5% Spend 30% or More](homeowner-cost-burden-16346.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16346>
+- [Homeowner Cost Burden in ZIP Code 16347 (Sheffield, PA)](homeowner-cost-burden-16347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16347>
+- [Homeowner Cost Burden in ZIP Code 16350 (Sugar Grove, PA)](homeowner-cost-burden-16350.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16350>
+- [Homeowner Cost Burden in ZIP Code 16351 (Tidioute, PA)](homeowner-cost-burden-16351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16351>
+- [Homeowner Cost Burden in ZIP Code 16353 (Tionesta, PA)](homeowner-cost-burden-16353.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16353>
+- [Homeowner Cost Burden in ZIP Code 16354 (Titusville, PA)](homeowner-cost-burden-16354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16354>
+- [Homeowner Cost Burden in ZIP Code 16365 (Warren, PA): 13.1% Spend 30% or More](homeowner-cost-burden-16365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16365>
+- [Homeowner Cost Burden in ZIP Code 16371 (Youngsville, PA)](homeowner-cost-burden-16371.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16371>
+- [Homeowner Cost Burden in ZIP Code 16373 (Emlenton, PA)](homeowner-cost-burden-16373.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16373>
+- [Homeowner Cost Burden in ZIP Code 16374 (Kennerdell, PA)](homeowner-cost-burden-16374.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16374>
+- [Homeowner Cost Burden in ZIP Code 16401 (Albion, PA): 15.9% Spend 30% or More](homeowner-cost-burden-16401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16401>
+- [Homeowner Cost Burden in ZIP Code 16403 (Cambridge Springs, PA)](homeowner-cost-burden-16403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16403>
+- [Homeowner Cost Burden in ZIP Code 16404 (Centerville, PA)](homeowner-cost-burden-16404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16404>
+- [Homeowner Cost Burden in ZIP Code 16406 (Conneautville, PA)](homeowner-cost-burden-16406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16406>
+- [Homeowner Cost Burden in ZIP Code 16407 (Corry, PA): 23.4% Spend 30% or More](homeowner-cost-burden-16407.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16407>
+- [Homeowner Cost Burden in ZIP Code 16410 (Cranesville, PA)](homeowner-cost-burden-16410.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16410>
+- [Homeowner Cost Burden in ZIP Code 16412 (Edinboro, PA)](homeowner-cost-burden-16412.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16412>
+- [Homeowner Cost Burden in ZIP Code 16415 (Fairview, PA)](homeowner-cost-burden-16415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16415>
+- [Homeowner Cost Burden in ZIP Code 16417 (Girard, PA): 15.5% Spend 30% or More](homeowner-cost-burden-16417.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16417>
+- [Homeowner Cost Burden in ZIP Code 16421 (Harborcreek, PA)](homeowner-cost-burden-16421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16421>
+- [Homeowner Cost Burden in ZIP Code 16423 (Lake City, PA)](homeowner-cost-burden-16423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16423>
+- [Homeowner Cost Burden in ZIP Code 16424 (Linesville, PA)](homeowner-cost-burden-16424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16424>
+- [Homeowner Cost Burden in ZIP Code 16426 (Mc Kean, PA): 22.8% Spend 30% or More](homeowner-cost-burden-16426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16426>
+- [Homeowner Cost Burden in ZIP Code 16428 (North East, PA)](homeowner-cost-burden-16428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16428>
+- [Homeowner Cost Burden in ZIP Code 16433 (Saegertown, PA)](homeowner-cost-burden-16433.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16433>
+- [Homeowner Cost Burden in ZIP Code 16434 (Spartansburg, PA)](homeowner-cost-burden-16434.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16434>
+- [Homeowner Cost Burden in ZIP Code 16435 (Springboro, PA)](homeowner-cost-burden-16435.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16435>
+- [Homeowner Cost Burden in ZIP Code 16438 (Union City, PA)](homeowner-cost-burden-16438.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16438>
+- [Homeowner Cost Burden in ZIP Code 16441 (Waterford, PA)](homeowner-cost-burden-16441.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16441>
+- [Homeowner Cost Burden in ZIP Code 16442 (Wattsburg, PA)](homeowner-cost-burden-16442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16442>
+- [Homeowner Cost Burden in ZIP Code 16502 (Erie, PA): 19.8% Spend 30% or More](homeowner-cost-burden-16502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16502>
+- [Homeowner Cost Burden in ZIP Code 16503 (Erie, PA): 22.9% Spend 30% or More](homeowner-cost-burden-16503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16503>
+- [Homeowner Cost Burden in ZIP Code 16504 (Erie, PA): 16.7% Spend 30% or More](homeowner-cost-burden-16504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16504>
+- [Homeowner Cost Burden in ZIP Code 16505 (Erie, PA): 17.7% Spend 30% or More](homeowner-cost-burden-16505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16505>
+- [Homeowner Cost Burden in ZIP Code 16506 (Erie, PA): 14.7% Spend 30% or More](homeowner-cost-burden-16506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16506>
+- [Homeowner Cost Burden in ZIP Code 16507 (Erie, PA): 23.7% Spend 30% or More](homeowner-cost-burden-16507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16507>
+- [Homeowner Cost Burden in ZIP Code 16508 (Erie, PA): 22.5% Spend 30% or More](homeowner-cost-burden-16508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16508>
+- [Homeowner Cost Burden in ZIP Code 16509 (Erie, PA): 18.7% Spend 30% or More](homeowner-cost-burden-16509.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16509>
+- [Homeowner Cost Burden in ZIP Code 16510 (Erie, PA): 19.6% Spend 30% or More](homeowner-cost-burden-16510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16510>
+- [Homeowner Cost Burden in ZIP Code 16511 (Erie, PA): 10.5% Spend 30% or More](homeowner-cost-burden-16511.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16511>
+- [Homeowner Cost Burden in ZIP Code 16601 (Altoona, PA): 16.4% Spend 30% or More](homeowner-cost-burden-16601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16601>
+- [Homeowner Cost Burden in ZIP Code 16602 (Altoona, PA): 15.9% Spend 30% or More](homeowner-cost-burden-16602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16602>
+- [Homeowner Cost Burden in ZIP Code 16611 (Alexandria, PA)](homeowner-cost-burden-16611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16611>
+- [Homeowner Cost Burden in ZIP Code 16613 (Ashville, PA): 6.5% Spend 30% or More](homeowner-cost-burden-16613.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16613>
+- [Homeowner Cost Burden in ZIP Code 16617 (Bellwood, PA)](homeowner-cost-burden-16617.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16617>
+- [Homeowner Cost Burden in ZIP Code 16625 (Claysburg, PA)](homeowner-cost-burden-16625.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16625>
+- [Homeowner Cost Burden in ZIP Code 16627 (Coalport, PA)](homeowner-cost-burden-16627.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16627>
+- [Homeowner Cost Burden in ZIP Code 16630 (Cresson, PA): 15.8% Spend 30% or More](homeowner-cost-burden-16630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16630>
+- [Homeowner Cost Burden in ZIP Code 16635 (Duncansville, PA)](homeowner-cost-burden-16635.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16635>
+- [Homeowner Cost Burden in ZIP Code 16637 (East Freedom, PA)](homeowner-cost-burden-16637.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16637>
+- [Homeowner Cost Burden in ZIP Code 16639 (Fallentimber, PA)](homeowner-cost-burden-16639.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16639>
+- [Homeowner Cost Burden in ZIP Code 16641 (Gallitzin, PA)](homeowner-cost-burden-16641.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16641>
+- [Homeowner Cost Burden in ZIP Code 16646 (Hastings, PA)](homeowner-cost-burden-16646.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16646>
+- [Homeowner Cost Burden in ZIP Code 16648 (Hollidaysburg, PA)](homeowner-cost-burden-16648.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16648>
+- [Homeowner Cost Burden in ZIP Code 16650 (Hopewell, PA)](homeowner-cost-burden-16650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16650>
+- [Homeowner Cost Burden in ZIP Code 16651 (Houtzdale, PA)](homeowner-cost-burden-16651.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16651>
+- [Homeowner Cost Burden in ZIP Code 16652 (Huntingdon, PA)](homeowner-cost-burden-16652.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16652>
+- [Homeowner Cost Burden in ZIP Code 16662 (Martinsburg, PA)](homeowner-cost-burden-16662.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16662>
+- [Homeowner Cost Burden in ZIP Code 16664 (New Enterprise, PA)](homeowner-cost-burden-16664.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16664>
+- [Homeowner Cost Burden in ZIP Code 16666 (Osceola Mills, PA)](homeowner-cost-burden-16666.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16666>
+- [Homeowner Cost Burden in ZIP Code 16667 (Osterburg, PA)](homeowner-cost-burden-16667.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16667>
+- [Homeowner Cost Burden in ZIP Code 16668 (Patton, PA): 16.0% Spend 30% or More](homeowner-cost-burden-16668.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16668>
+- [Homeowner Cost Burden in ZIP Code 16669 (Petersburg, PA)](homeowner-cost-burden-16669.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16669>
+- [Homeowner Cost Burden in ZIP Code 16673 (Roaring Spring, PA)](homeowner-cost-burden-16673.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16673>
+- [Homeowner Cost Burden in ZIP Code 16678 (Saxton, PA): 21.3% Spend 30% or More](homeowner-cost-burden-16678.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16678>
+- [Homeowner Cost Burden in ZIP Code 16686 (Tyrone, PA): 15.8% Spend 30% or More](homeowner-cost-burden-16686.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16686>
+- [Homeowner Cost Burden in ZIP Code 16693 (Williamsburg, PA)](homeowner-cost-burden-16693.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16693>
+- [Homeowner Cost Burden in ZIP Code 16701 (Bradford, PA)](homeowner-cost-burden-16701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16701>
+- [Homeowner Cost Burden in ZIP Code 16731 (Eldred, PA): 15.2% Spend 30% or More](homeowner-cost-burden-16731.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16731>
+- [Homeowner Cost Burden in ZIP Code 16735 (Kane, PA): 10.7% Spend 30% or More](homeowner-cost-burden-16735.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16735>
+- [Homeowner Cost Burden in ZIP Code 16743 (Port Allegany, PA)](homeowner-cost-burden-16743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16743>
+- [Homeowner Cost Burden in ZIP Code 16748 (Shinglehouse, PA)](homeowner-cost-burden-16748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16748>
+- [Homeowner Cost Burden in ZIP Code 16749 (Smethport, PA)](homeowner-cost-burden-16749.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16749>
+- [Homeowner Cost Burden in ZIP Code 16801 (State College, PA)](homeowner-cost-burden-16801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16801>
+- [Homeowner Cost Burden in ZIP Code 16803 (State College, PA)](homeowner-cost-burden-16803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16803>
+- [Homeowner Cost Burden in ZIP Code 16822 (Beech Creek, PA)](homeowner-cost-burden-16822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16822>
+- [Homeowner Cost Burden in ZIP Code 16823 (Bellefonte, PA)](homeowner-cost-burden-16823.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16823>
+- [Homeowner Cost Burden in ZIP Code 16827 (Boalsburg, PA)](homeowner-cost-burden-16827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16827>
+- [Homeowner Cost Burden in ZIP Code 16828 (Centre Hall, PA)](homeowner-cost-burden-16828.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16828>
+- [Homeowner Cost Burden in ZIP Code 16830 (Clearfield, PA)](homeowner-cost-burden-16830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16830>
+- [Homeowner Cost Burden in ZIP Code 16833 (Curwensville, PA)](homeowner-cost-burden-16833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16833>
+- [Homeowner Cost Burden in ZIP Code 16838 (Grampian, PA)](homeowner-cost-burden-16838.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16838>
+- [Homeowner Cost Burden in ZIP Code 16841 (Howard, PA): 18.7% Spend 30% or More](homeowner-cost-burden-16841.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16841>
+- [Homeowner Cost Burden in ZIP Code 16844 (Julian, PA): 17.1% Spend 30% or More](homeowner-cost-burden-16844.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16844>
+- [Homeowner Cost Burden in ZIP Code 16858 (Morrisdale, PA)](homeowner-cost-burden-16858.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16858>
+- [Homeowner Cost Burden in ZIP Code 16865 (Pennsylvania Furnace, PA)](homeowner-cost-burden-16865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16865>
+- [Homeowner Cost Burden in ZIP Code 16866 (Philipsburg, PA)](homeowner-cost-burden-16866.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16866>
+- [Homeowner Cost Burden in ZIP Code 16870 (Port Matilda, PA)](homeowner-cost-burden-16870.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16870>
+- [Homeowner Cost Burden in ZIP Code 16875 (Spring Mills, PA)](homeowner-cost-burden-16875.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16875>
+- [Homeowner Cost Burden in ZIP Code 16877 (Warriors Mark, PA)](homeowner-cost-burden-16877.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16877>
+- [Homeowner Cost Burden in ZIP Code 16878 (West Decatur, PA)](homeowner-cost-burden-16878.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16878>
+- [Homeowner Cost Burden in ZIP Code 16881 (Woodland, PA): 6.7% Spend 30% or More](homeowner-cost-burden-16881.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16881>
+- [Homeowner Cost Burden in ZIP Code 16901 (Wellsboro, PA)](homeowner-cost-burden-16901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16901>
+- [Homeowner Cost Burden in ZIP Code 16912 (Blossburg, PA)](homeowner-cost-burden-16912.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16912>
+- [Homeowner Cost Burden in ZIP Code 16914 (Columbia Cross Roads, PA)](homeowner-cost-burden-16914.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16914>
+- [Homeowner Cost Burden in ZIP Code 16915 (Coudersport, PA)](homeowner-cost-burden-16915.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16915>
+- [Homeowner Cost Burden in ZIP Code 16920 (Elkland, PA): 22.5% Spend 30% or More](homeowner-cost-burden-16920.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16920>
+- [Homeowner Cost Burden in ZIP Code 16922 (Galeton, PA): 17.2% Spend 30% or More](homeowner-cost-burden-16922.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16922>
+- [Homeowner Cost Burden in ZIP Code 16923 (Genesee, PA): 18.3% Spend 30% or More](homeowner-cost-burden-16923.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16923>
+- [Homeowner Cost Burden in ZIP Code 16925 (Gillett, PA): 15.6% Spend 30% or More](homeowner-cost-burden-16925.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16925>
+- [Homeowner Cost Burden in ZIP Code 16929 (Lawrenceville, PA)](homeowner-cost-burden-16929.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16929>
+- [Homeowner Cost Burden in ZIP Code 16933 (Mansfield, PA)](homeowner-cost-burden-16933.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16933>
+- [Homeowner Cost Burden in ZIP Code 16936 (Millerton, PA)](homeowner-cost-burden-16936.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16936>
+- [Homeowner Cost Burden in ZIP Code 16946 (Tioga, PA): 16.6% Spend 30% or More](homeowner-cost-burden-16946.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16946>
+- [Homeowner Cost Burden in ZIP Code 16947 (Troy, PA): 21.2% Spend 30% or More](homeowner-cost-burden-16947.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16947>
+- [Homeowner Cost Burden in ZIP Code 16950 (Westfield, PA)](homeowner-cost-burden-16950.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/16950>
+- [Homeowner Cost Burden in ZIP Code 17003 (Annville, PA)](homeowner-cost-burden-17003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17003>
+- [Homeowner Cost Burden in ZIP Code 17004 (Belleville, PA)](homeowner-cost-burden-17004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17004>
+- [Homeowner Cost Burden in ZIP Code 17007 (Boiling Springs, PA)](homeowner-cost-burden-17007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17007>
+- [Homeowner Cost Burden in ZIP Code 17009 (Burnham, PA): 10.0% Spend 30% or More](homeowner-cost-burden-17009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17009>
+- [Homeowner Cost Burden in ZIP Code 17015 (Carlisle, PA)](homeowner-cost-burden-17015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17015>
+- [Homeowner Cost Burden in ZIP Code 17017 (Dalmatia, PA)](homeowner-cost-burden-17017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17017>
+- [Homeowner Cost Burden in ZIP Code 17018 (Dauphin, PA): 19.9% Spend 30% or More](homeowner-cost-burden-17018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17018>
+- [Homeowner Cost Burden in ZIP Code 17019 (Dillsburg, PA)](homeowner-cost-burden-17019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17019>
+- [Homeowner Cost Burden in ZIP Code 17020 (Duncannon, PA)](homeowner-cost-burden-17020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17020>
+- [Homeowner Cost Burden in ZIP Code 17022 (Elizabethtown, PA)](homeowner-cost-burden-17022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17022>
+- [Homeowner Cost Burden in ZIP Code 17023 (Elizabethville, PA)](homeowner-cost-burden-17023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17023>
+- [Homeowner Cost Burden in ZIP Code 17024 (Elliottsburg, PA)](homeowner-cost-burden-17024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17024>
+- [Homeowner Cost Burden in ZIP Code 17025 (Enola, PA): 18.9% Spend 30% or More](homeowner-cost-burden-17025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17025>
+- [Homeowner Cost Burden in ZIP Code 17026 (Fredericksburg, PA)](homeowner-cost-burden-17026.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17026>
+- [Homeowner Cost Burden in ZIP Code 17028 (Grantville, PA)](homeowner-cost-burden-17028.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17028>
+- [Homeowner Cost Burden in ZIP Code 17032 (Halifax, PA): 22.5% Spend 30% or More](homeowner-cost-burden-17032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17032>
+- [Homeowner Cost Burden in ZIP Code 17033 (Hershey, PA): 20.6% Spend 30% or More](homeowner-cost-burden-17033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17033>
+- [Homeowner Cost Burden in ZIP Code 17034 (Highspire, PA)](homeowner-cost-burden-17034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17034>
+- [Homeowner Cost Burden in ZIP Code 17036 (Hummelstown, PA)](homeowner-cost-burden-17036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17036>
+- [Homeowner Cost Burden in ZIP Code 17038 (Jonestown, PA)](homeowner-cost-burden-17038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17038>
+- [Homeowner Cost Burden in ZIP Code 17040 (Landisburg, PA)](homeowner-cost-burden-17040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17040>
+- [Homeowner Cost Burden in ZIP Code 17042 (Lebanon, PA): 20.5% Spend 30% or More](homeowner-cost-burden-17042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17042>
+- [Homeowner Cost Burden in ZIP Code 17043 (Lemoyne, PA): 18.9% Spend 30% or More](homeowner-cost-burden-17043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17043>
+- [Homeowner Cost Burden in ZIP Code 17044 (Lewistown, PA)](homeowner-cost-burden-17044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17044>
+- [Homeowner Cost Burden in ZIP Code 17045 (Liverpool, PA)](homeowner-cost-burden-17045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17045>
+- [Homeowner Cost Burden in ZIP Code 17046 (Lebanon, PA): 23.4% Spend 30% or More](homeowner-cost-burden-17046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17046>
+- [Homeowner Cost Burden in ZIP Code 17047 (Loysville, PA)](homeowner-cost-burden-17047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17047>
+- [Homeowner Cost Burden in ZIP Code 17048 (Lykens, PA): 22.6% Spend 30% or More](homeowner-cost-burden-17048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17048>
+- [Homeowner Cost Burden in ZIP Code 17049 (Mc Alisterville, PA)](homeowner-cost-burden-17049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17049>
+- [Homeowner Cost Burden in ZIP Code 17050 (Mechanicsburg, PA)](homeowner-cost-burden-17050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17050>
+- [Homeowner Cost Burden in ZIP Code 17051 (Mc Veytown, PA)](homeowner-cost-burden-17051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17051>
+- [Homeowner Cost Burden in ZIP Code 17053 (Marysville, PA)](homeowner-cost-burden-17053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17053>
+- [Homeowner Cost Burden in ZIP Code 17055 (Mechanicsburg, PA)](homeowner-cost-burden-17055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17055>
+- [Homeowner Cost Burden in ZIP Code 17057 (Middletown, PA)](homeowner-cost-burden-17057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17057>
+- [Homeowner Cost Burden in ZIP Code 17059 (Mifflintown, PA)](homeowner-cost-burden-17059.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17059>
+- [Homeowner Cost Burden in ZIP Code 17061 (Millersburg, PA)](homeowner-cost-burden-17061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17061>
+- [Homeowner Cost Burden in ZIP Code 17062 (Millerstown, PA)](homeowner-cost-burden-17062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17062>
+- [Homeowner Cost Burden in ZIP Code 17063 (Milroy, PA): 13.6% Spend 30% or More](homeowner-cost-burden-17063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17063>
+- [Homeowner Cost Burden in ZIP Code 17065 (Mount Holly Springs, PA)](homeowner-cost-burden-17065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17065>
+- [Homeowner Cost Burden in ZIP Code 17066 (Mount Union, PA)](homeowner-cost-burden-17066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17066>
+- [Homeowner Cost Burden in ZIP Code 17067 (Myerstown, PA)](homeowner-cost-burden-17067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17067>
+- [Homeowner Cost Burden in ZIP Code 17068 (New Bloomfield, PA)](homeowner-cost-burden-17068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17068>
+- [Homeowner Cost Burden in ZIP Code 17070 (New Cumberland, PA)](homeowner-cost-burden-17070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17070>
+- [Homeowner Cost Burden in ZIP Code 17073 (Newmanstown, PA)](homeowner-cost-burden-17073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17073>
+- [Homeowner Cost Burden in ZIP Code 17074 (Newport, PA): 16.5% Spend 30% or More](homeowner-cost-burden-17074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17074>
+- [Homeowner Cost Burden in ZIP Code 17078 (Palmyra, PA): 15.5% Spend 30% or More](homeowner-cost-burden-17078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17078>
+- [Homeowner Cost Burden in ZIP Code 17082 (Port Royal, PA)](homeowner-cost-burden-17082.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17082>
+- [Homeowner Cost Burden in ZIP Code 17084 (Reedsville, PA)](homeowner-cost-burden-17084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17084>
+- [Homeowner Cost Burden in ZIP Code 17086 (Richfield, PA)](homeowner-cost-burden-17086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17086>
+- [Homeowner Cost Burden in ZIP Code 17087 (Richland, PA)](homeowner-cost-burden-17087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17087>
+- [Homeowner Cost Burden in ZIP Code 17090 (Shermans Dale, PA)](homeowner-cost-burden-17090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17090>
+- [Homeowner Cost Burden in ZIP Code 17094 (Thompsontown, PA)](homeowner-cost-burden-17094.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17094>
+- [Homeowner Cost Burden in ZIP Code 17098 (Williamstown, PA)](homeowner-cost-burden-17098.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17098>
+- [Homeowner Cost Burden in ZIP Code 17102 (Harrisburg, PA)](homeowner-cost-burden-17102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17102>
+- [Homeowner Cost Burden in ZIP Code 17103 (Harrisburg, PA)](homeowner-cost-burden-17103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17103>
+- [Homeowner Cost Burden in ZIP Code 17104 (Harrisburg, PA)](homeowner-cost-burden-17104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17104>
+- [Homeowner Cost Burden in ZIP Code 17109 (Harrisburg, PA)](homeowner-cost-burden-17109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17109>
+- [Homeowner Cost Burden in ZIP Code 17110 (Harrisburg, PA)](homeowner-cost-burden-17110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17110>
+- [Homeowner Cost Burden in ZIP Code 17111 (Harrisburg, PA)](homeowner-cost-burden-17111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17111>
+- [Homeowner Cost Burden in ZIP Code 17112 (Harrisburg, PA)](homeowner-cost-burden-17112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17112>
+- [Homeowner Cost Burden in ZIP Code 17113 (Harrisburg, PA)](homeowner-cost-burden-17113.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17113>
+- [Homeowner Cost Burden in ZIP Code 17201 (Chambersburg, PA)](homeowner-cost-burden-17201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17201>
+- [Homeowner Cost Burden in ZIP Code 17202 (Chambersburg, PA)](homeowner-cost-burden-17202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17202>
+- [Homeowner Cost Burden in ZIP Code 17222 (Fayetteville, PA)](homeowner-cost-burden-17222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17222>
+- [Homeowner Cost Burden in ZIP Code 17224 (Fort Loudon, PA)](homeowner-cost-burden-17224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17224>
+- [Homeowner Cost Burden in ZIP Code 17225 (Greencastle, PA)](homeowner-cost-burden-17225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17225>
+- [Homeowner Cost Burden in ZIP Code 17233 (Mc Connellsburg, PA)](homeowner-cost-burden-17233.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17233>
+- [Homeowner Cost Burden in ZIP Code 17236 (Mercersburg, PA)](homeowner-cost-burden-17236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17236>
+- [Homeowner Cost Burden in ZIP Code 17238 (Needmore, PA)](homeowner-cost-burden-17238.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17238>
+- [Homeowner Cost Burden in ZIP Code 17240 (Newburg, PA): 15.4% Spend 30% or More](homeowner-cost-burden-17240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17240>
+- [Homeowner Cost Burden in ZIP Code 17241 (Newville, PA)](homeowner-cost-burden-17241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17241>
+- [Homeowner Cost Burden in ZIP Code 17244 (Orrstown, PA)](homeowner-cost-burden-17244.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17244>
+- [Homeowner Cost Burden in ZIP Code 17252 (Saint Thomas, PA)](homeowner-cost-burden-17252.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17252>
+- [Homeowner Cost Burden in ZIP Code 17257 (Shippensburg, PA)](homeowner-cost-burden-17257.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17257>
+- [Homeowner Cost Burden in ZIP Code 17264 (Three Springs, PA)](homeowner-cost-burden-17264.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17264>
+- [Homeowner Cost Burden in ZIP Code 17267 (Warfordsburg, PA)](homeowner-cost-burden-17267.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17267>
+- [Homeowner Cost Burden in ZIP Code 17268 (Waynesboro, PA)](homeowner-cost-burden-17268.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17268>
+- [Homeowner Cost Burden in ZIP Code 17301 (Abbottstown, PA)](homeowner-cost-burden-17301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17301>
+- [Homeowner Cost Burden in ZIP Code 17302 (Airville, PA)](homeowner-cost-burden-17302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17302>
+- [Homeowner Cost Burden in ZIP Code 17304 (Aspers, PA): 17.0% Spend 30% or More](homeowner-cost-burden-17304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17304>
+- [Homeowner Cost Burden in ZIP Code 17307 (Biglerville, PA)](homeowner-cost-burden-17307.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17307>
+- [Homeowner Cost Burden in ZIP Code 17309 (Brogue, PA): 12.5% Spend 30% or More](homeowner-cost-burden-17309.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17309>
+- [Homeowner Cost Burden in ZIP Code 17313 (Dallastown, PA)](homeowner-cost-burden-17313.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17313>
+- [Homeowner Cost Burden in ZIP Code 17314 (Delta, PA): 23.6% Spend 30% or More](homeowner-cost-burden-17314.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17314>
+- [Homeowner Cost Burden in ZIP Code 17315 (Dover, PA): 21.6% Spend 30% or More](homeowner-cost-burden-17315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17315>
+- [Homeowner Cost Burden in ZIP Code 17316 (East Berlin, PA)](homeowner-cost-burden-17316.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17316>
+- [Homeowner Cost Burden in ZIP Code 17319 (Etters, PA): 17.3% Spend 30% or More](homeowner-cost-burden-17319.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17319>
+- [Homeowner Cost Burden in ZIP Code 17320 (Fairfield, PA)](homeowner-cost-burden-17320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17320>
+- [Homeowner Cost Burden in ZIP Code 17321 (Fawn Grove, PA)](homeowner-cost-burden-17321.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17321>
+- [Homeowner Cost Burden in ZIP Code 17322 (Felton, PA): 13.6% Spend 30% or More](homeowner-cost-burden-17322.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17322>
+- [Homeowner Cost Burden in ZIP Code 17324 (Gardners, PA)](homeowner-cost-burden-17324.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17324>
+- [Homeowner Cost Burden in ZIP Code 17325 (Gettysburg, PA)](homeowner-cost-burden-17325.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17325>
+- [Homeowner Cost Burden in ZIP Code 17327 (Glen Rock, PA)](homeowner-cost-burden-17327.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17327>
+- [Homeowner Cost Burden in ZIP Code 17329 (Glenville, PA)](homeowner-cost-burden-17329.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17329>
+- [Homeowner Cost Burden in ZIP Code 17331 (Hanover, PA): 22.3% Spend 30% or More](homeowner-cost-burden-17331.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17331>
+- [Homeowner Cost Burden in ZIP Code 17339 (Lewisberry, PA)](homeowner-cost-burden-17339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17339>
+- [Homeowner Cost Burden in ZIP Code 17340 (Littlestown, PA)](homeowner-cost-burden-17340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17340>
+- [Homeowner Cost Burden in ZIP Code 17344 (Mc Sherrystown, PA)](homeowner-cost-burden-17344.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17344>
+- [Homeowner Cost Burden in ZIP Code 17345 (Manchester, PA)](homeowner-cost-burden-17345.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17345>
+- [Homeowner Cost Burden in ZIP Code 17347 (Mount Wolf, PA)](homeowner-cost-burden-17347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17347>
+- [Homeowner Cost Burden in ZIP Code 17349 (New Freedom, PA)](homeowner-cost-burden-17349.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17349>
+- [Homeowner Cost Burden in ZIP Code 17350 (New Oxford, PA)](homeowner-cost-burden-17350.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17350>
+- [Homeowner Cost Burden in ZIP Code 17353 (Orrtanna, PA)](homeowner-cost-burden-17353.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17353>
+- [Homeowner Cost Burden in ZIP Code 17356 (Red Lion, PA)](homeowner-cost-burden-17356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17356>
+- [Homeowner Cost Burden in ZIP Code 17360 (Seven Valleys, PA)](homeowner-cost-burden-17360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17360>
+- [Homeowner Cost Burden in ZIP Code 17361 (Shrewsbury, PA)](homeowner-cost-burden-17361.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17361>
+- [Homeowner Cost Burden in ZIP Code 17362 (Spring Grove, PA)](homeowner-cost-burden-17362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17362>
+- [Homeowner Cost Burden in ZIP Code 17363 (Stewartstown, PA)](homeowner-cost-burden-17363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17363>
+- [Homeowner Cost Burden in ZIP Code 17364 (Thomasville, PA)](homeowner-cost-burden-17364.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17364>
+- [Homeowner Cost Burden in ZIP Code 17365 (Wellsville, PA)](homeowner-cost-burden-17365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17365>
+- [Homeowner Cost Burden in ZIP Code 17366 (Windsor, PA): 14.4% Spend 30% or More](homeowner-cost-burden-17366.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17366>
+- [Homeowner Cost Burden in ZIP Code 17368 (Wrightsville, PA)](homeowner-cost-burden-17368.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17368>
+- [Homeowner Cost Burden in ZIP Code 17370 (York Haven, PA)](homeowner-cost-burden-17370.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17370>
+- [Homeowner Cost Burden in ZIP Code 17372 (York Springs, PA)](homeowner-cost-burden-17372.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17372>
+- [Homeowner Cost Burden in ZIP Code 17401 (York, PA): 27.2% Spend 30% or More](homeowner-cost-burden-17401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17401>
+- [Homeowner Cost Burden in ZIP Code 17402 (York, PA): 21.4% Spend 30% or More](homeowner-cost-burden-17402.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17402>
+- [Homeowner Cost Burden in ZIP Code 17404 (York, PA): 22.7% Spend 30% or More](homeowner-cost-burden-17404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17404>
+- [Homeowner Cost Burden in ZIP Code 17406 (York, PA): 19.7% Spend 30% or More](homeowner-cost-burden-17406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17406>
+- [Homeowner Cost Burden in ZIP Code 17407 (York, PA): 14.0% Spend 30% or More](homeowner-cost-burden-17407.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17407>
+- [Homeowner Cost Burden in ZIP Code 17408 (York, PA): 18.5% Spend 30% or More](homeowner-cost-burden-17408.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17408>
+- [Homeowner Cost Burden in ZIP Code 17501 (Akron, PA): 25.1% Spend 30% or More](homeowner-cost-burden-17501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17501>
+- [Homeowner Cost Burden in ZIP Code 17502 (Bainbridge, PA)](homeowner-cost-burden-17502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17502>
+- [Homeowner Cost Burden in ZIP Code 17509 (Christiana, PA)](homeowner-cost-burden-17509.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17509>
+- [Homeowner Cost Burden in ZIP Code 17512 (Columbia, PA)](homeowner-cost-burden-17512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17512>
+- [Homeowner Cost Burden in ZIP Code 17516 (Conestoga, PA)](homeowner-cost-burden-17516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17516>
+- [Homeowner Cost Burden in ZIP Code 17517 (Denver, PA): 17.0% Spend 30% or More](homeowner-cost-burden-17517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17517>
+- [Homeowner Cost Burden in ZIP Code 17519 (East Earl, PA)](homeowner-cost-burden-17519.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17519>
+- [Homeowner Cost Burden in ZIP Code 17520 (East Petersburg, PA)](homeowner-cost-burden-17520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17520>
+- [Homeowner Cost Burden in ZIP Code 17522 (Ephrata, PA): 19.4% Spend 30% or More](homeowner-cost-burden-17522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17522>
+- [Homeowner Cost Burden in ZIP Code 17527 (Gap, PA): 19.6% Spend 30% or More](homeowner-cost-burden-17527.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17527>
+- [Homeowner Cost Burden in ZIP Code 17529 (Gordonville, PA)](homeowner-cost-burden-17529.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17529>
+- [Homeowner Cost Burden in ZIP Code 17532 (Holtwood, PA)](homeowner-cost-burden-17532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17532>
+- [Homeowner Cost Burden in ZIP Code 17535 (Kinzers, PA): 28.7% Spend 30% or More](homeowner-cost-burden-17535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17535>
+- [Homeowner Cost Burden in ZIP Code 17536 (Kirkwood, PA)](homeowner-cost-burden-17536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17536>
+- [Homeowner Cost Burden in ZIP Code 17538 (Landisville, PA)](homeowner-cost-burden-17538.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17538>
+- [Homeowner Cost Burden in ZIP Code 17540 (Leola, PA): 14.1% Spend 30% or More](homeowner-cost-burden-17540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17540>
+- [Homeowner Cost Burden in ZIP Code 17545 (Manheim, PA): 18.8% Spend 30% or More](homeowner-cost-burden-17545.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17545>
+- [Homeowner Cost Burden in ZIP Code 17547 (Marietta, PA)](homeowner-cost-burden-17547.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17547>
+- [Homeowner Cost Burden in ZIP Code 17551 (Millersville, PA)](homeowner-cost-burden-17551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17551>
+- [Homeowner Cost Burden in ZIP Code 17552 (Mount Joy, PA)](homeowner-cost-burden-17552.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17552>
+- [Homeowner Cost Burden in ZIP Code 17554 (Mountville, PA)](homeowner-cost-burden-17554.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17554>
+- [Homeowner Cost Burden in ZIP Code 17555 (Narvon, PA): 24.1% Spend 30% or More](homeowner-cost-burden-17555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17555>
+- [Homeowner Cost Burden in ZIP Code 17557 (New Holland, PA)](homeowner-cost-burden-17557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17557>
+- [Homeowner Cost Burden in ZIP Code 17560 (New Providence, PA)](homeowner-cost-burden-17560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17560>
+- [Homeowner Cost Burden in ZIP Code 17562 (Paradise, PA)](homeowner-cost-burden-17562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17562>
+- [Homeowner Cost Burden in ZIP Code 17563 (Peach Bottom, PA)](homeowner-cost-burden-17563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17563>
+- [Homeowner Cost Burden in ZIP Code 17565 (Pequea, PA): 9.2% Spend 30% or More](homeowner-cost-burden-17565.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17565>
+- [Homeowner Cost Burden in ZIP Code 17566 (Quarryville, PA)](homeowner-cost-burden-17566.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17566>
+- [Homeowner Cost Burden in ZIP Code 17569 (Reinholds, PA)](homeowner-cost-burden-17569.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17569>
+- [Homeowner Cost Burden in ZIP Code 17572 (Ronks, PA): 24.3% Spend 30% or More](homeowner-cost-burden-17572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17572>
+- [Homeowner Cost Burden in ZIP Code 17578 (Stevens, PA): 14.7% Spend 30% or More](homeowner-cost-burden-17578.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17578>
+- [Homeowner Cost Burden in ZIP Code 17579 (Strasburg, PA)](homeowner-cost-burden-17579.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17579>
+- [Homeowner Cost Burden in ZIP Code 17582 (Washington Boro, PA)](homeowner-cost-burden-17582.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17582>
+- [Homeowner Cost Burden in ZIP Code 17584 (Willow Street, PA)](homeowner-cost-burden-17584.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17584>
+- [Homeowner Cost Burden in ZIP Code 17603 (Lancaster, PA)](homeowner-cost-burden-17603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17603>
+- [Homeowner Cost Burden in ZIP Code 17701 (Williamsport, PA)](homeowner-cost-burden-17701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17701>
+- [Homeowner Cost Burden in ZIP Code 17702 (Williamsport, PA)](homeowner-cost-burden-17702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17702>
+- [Homeowner Cost Burden in ZIP Code 17721 (Avis, PA): 8.7% Spend 30% or More](homeowner-cost-burden-17721.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17721>
+- [Homeowner Cost Burden in ZIP Code 17724 (Canton, PA): 15.7% Spend 30% or More](homeowner-cost-burden-17724.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17724>
+- [Homeowner Cost Burden in ZIP Code 17728 (Cogan Station, PA)](homeowner-cost-burden-17728.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17728>
+- [Homeowner Cost Burden in ZIP Code 17737 (Hughesville, PA)](homeowner-cost-burden-17737.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17737>
+- [Homeowner Cost Burden in ZIP Code 17740 (Jersey Shore, PA)](homeowner-cost-burden-17740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17740>
+- [Homeowner Cost Burden in ZIP Code 17744 (Linden, PA): 15.9% Spend 30% or More](homeowner-cost-burden-17744.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17744>
+- [Homeowner Cost Burden in ZIP Code 17745 (Lock Haven, PA)](homeowner-cost-burden-17745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17745>
+- [Homeowner Cost Burden in ZIP Code 17747 (Loganton, PA)](homeowner-cost-burden-17747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17747>
+- [Homeowner Cost Burden in ZIP Code 17751 (Mill Hall, PA)](homeowner-cost-burden-17751.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17751>
+- [Homeowner Cost Burden in ZIP Code 17752 (Montgomery, PA)](homeowner-cost-burden-17752.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17752>
+- [Homeowner Cost Burden in ZIP Code 17754 (Montoursville, PA)](homeowner-cost-burden-17754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17754>
+- [Homeowner Cost Burden in ZIP Code 17756 (Muncy, PA): 16.7% Spend 30% or More](homeowner-cost-burden-17756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17756>
+- [Homeowner Cost Burden in ZIP Code 17764 (Renovo, PA): 17.0% Spend 30% or More](homeowner-cost-burden-17764.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17764>
+- [Homeowner Cost Burden in ZIP Code 17771 (Trout Run, PA)](homeowner-cost-burden-17771.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17771>
+- [Homeowner Cost Burden in ZIP Code 17772 (Turbotville, PA)](homeowner-cost-burden-17772.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17772>
+- [Homeowner Cost Burden in ZIP Code 17777 (Watsontown, PA)](homeowner-cost-burden-17777.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17777>
+- [Homeowner Cost Burden in ZIP Code 17801 (Sunbury, PA): 15.0% Spend 30% or More](homeowner-cost-burden-17801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17801>
+- [Homeowner Cost Burden in ZIP Code 17810 (Allenwood, PA)](homeowner-cost-burden-17810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17810>
+- [Homeowner Cost Burden in ZIP Code 17813 (Beavertown, PA)](homeowner-cost-burden-17813.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17813>
+- [Homeowner Cost Burden in ZIP Code 17814 (Benton, PA): 19.9% Spend 30% or More](homeowner-cost-burden-17814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17814>
+- [Homeowner Cost Burden in ZIP Code 17815 (Bloomsburg, PA)](homeowner-cost-burden-17815.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17815>
+- [Homeowner Cost Burden in ZIP Code 17820 (Catawissa, PA)](homeowner-cost-burden-17820.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17820>
+- [Homeowner Cost Burden in ZIP Code 17821 (Danville, PA)](homeowner-cost-burden-17821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17821>
+- [Homeowner Cost Burden in ZIP Code 17824 (Elysburg, PA)](homeowner-cost-burden-17824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17824>
+- [Homeowner Cost Burden in ZIP Code 17830 (Herndon, PA): 15.9% Spend 30% or More](homeowner-cost-burden-17830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17830>
+- [Homeowner Cost Burden in ZIP Code 17834 (Kulpmont, PA): 9.4% Spend 30% or More](homeowner-cost-burden-17834.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17834>
+- [Homeowner Cost Burden in ZIP Code 17837 (Lewisburg, PA)](homeowner-cost-burden-17837.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17837>
+- [Homeowner Cost Burden in ZIP Code 17841 (Mc Clure, PA)](homeowner-cost-burden-17841.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17841>
+- [Homeowner Cost Burden in ZIP Code 17842 (Middleburg, PA)](homeowner-cost-burden-17842.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17842>
+- [Homeowner Cost Burden in ZIP Code 17844 (Mifflinburg, PA)](homeowner-cost-burden-17844.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17844>
+- [Homeowner Cost Burden in ZIP Code 17845 (Millmont, PA)](homeowner-cost-burden-17845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17845>
+- [Homeowner Cost Burden in ZIP Code 17846 (Millville, PA)](homeowner-cost-burden-17846.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17846>
+- [Homeowner Cost Burden in ZIP Code 17847 (Milton, PA): 16.7% Spend 30% or More](homeowner-cost-burden-17847.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17847>
+- [Homeowner Cost Burden in ZIP Code 17851 (Mount Carmel, PA)](homeowner-cost-burden-17851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17851>
+- [Homeowner Cost Burden in ZIP Code 17853 (Mount Pleasant Mills, PA)](homeowner-cost-burden-17853.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17853>
+- [Homeowner Cost Burden in ZIP Code 17856 (New Columbia, PA)](homeowner-cost-burden-17856.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17856>
+- [Homeowner Cost Burden in ZIP Code 17857 (Northumberland, PA)](homeowner-cost-burden-17857.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17857>
+- [Homeowner Cost Burden in ZIP Code 17859 (Orangeville, PA)](homeowner-cost-burden-17859.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17859>
+- [Homeowner Cost Burden in ZIP Code 17860 (Paxinos, PA): 17.8% Spend 30% or More](homeowner-cost-burden-17860.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17860>
+- [Homeowner Cost Burden in ZIP Code 17864 (Port Trevorton, PA)](homeowner-cost-burden-17864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17864>
+- [Homeowner Cost Burden in ZIP Code 17866 (Coal Township, PA)](homeowner-cost-burden-17866.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17866>
+- [Homeowner Cost Burden in ZIP Code 17870 (Selinsgrove, PA)](homeowner-cost-burden-17870.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17870>
+- [Homeowner Cost Burden in ZIP Code 17872 (Shamokin, PA)](homeowner-cost-burden-17872.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17872>
+- [Homeowner Cost Burden in ZIP Code 17876 (Shamokin Dam, PA)](homeowner-cost-burden-17876.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17876>
+- [Homeowner Cost Burden in ZIP Code 17889 (Winfield, PA)](homeowner-cost-burden-17889.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17889>
+- [Homeowner Cost Burden in ZIP Code 17901 (Pottsville, PA)](homeowner-cost-burden-17901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17901>
+- [Homeowner Cost Burden in ZIP Code 17921 (Ashland, PA): 21.2% Spend 30% or More](homeowner-cost-burden-17921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17921>
+- [Homeowner Cost Burden in ZIP Code 17922 (Auburn, PA): 9.9% Spend 30% or More](homeowner-cost-burden-17922.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17922>
+- [Homeowner Cost Burden in ZIP Code 17931 (Frackville, PA)](homeowner-cost-burden-17931.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17931>
+- [Homeowner Cost Burden in ZIP Code 17935 (Girardville, PA)](homeowner-cost-burden-17935.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17935>
+- [Homeowner Cost Burden in ZIP Code 17938 (Hegins, PA): 10.4% Spend 30% or More](homeowner-cost-burden-17938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17938>
+- [Homeowner Cost Burden in ZIP Code 17948 (Mahanoy City, PA)](homeowner-cost-burden-17948.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17948>
+- [Homeowner Cost Burden in ZIP Code 17954 (Minersville, PA)](homeowner-cost-burden-17954.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17954>
+- [Homeowner Cost Burden in ZIP Code 17960 (New Ringgold, PA)](homeowner-cost-burden-17960.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17960>
+- [Homeowner Cost Burden in ZIP Code 17961 (Orwigsburg, PA)](homeowner-cost-burden-17961.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17961>
+- [Homeowner Cost Burden in ZIP Code 17963 (Pine Grove, PA)](homeowner-cost-burden-17963.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17963>
+- [Homeowner Cost Burden in ZIP Code 17965 (Port Carbon, PA)](homeowner-cost-burden-17965.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17965>
+- [Homeowner Cost Burden in ZIP Code 17967 (Ringtown, PA)](homeowner-cost-burden-17967.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17967>
+- [Homeowner Cost Burden in ZIP Code 17970 (Saint Clair, PA)](homeowner-cost-burden-17970.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17970>
+- [Homeowner Cost Burden in ZIP Code 17972 (Schuylkill Haven, PA)](homeowner-cost-burden-17972.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17972>
+- [Homeowner Cost Burden in ZIP Code 17976 (Shenandoah, PA)](homeowner-cost-burden-17976.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17976>
+- [Homeowner Cost Burden in ZIP Code 17980 (Tower City, PA)](homeowner-cost-burden-17980.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17980>
+- [Homeowner Cost Burden in ZIP Code 17981 (Tremont, PA): 14.0% Spend 30% or More](homeowner-cost-burden-17981.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17981>
+- [Homeowner Cost Burden in ZIP Code 17983 (Valley View, PA)](homeowner-cost-burden-17983.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17983>
+- [Homeowner Cost Burden in ZIP Code 17985 (Zion Grove, PA)](homeowner-cost-burden-17985.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/17985>
+- [Homeowner Cost Burden in ZIP Code 18011 (Alburtis, PA)](homeowner-cost-burden-18011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18011>
+- [Homeowner Cost Burden in ZIP Code 18013 (Bangor, PA): 20.5% Spend 30% or More](homeowner-cost-burden-18013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18013>
+- [Homeowner Cost Burden in ZIP Code 18014 (Bath, PA): 19.5% Spend 30% or More](homeowner-cost-burden-18014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18014>
+- [Homeowner Cost Burden in ZIP Code 18015 (Bethlehem, PA)](homeowner-cost-burden-18015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18015>
+- [Homeowner Cost Burden in ZIP Code 18017 (Bethlehem, PA)](homeowner-cost-burden-18017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18017>
+- [Homeowner Cost Burden in ZIP Code 18018 (Bethlehem, PA)](homeowner-cost-burden-18018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18018>
+- [Homeowner Cost Burden in ZIP Code 18020 (Bethlehem, PA)](homeowner-cost-burden-18020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18020>
+- [Homeowner Cost Burden in ZIP Code 18031 (Breinigsville, PA)](homeowner-cost-burden-18031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18031>
+- [Homeowner Cost Burden in ZIP Code 18032 (Catasauqua, PA)](homeowner-cost-burden-18032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18032>
+- [Homeowner Cost Burden in ZIP Code 18034 (Center Valley, PA)](homeowner-cost-burden-18034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18034>
+- [Homeowner Cost Burden in ZIP Code 18036 (Coopersburg, PA)](homeowner-cost-burden-18036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18036>
+- [Homeowner Cost Burden in ZIP Code 18037 (Coplay, PA): 20.3% Spend 30% or More](homeowner-cost-burden-18037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18037>
+- [Homeowner Cost Burden in ZIP Code 18038 (Danielsville, PA)](homeowner-cost-burden-18038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18038>
+- [Homeowner Cost Burden in ZIP Code 18040 (Easton, PA): 22.9% Spend 30% or More](homeowner-cost-burden-18040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18040>
+- [Homeowner Cost Burden in ZIP Code 18041 (East Greenville, PA)](homeowner-cost-burden-18041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18041>
+- [Homeowner Cost Burden in ZIP Code 18042 (Easton, PA): 17.7% Spend 30% or More](homeowner-cost-burden-18042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18042>
+- [Homeowner Cost Burden in ZIP Code 18045 (Easton, PA): 18.0% Spend 30% or More](homeowner-cost-burden-18045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18045>
+- [Homeowner Cost Burden in ZIP Code 18049 (Emmaus, PA): 17.8% Spend 30% or More](homeowner-cost-burden-18049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18049>
+- [Homeowner Cost Burden in ZIP Code 18051 (Fogelsville, PA)](homeowner-cost-burden-18051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18051>
+- [Homeowner Cost Burden in ZIP Code 18052 (Whitehall, PA)](homeowner-cost-burden-18052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18052>
+- [Homeowner Cost Burden in ZIP Code 18053 (Germansville, PA)](homeowner-cost-burden-18053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18053>
+- [Homeowner Cost Burden in ZIP Code 18054 (Green Lane, PA)](homeowner-cost-burden-18054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18054>
+- [Homeowner Cost Burden in ZIP Code 18055 (Hellertown, PA)](homeowner-cost-burden-18055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18055>
+- [Homeowner Cost Burden in ZIP Code 18058 (Kunkletown, PA)](homeowner-cost-burden-18058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18058>
+- [Homeowner Cost Burden in ZIP Code 18062 (Macungie, PA)](homeowner-cost-burden-18062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18062>
+- [Homeowner Cost Burden in ZIP Code 18064 (Nazareth, PA)](homeowner-cost-burden-18064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18064>
+- [Homeowner Cost Burden in ZIP Code 18066 (New Tripoli, PA)](homeowner-cost-burden-18066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18066>
+- [Homeowner Cost Burden in ZIP Code 18067 (Northampton, PA)](homeowner-cost-burden-18067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18067>
+- [Homeowner Cost Burden in ZIP Code 18069 (Orefield, PA)](homeowner-cost-burden-18069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18069>
+- [Homeowner Cost Burden in ZIP Code 18071 (Palmerton, PA)](homeowner-cost-burden-18071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18071>
+- [Homeowner Cost Burden in ZIP Code 18072 (Pen Argyl, PA)](homeowner-cost-burden-18072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18072>
+- [Homeowner Cost Burden in ZIP Code 18073 (Pennsburg, PA)](homeowner-cost-burden-18073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18073>
+- [Homeowner Cost Burden in ZIP Code 18074 (Perkiomenville, PA)](homeowner-cost-burden-18074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18074>
+- [Homeowner Cost Burden in ZIP Code 18076 (Red Hill, PA)](homeowner-cost-burden-18076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18076>
+- [Homeowner Cost Burden in ZIP Code 18077 (Riegelsville, PA)](homeowner-cost-burden-18077.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18077>
+- [Homeowner Cost Burden in ZIP Code 18078 (Schnecksville, PA)](homeowner-cost-burden-18078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18078>
+- [Homeowner Cost Burden in ZIP Code 18080 (Slatington, PA)](homeowner-cost-burden-18080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18080>
+- [Homeowner Cost Burden in ZIP Code 18088 (Walnutport, PA)](homeowner-cost-burden-18088.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18088>
+- [Homeowner Cost Burden in ZIP Code 18091 (Wind Gap, PA)](homeowner-cost-burden-18091.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18091>
+- [Homeowner Cost Burden in ZIP Code 18092 (Zionsville, PA)](homeowner-cost-burden-18092.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18092>
+- [Homeowner Cost Burden in ZIP Code 18102 (Allentown, PA)](homeowner-cost-burden-18102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18102>
+- [Homeowner Cost Burden in ZIP Code 18104 (Allentown, PA)](homeowner-cost-burden-18104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18104>
+- [Homeowner Cost Burden in ZIP Code 18106 (Allentown, PA)](homeowner-cost-burden-18106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18106>
+- [Homeowner Cost Burden in ZIP Code 18109 (Allentown, PA)](homeowner-cost-burden-18109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18109>
+- [Homeowner Cost Burden in ZIP Code 18201 (Hazleton, PA)](homeowner-cost-burden-18201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18201>
+- [Homeowner Cost Burden in ZIP Code 18202 (Hazleton, PA)](homeowner-cost-burden-18202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18202>
+- [Homeowner Cost Burden in ZIP Code 18210 (Albrightsville, PA)](homeowner-cost-burden-18210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18210>
+- [Homeowner Cost Burden in ZIP Code 18214 (Barnesville, PA)](homeowner-cost-burden-18214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18214>
+- [Homeowner Cost Burden in ZIP Code 18218 (Coaldale, PA)](homeowner-cost-burden-18218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18218>
+- [Homeowner Cost Burden in ZIP Code 18222 (Drums, PA): 15.4% Spend 30% or More](homeowner-cost-burden-18222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18222>
+- [Homeowner Cost Burden in ZIP Code 18224 (Freeland, PA)](homeowner-cost-burden-18224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18224>
+- [Homeowner Cost Burden in ZIP Code 18229 (Jim Thorpe, PA)](homeowner-cost-burden-18229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18229>
+- [Homeowner Cost Burden in ZIP Code 18232 (Lansford, PA)](homeowner-cost-burden-18232.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18232>
+- [Homeowner Cost Burden in ZIP Code 18235 (Lehighton, PA)](homeowner-cost-burden-18235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18235>
+- [Homeowner Cost Burden in ZIP Code 18237 (Mcadoo, PA): 19.7% Spend 30% or More](homeowner-cost-burden-18237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18237>
+- [Homeowner Cost Burden in ZIP Code 18240 (Nesquehoning, PA)](homeowner-cost-burden-18240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18240>
+- [Homeowner Cost Burden in ZIP Code 18249 (Sugarloaf, PA)](homeowner-cost-burden-18249.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18249>
+- [Homeowner Cost Burden in ZIP Code 18250 (Summit Hill, PA)](homeowner-cost-burden-18250.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18250>
+- [Homeowner Cost Burden in ZIP Code 18252 (Tamaqua, PA): 20.3% Spend 30% or More](homeowner-cost-burden-18252.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18252>
+- [Homeowner Cost Burden in ZIP Code 18255 (Weatherly, PA)](homeowner-cost-burden-18255.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18255>
+- [Homeowner Cost Burden in ZIP Code 18301 (East Stroudsburg, PA)](homeowner-cost-burden-18301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18301>
+- [Homeowner Cost Burden in ZIP Code 18302 (East Stroudsburg, PA)](homeowner-cost-burden-18302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18302>
+- [Homeowner Cost Burden in ZIP Code 18321 (Bartonsville, PA)](homeowner-cost-burden-18321.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18321>
+- [Homeowner Cost Burden in ZIP Code 18322 (Brodheadsville, PA)](homeowner-cost-burden-18322.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18322>
+- [Homeowner Cost Burden in ZIP Code 18324 (Bushkill, PA)](homeowner-cost-burden-18324.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18324>
+- [Homeowner Cost Burden in ZIP Code 18325 (Canadensis, PA)](homeowner-cost-burden-18325.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18325>
+- [Homeowner Cost Burden in ZIP Code 18326 (Cresco, PA): 14.0% Spend 30% or More](homeowner-cost-burden-18326.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18326>
+- [Homeowner Cost Burden in ZIP Code 18328 (Dingmans Ferry, PA)](homeowner-cost-burden-18328.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18328>
+- [Homeowner Cost Burden in ZIP Code 18330 (Effort, PA): 23.8% Spend 30% or More](homeowner-cost-burden-18330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18330>
+- [Homeowner Cost Burden in ZIP Code 18332 (Henryville, PA)](homeowner-cost-burden-18332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18332>
+- [Homeowner Cost Burden in ZIP Code 18334 (Long Pond, PA)](homeowner-cost-burden-18334.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18334>
+- [Homeowner Cost Burden in ZIP Code 18336 (Matamoras, PA)](homeowner-cost-burden-18336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18336>
+- [Homeowner Cost Burden in ZIP Code 18337 (Milford, PA): 20.8% Spend 30% or More](homeowner-cost-burden-18337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18337>
+- [Homeowner Cost Burden in ZIP Code 18343 (Mount Bethel, PA)](homeowner-cost-burden-18343.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18343>
+- [Homeowner Cost Burden in ZIP Code 18344 (Mount Pocono, PA)](homeowner-cost-burden-18344.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18344>
+- [Homeowner Cost Burden in ZIP Code 18346 (Pocono Summit, PA)](homeowner-cost-burden-18346.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18346>
+- [Homeowner Cost Burden in ZIP Code 18347 (Pocono Lake, PA)](homeowner-cost-burden-18347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18347>
+- [Homeowner Cost Burden in ZIP Code 18353 (Saylorsburg, PA)](homeowner-cost-burden-18353.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18353>
+- [Homeowner Cost Burden in ZIP Code 18360 (Stroudsburg, PA)](homeowner-cost-burden-18360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18360>
+- [Homeowner Cost Burden in ZIP Code 18372 (Tannersville, PA)](homeowner-cost-burden-18372.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18372>
+- [Homeowner Cost Burden in ZIP Code 18403 (Archbald, PA)](homeowner-cost-burden-18403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18403>
+- [Homeowner Cost Burden in ZIP Code 18405 (Beach Lake, PA)](homeowner-cost-burden-18405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18405>
+- [Homeowner Cost Burden in ZIP Code 18407 (Carbondale, PA)](homeowner-cost-burden-18407.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18407>
+- [Homeowner Cost Burden in ZIP Code 18411 (Clarks Summit, PA)](homeowner-cost-burden-18411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18411>
+- [Homeowner Cost Burden in ZIP Code 18414 (Dalton, PA): 18.8% Spend 30% or More](homeowner-cost-burden-18414.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18414>
+- [Homeowner Cost Burden in ZIP Code 18419 (Factoryville, PA)](homeowner-cost-burden-18419.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18419>
+- [Homeowner Cost Burden in ZIP Code 18421 (Forest City, PA)](homeowner-cost-burden-18421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18421>
+- [Homeowner Cost Burden in ZIP Code 18424 (Gouldsboro, PA)](homeowner-cost-burden-18424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18424>
+- [Homeowner Cost Burden in ZIP Code 18426 (Greentown, PA)](homeowner-cost-burden-18426.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18426>
+- [Homeowner Cost Burden in ZIP Code 18428 (Hawley, PA): 25.2% Spend 30% or More](homeowner-cost-burden-18428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18428>
+- [Homeowner Cost Burden in ZIP Code 18431 (Honesdale, PA)](homeowner-cost-burden-18431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18431>
+- [Homeowner Cost Burden in ZIP Code 18433 (Jermyn, PA): 17.5% Spend 30% or More](homeowner-cost-burden-18433.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18433>
+- [Homeowner Cost Burden in ZIP Code 18434 (Jessup, PA): 17.3% Spend 30% or More](homeowner-cost-burden-18434.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18434>
+- [Homeowner Cost Burden in ZIP Code 18436 (Lake Ariel, PA)](homeowner-cost-burden-18436.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18436>
+- [Homeowner Cost Burden in ZIP Code 18438 (Lakeville, PA)](homeowner-cost-burden-18438.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18438>
+- [Homeowner Cost Burden in ZIP Code 18444 (Moscow, PA): 23.6% Spend 30% or More](homeowner-cost-burden-18444.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18444>
+- [Homeowner Cost Burden in ZIP Code 18445 (Newfoundland, PA)](homeowner-cost-burden-18445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18445>
+- [Homeowner Cost Burden in ZIP Code 18446 (Nicholson, PA)](homeowner-cost-burden-18446.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18446>
+- [Homeowner Cost Burden in ZIP Code 18447 (Olyphant, PA)](homeowner-cost-burden-18447.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18447>
+- [Homeowner Cost Burden in ZIP Code 18452 (Peckville, PA)](homeowner-cost-burden-18452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18452>
+- [Homeowner Cost Burden in ZIP Code 18458 (Shohola, PA): 20.8% Spend 30% or More](homeowner-cost-burden-18458.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18458>
+- [Homeowner Cost Burden in ZIP Code 18464 (Tafton, PA): 31.7% Spend 30% or More](homeowner-cost-burden-18464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18464>
+- [Homeowner Cost Burden in ZIP Code 18466 (Tobyhanna, PA)](homeowner-cost-burden-18466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18466>
+- [Homeowner Cost Burden in ZIP Code 18470 (Union Dale, PA)](homeowner-cost-burden-18470.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18470>
+- [Homeowner Cost Burden in ZIP Code 18472 (Waymart, PA): 20.5% Spend 30% or More](homeowner-cost-burden-18472.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18472>
+- [Homeowner Cost Burden in ZIP Code 18504 (Scranton, PA)](homeowner-cost-burden-18504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18504>
+- [Homeowner Cost Burden in ZIP Code 18505 (Scranton, PA)](homeowner-cost-burden-18505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18505>
+- [Homeowner Cost Burden in ZIP Code 18507 (Moosic, PA): 19.7% Spend 30% or More](homeowner-cost-burden-18507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18507>
+- [Homeowner Cost Burden in ZIP Code 18508 (Scranton, PA)](homeowner-cost-burden-18508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18508>
+- [Homeowner Cost Burden in ZIP Code 18509 (Scranton, PA)](homeowner-cost-burden-18509.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18509>
+- [Homeowner Cost Burden in ZIP Code 18510 (Scranton, PA)](homeowner-cost-burden-18510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18510>
+- [Homeowner Cost Burden in ZIP Code 18512 (Scranton, PA)](homeowner-cost-burden-18512.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18512>
+- [Homeowner Cost Burden in ZIP Code 18517 (Taylor, PA): 12.4% Spend 30% or More](homeowner-cost-burden-18517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18517>
+- [Homeowner Cost Burden in ZIP Code 18518 (Old Forge, PA)](homeowner-cost-burden-18518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18518>
+- [Homeowner Cost Burden in ZIP Code 18519 (Scranton, PA)](homeowner-cost-burden-18519.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18519>
+- [Homeowner Cost Burden in ZIP Code 18603 (Berwick, PA): 22.3% Spend 30% or More](homeowner-cost-burden-18603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18603>
+- [Homeowner Cost Burden in ZIP Code 18610 (Blakeslee, PA)](homeowner-cost-burden-18610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18610>
+- [Homeowner Cost Burden in ZIP Code 18612 (Dallas, PA): 20.1% Spend 30% or More](homeowner-cost-burden-18612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18612>
+- [Homeowner Cost Burden in ZIP Code 18614 (Dushore, PA): 19.3% Spend 30% or More](homeowner-cost-burden-18614.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18614>
+- [Homeowner Cost Burden in ZIP Code 18615 (Falls, PA): 23.7% Spend 30% or More](homeowner-cost-burden-18615.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18615>
+- [Homeowner Cost Burden in ZIP Code 18617 (Glen Lyon, PA)](homeowner-cost-burden-18617.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18617>
+- [Homeowner Cost Burden in ZIP Code 18618 (Harveys Lake, PA)](homeowner-cost-burden-18618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18618>
+- [Homeowner Cost Burden in ZIP Code 18621 (Hunlock Creek, PA)](homeowner-cost-burden-18621.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18621>
+- [Homeowner Cost Burden in ZIP Code 18623 (Laceyville, PA)](homeowner-cost-burden-18623.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18623>
+- [Homeowner Cost Burden in ZIP Code 18629 (Mehoopany, PA)](homeowner-cost-burden-18629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18629>
+- [Homeowner Cost Burden in ZIP Code 18630 (Meshoppen, PA)](homeowner-cost-burden-18630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18630>
+- [Homeowner Cost Burden in ZIP Code 18634 (Nanticoke, PA)](homeowner-cost-burden-18634.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18634>
+- [Homeowner Cost Burden in ZIP Code 18635 (Nescopeck, PA)](homeowner-cost-burden-18635.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18635>
+- [Homeowner Cost Burden in ZIP Code 18636 (Noxen, PA): 23.8% Spend 30% or More](homeowner-cost-burden-18636.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18636>
+- [Homeowner Cost Burden in ZIP Code 18640 (Pittston, PA)](homeowner-cost-burden-18640.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18640>
+- [Homeowner Cost Burden in ZIP Code 18641 (Pittston, PA)](homeowner-cost-burden-18641.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18641>
+- [Homeowner Cost Burden in ZIP Code 18642 (Duryea, PA): 23.4% Spend 30% or More](homeowner-cost-burden-18642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18642>
+- [Homeowner Cost Burden in ZIP Code 18643 (Pittston, PA)](homeowner-cost-burden-18643.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18643>
+- [Homeowner Cost Burden in ZIP Code 18644 (Wyoming, PA): 20.5% Spend 30% or More](homeowner-cost-burden-18644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18644>
+- [Homeowner Cost Burden in ZIP Code 18651 (Plymouth, PA)](homeowner-cost-burden-18651.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18651>
+- [Homeowner Cost Burden in ZIP Code 18655 (Shickshinny, PA)](homeowner-cost-burden-18655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18655>
+- [Homeowner Cost Burden in ZIP Code 18656 (Sweet Valley, PA)](homeowner-cost-burden-18656.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18656>
+- [Homeowner Cost Burden in ZIP Code 18657 (Tunkhannock, PA)](homeowner-cost-burden-18657.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18657>
+- [Homeowner Cost Burden in ZIP Code 18660 (Wapwallopen, PA)](homeowner-cost-burden-18660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18660>
+- [Homeowner Cost Burden in ZIP Code 18661 (White Haven, PA)](homeowner-cost-burden-18661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18661>
+- [Homeowner Cost Burden in ZIP Code 18702 (Wilkes Barre, PA)](homeowner-cost-burden-18702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18702>
+- [Homeowner Cost Burden in ZIP Code 18704 (Kingston, PA)](homeowner-cost-burden-18704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18704>
+- [Homeowner Cost Burden in ZIP Code 18705 (Wilkes Barre, PA)](homeowner-cost-burden-18705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18705>
+- [Homeowner Cost Burden in ZIP Code 18706 (Wilkes Barre, PA)](homeowner-cost-burden-18706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18706>
+- [Homeowner Cost Burden in ZIP Code 18707 (Mountain Top, PA)](homeowner-cost-burden-18707.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18707>
+- [Homeowner Cost Burden in ZIP Code 18708 (Shavertown, PA)](homeowner-cost-burden-18708.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18708>
+- [Homeowner Cost Burden in ZIP Code 18709 (Luzerne, PA): 31.3% Spend 30% or More](homeowner-cost-burden-18709.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18709>
+- [Homeowner Cost Burden in ZIP Code 18801 (Montrose, PA)](homeowner-cost-burden-18801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18801>
+- [Homeowner Cost Burden in ZIP Code 18810 (Athens, PA): 13.3% Spend 30% or More](homeowner-cost-burden-18810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18810>
+- [Homeowner Cost Burden in ZIP Code 18812 (Brackney, PA)](homeowner-cost-burden-18812.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18812>
+- [Homeowner Cost Burden in ZIP Code 18822 (Hallstead, PA)](homeowner-cost-burden-18822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18822>
+- [Homeowner Cost Burden in ZIP Code 18826 (Kingsley, PA)](homeowner-cost-burden-18826.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18826>
+- [Homeowner Cost Burden in ZIP Code 18832 (Monroeton, PA)](homeowner-cost-burden-18832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18832>
+- [Homeowner Cost Burden in ZIP Code 18833 (New Albany, PA)](homeowner-cost-burden-18833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18833>
+- [Homeowner Cost Burden in ZIP Code 18834 (New Milford, PA)](homeowner-cost-burden-18834.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18834>
+- [Homeowner Cost Burden in ZIP Code 18837 (Rome, PA): 14.3% Spend 30% or More](homeowner-cost-burden-18837.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18837>
+- [Homeowner Cost Burden in ZIP Code 18840 (Sayre, PA): 23.8% Spend 30% or More](homeowner-cost-burden-18840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18840>
+- [Homeowner Cost Burden in ZIP Code 18847 (Susquehanna, PA)](homeowner-cost-burden-18847.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18847>
+- [Homeowner Cost Burden in ZIP Code 18848 (Towanda, PA): 18.2% Spend 30% or More](homeowner-cost-burden-18848.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18848>
+- [Homeowner Cost Burden in ZIP Code 18850 (Ulster, PA): 18.7% Spend 30% or More](homeowner-cost-burden-18850.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18850>
+- [Homeowner Cost Burden in ZIP Code 18853 (Wyalusing, PA)](homeowner-cost-burden-18853.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18853>
+- [Homeowner Cost Burden in ZIP Code 18901 (Doylestown, PA)](homeowner-cost-burden-18901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18901>
+- [Homeowner Cost Burden in ZIP Code 18902 (Doylestown, PA)](homeowner-cost-burden-18902.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18902>
+- [Homeowner Cost Burden in ZIP Code 18914 (Chalfont, PA)](homeowner-cost-burden-18914.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18914>
+- [Homeowner Cost Burden in ZIP Code 18915 (Colmar, PA): 12.9% Spend 30% or More](homeowner-cost-burden-18915.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18915>
+- [Homeowner Cost Burden in ZIP Code 18917 (Dublin, PA): 24.3% Spend 30% or More](homeowner-cost-burden-18917.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18917>
+- [Homeowner Cost Burden in ZIP Code 18925 (Furlong, PA): 16.1% Spend 30% or More](homeowner-cost-burden-18925.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18925>
+- [Homeowner Cost Burden in ZIP Code 18929 (Jamison, PA): 14.2% Spend 30% or More](homeowner-cost-burden-18929.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18929>
+- [Homeowner Cost Burden in ZIP Code 18930 (Kintnersville, PA)](homeowner-cost-burden-18930.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18930>
+- [Homeowner Cost Burden in ZIP Code 18938 (New Hope, PA)](homeowner-cost-burden-18938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18938>
+- [Homeowner Cost Burden in ZIP Code 18940 (Newtown, PA): 20.2% Spend 30% or More](homeowner-cost-burden-18940.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18940>
+- [Homeowner Cost Burden in ZIP Code 18942 (Ottsville, PA)](homeowner-cost-burden-18942.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18942>
+- [Homeowner Cost Burden in ZIP Code 18944 (Perkasie, PA)](homeowner-cost-burden-18944.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18944>
+- [Homeowner Cost Burden in ZIP Code 18947 (Pipersville, PA)](homeowner-cost-burden-18947.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18947>
+- [Homeowner Cost Burden in ZIP Code 18954 (Richboro, PA)](homeowner-cost-burden-18954.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18954>
+- [Homeowner Cost Burden in ZIP Code 18960 (Sellersville, PA)](homeowner-cost-burden-18960.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18960>
+- [Homeowner Cost Burden in ZIP Code 18964 (Souderton, PA)](homeowner-cost-burden-18964.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18964>
+- [Homeowner Cost Burden in ZIP Code 18969 (Telford, PA): 15.9% Spend 30% or More](homeowner-cost-burden-18969.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18969>
+- [Homeowner Cost Burden in ZIP Code 18972 (Upper Black Eddy, PA)](homeowner-cost-burden-18972.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18972>
+- [Homeowner Cost Burden in ZIP Code 18974 (Warminster, PA)](homeowner-cost-burden-18974.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18974>
+- [Homeowner Cost Burden in ZIP Code 18976 (Warrington, PA)](homeowner-cost-burden-18976.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18976>
+- [Homeowner Cost Burden in ZIP Code 18977 (Washington Crossing, PA)](homeowner-cost-burden-18977.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18977>
+- [Homeowner Cost Burden in ZIP Code 19001 (Abington, PA)](homeowner-cost-burden-19001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19001>
+- [Homeowner Cost Burden in ZIP Code 19002 (Ambler, PA): 21.4% Spend 30% or More](homeowner-cost-burden-19002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19002>
+- [Homeowner Cost Burden in ZIP Code 19003 (Ardmore, PA): 22.6% Spend 30% or More](homeowner-cost-burden-19003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19003>
+- [Homeowner Cost Burden in ZIP Code 19004 (Bala Cynwyd, PA)](homeowner-cost-burden-19004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19004>
+- [Homeowner Cost Burden in ZIP Code 19006 (Huntingdon Valley, PA)](homeowner-cost-burden-19006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19006>
+- [Homeowner Cost Burden in ZIP Code 19007 (Bristol, PA): 28.1% Spend 30% or More](homeowner-cost-burden-19007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19007>
+- [Homeowner Cost Burden in ZIP Code 19008 (Broomall, PA)](homeowner-cost-burden-19008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19008>
+- [Homeowner Cost Burden in ZIP Code 19010 (Bryn Mawr, PA)](homeowner-cost-burden-19010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19010>
+- [Homeowner Cost Burden in ZIP Code 19012 (Cheltenham, PA)](homeowner-cost-burden-19012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19012>
+- [Homeowner Cost Burden in ZIP Code 19013 (Chester, PA): 20.5% Spend 30% or More](homeowner-cost-burden-19013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19013>
+- [Homeowner Cost Burden in ZIP Code 19014 (Aston, PA): 24.5% Spend 30% or More](homeowner-cost-burden-19014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19014>
+- [Homeowner Cost Burden in ZIP Code 19015 (Brookhaven, PA)](homeowner-cost-burden-19015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19015>
+- [Homeowner Cost Burden in ZIP Code 19018 (Clifton Heights, PA)](homeowner-cost-burden-19018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19018>
+- [Homeowner Cost Burden in ZIP Code 19020 (Bensalem, PA)](homeowner-cost-burden-19020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19020>
+- [Homeowner Cost Burden in ZIP Code 19021 (Croydon, PA): 34.2% Spend 30% or More](homeowner-cost-burden-19021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19021>
+- [Homeowner Cost Burden in ZIP Code 19022 (Crum Lynne, PA)](homeowner-cost-burden-19022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19022>
+- [Homeowner Cost Burden in ZIP Code 19023 (Darby, PA): 34.9% Spend 30% or More](homeowner-cost-burden-19023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19023>
+- [Homeowner Cost Burden in ZIP Code 19025 (Dresher, PA): 13.1% Spend 30% or More](homeowner-cost-burden-19025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19025>
+- [Homeowner Cost Burden in ZIP Code 19026 (Drexel Hill, PA)](homeowner-cost-burden-19026.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19026>
+- [Homeowner Cost Burden in ZIP Code 19027 (Elkins Park, PA)](homeowner-cost-burden-19027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19027>
+- [Homeowner Cost Burden in ZIP Code 19029 (Essington, PA)](homeowner-cost-burden-19029.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19029>
+- [Homeowner Cost Burden in ZIP Code 19030 (Fairless Hills, PA)](homeowner-cost-burden-19030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19030>
+- [Homeowner Cost Burden in ZIP Code 19031 (Flourtown, PA)](homeowner-cost-burden-19031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19031>
+- [Homeowner Cost Burden in ZIP Code 19032 (Folcroft, PA)](homeowner-cost-burden-19032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19032>
+- [Homeowner Cost Burden in ZIP Code 19033 (Folsom, PA): 17.3% Spend 30% or More](homeowner-cost-burden-19033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19033>
+- [Homeowner Cost Burden in ZIP Code 19034 (Fort Washington, PA)](homeowner-cost-burden-19034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19034>
+- [Homeowner Cost Burden in ZIP Code 19035 (Gladwyne, PA)](homeowner-cost-burden-19035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19035>
+- [Homeowner Cost Burden in ZIP Code 19036 (Glenolden, PA)](homeowner-cost-burden-19036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19036>
+- [Homeowner Cost Burden in ZIP Code 19038 (Glenside, PA)](homeowner-cost-burden-19038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19038>
+- [Homeowner Cost Burden in ZIP Code 19040 (Hatboro, PA): 23.2% Spend 30% or More](homeowner-cost-burden-19040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19040>
+- [Homeowner Cost Burden in ZIP Code 19041 (Haverford, PA)](homeowner-cost-burden-19041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19041>
+- [Homeowner Cost Burden in ZIP Code 19043 (Holmes, PA): 11.9% Spend 30% or More](homeowner-cost-burden-19043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19043>
+- [Homeowner Cost Burden in ZIP Code 19044 (Horsham, PA): 21.0% Spend 30% or More](homeowner-cost-burden-19044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19044>
+- [Homeowner Cost Burden in ZIP Code 19046 (Jenkintown, PA)](homeowner-cost-burden-19046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19046>
+- [Homeowner Cost Burden in ZIP Code 19047 (Langhorne, PA)](homeowner-cost-burden-19047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19047>
+- [Homeowner Cost Burden in ZIP Code 19050 (Lansdowne, PA)](homeowner-cost-burden-19050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19050>
+- [Homeowner Cost Burden in ZIP Code 19053 (Feasterville Trevose, PA)](homeowner-cost-burden-19053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19053>
+- [Homeowner Cost Burden in ZIP Code 19054 (Levittown, PA)](homeowner-cost-burden-19054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19054>
+- [Homeowner Cost Burden in ZIP Code 19055 (Levittown, PA)](homeowner-cost-burden-19055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19055>
+- [Homeowner Cost Burden in ZIP Code 19056 (Levittown, PA)](homeowner-cost-burden-19056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19056>
+- [Homeowner Cost Burden in ZIP Code 19057 (Levittown, PA)](homeowner-cost-burden-19057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19057>
+- [Homeowner Cost Burden in ZIP Code 19060 (Garnet Valley, PA)](homeowner-cost-burden-19060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19060>
+- [Homeowner Cost Burden in ZIP Code 19061 (Marcus Hook, PA)](homeowner-cost-burden-19061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19061>
+- [Homeowner Cost Burden in ZIP Code 19063 (Media, PA): 18.6% Spend 30% or More](homeowner-cost-burden-19063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19063>
+- [Homeowner Cost Burden in ZIP Code 19064 (Springfield, PA)](homeowner-cost-burden-19064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19064>
+- [Homeowner Cost Burden in ZIP Code 19066 (Merion Station, PA)](homeowner-cost-burden-19066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19066>
+- [Homeowner Cost Burden in ZIP Code 19067 (Morrisville, PA)](homeowner-cost-burden-19067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19067>
+- [Homeowner Cost Burden in ZIP Code 19070 (Morton, PA): 22.6% Spend 30% or More](homeowner-cost-burden-19070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19070>
+- [Homeowner Cost Burden in ZIP Code 19072 (Narberth, PA)](homeowner-cost-burden-19072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19072>
+- [Homeowner Cost Burden in ZIP Code 19073 (Newtown Square, PA)](homeowner-cost-burden-19073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19073>
+- [Homeowner Cost Burden in ZIP Code 19074 (Norwood, PA): 15.1% Spend 30% or More](homeowner-cost-burden-19074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19074>
+- [Homeowner Cost Burden in ZIP Code 19075 (Oreland, PA): 23.0% Spend 30% or More](homeowner-cost-burden-19075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19075>
+- [Homeowner Cost Burden in ZIP Code 19076 (Prospect Park, PA)](homeowner-cost-burden-19076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19076>
+- [Homeowner Cost Burden in ZIP Code 19078 (Ridley Park, PA)](homeowner-cost-burden-19078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19078>
+- [Homeowner Cost Burden in ZIP Code 19079 (Sharon Hill, PA)](homeowner-cost-burden-19079.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19079>
+- [Homeowner Cost Burden in ZIP Code 19081 (Swarthmore, PA)](homeowner-cost-burden-19081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19081>
+- [Homeowner Cost Burden in ZIP Code 19085 (Villanova, PA)](homeowner-cost-burden-19085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19085>
+- [Homeowner Cost Burden in ZIP Code 19086 (Wallingford, PA)](homeowner-cost-burden-19086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19086>
+- [Homeowner Cost Burden in ZIP Code 19087 (Wayne, PA): 16.3% Spend 30% or More](homeowner-cost-burden-19087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19087>
+- [Homeowner Cost Burden in ZIP Code 19090 (Willow Grove, PA)](homeowner-cost-burden-19090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19090>
+- [Homeowner Cost Burden in ZIP Code 19094 (Woodlyn, PA): 26.8% Spend 30% or More](homeowner-cost-burden-19094.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19094>
+- [Homeowner Cost Burden in ZIP Code 19095 (Wyncote, PA): 16.9% Spend 30% or More](homeowner-cost-burden-19095.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19095>
+- [Homeowner Cost Burden in ZIP Code 19096 (Wynnewood, PA)](homeowner-cost-burden-19096.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19096>
+- [Homeowner Cost Burden in ZIP Code 19102 (Philadelphia, PA)](homeowner-cost-burden-19102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19102>
+- [Homeowner Cost Burden in ZIP Code 19103 (Philadelphia, PA)](homeowner-cost-burden-19103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19103>
+- [Homeowner Cost Burden in ZIP Code 19104 (Philadelphia, PA)](homeowner-cost-burden-19104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19104>
+- [Homeowner Cost Burden in ZIP Code 19106 (Philadelphia, PA)](homeowner-cost-burden-19106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19106>
+- [Homeowner Cost Burden in ZIP Code 19107 (Philadelphia, PA)](homeowner-cost-burden-19107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19107>
+- [Homeowner Cost Burden in ZIP Code 19111 (Philadelphia, PA)](homeowner-cost-burden-19111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19111>
+- [Homeowner Cost Burden in ZIP Code 19114 (Philadelphia, PA)](homeowner-cost-burden-19114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19114>
+- [Homeowner Cost Burden in ZIP Code 19118 (Philadelphia, PA)](homeowner-cost-burden-19118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19118>
+- [Homeowner Cost Burden in ZIP Code 19119 (Philadelphia, PA)](homeowner-cost-burden-19119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19119>
+- [Homeowner Cost Burden in ZIP Code 19120 (Philadelphia, PA)](homeowner-cost-burden-19120.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19120>
+- [Homeowner Cost Burden in ZIP Code 19121 (Philadelphia, PA)](homeowner-cost-burden-19121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19121>
+- [Homeowner Cost Burden in ZIP Code 19122 (Philadelphia, PA)](homeowner-cost-burden-19122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19122>
+- [Homeowner Cost Burden in ZIP Code 19123 (Philadelphia, PA)](homeowner-cost-burden-19123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19123>
+- [Homeowner Cost Burden in ZIP Code 19124 (Philadelphia, PA)](homeowner-cost-burden-19124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19124>
+- [Homeowner Cost Burden in ZIP Code 19125 (Philadelphia, PA)](homeowner-cost-burden-19125.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19125>
+- [Homeowner Cost Burden in ZIP Code 19126 (Philadelphia, PA)](homeowner-cost-burden-19126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19126>
+- [Homeowner Cost Burden in ZIP Code 19127 (Philadelphia, PA)](homeowner-cost-burden-19127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19127>
+- [Homeowner Cost Burden in ZIP Code 19128 (Philadelphia, PA)](homeowner-cost-burden-19128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19128>
+- [Homeowner Cost Burden in ZIP Code 19129 (Philadelphia, PA)](homeowner-cost-burden-19129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19129>
+- [Homeowner Cost Burden in ZIP Code 19130 (Philadelphia, PA)](homeowner-cost-burden-19130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19130>
+- [Homeowner Cost Burden in ZIP Code 19131 (Philadelphia, PA)](homeowner-cost-burden-19131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19131>
+- [Homeowner Cost Burden in ZIP Code 19132 (Philadelphia, PA)](homeowner-cost-burden-19132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19132>
+- [Homeowner Cost Burden in ZIP Code 19133 (Philadelphia, PA)](homeowner-cost-burden-19133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19133>
+- [Homeowner Cost Burden in ZIP Code 19134 (Philadelphia, PA)](homeowner-cost-burden-19134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19134>
+- [Homeowner Cost Burden in ZIP Code 19135 (Philadelphia, PA)](homeowner-cost-burden-19135.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19135>
+- [Homeowner Cost Burden in ZIP Code 19137 (Philadelphia, PA)](homeowner-cost-burden-19137.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19137>
+- [Homeowner Cost Burden in ZIP Code 19138 (Philadelphia, PA)](homeowner-cost-burden-19138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19138>
+- [Homeowner Cost Burden in ZIP Code 19139 (Philadelphia, PA)](homeowner-cost-burden-19139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19139>
+- [Homeowner Cost Burden in ZIP Code 19140 (Philadelphia, PA)](homeowner-cost-burden-19140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19140>
+- [Homeowner Cost Burden in ZIP Code 19141 (Philadelphia, PA)](homeowner-cost-burden-19141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19141>
+- [Homeowner Cost Burden in ZIP Code 19142 (Philadelphia, PA)](homeowner-cost-burden-19142.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19142>
+- [Homeowner Cost Burden in ZIP Code 19146 (Philadelphia, PA)](homeowner-cost-burden-19146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19146>
+- [Homeowner Cost Burden in ZIP Code 19147 (Philadelphia, PA)](homeowner-cost-burden-19147.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19147>
+- [Homeowner Cost Burden in ZIP Code 19148 (Philadelphia, PA)](homeowner-cost-burden-19148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19148>
+- [Homeowner Cost Burden in ZIP Code 19149 (Philadelphia, PA)](homeowner-cost-burden-19149.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19149>
+- [Homeowner Cost Burden in ZIP Code 19150 (Philadelphia, PA)](homeowner-cost-burden-19150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19150>
+- [Homeowner Cost Burden in ZIP Code 19151 (Philadelphia, PA)](homeowner-cost-burden-19151.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19151>
+- [Homeowner Cost Burden in ZIP Code 19152 (Philadelphia, PA)](homeowner-cost-burden-19152.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19152>
+- [Homeowner Cost Burden in ZIP Code 19153 (Philadelphia, PA)](homeowner-cost-burden-19153.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19153>
+- [Homeowner Cost Burden in ZIP Code 19154 (Philadelphia, PA)](homeowner-cost-burden-19154.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19154>
+- [Homeowner Cost Burden in ZIP Code 19301 (Paoli, PA): 12.9% Spend 30% or More](homeowner-cost-burden-19301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19301>
+- [Homeowner Cost Burden in ZIP Code 19310 (Atglen, PA): 30.4% Spend 30% or More](homeowner-cost-burden-19310.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19310>
+- [Homeowner Cost Burden in ZIP Code 19311 (Avondale, PA)](homeowner-cost-burden-19311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19311>
+- [Homeowner Cost Burden in ZIP Code 19312 (Berwyn, PA): 20.6% Spend 30% or More](homeowner-cost-burden-19312.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19312>
+- [Homeowner Cost Burden in ZIP Code 19317 (Chadds Ford, PA)](homeowner-cost-burden-19317.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19317>
+- [Homeowner Cost Burden in ZIP Code 19330 (Cochranville, PA)](homeowner-cost-burden-19330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19330>
+- [Homeowner Cost Burden in ZIP Code 19333 (Devon, PA): 19.0% Spend 30% or More](homeowner-cost-burden-19333.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19333>
+- [Homeowner Cost Burden in ZIP Code 19335 (Downingtown, PA)](homeowner-cost-burden-19335.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19335>
+- [Homeowner Cost Burden in ZIP Code 19341 (Exton, PA): 18.0% Spend 30% or More](homeowner-cost-burden-19341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19341>
+- [Homeowner Cost Burden in ZIP Code 19342 (Glen Mills, PA)](homeowner-cost-burden-19342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19342>
+- [Homeowner Cost Burden in ZIP Code 19343 (Glenmoore, PA)](homeowner-cost-burden-19343.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19343>
+- [Homeowner Cost Burden in ZIP Code 19344 (Honey Brook, PA)](homeowner-cost-burden-19344.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19344>
+- [Homeowner Cost Burden in ZIP Code 19348 (Kennett Square, PA)](homeowner-cost-burden-19348.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19348>
+- [Homeowner Cost Burden in ZIP Code 19350 (Landenberg, PA)](homeowner-cost-burden-19350.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19350>
+- [Homeowner Cost Burden in ZIP Code 19352 (Lincoln University, PA)](homeowner-cost-burden-19352.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19352>
+- [Homeowner Cost Burden in ZIP Code 19355 (Malvern, PA): 12.1% Spend 30% or More](homeowner-cost-burden-19355.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19355>
+- [Homeowner Cost Burden in ZIP Code 19362 (Nottingham, PA)](homeowner-cost-burden-19362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19362>
+- [Homeowner Cost Burden in ZIP Code 19363 (Oxford, PA): 18.5% Spend 30% or More](homeowner-cost-burden-19363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19363>
+- [Homeowner Cost Burden in ZIP Code 19365 (Parkesburg, PA)](homeowner-cost-burden-19365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19365>
