@@ -1,0 +1,86 @@
+---
+title: "Household Income Distribution in ZIP Code 82072 (Laramie, WY)"
+description: "In ZIP Code 82072 (Laramie, WY), 7.3% of households earn $200,000 or more. That is 6.0 percentage points below the U.S. share (13.4%). It also stands "
+---
+
+# Household Income Distribution in ZIP Code 82072 (Laramie, WY)
+
+In ZIP Code 82072 (Laramie, WY), 7.3% of households earn $200,000 or more. That is 6.0 percentage points below the U.S. share (13.4%). It also stands out o
+
+In ZIP Code 82072 (Laramie, WY), 7.3% of households earn $200,000 or more. That is 6.0 percentage points below the U.S. share (13.4%). It also stands out on…
+
+In ZIP Code 82072 (Laramie, WY), 7.3% of households earn $200,000 or more. That is 6.0 percentage points below the U.S. share (13.4%).
+
+It also stands out on “Under $25,000”: 25.7%, against 14.6% nationwide.
+
+ZIP 82072 has the 22nd highest share of 54 Wyoming ZIP codes.
+
+## How it compares
+
+ZIP 82072 7.3% Albany County 6.8% Wyoming 8.5% United States 13.4%
+
+## The full picture in ZIP 82072
+
+The dark line marks the U.S. share.
+
+Under $25,000 25.7% $25,000–$49,999 21.5% $50,000–$74,999 16.1% $75,000–$99,999 9.0% $100,000–$149,999 15.9% $150,000–$199,999 4.5% $200,000 or more 7.3% Group Households Share Wyoming U.S.
+
+Under $25,000 1,920 25.7% 14.3% 14.6%
+
+$25,000–$49,999 1,603 21.5% 18.0% 16.7%
+
+$50,000–$74,999 1,201 16.1% 17.0% 15.5%
+
+$75,000–$99,999 673 9.0% 13.7% 12.6%
+
+$100,000–$149,999 1,185 15.9% 18.9% 17.5%
+
+$150,000–$199,999 335 4.5% 9.5% 9.6%
+
+$200,000 or more 548 7.3% 8.5% 13.4%
+
+## Where ZIP 82072 falls among Wyoming ZIP codes
+
+Each bar counts Wyoming ZIP codes. The purple bar is where ZIP 82072 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 47 Wyoming ZIP codes with 1,000 or more residents, those with a higher share of renters paying $2,000 or more tend to have a higher share of households earning $200,000 or more (correlation 0.83). ZIP 82072's share of renters paying $2,000 or more is 4.9%. Going by that alone, you would expect its share of households earning $200,000 or more to be about 8.1%. It is 7.3%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (1.2% to 32.6%) Share of renters paying $2,000 or more (0.0% to 54.6%) → Each dot is one of the Wyoming ZIP codes. The purple dot is ZIP 82072. Two things moving together does not mean one causes the other.
+
+## ZIP 82072's statistical twins
+
+We compared ZIP 82072 with 57 other Wyoming ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 82070.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 82072 16,931 7.3%
+
+ZIP 82070 20,144 6.1%
+
+ZIP 82609 18,714 11.6%
+
+ZIP 82601 26,721 7.8%
+
+ZIP 82001 38,168 4.5%
+
+ZIP 82801 26,310 6.3%
+
+## What else is unusual about ZIP 82072
+
+Measure ZIP 82072 Against U.S. ZIP codes
+
+Share of households that moved in since 2020 49.4% higher than about 99%
+
+Share of workers in education and health care 43.3% higher than about 99%
+
+Median age 26.1 years lower than about 98%
+
+Share of households that rent 58.9% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/82072](https://www.aptologia.com/us/studies/household-income-distribution/82072)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
