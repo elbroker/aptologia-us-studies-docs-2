@@ -1,0 +1,110 @@
+---
+title: "Household Size in ZIP Code 28088 (Landis, NC): 29.0% Live Alone"
+description: "In ZIP Code 28088 (Landis, NC), 29.0% of households are one person living alone. That is about the same as the U.S. share (28.7%). It also stands out "
+---
+
+# Household Size in ZIP Code 28088 (Landis, NC): 29.0% Live Alone
+
+In ZIP Code 28088 (Landis, NC), 29.0% of households are one person living alone. That is about the same as the U.S. share (28.7%). It also stands out on “6
+
+## Household Size in ZIP Code 28088 (Landis, NC)
+
+In ZIP Code 28088 (Landis, NC), 29.0% of households are one person living alone. That is about the same as the U.S. share (28.7%).
+
+It also stands out on “6 people”: 6.7%, against 2.2% nationwide.
+
+ZIP 28088 has the 298th highest share of 659 North Carolina ZIP codes.
+
+## How it compares
+
+ZIP 28088 29.0% Rowan County 26.7% North Carolina 29.4% United States 28.7%
+
+## The full picture in ZIP 28088
+
+The dark line marks the U.S. share.
+
+1 person 29.0% 2 people 31.6% 3 people 21.4% 4 people 10.1% 5 people 1.2% 6 people 6.7% 7 or more 0.0% Group Households Share North Carolina U.S.
+
+1 person 372 29.0% 29.4% 28.7%
+
+2 people 405 31.6% 35.6% 33.8%
+
+3 people 274 21.4% 15.6% 15.3%
+
+4 people 130 10.1% 11.8% 12.6%
+
+5 people 16 1.2% 5.0% 5.9%
+
+6 people 86 6.7% 1.8% 2.2%
+
+7 or more 0 0.0% 0.9% 1.4%
+
+## Where ZIP 28088 falls among North Carolina ZIP codes
+
+Each bar counts North Carolina ZIP codes. The purple bar is where ZIP 28088 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 679 North Carolina ZIP codes with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of one-person households (correlation 0.50). ZIP 28088's share of households without a car is 8.6%. Going by that alone, you would expect its share of one-person households to be about 32.4%. It is 29.0%, close to what you would expect.
+
+↑ Share of one-person households (9.1% to 50.9%) Share of households without a car (0.0% to 18.0%) → Each dot is one of the North Carolina ZIP codes; 227 of 679 are drawn. The purple dot is ZIP 28088. Two things moving together does not mean one causes the other.
+
+## ZIP 28088's statistical twins
+
+We compared ZIP 28088 with 690 other North Carolina ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 28753.
+
+ZIP code Residents Share of one-person households
+
+ZIP 28088 3,054 29.0%
+
+ZIP 28753 10,389 33.6%
+
+ZIP 28395 2,688 26.5%
+
+ZIP 27258 6,391 26.6%
+
+ZIP 28562 39,082 32.7%
+
+ZIP 27051 7,873 27.6%
+
+## What else is unusual about ZIP 28088
+
+Measure ZIP 28088 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 13.8% lower than about 99%
+
+Share of homes built since 2010 29.9% higher than about 97%
+
+Share of households with only a smartphone 1.6% lower than about 97%
+
+## Highest and lowest in Rowan County
+
+ZIP code Share of one-person households
+
+ZIP 27054 40.8%
+
+ZIP 28144 33.0%
+
+ZIP 28159 32.5%
+
+ZIP 28088 29.0%
+
+ZIP 28138 28.8%
+
+ZIP 27013 25.5%
+
+ZIP 28147 23.8%
+
+ZIP 28023 21.6%
+
+ZIP 28071 15.7%
+
+ZIP 28125 14.1%
+
+11 ZIP codes in Rowan County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/28088](https://www.aptologia.com/us/studies/household-size/28088)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

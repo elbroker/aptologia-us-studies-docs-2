@@ -69021,3 +69021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Household Size in ZIP Code 21146 (Severna Park, MD): 18.2% Live Alone](household-size-21146.md) — source: <https://www.aptologia.com/us/studies/household-size/21146>
 - [Household Size in ZIP Code 21152 (Sparks Glencoe, MD): 20.5% Live Alone](household-size-21152.md) — source: <https://www.aptologia.com/us/studies/household-size/21152>
 - [Household Size in ZIP Code 21155 (Upperco, MD): 19.9% Live Alone](household-size-21155.md) — source: <https://www.aptologia.com/us/studies/household-size/21155>
+- [Household Size in ZIP Code 21157 (Westminster, MD): 25.3% Live Alone](household-size-21157.md) — source: <https://www.aptologia.com/us/studies/household-size/21157>
+- [Household Size in ZIP Code 21158 (Westminster, MD): 21.5% Live Alone](household-size-21158.md) — source: <https://www.aptologia.com/us/studies/household-size/21158>
+- [Household Size in ZIP Code 21161 (White Hall, MD): 15.5% Live Alone](household-size-21161.md) — source: <https://www.aptologia.com/us/studies/household-size/21161>
+- [Household Size in ZIP Code 21163 (Woodstock, MD): 26.2% Live Alone](household-size-21163.md) — source: <https://www.aptologia.com/us/studies/household-size/21163>
+- [Household Size in ZIP Code 21204 (Towson, MD): 39.9% Live Alone](household-size-21204.md) — source: <https://www.aptologia.com/us/studies/household-size/21204>
+- [Household Size in ZIP Code 21205 (Baltimore, MD): 37.9% Live Alone](household-size-21205.md) — source: <https://www.aptologia.com/us/studies/household-size/21205>
+- [Household Size in ZIP Code 21206 (Baltimore, MD): 37.1% Live Alone](household-size-21206.md) — source: <https://www.aptologia.com/us/studies/household-size/21206>
+- [Household Size in ZIP Code 21209 (Baltimore, MD): 36.3% Live Alone](household-size-21209.md) — source: <https://www.aptologia.com/us/studies/household-size/21209>
+- [Household Size in ZIP Code 21211 (Baltimore, MD): 46.4% Live Alone](household-size-21211.md) — source: <https://www.aptologia.com/us/studies/household-size/21211>
+- [Household Size in ZIP Code 21212 (Baltimore, MD): 32.3% Live Alone](household-size-21212.md) — source: <https://www.aptologia.com/us/studies/household-size/21212>
+- [Household Size in ZIP Code 21213 (Baltimore, MD): 35.8% Live Alone](household-size-21213.md) — source: <https://www.aptologia.com/us/studies/household-size/21213>
+- [Household Size in ZIP Code 21215 (Baltimore, MD): 42.0% Live Alone](household-size-21215.md) — source: <https://www.aptologia.com/us/studies/household-size/21215>
+- [Household Size in ZIP Code 21216 (Baltimore, MD): 47.6% Live Alone](household-size-21216.md) — source: <https://www.aptologia.com/us/studies/household-size/21216>
+- [Household Size in ZIP Code 21219 (Sparrows Point, MD): 23.6% Live Alone](household-size-21219.md) — source: <https://www.aptologia.com/us/studies/household-size/21219>
+- [Household Size in ZIP Code 21221 (Essex, MD): 33.0% Live Alone](household-size-21221.md) — source: <https://www.aptologia.com/us/studies/household-size/21221>
+- [Household Size in ZIP Code 21222 (Dundalk, MD): 29.5% Live Alone](household-size-21222.md) — source: <https://www.aptologia.com/us/studies/household-size/21222>
+- [Household Size in ZIP Code 21224 (Baltimore, MD): 34.6% Live Alone](household-size-21224.md) — source: <https://www.aptologia.com/us/studies/household-size/21224>
+- [Household Size in ZIP Code 21225 (Brooklyn, MD): 31.1% Live Alone](household-size-21225.md) — source: <https://www.aptologia.com/us/studies/household-size/21225>
+- [Household Size in ZIP Code 21227 (Halethorpe, MD): 28.8% Live Alone](household-size-21227.md) — source: <https://www.aptologia.com/us/studies/household-size/21227>
+- [Household Size in ZIP Code 21228 (Catonsville, MD): 33.9% Live Alone](household-size-21228.md) — source: <https://www.aptologia.com/us/studies/household-size/21228>
+- [Household Size in ZIP Code 21229 (Baltimore, MD): 37.7% Live Alone](household-size-21229.md) — source: <https://www.aptologia.com/us/studies/household-size/21229>
+- [Household Size in ZIP Code 21231 (Baltimore, MD): 46.2% Live Alone](household-size-21231.md) — source: <https://www.aptologia.com/us/studies/household-size/21231>
+- [Household Size in ZIP Code 21234 (Parkville, MD): 34.9% Live Alone](household-size-21234.md) — source: <https://www.aptologia.com/us/studies/household-size/21234>
+- [Household Size in ZIP Code 21236 (Nottingham, MD): 27.9% Live Alone](household-size-21236.md) — source: <https://www.aptologia.com/us/studies/household-size/21236>
+- [Household Size in ZIP Code 21239 (Baltimore, MD): 42.1% Live Alone](household-size-21239.md) — source: <https://www.aptologia.com/us/studies/household-size/21239>
+- [Household Size in ZIP Code 21286 (Towson, MD): 35.4% Live Alone](household-size-21286.md) — source: <https://www.aptologia.com/us/studies/household-size/21286>
+- [Household Size in ZIP Code 21403 (Annapolis, MD): 37.5% Live Alone](household-size-21403.md) — source: <https://www.aptologia.com/us/studies/household-size/21403>
+- [Household Size in ZIP Code 21502 (Cumberland, MD): 36.5% Live Alone](household-size-21502.md) — source: <https://www.aptologia.com/us/studies/household-size/21502>
+- [Household Size in ZIP Code 21520 (Accident, MD): 25.4% Live Alone](household-size-21520.md) — source: <https://www.aptologia.com/us/studies/household-size/21520>
+- [Household Size in ZIP Code 21521 (Barton, MD): 21.5% Live Alone](household-size-21521.md) — source: <https://www.aptologia.com/us/studies/household-size/21521>
+- [Household Size in ZIP Code 21531 (Friendsville, MD): 33.8% Live Alone](household-size-21531.md) — source: <https://www.aptologia.com/us/studies/household-size/21531>
+- [Household Size in ZIP Code 21536 (Grantsville, MD): 34.7% Live Alone](household-size-21536.md) — source: <https://www.aptologia.com/us/studies/household-size/21536>
+- [Household Size in ZIP Code 21545 (Mount Savage, MD): 30.3% Live Alone](household-size-21545.md) — source: <https://www.aptologia.com/us/studies/household-size/21545>
+- [Household Size in ZIP Code 21550 (Oakland, MD): 31.4% Live Alone](household-size-21550.md) — source: <https://www.aptologia.com/us/studies/household-size/21550>
+- [Household Size in ZIP Code 21555 (Oldtown, MD): 22.3% Live Alone](household-size-21555.md) — source: <https://www.aptologia.com/us/studies/household-size/21555>
+- [Household Size in ZIP Code 21561 (Swanton, MD): 34.9% Live Alone](household-size-21561.md) — source: <https://www.aptologia.com/us/studies/household-size/21561>
+- [Household Size in ZIP Code 21562 (Westernport, MD): 31.8% Live Alone](household-size-21562.md) — source: <https://www.aptologia.com/us/studies/household-size/21562>
+- [Household Size in ZIP Code 21613 (Cambridge, MD): 37.8% Live Alone](household-size-21613.md) — source: <https://www.aptologia.com/us/studies/household-size/21613>
+- [Household Size in ZIP Code 21619 (Chester, MD): 31.3% Live Alone](household-size-21619.md) — source: <https://www.aptologia.com/us/studies/household-size/21619>
+- [Household Size in ZIP Code 21625 (Cordova, MD): 26.4% Live Alone](household-size-21625.md) — source: <https://www.aptologia.com/us/studies/household-size/21625>
+- [Household Size in ZIP Code 21629 (Denton, MD): 30.0% Live Alone](household-size-21629.md) — source: <https://www.aptologia.com/us/studies/household-size/21629>
+- [Household Size in ZIP Code 21631 (East New Market, MD): 22.4% Live Alone](household-size-21631.md) — source: <https://www.aptologia.com/us/studies/household-size/21631>
+- [Household Size in ZIP Code 21635 (Galena, MD): 27.6% Live Alone](household-size-21635.md) — source: <https://www.aptologia.com/us/studies/household-size/21635>
+- [Household Size in ZIP Code 21638 (Grasonville, MD): 14.8% Live Alone](household-size-21638.md) — source: <https://www.aptologia.com/us/studies/household-size/21638>
+- [Household Size in ZIP Code 21640 (Henderson, MD): 34.2% Live Alone](household-size-21640.md) — source: <https://www.aptologia.com/us/studies/household-size/21640>
+- [Household Size in ZIP Code 21649 (Marydel, MD): 12.5% Live Alone](household-size-21649.md) — source: <https://www.aptologia.com/us/studies/household-size/21649>
+- [Household Size in ZIP Code 21655 (Preston, MD): 19.9% Live Alone](household-size-21655.md) — source: <https://www.aptologia.com/us/studies/household-size/21655>
+- [Household Size in ZIP Code 21657 (Queen Anne, MD): 16.7% Live Alone](household-size-21657.md) — source: <https://www.aptologia.com/us/studies/household-size/21657>
+- [Household Size in ZIP Code 21658 (Queenstown, MD): 14.8% Live Alone](household-size-21658.md) — source: <https://www.aptologia.com/us/studies/household-size/21658>
+- [Household Size in ZIP Code 21660 (Ridgely, MD): 27.1% Live Alone](household-size-21660.md) — source: <https://www.aptologia.com/us/studies/household-size/21660>
+- [Household Size in ZIP Code 21661 (Rock Hall, MD): 32.9% Live Alone](household-size-21661.md) — source: <https://www.aptologia.com/us/studies/household-size/21661>
+- [Household Size in ZIP Code 21666 (Stevensville, MD): 25.6% Live Alone](household-size-21666.md) — source: <https://www.aptologia.com/us/studies/household-size/21666>
+- [Household Size in ZIP Code 21673 (Trappe, MD): 28.9% Live Alone](household-size-21673.md) — source: <https://www.aptologia.com/us/studies/household-size/21673>
+- [Household Size in ZIP Code 21701 (Frederick, MD): 34.7% Live Alone](household-size-21701.md) — source: <https://www.aptologia.com/us/studies/household-size/21701>
+- [Household Size in ZIP Code 21702 (Frederick, MD): 25.2% Live Alone](household-size-21702.md) — source: <https://www.aptologia.com/us/studies/household-size/21702>
+- [Household Size in ZIP Code 21703 (Frederick, MD): 26.0% Live Alone](household-size-21703.md) — source: <https://www.aptologia.com/us/studies/household-size/21703>
+- [Household Size in ZIP Code 21710 (Adamstown, MD): 17.9% Live Alone](household-size-21710.md) — source: <https://www.aptologia.com/us/studies/household-size/21710>
+- [Household Size in ZIP Code 21713 (Boonsboro, MD): 22.4% Live Alone](household-size-21713.md) — source: <https://www.aptologia.com/us/studies/household-size/21713>
+- [Household Size in ZIP Code 21716 (Brunswick, MD): 29.8% Live Alone](household-size-21716.md) — source: <https://www.aptologia.com/us/studies/household-size/21716>
+- [Household Size in ZIP Code 21727 (Emmitsburg, MD): 23.0% Live Alone](household-size-21727.md) — source: <https://www.aptologia.com/us/studies/household-size/21727>
+- [Household Size in ZIP Code 21737 (Glenelg, MD): 2.2% Live Alone](household-size-21737.md) — source: <https://www.aptologia.com/us/studies/household-size/21737>
+- [Household Size in ZIP Code 21740 (Hagerstown, MD): 31.9% Live Alone](household-size-21740.md) — source: <https://www.aptologia.com/us/studies/household-size/21740>
+- [Household Size in ZIP Code 21750 (Hancock, MD): 31.6% Live Alone](household-size-21750.md) — source: <https://www.aptologia.com/us/studies/household-size/21750>
+- [Household Size in ZIP Code 21755 (Jefferson, MD): 14.1% Live Alone](household-size-21755.md) — source: <https://www.aptologia.com/us/studies/household-size/21755>
+- [Household Size in ZIP Code 21758 (Knoxville, MD): 20.2% Live Alone](household-size-21758.md) — source: <https://www.aptologia.com/us/studies/household-size/21758>
+- [Household Size in ZIP Code 21767 (Maugansville, MD): 47.5% Live Alone](household-size-21767.md) — source: <https://www.aptologia.com/us/studies/household-size/21767>
+- [Household Size in ZIP Code 21769 (Middletown, MD): 13.4% Live Alone](household-size-21769.md) — source: <https://www.aptologia.com/us/studies/household-size/21769>
+- [Household Size in ZIP Code 21771 (Mount Airy, MD): 15.5% Live Alone](household-size-21771.md) — source: <https://www.aptologia.com/us/studies/household-size/21771>
+- [Household Size in ZIP Code 21773 (Myersville, MD): 12.8% Live Alone](household-size-21773.md) — source: <https://www.aptologia.com/us/studies/household-size/21773>
+- [Household Size in ZIP Code 21774 (New Market, MD): 14.5% Live Alone](household-size-21774.md) — source: <https://www.aptologia.com/us/studies/household-size/21774>
+- [Household Size in ZIP Code 21782 (Sharpsburg, MD): 20.0% Live Alone](household-size-21782.md) — source: <https://www.aptologia.com/us/studies/household-size/21782>
+- [Household Size in ZIP Code 21784 (Sykesville, MD): 17.5% Live Alone](household-size-21784.md) — source: <https://www.aptologia.com/us/studies/household-size/21784>
+- [Household Size in ZIP Code 21788 (Thurmont, MD): 21.1% Live Alone](household-size-21788.md) — source: <https://www.aptologia.com/us/studies/household-size/21788>
+- [Household Size in ZIP Code 21791 (Union Bridge, MD): 24.2% Live Alone](household-size-21791.md) — source: <https://www.aptologia.com/us/studies/household-size/21791>
+- [Household Size in ZIP Code 21793 (Walkersville, MD): 23.2% Live Alone](household-size-21793.md) — source: <https://www.aptologia.com/us/studies/household-size/21793>
+- [Household Size in ZIP Code 21795 (Williamsport, MD): 28.1% Live Alone](household-size-21795.md) — source: <https://www.aptologia.com/us/studies/household-size/21795>
+- [Household Size in ZIP Code 21797 (Woodbine, MD): 9.4% Live Alone](household-size-21797.md) — source: <https://www.aptologia.com/us/studies/household-size/21797>
+- [Household Size in ZIP Code 21801 (Salisbury, MD): 28.3% Live Alone](household-size-21801.md) — source: <https://www.aptologia.com/us/studies/household-size/21801>
+- [Household Size in ZIP Code 21813 (Bishopville, MD): 14.2% Live Alone](household-size-21813.md) — source: <https://www.aptologia.com/us/studies/household-size/21813>
+- [Household Size in ZIP Code 21826 (Fruitland, MD): 23.4% Live Alone](household-size-21826.md) — source: <https://www.aptologia.com/us/studies/household-size/21826>
+- [Household Size in ZIP Code 21830 (Hebron, MD): 16.6% Live Alone](household-size-21830.md) — source: <https://www.aptologia.com/us/studies/household-size/21830>
+- [Household Size in ZIP Code 21837 (Mardela Springs, MD): 31.3% Live Alone](household-size-21837.md) — source: <https://www.aptologia.com/us/studies/household-size/21837>
+- [Household Size in ZIP Code 21842 (Ocean City, MD): 39.5% Live Alone](household-size-21842.md) — source: <https://www.aptologia.com/us/studies/household-size/21842>
+- [Household Size in ZIP Code 21849 (Parsonsburg, MD): 22.6% Live Alone](household-size-21849.md) — source: <https://www.aptologia.com/us/studies/household-size/21849>
+- [Household Size in ZIP Code 21851 (Pocomoke City, MD): 35.8% Live Alone](household-size-21851.md) — source: <https://www.aptologia.com/us/studies/household-size/21851>
+- [Household Size in ZIP Code 21863 (Snow Hill, MD): 33.9% Live Alone](household-size-21863.md) — source: <https://www.aptologia.com/us/studies/household-size/21863>
+- [Household Size in ZIP Code 21875 (Delmar, MD): 24.5% Live Alone](household-size-21875.md) — source: <https://www.aptologia.com/us/studies/household-size/21875>
+- [Household Size in ZIP Code 21901 (North East, MD): 25.8% Live Alone](household-size-21901.md) — source: <https://www.aptologia.com/us/studies/household-size/21901>
+- [Household Size in ZIP Code 21903 (Perryville, MD): 34.8% Live Alone](household-size-21903.md) — source: <https://www.aptologia.com/us/studies/household-size/21903>
+- [Household Size in ZIP Code 21911 (Rising Sun, MD): 21.3% Live Alone](household-size-21911.md) — source: <https://www.aptologia.com/us/studies/household-size/21911>
+- [Household Size in ZIP Code 21912 (Warwick, MD): 25.1% Live Alone](household-size-21912.md) — source: <https://www.aptologia.com/us/studies/household-size/21912>
+- [Household Size in ZIP Code 21917 (Colora, MD): 16.4% Live Alone](household-size-21917.md) — source: <https://www.aptologia.com/us/studies/household-size/21917>
+- [Household Size in ZIP Code 21919 (Earleville, MD): 27.9% Live Alone](household-size-21919.md) — source: <https://www.aptologia.com/us/studies/household-size/21919>
+- [Household Size in ZIP Code 22003 (Annandale, VA): 20.7% Live Alone](household-size-22003.md) — source: <https://www.aptologia.com/us/studies/household-size/22003>
+- [Household Size in ZIP Code 22015 (Burke, VA): 15.9% Live Alone](household-size-22015.md) — source: <https://www.aptologia.com/us/studies/household-size/22015>
+- [Household Size in ZIP Code 22027 (Dunn Loring, VA): 8.0% Live Alone](household-size-22027.md) — source: <https://www.aptologia.com/us/studies/household-size/22027>
+- [Household Size in ZIP Code 22030 (Fairfax, VA): 27.4% Live Alone](household-size-22030.md) — source: <https://www.aptologia.com/us/studies/household-size/22030>
+- [Household Size in ZIP Code 22031 (Fairfax, VA): 28.0% Live Alone](household-size-22031.md) — source: <https://www.aptologia.com/us/studies/household-size/22031>
+- [Household Size in ZIP Code 22032 (Fairfax, VA): 15.4% Live Alone](household-size-22032.md) — source: <https://www.aptologia.com/us/studies/household-size/22032>
+- [Household Size in ZIP Code 22033 (Fairfax, VA): 28.3% Live Alone](household-size-22033.md) — source: <https://www.aptologia.com/us/studies/household-size/22033>
+- [Household Size in ZIP Code 22039 (Fairfax Station, VA): 6.1% Live Alone](household-size-22039.md) — source: <https://www.aptologia.com/us/studies/household-size/22039>
+- [Household Size in ZIP Code 22042 (Falls Church, VA): 23.9% Live Alone](household-size-22042.md) — source: <https://www.aptologia.com/us/studies/household-size/22042>
+- [Household Size in ZIP Code 22043 (Falls Church, VA): 27.7% Live Alone](household-size-22043.md) — source: <https://www.aptologia.com/us/studies/household-size/22043>
+- [Household Size in ZIP Code 22044 (Falls Church, VA): 36.1% Live Alone](household-size-22044.md) — source: <https://www.aptologia.com/us/studies/household-size/22044>
+- [Household Size in ZIP Code 22060 (Fort Belvoir, VA): 16.2% Live Alone](household-size-22060.md) — source: <https://www.aptologia.com/us/studies/household-size/22060>
+- [Household Size in ZIP Code 22134 (Quantico, VA): 14.8% Live Alone](household-size-22134.md) — source: <https://www.aptologia.com/us/studies/household-size/22134>
+- [Household Size in ZIP Code 22150 (Springfield, VA): 25.0% Live Alone](household-size-22150.md) — source: <https://www.aptologia.com/us/studies/household-size/22150>
+- [Household Size in ZIP Code 22151 (Springfield, VA): 19.3% Live Alone](household-size-22151.md) — source: <https://www.aptologia.com/us/studies/household-size/22151>
+- [Household Size in ZIP Code 22153 (Springfield, VA): 15.8% Live Alone](household-size-22153.md) — source: <https://www.aptologia.com/us/studies/household-size/22153>
+- [Household Size in ZIP Code 22172 (Triangle, VA): 21.4% Live Alone](household-size-22172.md) — source: <https://www.aptologia.com/us/studies/household-size/22172>
+- [Household Size in ZIP Code 22181 (Vienna, VA): 20.9% Live Alone](household-size-22181.md) — source: <https://www.aptologia.com/us/studies/household-size/22181>
+- [Household Size in ZIP Code 22192 (Woodbridge, VA): 23.9% Live Alone](household-size-22192.md) — source: <https://www.aptologia.com/us/studies/household-size/22192>
+- [Household Size in ZIP Code 22193 (Woodbridge, VA): 16.5% Live Alone](household-size-22193.md) — source: <https://www.aptologia.com/us/studies/household-size/22193>
+- [Household Size in ZIP Code 22202 (Arlington, VA): 53.0% Live Alone](household-size-22202.md) — source: <https://www.aptologia.com/us/studies/household-size/22202>
+- [Household Size in ZIP Code 22206 (Arlington, VA): 46.6% Live Alone](household-size-22206.md) — source: <https://www.aptologia.com/us/studies/household-size/22206>
+- [Household Size in ZIP Code 22207 (Arlington, VA): 17.3% Live Alone](household-size-22207.md) — source: <https://www.aptologia.com/us/studies/household-size/22207>
+- [Household Size in ZIP Code 22209 (Arlington, VA): 52.9% Live Alone](household-size-22209.md) — source: <https://www.aptologia.com/us/studies/household-size/22209>
+- [Household Size in ZIP Code 22213 (Arlington, VA): 16.1% Live Alone](household-size-22213.md) — source: <https://www.aptologia.com/us/studies/household-size/22213>
+- [Household Size in ZIP Code 22302 (Alexandria, VA): 50.0% Live Alone](household-size-22302.md) — source: <https://www.aptologia.com/us/studies/household-size/22302>
+- [Household Size in ZIP Code 22303 (Alexandria, VA): 45.8% Live Alone](household-size-22303.md) — source: <https://www.aptologia.com/us/studies/household-size/22303>
+- [Household Size in ZIP Code 22304 (Alexandria, VA): 46.7% Live Alone](household-size-22304.md) — source: <https://www.aptologia.com/us/studies/household-size/22304>
+- [Household Size in ZIP Code 22306 (Alexandria, VA): 25.2% Live Alone](household-size-22306.md) — source: <https://www.aptologia.com/us/studies/household-size/22306>
+- [Household Size in ZIP Code 22308 (Alexandria, VA): 15.9% Live Alone](household-size-22308.md) — source: <https://www.aptologia.com/us/studies/household-size/22308>
+- [Household Size in ZIP Code 22309 (Alexandria, VA): 28.0% Live Alone](household-size-22309.md) — source: <https://www.aptologia.com/us/studies/household-size/22309>
+- [Household Size in ZIP Code 22312 (Alexandria, VA): 28.6% Live Alone](household-size-22312.md) — source: <https://www.aptologia.com/us/studies/household-size/22312>
+- [Household Size in ZIP Code 22314 (Alexandria, VA): 48.6% Live Alone](household-size-22314.md) — source: <https://www.aptologia.com/us/studies/household-size/22314>
+- [Household Size in ZIP Code 22315 (Alexandria, VA): 27.4% Live Alone](household-size-22315.md) — source: <https://www.aptologia.com/us/studies/household-size/22315>
+- [Household Size in ZIP Code 22401 (Fredericksburg, VA): 39.0% Live Alone](household-size-22401.md) — source: <https://www.aptologia.com/us/studies/household-size/22401>
+- [Household Size in ZIP Code 22405 (Fredericksburg, VA): 19.1% Live Alone](household-size-22405.md) — source: <https://www.aptologia.com/us/studies/household-size/22405>
+- [Household Size in ZIP Code 22407 (Fredericksburg, VA): 17.8% Live Alone](household-size-22407.md) — source: <https://www.aptologia.com/us/studies/household-size/22407>
+- [Household Size in ZIP Code 22408 (Fredericksburg, VA): 23.7% Live Alone](household-size-22408.md) — source: <https://www.aptologia.com/us/studies/household-size/22408>
+- [Household Size in ZIP Code 22427 (Bowling Green, VA): 36.2% Live Alone](household-size-22427.md) — source: <https://www.aptologia.com/us/studies/household-size/22427>
+- [Household Size in ZIP Code 22443 (Colonial Beach, VA): 33.0% Live Alone](household-size-22443.md) — source: <https://www.aptologia.com/us/studies/household-size/22443>
+- [Household Size in ZIP Code 22460 (Farnham, VA): 32.3% Live Alone](household-size-22460.md) — source: <https://www.aptologia.com/us/studies/household-size/22460>
+- [Household Size in ZIP Code 22480 (Irvington, VA): 50.6% Live Alone](household-size-22480.md) — source: <https://www.aptologia.com/us/studies/household-size/22480>
+- [Household Size in ZIP Code 22482 (Kilmarnock, VA): 54.0% Live Alone](household-size-22482.md) — source: <https://www.aptologia.com/us/studies/household-size/22482>
+- [Household Size in ZIP Code 22485 (King George, VA): 23.8% Live Alone](household-size-22485.md) — source: <https://www.aptologia.com/us/studies/household-size/22485>
+- [Household Size in ZIP Code 22503 (Lancaster, VA): 40.6% Live Alone](household-size-22503.md) — source: <https://www.aptologia.com/us/studies/household-size/22503>
+- [Household Size in ZIP Code 22508 (Locust Grove, VA): 22.7% Live Alone](household-size-22508.md) — source: <https://www.aptologia.com/us/studies/household-size/22508>
+- [Household Size in ZIP Code 22514 (Milford, VA): 39.7% Live Alone](household-size-22514.md) — source: <https://www.aptologia.com/us/studies/household-size/22514>
+- [Household Size in ZIP Code 22534 (Partlow, VA): 18.4% Live Alone](household-size-22534.md) — source: <https://www.aptologia.com/us/studies/household-size/22534>
+- [Household Size in ZIP Code 22546 (Ruther Glen, VA): 21.3% Live Alone](household-size-22546.md) — source: <https://www.aptologia.com/us/studies/household-size/22546>
+- [Household Size in ZIP Code 22551 (Spotsylvania, VA): 18.0% Live Alone](household-size-22551.md) — source: <https://www.aptologia.com/us/studies/household-size/22551>
+- [Household Size in ZIP Code 22553 (Spotsylvania, VA): 15.9% Live Alone](household-size-22553.md) — source: <https://www.aptologia.com/us/studies/household-size/22553>
+- [Household Size in ZIP Code 22554 (Stafford, VA): 16.7% Live Alone](household-size-22554.md) — source: <https://www.aptologia.com/us/studies/household-size/22554>
+- [Household Size in ZIP Code 22567 (Unionville, VA): 11.9% Live Alone](household-size-22567.md) — source: <https://www.aptologia.com/us/studies/household-size/22567>
+- [Household Size in ZIP Code 22576 (Weems, VA): 27.6% Live Alone](household-size-22576.md) — source: <https://www.aptologia.com/us/studies/household-size/22576>
+- [Household Size in ZIP Code 22580 (Woodford, VA): 20.8% Live Alone](household-size-22580.md) — source: <https://www.aptologia.com/us/studies/household-size/22580>
+- [Household Size in ZIP Code 22603 (Winchester, VA): 32.8% Live Alone](household-size-22603.md) — source: <https://www.aptologia.com/us/studies/household-size/22603>
+- [Household Size in ZIP Code 22610 (Bentonville, VA): 11.5% Live Alone](household-size-22610.md) — source: <https://www.aptologia.com/us/studies/household-size/22610>
+- [Household Size in ZIP Code 22611 (Berryville, VA): 26.0% Live Alone](household-size-22611.md) — source: <https://www.aptologia.com/us/studies/household-size/22611>
+- [Household Size in ZIP Code 22624 (Clear Brook, VA): 17.0% Live Alone](household-size-22624.md) — source: <https://www.aptologia.com/us/studies/household-size/22624>
+- [Household Size in ZIP Code 22625 (Cross Junction, VA): 20.5% Live Alone](household-size-22625.md) — source: <https://www.aptologia.com/us/studies/household-size/22625>
+- [Household Size in ZIP Code 22642 (Linden, VA): 19.5% Live Alone](household-size-22642.md) — source: <https://www.aptologia.com/us/studies/household-size/22642>
+- [Household Size in ZIP Code 22645 (Middletown, VA): 29.0% Live Alone](household-size-22645.md) — source: <https://www.aptologia.com/us/studies/household-size/22645>
+- [Household Size in ZIP Code 22656 (Stephenson, VA): 22.0% Live Alone](household-size-22656.md) — source: <https://www.aptologia.com/us/studies/household-size/22656>
+- [Household Size in ZIP Code 22657 (Strasburg, VA): 29.0% Live Alone](household-size-22657.md) — source: <https://www.aptologia.com/us/studies/household-size/22657>
+- [Household Size in ZIP Code 22660 (Toms Brook, VA): 16.7% Live Alone](household-size-22660.md) — source: <https://www.aptologia.com/us/studies/household-size/22660>
+- [Household Size in ZIP Code 22664 (Woodstock, VA): 27.3% Live Alone](household-size-22664.md) — source: <https://www.aptologia.com/us/studies/household-size/22664>
+- [Household Size in ZIP Code 22701 (Culpeper, VA): 20.4% Live Alone](household-size-22701.md) — source: <https://www.aptologia.com/us/studies/household-size/22701>
+- [Household Size in ZIP Code 22712 (Bealeton, VA): 16.3% Live Alone](household-size-22712.md) — source: <https://www.aptologia.com/us/studies/household-size/22712>
+- [Household Size in ZIP Code 22715 (Brightwood, VA): 10.1% Live Alone](household-size-22715.md) — source: <https://www.aptologia.com/us/studies/household-size/22715>
+- [Household Size in ZIP Code 22724 (Jeffersonton, VA): 21.3% Live Alone](household-size-22724.md) — source: <https://www.aptologia.com/us/studies/household-size/22724>
+- [Household Size in ZIP Code 22733 (Rapidan, VA): 8.3% Live Alone](household-size-22733.md) — source: <https://www.aptologia.com/us/studies/household-size/22733>
+- [Household Size in ZIP Code 22734 (Remington, VA): 19.5% Live Alone](household-size-22734.md) — source: <https://www.aptologia.com/us/studies/household-size/22734>
+- [Household Size in ZIP Code 22735 (Reva, VA): 43.7% Live Alone](household-size-22735.md) — source: <https://www.aptologia.com/us/studies/household-size/22735>
+- [Household Size in ZIP Code 22742 (Sumerduck, VA): 22.5% Live Alone](household-size-22742.md) — source: <https://www.aptologia.com/us/studies/household-size/22742>
+- [Household Size in ZIP Code 22801 (Harrisonburg, VA): 25.2% Live Alone](household-size-22801.md) — source: <https://www.aptologia.com/us/studies/household-size/22801>
+- [Household Size in ZIP Code 22812 (Bridgewater, VA): 30.2% Live Alone](household-size-22812.md) — source: <https://www.aptologia.com/us/studies/household-size/22812>
+- [Household Size in ZIP Code 22821 (Dayton, VA): 18.5% Live Alone](household-size-22821.md) — source: <https://www.aptologia.com/us/studies/household-size/22821>
+- [Household Size in ZIP Code 22830 (Fulks Run, VA): 14.1% Live Alone](household-size-22830.md) — source: <https://www.aptologia.com/us/studies/household-size/22830>
+- [Household Size in ZIP Code 22835 (Luray, VA): 37.4% Live Alone](household-size-22835.md) — source: <https://www.aptologia.com/us/studies/household-size/22835>
+- [Household Size in ZIP Code 22840 (Mc Gaheysville, VA): 21.0% Live Alone](household-size-22840.md) — source: <https://www.aptologia.com/us/studies/household-size/22840>
+- [Household Size in ZIP Code 22842 (Mount Jackson, VA): 35.5% Live Alone](household-size-22842.md) — source: <https://www.aptologia.com/us/studies/household-size/22842>
+- [Household Size in ZIP Code 22843 (Mount Solon, VA): 23.9% Live Alone](household-size-22843.md) — source: <https://www.aptologia.com/us/studies/household-size/22843>
+- [Household Size in ZIP Code 22846 (Penn Laird, VA): 12.3% Live Alone](household-size-22846.md) — source: <https://www.aptologia.com/us/studies/household-size/22846>
+- [Household Size in ZIP Code 22851 (Stanley, VA): 38.7% Live Alone](household-size-22851.md) — source: <https://www.aptologia.com/us/studies/household-size/22851>
+- [Household Size in ZIP Code 22911 (Charlottesville, VA): 28.5% Live Alone](household-size-22911.md) — source: <https://www.aptologia.com/us/studies/household-size/22911>
+- [Household Size in ZIP Code 22920 (Afton, VA): 34.6% Live Alone](household-size-22920.md) — source: <https://www.aptologia.com/us/studies/household-size/22920>
+- [Household Size in ZIP Code 22922 (Arrington, VA): 37.4% Live Alone](household-size-22922.md) — source: <https://www.aptologia.com/us/studies/household-size/22922>
+- [Household Size in ZIP Code 22932 (Crozet, VA): 23.6% Live Alone](household-size-22932.md) — source: <https://www.aptologia.com/us/studies/household-size/22932>
+- [Household Size in ZIP Code 22936 (Earlysville, VA): 15.5% Live Alone](household-size-22936.md) — source: <https://www.aptologia.com/us/studies/household-size/22936>
+- [Household Size in ZIP Code 22939 (Fishersville, VA): 29.1% Live Alone](household-size-22939.md) — source: <https://www.aptologia.com/us/studies/household-size/22939>
+- [Household Size in ZIP Code 22947 (Keswick, VA): 20.1% Live Alone](household-size-22947.md) — source: <https://www.aptologia.com/us/studies/household-size/22947>
+- [Household Size in ZIP Code 22958 (Nellysford, VA): 36.6% Live Alone](household-size-22958.md) — source: <https://www.aptologia.com/us/studies/household-size/22958>
+- [Household Size in ZIP Code 22959 (North Garden, VA): 17.2% Live Alone](household-size-22959.md) — source: <https://www.aptologia.com/us/studies/household-size/22959>
+- [Household Size in ZIP Code 22960 (Orange, VA): 27.5% Live Alone](household-size-22960.md) — source: <https://www.aptologia.com/us/studies/household-size/22960>
+- [Household Size in ZIP Code 22967 (Roseland, VA): 28.2% Live Alone](household-size-22967.md) — source: <https://www.aptologia.com/us/studies/household-size/22967>
+- [Household Size in ZIP Code 22968 (Ruckersville, VA): 18.6% Live Alone](household-size-22968.md) — source: <https://www.aptologia.com/us/studies/household-size/22968>
+- [Household Size in ZIP Code 22971 (Shipman, VA): 23.7% Live Alone](household-size-22971.md) — source: <https://www.aptologia.com/us/studies/household-size/22971>
+- [Household Size in ZIP Code 22974 (Troy, VA): 7.7% Live Alone](household-size-22974.md) — source: <https://www.aptologia.com/us/studies/household-size/22974>
+- [Household Size in ZIP Code 23005 (Ashland, VA): 25.4% Live Alone](household-size-23005.md) — source: <https://www.aptologia.com/us/studies/household-size/23005>
+- [Household Size in ZIP Code 23009 (Aylett, VA): 23.1% Live Alone](household-size-23009.md) — source: <https://www.aptologia.com/us/studies/household-size/23009>
+- [Household Size in ZIP Code 23015 (Beaverdam, VA): 28.8% Live Alone](household-size-23015.md) — source: <https://www.aptologia.com/us/studies/household-size/23015>
+- [Household Size in ZIP Code 23030 (Charles City, VA): 31.4% Live Alone](household-size-23030.md) — source: <https://www.aptologia.com/us/studies/household-size/23030>
+- [Household Size in ZIP Code 23035 (Cobbs Creek, VA): 31.2% Live Alone](household-size-23035.md) — source: <https://www.aptologia.com/us/studies/household-size/23035>
+- [Household Size in ZIP Code 23040 (Cumberland, VA): 27.1% Live Alone](household-size-23040.md) — source: <https://www.aptologia.com/us/studies/household-size/23040>
+- [Household Size in ZIP Code 23047 (Doswell, VA): 26.0% Live Alone](household-size-23047.md) — source: <https://www.aptologia.com/us/studies/household-size/23047>
+- [Household Size in ZIP Code 23060 (Glen Allen, VA): 28.8% Live Alone](household-size-23060.md) — source: <https://www.aptologia.com/us/studies/household-size/23060>
+- [Household Size in ZIP Code 23063 (Goochland, VA): 17.9% Live Alone](household-size-23063.md) — source: <https://www.aptologia.com/us/studies/household-size/23063>
+- [Household Size in ZIP Code 23065 (Gum Spring, VA): 18.3% Live Alone](household-size-23065.md) — source: <https://www.aptologia.com/us/studies/household-size/23065>
+- [Household Size in ZIP Code 23069 (Hanover, VA): 20.5% Live Alone](household-size-23069.md) — source: <https://www.aptologia.com/us/studies/household-size/23069>
+- [Household Size in ZIP Code 23072 (Hayes, VA): 25.8% Live Alone](household-size-23072.md) — source: <https://www.aptologia.com/us/studies/household-size/23072>
+- [Household Size in ZIP Code 23075 (Henrico, VA): 37.2% Live Alone](household-size-23075.md) — source: <https://www.aptologia.com/us/studies/household-size/23075>
+- [Household Size in ZIP Code 23084 (Kents Store, VA): 34.2% Live Alone](household-size-23084.md) — source: <https://www.aptologia.com/us/studies/household-size/23084>
+- [Household Size in ZIP Code 23089 (Lanexa, VA): 24.7% Live Alone](household-size-23089.md) — source: <https://www.aptologia.com/us/studies/household-size/23089>
+- [Household Size in ZIP Code 23103 (Manakin Sabot, VA): 18.8% Live Alone](household-size-23103.md) — source: <https://www.aptologia.com/us/studies/household-size/23103>
+- [Household Size in ZIP Code 23109 (Mathews, VA): 33.5% Live Alone](household-size-23109.md) — source: <https://www.aptologia.com/us/studies/household-size/23109>
+- [Household Size in ZIP Code 23111 (Mechanicsville, VA): 27.3% Live Alone](household-size-23111.md) — source: <https://www.aptologia.com/us/studies/household-size/23111>
+- [Household Size in ZIP Code 23112 (Midlothian, VA): 22.2% Live Alone](household-size-23112.md) — source: <https://www.aptologia.com/us/studies/household-size/23112>
+- [Household Size in ZIP Code 23113 (Midlothian, VA): 19.9% Live Alone](household-size-23113.md) — source: <https://www.aptologia.com/us/studies/household-size/23113>
+- [Household Size in ZIP Code 23116 (Mechanicsville, VA): 17.3% Live Alone](household-size-23116.md) — source: <https://www.aptologia.com/us/studies/household-size/23116>
+- [Household Size in ZIP Code 23117 (Mineral, VA): 18.4% Live Alone](household-size-23117.md) — source: <https://www.aptologia.com/us/studies/household-size/23117>
+- [Household Size in ZIP Code 23120 (Moseley, VA): 6.5% Live Alone](household-size-23120.md) — source: <https://www.aptologia.com/us/studies/household-size/23120>
+- [Household Size in ZIP Code 23124 (New Kent, VA): 13.8% Live Alone](household-size-23124.md) — source: <https://www.aptologia.com/us/studies/household-size/23124>
+- [Household Size in ZIP Code 23140 (Providence Forge, VA): 18.1% Live Alone](household-size-23140.md) — source: <https://www.aptologia.com/us/studies/household-size/23140>
+- [Household Size in ZIP Code 23148 (Saint Stephens Church, VA): 17.5% Live Alone](household-size-23148.md) — source: <https://www.aptologia.com/us/studies/household-size/23148>
+- [Household Size in ZIP Code 23149 (Saluda, VA): 27.1% Live Alone](household-size-23149.md) — source: <https://www.aptologia.com/us/studies/household-size/23149>
+- [Household Size in ZIP Code 23150 (Sandston, VA): 28.3% Live Alone](household-size-23150.md) — source: <https://www.aptologia.com/us/studies/household-size/23150>
+- [Household Size in ZIP Code 23156 (Shacklefords, VA): 30.8% Live Alone](household-size-23156.md) — source: <https://www.aptologia.com/us/studies/household-size/23156>
+- [Household Size in ZIP Code 23168 (Toano, VA): 14.0% Live Alone](household-size-23168.md) — source: <https://www.aptologia.com/us/studies/household-size/23168>
+- [Household Size in ZIP Code 23181 (West Point, VA): 27.1% Live Alone](household-size-23181.md) — source: <https://www.aptologia.com/us/studies/household-size/23181>
+- [Household Size in ZIP Code 23185 (Williamsburg, VA): 26.9% Live Alone](household-size-23185.md) — source: <https://www.aptologia.com/us/studies/household-size/23185>
+- [Household Size in ZIP Code 23188 (Williamsburg, VA): 27.4% Live Alone](household-size-23188.md) — source: <https://www.aptologia.com/us/studies/household-size/23188>
+- [Household Size in ZIP Code 23219 (Richmond, VA): 73.1% Live Alone](household-size-23219.md) — source: <https://www.aptologia.com/us/studies/household-size/23219>
+- [Household Size in ZIP Code 23223 (Richmond, VA): 42.3% Live Alone](household-size-23223.md) — source: <https://www.aptologia.com/us/studies/household-size/23223>
+- [Household Size in ZIP Code 23224 (Richmond, VA): 46.1% Live Alone](household-size-23224.md) — source: <https://www.aptologia.com/us/studies/household-size/23224>
+- [Household Size in ZIP Code 23226 (Richmond, VA): 34.9% Live Alone](household-size-23226.md) — source: <https://www.aptologia.com/us/studies/household-size/23226>
+- [Household Size in ZIP Code 23227 (Richmond, VA): 40.6% Live Alone](household-size-23227.md) — source: <https://www.aptologia.com/us/studies/household-size/23227>
+- [Household Size in ZIP Code 23229 (Henrico, VA): 25.0% Live Alone](household-size-23229.md) — source: <https://www.aptologia.com/us/studies/household-size/23229>
+- [Household Size in ZIP Code 23230 (Richmond, VA): 53.7% Live Alone](household-size-23230.md) — source: <https://www.aptologia.com/us/studies/household-size/23230>
+- [Household Size in ZIP Code 23231 (Henrico, VA): 33.4% Live Alone](household-size-23231.md) — source: <https://www.aptologia.com/us/studies/household-size/23231>
+- [Household Size in ZIP Code 23234 (Richmond, VA): 27.8% Live Alone](household-size-23234.md) — source: <https://www.aptologia.com/us/studies/household-size/23234>
+- [Household Size in ZIP Code 23235 (Richmond, VA): 32.1% Live Alone](household-size-23235.md) — source: <https://www.aptologia.com/us/studies/household-size/23235>
+- [Household Size in ZIP Code 23236 (Richmond, VA): 22.0% Live Alone](household-size-23236.md) — source: <https://www.aptologia.com/us/studies/household-size/23236>
+- [Household Size in ZIP Code 23238 (Henrico, VA): 29.3% Live Alone](household-size-23238.md) — source: <https://www.aptologia.com/us/studies/household-size/23238>
+- [Household Size in ZIP Code 23301 (Accomac, VA): 30.3% Live Alone](household-size-23301.md) — source: <https://www.aptologia.com/us/studies/household-size/23301>
+- [Household Size in ZIP Code 23310 (Cape Charles, VA): 28.4% Live Alone](household-size-23310.md) — source: <https://www.aptologia.com/us/studies/household-size/23310>
+- [Household Size in ZIP Code 23314 (Carrollton, VA): 24.5% Live Alone](household-size-23314.md) — source: <https://www.aptologia.com/us/studies/household-size/23314>
+- [Household Size in ZIP Code 23315 (Carrsville, VA): 39.1% Live Alone](household-size-23315.md) — source: <https://www.aptologia.com/us/studies/household-size/23315>
+- [Household Size in ZIP Code 23320 (Chesapeake, VA): 31.7% Live Alone](household-size-23320.md) — source: <https://www.aptologia.com/us/studies/household-size/23320>
+- [Household Size in ZIP Code 23321 (Chesapeake, VA): 22.9% Live Alone](household-size-23321.md) — source: <https://www.aptologia.com/us/studies/household-size/23321>
+- [Household Size in ZIP Code 23322 (Chesapeake, VA): 16.1% Live Alone](household-size-23322.md) — source: <https://www.aptologia.com/us/studies/household-size/23322>
+- [Household Size in ZIP Code 23325 (Chesapeake, VA): 26.4% Live Alone](household-size-23325.md) — source: <https://www.aptologia.com/us/studies/household-size/23325>
+- [Household Size in ZIP Code 23336 (Chincoteague Island, VA): 39.3% Live Alone](household-size-23336.md) — source: <https://www.aptologia.com/us/studies/household-size/23336>
+- [Household Size in ZIP Code 23356 (Greenbackville, VA): 16.5% Live Alone](household-size-23356.md) — source: <https://www.aptologia.com/us/studies/household-size/23356>
+- [Household Size in ZIP Code 23410 (Melfa, VA): 39.8% Live Alone](household-size-23410.md) — source: <https://www.aptologia.com/us/studies/household-size/23410>
+- [Household Size in ZIP Code 23420 (Painter, VA): 44.4% Live Alone](household-size-23420.md) — source: <https://www.aptologia.com/us/studies/household-size/23420>
+- [Household Size in ZIP Code 23421 (Parksley, VA): 35.8% Live Alone](household-size-23421.md) — source: <https://www.aptologia.com/us/studies/household-size/23421>
+- [Household Size in ZIP Code 23430 (Smithfield, VA): 22.4% Live Alone](household-size-23430.md) — source: <https://www.aptologia.com/us/studies/household-size/23430>
+- [Household Size in ZIP Code 23433 (Suffolk, VA): 19.0% Live Alone](household-size-23433.md) — source: <https://www.aptologia.com/us/studies/household-size/23433>
+- [Household Size in ZIP Code 23435 (Suffolk, VA): 28.4% Live Alone](household-size-23435.md) — source: <https://www.aptologia.com/us/studies/household-size/23435>
+- [Household Size in ZIP Code 23437 (Suffolk, VA): 23.7% Live Alone](household-size-23437.md) — source: <https://www.aptologia.com/us/studies/household-size/23437>
+- [Household Size in ZIP Code 23451 (Virginia Beach, VA): 37.4% Live Alone](household-size-23451.md) — source: <https://www.aptologia.com/us/studies/household-size/23451>
+- [Household Size in ZIP Code 23454 (Virginia Beach, VA): 25.0% Live Alone](household-size-23454.md) — source: <https://www.aptologia.com/us/studies/household-size/23454>
+- [Household Size in ZIP Code 23455 (Virginia Beach, VA): 29.7% Live Alone](household-size-23455.md) — source: <https://www.aptologia.com/us/studies/household-size/23455>
+- [Household Size in ZIP Code 23456 (Virginia Beach, VA): 12.8% Live Alone](household-size-23456.md) — source: <https://www.aptologia.com/us/studies/household-size/23456>
+- [Household Size in ZIP Code 23457 (Virginia Beach, VA): 17.6% Live Alone](household-size-23457.md) — source: <https://www.aptologia.com/us/studies/household-size/23457>
+- [Household Size in ZIP Code 23462 (Virginia Beach, VA): 33.0% Live Alone](household-size-23462.md) — source: <https://www.aptologia.com/us/studies/household-size/23462>
+- [Household Size in ZIP Code 23464 (Virginia Beach, VA): 21.8% Live Alone](household-size-23464.md) — source: <https://www.aptologia.com/us/studies/household-size/23464>
+- [Household Size in ZIP Code 23502 (Norfolk, VA): 27.8% Live Alone](household-size-23502.md) — source: <https://www.aptologia.com/us/studies/household-size/23502>
+- [Household Size in ZIP Code 23505 (Norfolk, VA): 38.3% Live Alone](household-size-23505.md) — source: <https://www.aptologia.com/us/studies/household-size/23505>
+- [Household Size in ZIP Code 23507 (Norfolk, VA): 43.5% Live Alone](household-size-23507.md) — source: <https://www.aptologia.com/us/studies/household-size/23507>
+- [Household Size in ZIP Code 23508 (Norfolk, VA): 34.1% Live Alone](household-size-23508.md) — source: <https://www.aptologia.com/us/studies/household-size/23508>
+- [Household Size in ZIP Code 23510 (Norfolk, VA): 56.7% Live Alone](household-size-23510.md) — source: <https://www.aptologia.com/us/studies/household-size/23510>
+- [Household Size in ZIP Code 23513 (Norfolk, VA): 28.9% Live Alone](household-size-23513.md) — source: <https://www.aptologia.com/us/studies/household-size/23513>
+- [Household Size in ZIP Code 23518 (Norfolk, VA): 29.0% Live Alone](household-size-23518.md) — source: <https://www.aptologia.com/us/studies/household-size/23518>
+- [Household Size in ZIP Code 23601 (Newport News, VA): 38.6% Live Alone](household-size-23601.md) — source: <https://www.aptologia.com/us/studies/household-size/23601>
+- [Household Size in ZIP Code 23602 (Newport News, VA): 30.8% Live Alone](household-size-23602.md) — source: <https://www.aptologia.com/us/studies/household-size/23602>
+- [Household Size in ZIP Code 23605 (Newport News, VA): 45.5% Live Alone](household-size-23605.md) — source: <https://www.aptologia.com/us/studies/household-size/23605>
+- [Household Size in ZIP Code 23606 (Newport News, VA): 37.8% Live Alone](household-size-23606.md) — source: <https://www.aptologia.com/us/studies/household-size/23606>
+- [Household Size in ZIP Code 23607 (Newport News, VA): 41.1% Live Alone](household-size-23607.md) — source: <https://www.aptologia.com/us/studies/household-size/23607>
+- [Household Size in ZIP Code 23608 (Newport News, VA): 32.8% Live Alone](household-size-23608.md) — source: <https://www.aptologia.com/us/studies/household-size/23608>
+- [Household Size in ZIP Code 23662 (Poquoson, VA): 17.1% Live Alone](household-size-23662.md) — source: <https://www.aptologia.com/us/studies/household-size/23662>
+- [Household Size in ZIP Code 23663 (Hampton, VA): 33.6% Live Alone](household-size-23663.md) — source: <https://www.aptologia.com/us/studies/household-size/23663>
+- [Household Size in ZIP Code 23665 (Hampton, VA): 8.5% Live Alone](household-size-23665.md) — source: <https://www.aptologia.com/us/studies/household-size/23665>
+- [Household Size in ZIP Code 23669 (Hampton, VA): 34.5% Live Alone](household-size-23669.md) — source: <https://www.aptologia.com/us/studies/household-size/23669>
+- [Household Size in ZIP Code 23692 (Yorktown, VA): 22.3% Live Alone](household-size-23692.md) — source: <https://www.aptologia.com/us/studies/household-size/23692>
+- [Household Size in ZIP Code 23701 (Portsmouth, VA): 29.1% Live Alone](household-size-23701.md) — source: <https://www.aptologia.com/us/studies/household-size/23701>
+- [Household Size in ZIP Code 23702 (Portsmouth, VA): 27.7% Live Alone](household-size-23702.md) — source: <https://www.aptologia.com/us/studies/household-size/23702>
+- [Household Size in ZIP Code 23703 (Portsmouth, VA): 26.6% Live Alone](household-size-23703.md) — source: <https://www.aptologia.com/us/studies/household-size/23703>
+- [Household Size in ZIP Code 23707 (Portsmouth, VA): 40.2% Live Alone](household-size-23707.md) — source: <https://www.aptologia.com/us/studies/household-size/23707>
+- [Household Size in ZIP Code 23801 (Fort Lee, VA): 5.1% Live Alone](household-size-23801.md) — source: <https://www.aptologia.com/us/studies/household-size/23801>
+- [Household Size in ZIP Code 23803 (Petersburg, VA): 39.7% Live Alone](household-size-23803.md) — source: <https://www.aptologia.com/us/studies/household-size/23803>
+- [Household Size in ZIP Code 23821 (Alberta, VA): 44.3% Live Alone](household-size-23821.md) — source: <https://www.aptologia.com/us/studies/household-size/23821>
+- [Household Size in ZIP Code 23829 (Capron, VA): 12.4% Live Alone](household-size-23829.md) — source: <https://www.aptologia.com/us/studies/household-size/23829>
+- [Household Size in ZIP Code 23834 (Colonial Heights, VA): 27.8% Live Alone](household-size-23834.md) — source: <https://www.aptologia.com/us/studies/household-size/23834>
+- [Household Size in ZIP Code 23836 (Chester, VA): 20.2% Live Alone](household-size-23836.md) — source: <https://www.aptologia.com/us/studies/household-size/23836>
+- [Household Size in ZIP Code 23837 (Courtland, VA): 27.1% Live Alone](household-size-23837.md) — source: <https://www.aptologia.com/us/studies/household-size/23837>
+- [Household Size in ZIP Code 23840 (Dewitt, VA): 21.3% Live Alone](household-size-23840.md) — source: <https://www.aptologia.com/us/studies/household-size/23840>
+- [Household Size in ZIP Code 23841 (Dinwiddie, VA): 34.9% Live Alone](household-size-23841.md) — source: <https://www.aptologia.com/us/studies/household-size/23841>
+- [Household Size in ZIP Code 23847 (Emporia, VA): 31.4% Live Alone](household-size-23847.md) — source: <https://www.aptologia.com/us/studies/household-size/23847>
+- [Household Size in ZIP Code 23851 (Franklin, VA): 28.3% Live Alone](household-size-23851.md) — source: <https://www.aptologia.com/us/studies/household-size/23851>
+- [Household Size in ZIP Code 23867 (Jarratt, VA): 30.5% Live Alone](household-size-23867.md) — source: <https://www.aptologia.com/us/studies/household-size/23867>
+- [Household Size in ZIP Code 23868 (Lawrenceville, VA): 35.3% Live Alone](household-size-23868.md) — source: <https://www.aptologia.com/us/studies/household-size/23868>
+- [Household Size in ZIP Code 23872 (Mc Kenney, VA): 24.2% Live Alone](household-size-23872.md) — source: <https://www.aptologia.com/us/studies/household-size/23872>
+- [Household Size in ZIP Code 23878 (Sedley, VA): 26.6% Live Alone](household-size-23878.md) — source: <https://www.aptologia.com/us/studies/household-size/23878>
+- [Household Size in ZIP Code 23881 (Spring Grove, VA): 16.9% Live Alone](household-size-23881.md) — source: <https://www.aptologia.com/us/studies/household-size/23881>
+- [Household Size in ZIP Code 23883 (Surry, VA): 25.9% Live Alone](household-size-23883.md) — source: <https://www.aptologia.com/us/studies/household-size/23883>
+- [Household Size in ZIP Code 23888 (Wakefield, VA): 27.6% Live Alone](household-size-23888.md) — source: <https://www.aptologia.com/us/studies/household-size/23888>
+- [Household Size in ZIP Code 23901 (Farmville, VA): 33.8% Live Alone](household-size-23901.md) — source: <https://www.aptologia.com/us/studies/household-size/23901>
+- [Household Size in ZIP Code 23917 (Boydton, VA): 33.0% Live Alone](household-size-23917.md) — source: <https://www.aptologia.com/us/studies/household-size/23917>
+- [Household Size in ZIP Code 23919 (Bracey, VA): 33.8% Live Alone](household-size-23919.md) — source: <https://www.aptologia.com/us/studies/household-size/23919>
+- [Household Size in ZIP Code 23921 (Buckingham, VA): 21.3% Live Alone](household-size-23921.md) — source: <https://www.aptologia.com/us/studies/household-size/23921>
+- [Household Size in ZIP Code 23922 (Burkeville, VA): 29.4% Live Alone](household-size-23922.md) — source: <https://www.aptologia.com/us/studies/household-size/23922>
+- [Household Size in ZIP Code 23924 (Chase City, VA): 34.2% Live Alone](household-size-23924.md) — source: <https://www.aptologia.com/us/studies/household-size/23924>
+- [Household Size in ZIP Code 23930 (Crewe, VA): 30.4% Live Alone](household-size-23930.md) — source: <https://www.aptologia.com/us/studies/household-size/23930>
+- [Household Size in ZIP Code 23944 (Kenbridge, VA): 33.9% Live Alone](household-size-23944.md) — source: <https://www.aptologia.com/us/studies/household-size/23944>
+- [Household Size in ZIP Code 23947 (Keysville, VA): 46.2% Live Alone](household-size-23947.md) — source: <https://www.aptologia.com/us/studies/household-size/23947>
+- [Household Size in ZIP Code 23950 (La Crosse, VA): 31.9% Live Alone](household-size-23950.md) — source: <https://www.aptologia.com/us/studies/household-size/23950>
+- [Household Size in ZIP Code 23958 (Pamplin, VA): 35.3% Live Alone](household-size-23958.md) — source: <https://www.aptologia.com/us/studies/household-size/23958>
+- [Household Size in ZIP Code 23960 (Prospect, VA): 20.3% Live Alone](household-size-23960.md) — source: <https://www.aptologia.com/us/studies/household-size/23960>
+- [Household Size in ZIP Code 23970 (South Hill, VA): 36.3% Live Alone](household-size-23970.md) — source: <https://www.aptologia.com/us/studies/household-size/23970>
+- [Household Size in ZIP Code 24011 (Roanoke, VA): 75.0% Live Alone](household-size-24011.md) — source: <https://www.aptologia.com/us/studies/household-size/24011>
+- [Household Size in ZIP Code 24014 (Roanoke, VA): 38.9% Live Alone](household-size-24014.md) — source: <https://www.aptologia.com/us/studies/household-size/24014>
+- [Household Size in ZIP Code 24015 (Roanoke, VA): 38.3% Live Alone](household-size-24015.md) — source: <https://www.aptologia.com/us/studies/household-size/24015>
+- [Household Size in ZIP Code 24016 (Roanoke, VA): 58.3% Live Alone](household-size-24016.md) — source: <https://www.aptologia.com/us/studies/household-size/24016>
+- [Household Size in ZIP Code 24019 (Roanoke, VA): 28.3% Live Alone](household-size-24019.md) — source: <https://www.aptologia.com/us/studies/household-size/24019>
+- [Household Size in ZIP Code 24053 (Ararat, VA): 13.2% Live Alone](household-size-24053.md) — source: <https://www.aptologia.com/us/studies/household-size/24053>
+- [Household Size in ZIP Code 24055 (Bassett, VA): 38.3% Live Alone](household-size-24055.md) — source: <https://www.aptologia.com/us/studies/household-size/24055>
+- [Household Size in ZIP Code 24060 (Blacksburg, VA): 29.1% Live Alone](household-size-24060.md) — source: <https://www.aptologia.com/us/studies/household-size/24060>
+- [Household Size in ZIP Code 24065 (Boones Mill, VA): 24.6% Live Alone](household-size-24065.md) — source: <https://www.aptologia.com/us/studies/household-size/24065>
+- [Household Size in ZIP Code 24069 (Cascade, VA): 21.5% Live Alone](household-size-24069.md) — source: <https://www.aptologia.com/us/studies/household-size/24069>
+- [Household Size in ZIP Code 24072 (Check, VA): 14.5% Live Alone](household-size-24072.md) — source: <https://www.aptologia.com/us/studies/household-size/24072>
+- [Household Size in ZIP Code 24073 (Christiansburg, VA): 34.3% Live Alone](household-size-24073.md) — source: <https://www.aptologia.com/us/studies/household-size/24073>
+- [Household Size in ZIP Code 24083 (Daleville, VA): 25.7% Live Alone](household-size-24083.md) — source: <https://www.aptologia.com/us/studies/household-size/24083>
+- [Household Size in ZIP Code 24084 (Dublin, VA): 35.3% Live Alone](household-size-24084.md) — source: <https://www.aptologia.com/us/studies/household-size/24084>
+- [Household Size in ZIP Code 24087 (Elliston, VA): 36.6% Live Alone](household-size-24087.md) — source: <https://www.aptologia.com/us/studies/household-size/24087>
+- [Household Size in ZIP Code 24089 (Fieldale, VA): 44.3% Live Alone](household-size-24089.md) — source: <https://www.aptologia.com/us/studies/household-size/24089>
+- [Household Size in ZIP Code 24092 (Glade Hill, VA): 28.6% Live Alone](household-size-24092.md) — source: <https://www.aptologia.com/us/studies/household-size/24092>
+- [Household Size in ZIP Code 24095 (Goodview, VA): 28.7% Live Alone](household-size-24095.md) — source: <https://www.aptologia.com/us/studies/household-size/24095>
+- [Household Size in ZIP Code 24101 (Hardy, VA): 26.2% Live Alone](household-size-24101.md) — source: <https://www.aptologia.com/us/studies/household-size/24101>
+- [Household Size in ZIP Code 24104 (Huddleston, VA): 23.2% Live Alone](household-size-24104.md) — source: <https://www.aptologia.com/us/studies/household-size/24104>
+- [Household Size in ZIP Code 24112 (Martinsville, VA): 38.8% Live Alone](household-size-24112.md) — source: <https://www.aptologia.com/us/studies/household-size/24112>
+- [Household Size in ZIP Code 24121 (Moneta, VA): 28.5% Live Alone](household-size-24121.md) — source: <https://www.aptologia.com/us/studies/household-size/24121>
+- [Household Size in ZIP Code 24124 (Narrows, VA): 34.6% Live Alone](household-size-24124.md) — source: <https://www.aptologia.com/us/studies/household-size/24124>
+- [Household Size in ZIP Code 24133 (Patrick Springs, VA): 25.1% Live Alone](household-size-24133.md) — source: <https://www.aptologia.com/us/studies/household-size/24133>
+- [Household Size in ZIP Code 24134 (Pearisburg, VA): 28.5% Live Alone](household-size-24134.md) — source: <https://www.aptologia.com/us/studies/household-size/24134>
+- [Household Size in ZIP Code 24136 (Pembroke, VA): 38.5% Live Alone](household-size-24136.md) — source: <https://www.aptologia.com/us/studies/household-size/24136>
+- [Household Size in ZIP Code 24138 (Pilot, VA): 24.8% Live Alone](household-size-24138.md) — source: <https://www.aptologia.com/us/studies/household-size/24138>
+- [Household Size in ZIP Code 24141 (Radford, VA): 29.2% Live Alone](household-size-24141.md) — source: <https://www.aptologia.com/us/studies/household-size/24141>
+- [Household Size in ZIP Code 24149 (Riner, VA): 17.6% Live Alone](household-size-24149.md) — source: <https://www.aptologia.com/us/studies/household-size/24149>
+- [Household Size in ZIP Code 24153 (Salem, VA): 29.3% Live Alone](household-size-24153.md) — source: <https://www.aptologia.com/us/studies/household-size/24153>
+- [Household Size in ZIP Code 24162 (Shawsville, VA): 28.0% Live Alone](household-size-24162.md) — source: <https://www.aptologia.com/us/studies/household-size/24162>
+- [Household Size in ZIP Code 24174 (Thaxton, VA): 28.7% Live Alone](household-size-24174.md) — source: <https://www.aptologia.com/us/studies/household-size/24174>
+- [Household Size in ZIP Code 24175 (Troutville, VA): 24.4% Live Alone](household-size-24175.md) — source: <https://www.aptologia.com/us/studies/household-size/24175>
+- [Household Size in ZIP Code 24176 (Union Hall, VA): 10.4% Live Alone](household-size-24176.md) — source: <https://www.aptologia.com/us/studies/household-size/24176>
+- [Household Size in ZIP Code 24184 (Wirtz, VA): 21.2% Live Alone](household-size-24184.md) — source: <https://www.aptologia.com/us/studies/household-size/24184>
+- [Household Size in ZIP Code 24201 (Bristol, VA): 39.7% Live Alone](household-size-24201.md) — source: <https://www.aptologia.com/us/studies/household-size/24201>
+- [Household Size in ZIP Code 24210 (Abingdon, VA): 35.4% Live Alone](household-size-24210.md) — source: <https://www.aptologia.com/us/studies/household-size/24210>
+- [Household Size in ZIP Code 24216 (Appalachia, VA): 31.2% Live Alone](household-size-24216.md) — source: <https://www.aptologia.com/us/studies/household-size/24216>
+- [Household Size in ZIP Code 24225 (Cleveland, VA): 47.9% Live Alone](household-size-24225.md) — source: <https://www.aptologia.com/us/studies/household-size/24225>
+- [Household Size in ZIP Code 24226 (Clinchco, VA): 21.3% Live Alone](household-size-24226.md) — source: <https://www.aptologia.com/us/studies/household-size/24226>
+- [Household Size in ZIP Code 24228 (Clintwood, VA): 32.2% Live Alone](household-size-24228.md) — source: <https://www.aptologia.com/us/studies/household-size/24228>
+- [Household Size in ZIP Code 24236 (Damascus, VA): 42.8% Live Alone](household-size-24236.md) — source: <https://www.aptologia.com/us/studies/household-size/24236>
+- [Household Size in ZIP Code 24243 (Dryden, VA): 29.9% Live Alone](household-size-24243.md) — source: <https://www.aptologia.com/us/studies/household-size/24243>
+- [Household Size in ZIP Code 24248 (Ewing, VA): 22.2% Live Alone](household-size-24248.md) — source: <https://www.aptologia.com/us/studies/household-size/24248>
+- [Household Size in ZIP Code 24251 (Gate City, VA): 37.1% Live Alone](household-size-24251.md) — source: <https://www.aptologia.com/us/studies/household-size/24251>
+- [Household Size in ZIP Code 24260 (Honaker, VA): 34.0% Live Alone](household-size-24260.md) — source: <https://www.aptologia.com/us/studies/household-size/24260>
+- [Household Size in ZIP Code 24263 (Jonesville, VA): 37.6% Live Alone](household-size-24263.md) — source: <https://www.aptologia.com/us/studies/household-size/24263>
+- [Household Size in ZIP Code 24266 (Lebanon, VA): 32.0% Live Alone](household-size-24266.md) — source: <https://www.aptologia.com/us/studies/household-size/24266>
+- [Household Size in ZIP Code 24273 (Norton, VA): 41.9% Live Alone](household-size-24273.md) — source: <https://www.aptologia.com/us/studies/household-size/24273>
+- [Household Size in ZIP Code 24277 (Pennington Gap, VA): 36.6% Live Alone](household-size-24277.md) — source: <https://www.aptologia.com/us/studies/household-size/24277>
+- [Household Size in ZIP Code 24281 (Rose Hill, VA): 28.3% Live Alone](household-size-24281.md) — source: <https://www.aptologia.com/us/studies/household-size/24281>
+- [Household Size in ZIP Code 24290 (Weber City, VA): 27.7% Live Alone](household-size-24290.md) — source: <https://www.aptologia.com/us/studies/household-size/24290>
+- [Household Size in ZIP Code 24311 (Atkins, VA): 18.6% Live Alone](household-size-24311.md) — source: <https://www.aptologia.com/us/studies/household-size/24311>
+- [Household Size in ZIP Code 24312 (Austinville, VA): 14.6% Live Alone](household-size-24312.md) — source: <https://www.aptologia.com/us/studies/household-size/24312>
+- [Household Size in ZIP Code 24314 (Bastian, VA): 32.5% Live Alone](household-size-24314.md) — source: <https://www.aptologia.com/us/studies/household-size/24314>
+- [Household Size in ZIP Code 24317 (Cana, VA): 39.4% Live Alone](household-size-24317.md) — source: <https://www.aptologia.com/us/studies/household-size/24317>
+- [Household Size in ZIP Code 24319 (Chilhowie, VA): 26.7% Live Alone](household-size-24319.md) — source: <https://www.aptologia.com/us/studies/household-size/24319>
+- [Household Size in ZIP Code 24325 (Dugspur, VA): 40.1% Live Alone](household-size-24325.md) — source: <https://www.aptologia.com/us/studies/household-size/24325>
+- [Household Size in ZIP Code 24330 (Fries, VA): 25.6% Live Alone](household-size-24330.md) — source: <https://www.aptologia.com/us/studies/household-size/24330>
+- [Household Size in ZIP Code 24343 (Hillsville, VA): 29.4% Live Alone](household-size-24343.md) — source: <https://www.aptologia.com/us/studies/household-size/24343>
+- [Household Size in ZIP Code 24347 (Hiwassee, VA): 32.8% Live Alone](household-size-24347.md) — source: <https://www.aptologia.com/us/studies/household-size/24347>
+- [Household Size in ZIP Code 24348 (Independence, VA): 36.0% Live Alone](household-size-24348.md) — source: <https://www.aptologia.com/us/studies/household-size/24348>
+- [Household Size in ZIP Code 24354 (Marion, VA): 38.7% Live Alone](household-size-24354.md) — source: <https://www.aptologia.com/us/studies/household-size/24354>
+- [Household Size in ZIP Code 24360 (Max Meadows, VA): 34.6% Live Alone](household-size-24360.md) — source: <https://www.aptologia.com/us/studies/household-size/24360>
+- [Household Size in ZIP Code 24363 (Mouth Of Wilson, VA): 32.5% Live Alone](household-size-24363.md) — source: <https://www.aptologia.com/us/studies/household-size/24363>
+- [Household Size in ZIP Code 24370 (Saltville, VA): 31.0% Live Alone](household-size-24370.md) — source: <https://www.aptologia.com/us/studies/household-size/24370>
+- [Household Size in ZIP Code 24380 (Willis, VA): 28.1% Live Alone](household-size-24380.md) — source: <https://www.aptologia.com/us/studies/household-size/24380>
+- [Household Size in ZIP Code 24381 (Woodlawn, VA): 27.8% Live Alone](household-size-24381.md) — source: <https://www.aptologia.com/us/studies/household-size/24381>
+- [Household Size in ZIP Code 24382 (Wytheville, VA): 34.7% Live Alone](household-size-24382.md) — source: <https://www.aptologia.com/us/studies/household-size/24382>
+- [Household Size in ZIP Code 24401 (Staunton, VA): 36.3% Live Alone](household-size-24401.md) — source: <https://www.aptologia.com/us/studies/household-size/24401>
+- [Household Size in ZIP Code 24421 (Churchville, VA): 18.3% Live Alone](household-size-24421.md) — source: <https://www.aptologia.com/us/studies/household-size/24421>
+- [Household Size in ZIP Code 24422 (Clifton Forge, VA): 38.4% Live Alone](household-size-24422.md) — source: <https://www.aptologia.com/us/studies/household-size/24422>
+- [Household Size in ZIP Code 24430 (Craigsville, VA): 34.4% Live Alone](household-size-24430.md) — source: <https://www.aptologia.com/us/studies/household-size/24430>
+- [Household Size in ZIP Code 24440 (Greenville, VA): 39.6% Live Alone](household-size-24440.md) — source: <https://www.aptologia.com/us/studies/household-size/24440>
+- [Household Size in ZIP Code 24441 (Grottoes, VA): 23.6% Live Alone](household-size-24441.md) — source: <https://www.aptologia.com/us/studies/household-size/24441>
+- [Household Size in ZIP Code 24445 (Hot Springs, VA): 32.5% Live Alone](household-size-24445.md) — source: <https://www.aptologia.com/us/studies/household-size/24445>
+- [Household Size in ZIP Code 24460 (Millboro, VA): 40.2% Live Alone](household-size-24460.md) — source: <https://www.aptologia.com/us/studies/household-size/24460>
+- [Household Size in ZIP Code 24465 (Monterey, VA): 34.5% Live Alone](household-size-24465.md) — source: <https://www.aptologia.com/us/studies/household-size/24465>
+- [Household Size in ZIP Code 24471 (Port Republic, VA): 22.9% Live Alone](household-size-24471.md) — source: <https://www.aptologia.com/us/studies/household-size/24471>
+- [Household Size in ZIP Code 24477 (Stuarts Draft, VA): 27.7% Live Alone](household-size-24477.md) — source: <https://www.aptologia.com/us/studies/household-size/24477>
+- [Household Size in ZIP Code 24486 (Weyers Cave, VA): 19.6% Live Alone](household-size-24486.md) — source: <https://www.aptologia.com/us/studies/household-size/24486>
+- [Household Size in ZIP Code 24501 (Lynchburg, VA): 34.0% Live Alone](household-size-24501.md) — source: <https://www.aptologia.com/us/studies/household-size/24501>
+- [Household Size in ZIP Code 24502 (Lynchburg, VA): 28.3% Live Alone](household-size-24502.md) — source: <https://www.aptologia.com/us/studies/household-size/24502>
+- [Household Size in ZIP Code 24503 (Lynchburg, VA): 33.3% Live Alone](household-size-24503.md) — source: <https://www.aptologia.com/us/studies/household-size/24503>
+- [Household Size in ZIP Code 24517 (Altavista, VA): 35.6% Live Alone](household-size-24517.md) — source: <https://www.aptologia.com/us/studies/household-size/24517>
+- [Household Size in ZIP Code 24520 (Alton, VA): 36.5% Live Alone](household-size-24520.md) — source: <https://www.aptologia.com/us/studies/household-size/24520>
+- [Household Size in ZIP Code 24522 (Appomattox, VA): 30.2% Live Alone](household-size-24522.md) — source: <https://www.aptologia.com/us/studies/household-size/24522>
+- [Household Size in ZIP Code 24526 (Big Island, VA): 24.2% Live Alone](household-size-24526.md) — source: <https://www.aptologia.com/us/studies/household-size/24526>
+- [Household Size in ZIP Code 24529 (Buffalo Junction, VA): 46.5% Live Alone](household-size-24529.md) — source: <https://www.aptologia.com/us/studies/household-size/24529>
+- [Household Size in ZIP Code 24531 (Chatham, VA): 37.4% Live Alone](household-size-24531.md) — source: <https://www.aptologia.com/us/studies/household-size/24531>
+- [Household Size in ZIP Code 24534 (Clover, VA): 44.6% Live Alone](household-size-24534.md) — source: <https://www.aptologia.com/us/studies/household-size/24534>
+- [Household Size in ZIP Code 24540 (Danville, VA): 36.7% Live Alone](household-size-24540.md) — source: <https://www.aptologia.com/us/studies/household-size/24540>
+- [Household Size in ZIP Code 24541 (Danville, VA): 40.3% Live Alone](household-size-24541.md) — source: <https://www.aptologia.com/us/studies/household-size/24541>
+- [Household Size in ZIP Code 24550 (Evington, VA): 27.8% Live Alone](household-size-24550.md) — source: <https://www.aptologia.com/us/studies/household-size/24550>
+- [Household Size in ZIP Code 24553 (Gladstone, VA): 31.4% Live Alone](household-size-24553.md) — source: <https://www.aptologia.com/us/studies/household-size/24553>
+- [Household Size in ZIP Code 24556 (Goode, VA): 17.0% Live Alone](household-size-24556.md) — source: <https://www.aptologia.com/us/studies/household-size/24556>
+- [Household Size in ZIP Code 24557 (Gretna, VA): 39.2% Live Alone](household-size-24557.md) — source: <https://www.aptologia.com/us/studies/household-size/24557>
+- [Household Size in ZIP Code 24558 (Halifax, VA): 32.1% Live Alone](household-size-24558.md) — source: <https://www.aptologia.com/us/studies/household-size/24558>
+- [Household Size in ZIP Code 24566 (Keeling, VA): 29.2% Live Alone](household-size-24566.md) — source: <https://www.aptologia.com/us/studies/household-size/24566>
+- [Household Size in ZIP Code 24571 (Lynch Station, VA): 39.2% Live Alone](household-size-24571.md) — source: <https://www.aptologia.com/us/studies/household-size/24571>
+- [Household Size in ZIP Code 24574 (Monroe, VA): 29.1% Live Alone](household-size-24574.md) — source: <https://www.aptologia.com/us/studies/household-size/24574>
+- [Household Size in ZIP Code 24579 (Natural Bridge Station, VA)](household-size-24579.md) — source: <https://www.aptologia.com/us/studies/household-size/24579>
+- [Household Size in ZIP Code 24589 (Scottsburg, VA): 30.8% Live Alone](household-size-24589.md) — source: <https://www.aptologia.com/us/studies/household-size/24589>
+- [Household Size in ZIP Code 24590 (Scottsville, VA): 20.4% Live Alone](household-size-24590.md) — source: <https://www.aptologia.com/us/studies/household-size/24590>
+- [Household Size in ZIP Code 24592 (South Boston, VA): 35.8% Live Alone](household-size-24592.md) — source: <https://www.aptologia.com/us/studies/household-size/24592>
+- [Household Size in ZIP Code 24598 (Virgilina, VA): 23.0% Live Alone](household-size-24598.md) — source: <https://www.aptologia.com/us/studies/household-size/24598>
+- [Household Size in ZIP Code 24605 (Bluefield, VA): 33.4% Live Alone](household-size-24605.md) — source: <https://www.aptologia.com/us/studies/household-size/24605>
+- [Household Size in ZIP Code 24614 (Grundy, VA): 32.8% Live Alone](household-size-24614.md) — source: <https://www.aptologia.com/us/studies/household-size/24614>
+- [Household Size in ZIP Code 24630 (North Tazewell, VA): 21.3% Live Alone](household-size-24630.md) — source: <https://www.aptologia.com/us/studies/household-size/24630>
+- [Household Size in ZIP Code 24639 (Raven, VA): 20.5% Live Alone](household-size-24639.md) — source: <https://www.aptologia.com/us/studies/household-size/24639>
+- [Household Size in ZIP Code 24641 (Richlands, VA): 39.8% Live Alone](household-size-24641.md) — source: <https://www.aptologia.com/us/studies/household-size/24641>
+- [Household Size in ZIP Code 24649 (Swords Creek, VA): 17.8% Live Alone](household-size-24649.md) — source: <https://www.aptologia.com/us/studies/household-size/24649>
+- [Household Size in ZIP Code 24656 (Vansant, VA): 35.6% Live Alone](household-size-24656.md) — source: <https://www.aptologia.com/us/studies/household-size/24656>
+- [Household Size in ZIP Code 24701 (Bluefield, WV): 31.1% Live Alone](household-size-24701.md) — source: <https://www.aptologia.com/us/studies/household-size/24701>
+- [Household Size in ZIP Code 24712 (Athens, WV): 20.3% Live Alone](household-size-24712.md) — source: <https://www.aptologia.com/us/studies/household-size/24712>
+- [Household Size in ZIP Code 24739 (Princeton, WV): 28.6% Live Alone](household-size-24739.md) — source: <https://www.aptologia.com/us/studies/household-size/24739>
+- [Household Size in ZIP Code 24747 (Rock, WV): 30.8% Live Alone](household-size-24747.md) — source: <https://www.aptologia.com/us/studies/household-size/24747>
+- [Household Size in ZIP Code 24817 (Bradshaw, WV): 32.9% Live Alone](household-size-24817.md) — source: <https://www.aptologia.com/us/studies/household-size/24817>
+- [Household Size in ZIP Code 24874 (Pineville, WV): 12.4% Live Alone](household-size-24874.md) — source: <https://www.aptologia.com/us/studies/household-size/24874>
+- [Household Size in ZIP Code 24901 (Lewisburg, WV): 43.1% Live Alone](household-size-24901.md) — source: <https://www.aptologia.com/us/studies/household-size/24901>
+- [Household Size in ZIP Code 24910 (Alderson, WV): 41.8% Live Alone](household-size-24910.md) — source: <https://www.aptologia.com/us/studies/household-size/24910>
+- [Household Size in ZIP Code 24931 (Crawley, WV): 38.2% Live Alone](household-size-24931.md) — source: <https://www.aptologia.com/us/studies/household-size/24931>
+- [Household Size in ZIP Code 24951 (Lindside, WV): 27.5% Live Alone](household-size-24951.md) — source: <https://www.aptologia.com/us/studies/household-size/24951>
+- [Household Size in ZIP Code 24954 (Marlinton, WV): 41.2% Live Alone](household-size-24954.md) — source: <https://www.aptologia.com/us/studies/household-size/24954>
+- [Household Size in ZIP Code 24966 (Renick, WV): 30.5% Live Alone](household-size-24966.md) — source: <https://www.aptologia.com/us/studies/household-size/24966>
+- [Household Size in ZIP Code 24983 (Union, WV): 38.0% Live Alone](household-size-24983.md) — source: <https://www.aptologia.com/us/studies/household-size/24983>
+- [Household Size in ZIP Code 25015 (Belle, WV): 31.5% Live Alone](household-size-25015.md) — source: <https://www.aptologia.com/us/studies/household-size/25015>
+- [Household Size in ZIP Code 25033 (Buffalo, WV): 17.3% Live Alone](household-size-25033.md) — source: <https://www.aptologia.com/us/studies/household-size/25033>
+- [Household Size in ZIP Code 25045 (Clendenin, WV): 27.2% Live Alone](household-size-25045.md) — source: <https://www.aptologia.com/us/studies/household-size/25045>
+- [Household Size in ZIP Code 25063 (Duck, WV): 35.1% Live Alone](household-size-25063.md) — source: <https://www.aptologia.com/us/studies/household-size/25063>
+- [Household Size in ZIP Code 25064 (Dunbar, WV): 47.3% Live Alone](household-size-25064.md) — source: <https://www.aptologia.com/us/studies/household-size/25064>
+- [Household Size in ZIP Code 25070 (Eleanor, WV): 21.9% Live Alone](household-size-25070.md) — source: <https://www.aptologia.com/us/studies/household-size/25070>
+- [Household Size in ZIP Code 25123 (Leon, WV): 26.6% Live Alone](household-size-25123.md) — source: <https://www.aptologia.com/us/studies/household-size/25123>
+- [Household Size in ZIP Code 25130 (Madison, WV): 36.4% Live Alone](household-size-25130.md) — source: <https://www.aptologia.com/us/studies/household-size/25130>
+- [Household Size in ZIP Code 25168 (Red House, WV): 17.1% Live Alone](household-size-25168.md) — source: <https://www.aptologia.com/us/studies/household-size/25168>
+- [Household Size in ZIP Code 25177 (Saint Albans, WV): 34.5% Live Alone](household-size-25177.md) — source: <https://www.aptologia.com/us/studies/household-size/25177>
+- [Household Size in ZIP Code 25181 (Seth, WV): 33.8% Live Alone](household-size-25181.md) — source: <https://www.aptologia.com/us/studies/household-size/25181>
+- [Household Size in ZIP Code 25213 (Winfield, WV): 26.0% Live Alone](household-size-25213.md) — source: <https://www.aptologia.com/us/studies/household-size/25213>
+- [Household Size in ZIP Code 25239 (Cottageville, WV): 24.0% Live Alone](household-size-25239.md) — source: <https://www.aptologia.com/us/studies/household-size/25239>
+- [Household Size in ZIP Code 25248 (Kenna, WV): 31.4% Live Alone](household-size-25248.md) — source: <https://www.aptologia.com/us/studies/household-size/25248>
+- [Household Size in ZIP Code 25253 (Letart, WV): 12.6% Live Alone](household-size-25253.md) — source: <https://www.aptologia.com/us/studies/household-size/25253>
+- [Household Size in ZIP Code 25265 (New Haven, WV): 37.3% Live Alone](household-size-25265.md) — source: <https://www.aptologia.com/us/studies/household-size/25265>
+- [Household Size in ZIP Code 25271 (Ripley, WV): 36.7% Live Alone](household-size-25271.md) — source: <https://www.aptologia.com/us/studies/household-size/25271>
+- [Household Size in ZIP Code 25276 (Spencer, WV): 38.0% Live Alone](household-size-25276.md) — source: <https://www.aptologia.com/us/studies/household-size/25276>
+- [Household Size in ZIP Code 25302 (Charleston, WV): 41.4% Live Alone](household-size-25302.md) — source: <https://www.aptologia.com/us/studies/household-size/25302>
+- [Household Size in ZIP Code 25303 (South Charleston, WV): 32.7% Live Alone](household-size-25303.md) — source: <https://www.aptologia.com/us/studies/household-size/25303>
+- [Household Size in ZIP Code 25309 (South Charleston, WV): 41.4% Live Alone](household-size-25309.md) — source: <https://www.aptologia.com/us/studies/household-size/25309>
+- [Household Size in ZIP Code 25311 (Charleston, WV): 42.0% Live Alone](household-size-25311.md) — source: <https://www.aptologia.com/us/studies/household-size/25311>
+- [Household Size in ZIP Code 25314 (Charleston, WV): 26.5% Live Alone](household-size-25314.md) — source: <https://www.aptologia.com/us/studies/household-size/25314>
+- [Household Size in ZIP Code 25320 (Charleston, WV): 35.5% Live Alone](household-size-25320.md) — source: <https://www.aptologia.com/us/studies/household-size/25320>
+- [Household Size in ZIP Code 25387 (Charleston, WV): 30.2% Live Alone](household-size-25387.md) — source: <https://www.aptologia.com/us/studies/household-size/25387>
+- [Household Size in ZIP Code 25401 (Martinsburg, WV): 37.0% Live Alone](household-size-25401.md) — source: <https://www.aptologia.com/us/studies/household-size/25401>
+- [Household Size in ZIP Code 25403 (Martinsburg, WV): 25.8% Live Alone](household-size-25403.md) — source: <https://www.aptologia.com/us/studies/household-size/25403>
+- [Household Size in ZIP Code 25404 (Martinsburg, WV): 27.6% Live Alone](household-size-25404.md) — source: <https://www.aptologia.com/us/studies/household-size/25404>
+- [Household Size in ZIP Code 25405 (Martinsburg, WV): 22.5% Live Alone](household-size-25405.md) — source: <https://www.aptologia.com/us/studies/household-size/25405>
+- [Household Size in ZIP Code 25411 (Berkeley Springs, WV): 29.4% Live Alone](household-size-25411.md) — source: <https://www.aptologia.com/us/studies/household-size/25411>
+- [Household Size in ZIP Code 25413 (Bunker Hill, WV): 13.7% Live Alone](household-size-25413.md) — source: <https://www.aptologia.com/us/studies/household-size/25413>
+- [Household Size in ZIP Code 25419 (Falling Waters, WV): 21.5% Live Alone](household-size-25419.md) — source: <https://www.aptologia.com/us/studies/household-size/25419>
+- [Household Size in ZIP Code 25420 (Gerrardstown, WV): 28.9% Live Alone](household-size-25420.md) — source: <https://www.aptologia.com/us/studies/household-size/25420>
+- [Household Size in ZIP Code 25425 (Harpers Ferry, WV): 25.9% Live Alone](household-size-25425.md) — source: <https://www.aptologia.com/us/studies/household-size/25425>
+- [Household Size in ZIP Code 25438 (Ranson, WV): 23.6% Live Alone](household-size-25438.md) — source: <https://www.aptologia.com/us/studies/household-size/25438>
+- [Household Size in ZIP Code 25443 (Shepherdstown, WV): 26.4% Live Alone](household-size-25443.md) — source: <https://www.aptologia.com/us/studies/household-size/25443>
+- [Household Size in ZIP Code 25504 (Barboursville, WV): 35.3% Live Alone](household-size-25504.md) — source: <https://www.aptologia.com/us/studies/household-size/25504>
+- [Household Size in ZIP Code 25508 (Chapmanville, WV): 28.2% Live Alone](household-size-25508.md) — source: <https://www.aptologia.com/us/studies/household-size/25508>
+- [Household Size in ZIP Code 25517 (Genoa, WV): 36.2% Live Alone](household-size-25517.md) — source: <https://www.aptologia.com/us/studies/household-size/25517>
+- [Household Size in ZIP Code 25520 (Glenwood, WV): 39.9% Live Alone](household-size-25520.md) — source: <https://www.aptologia.com/us/studies/household-size/25520>
+- [Household Size in ZIP Code 25523 (Hamlin, WV): 29.7% Live Alone](household-size-25523.md) — source: <https://www.aptologia.com/us/studies/household-size/25523>
+- [Household Size in ZIP Code 25526 (Hurricane, WV): 25.1% Live Alone](household-size-25526.md) — source: <https://www.aptologia.com/us/studies/household-size/25526>
+- [Household Size in ZIP Code 25530 (Kenova, WV): 29.0% Live Alone](household-size-25530.md) — source: <https://www.aptologia.com/us/studies/household-size/25530>
+- [Household Size in ZIP Code 25550 (Point Pleasant, WV): 34.2% Live Alone](household-size-25550.md) — source: <https://www.aptologia.com/us/studies/household-size/25550>
+- [Household Size in ZIP Code 25560 (Scott Depot, WV): 29.3% Live Alone](household-size-25560.md) — source: <https://www.aptologia.com/us/studies/household-size/25560>
+- [Household Size in ZIP Code 25611 (Bruno, WV): 34.3% Live Alone](household-size-25611.md) — source: <https://www.aptologia.com/us/studies/household-size/25611>
+- [Household Size in ZIP Code 25621 (Gilbert, WV): 33.6% Live Alone](household-size-25621.md) — source: <https://www.aptologia.com/us/studies/household-size/25621>
+- [Household Size in ZIP Code 25649 (Verdunville, WV): 30.6% Live Alone](household-size-25649.md) — source: <https://www.aptologia.com/us/studies/household-size/25649>
+- [Household Size in ZIP Code 25702 (Huntington, WV): 39.6% Live Alone](household-size-25702.md) — source: <https://www.aptologia.com/us/studies/household-size/25702>
+- [Household Size in ZIP Code 25704 (Huntington, WV): 30.0% Live Alone](household-size-25704.md) — source: <https://www.aptologia.com/us/studies/household-size/25704>
+- [Household Size in ZIP Code 25705 (Huntington, WV): 35.8% Live Alone](household-size-25705.md) — source: <https://www.aptologia.com/us/studies/household-size/25705>
+- [Household Size in ZIP Code 25801 (Beckley, WV): 31.7% Live Alone](household-size-25801.md) — source: <https://www.aptologia.com/us/studies/household-size/25801>
+- [Household Size in ZIP Code 25812 (Ansted, WV): 42.4% Live Alone](household-size-25812.md) — source: <https://www.aptologia.com/us/studies/household-size/25812>
+- [Household Size in ZIP Code 25813 (Beaver, WV): 32.6% Live Alone](household-size-25813.md) — source: <https://www.aptologia.com/us/studies/household-size/25813>
+- [Household Size in ZIP Code 25825 (Cool Ridge, WV): 7.7% Live Alone](household-size-25825.md) — source: <https://www.aptologia.com/us/studies/household-size/25825>
+- [Household Size in ZIP Code 25827 (Crab Orchard, WV): 50.1% Live Alone](household-size-25827.md) — source: <https://www.aptologia.com/us/studies/household-size/25827>
+- [Household Size in ZIP Code 25840 (Fayetteville, WV): 30.1% Live Alone](household-size-25840.md) — source: <https://www.aptologia.com/us/studies/household-size/25840>
+- [Household Size in ZIP Code 25951 (Hinton, WV): 48.9% Live Alone](household-size-25951.md) — source: <https://www.aptologia.com/us/studies/household-size/25951>
+- [Household Size in ZIP Code 25962 (Rainelle, WV): 38.8% Live Alone](household-size-25962.md) — source: <https://www.aptologia.com/us/studies/household-size/25962>
+- [Household Size in ZIP Code 25969 (Jumping Branch, WV): 20.3% Live Alone](household-size-25969.md) — source: <https://www.aptologia.com/us/studies/household-size/25969>
+- [Household Size in ZIP Code 26003 (Wheeling, WV): 37.2% Live Alone](household-size-26003.md) — source: <https://www.aptologia.com/us/studies/household-size/26003>
+- [Household Size in ZIP Code 26040 (Mcmechen, WV): 28.6% Live Alone](household-size-26040.md) — source: <https://www.aptologia.com/us/studies/household-size/26040>
+- [Household Size in ZIP Code 26041 (Moundsville, WV): 27.2% Live Alone](household-size-26041.md) — source: <https://www.aptologia.com/us/studies/household-size/26041>
+- [Household Size in ZIP Code 26047 (New Cumberland, WV): 35.2% Live Alone](household-size-26047.md) — source: <https://www.aptologia.com/us/studies/household-size/26047>
+- [Household Size in ZIP Code 26050 (Newell, WV): 37.9% Live Alone](household-size-26050.md) — source: <https://www.aptologia.com/us/studies/household-size/26050>
+- [Household Size in ZIP Code 26101 (Parkersburg, WV): 34.7% Live Alone](household-size-26101.md) — source: <https://www.aptologia.com/us/studies/household-size/26101>
+- [Household Size in ZIP Code 26104 (Parkersburg, WV): 38.9% Live Alone](household-size-26104.md) — source: <https://www.aptologia.com/us/studies/household-size/26104>
+- [Household Size in ZIP Code 26105 (Vienna, WV): 36.7% Live Alone](household-size-26105.md) — source: <https://www.aptologia.com/us/studies/household-size/26105>
+- [Household Size in ZIP Code 26155 (New Martinsville, WV): 34.4% Live Alone](household-size-26155.md) — source: <https://www.aptologia.com/us/studies/household-size/26155>
+- [Household Size in ZIP Code 26164 (Ravenswood, WV): 35.4% Live Alone](household-size-26164.md) — source: <https://www.aptologia.com/us/studies/household-size/26164>
+- [Household Size in ZIP Code 26170 (Saint Marys, WV): 23.6% Live Alone](household-size-26170.md) — source: <https://www.aptologia.com/us/studies/household-size/26170>
+- [Household Size in ZIP Code 26175 (Sistersville, WV): 38.5% Live Alone](household-size-26175.md) — source: <https://www.aptologia.com/us/studies/household-size/26175>
+- [Household Size in ZIP Code 26180 (Walker, WV): 21.3% Live Alone](household-size-26180.md) — source: <https://www.aptologia.com/us/studies/household-size/26180>
+- [Household Size in ZIP Code 26181 (Washington, WV): 27.4% Live Alone](household-size-26181.md) — source: <https://www.aptologia.com/us/studies/household-size/26181>
+- [Household Size in ZIP Code 26187 (Williamstown, WV): 28.0% Live Alone](household-size-26187.md) — source: <https://www.aptologia.com/us/studies/household-size/26187>
+- [Household Size in ZIP Code 26241 (Elkins, WV): 36.0% Live Alone](household-size-26241.md) — source: <https://www.aptologia.com/us/studies/household-size/26241>
+- [Household Size in ZIP Code 26280 (Mill Creek, WV): 32.0% Live Alone](household-size-26280.md) — source: <https://www.aptologia.com/us/studies/household-size/26280>
+- [Household Size in ZIP Code 26283 (Montrose, WV): 23.5% Live Alone](household-size-26283.md) — source: <https://www.aptologia.com/us/studies/household-size/26283>
+- [Household Size in ZIP Code 26287 (Parsons, WV): 33.2% Live Alone](household-size-26287.md) — source: <https://www.aptologia.com/us/studies/household-size/26287>
+- [Household Size in ZIP Code 26301 (Clarksburg, WV): 40.5% Live Alone](household-size-26301.md) — source: <https://www.aptologia.com/us/studies/household-size/26301>
+- [Household Size in ZIP Code 26415 (Pennsboro, WV): 24.6% Live Alone](household-size-26415.md) — source: <https://www.aptologia.com/us/studies/household-size/26415>
+- [Household Size in ZIP Code 26426 (Salem, WV): 29.4% Live Alone](household-size-26426.md) — source: <https://www.aptologia.com/us/studies/household-size/26426>
+- [Household Size in ZIP Code 26431 (Shinnston, WV): 27.3% Live Alone](household-size-26431.md) — source: <https://www.aptologia.com/us/studies/household-size/26431>
+- [Household Size in ZIP Code 26444 (Tunnelton, WV): 34.2% Live Alone](household-size-26444.md) — source: <https://www.aptologia.com/us/studies/household-size/26444>
+- [Household Size in ZIP Code 26452 (Weston, WV): 30.2% Live Alone](household-size-26452.md) — source: <https://www.aptologia.com/us/studies/household-size/26452>
+- [Household Size in ZIP Code 26456 (West Union, WV): 23.0% Live Alone](household-size-26456.md) — source: <https://www.aptologia.com/us/studies/household-size/26456>
+- [Household Size in ZIP Code 26501 (Morgantown, WV): 35.5% Live Alone](household-size-26501.md) — source: <https://www.aptologia.com/us/studies/household-size/26501>
+- [Household Size in ZIP Code 26505 (Morgantown, WV): 45.3% Live Alone](household-size-26505.md) — source: <https://www.aptologia.com/us/studies/household-size/26505>
+- [Household Size in ZIP Code 26508 (Morgantown, WV): 27.6% Live Alone](household-size-26508.md) — source: <https://www.aptologia.com/us/studies/household-size/26508>
+- [Household Size in ZIP Code 26554 (Fairmont, WV): 28.7% Live Alone](household-size-26554.md) — source: <https://www.aptologia.com/us/studies/household-size/26554>
+- [Household Size in ZIP Code 26588 (Rivesville, WV): 26.8% Live Alone](household-size-26588.md) — source: <https://www.aptologia.com/us/studies/household-size/26588>
+- [Household Size in ZIP Code 26601 (Sutton, WV): 27.0% Live Alone](household-size-26601.md) — source: <https://www.aptologia.com/us/studies/household-size/26601>
+- [Household Size in ZIP Code 26624 (Gassaway, WV): 42.6% Live Alone](household-size-26624.md) — source: <https://www.aptologia.com/us/studies/household-size/26624>
+- [Household Size in ZIP Code 26651 (Summersville, WV): 27.6% Live Alone](household-size-26651.md) — source: <https://www.aptologia.com/us/studies/household-size/26651>
+- [Household Size in ZIP Code 26757 (Romney, WV): 38.7% Live Alone](household-size-26757.md) — source: <https://www.aptologia.com/us/studies/household-size/26757>
+- [Household Size in ZIP Code 26807 (Franklin, WV): 21.5% Live Alone](household-size-26807.md) — source: <https://www.aptologia.com/us/studies/household-size/26807>
+- [Household Size in ZIP Code 26812 (Mathias, WV): 35.4% Live Alone](household-size-26812.md) — source: <https://www.aptologia.com/us/studies/household-size/26812>
+- [Household Size in ZIP Code 26818 (Fisher, WV): 18.0% Live Alone](household-size-26818.md) — source: <https://www.aptologia.com/us/studies/household-size/26818>
+- [Household Size in ZIP Code 27013 (Cleveland, NC): 25.5% Live Alone](household-size-27013.md) — source: <https://www.aptologia.com/us/studies/household-size/27013>
+- [Household Size in ZIP Code 27016 (Danbury, NC): 35.8% Live Alone](household-size-27016.md) — source: <https://www.aptologia.com/us/studies/household-size/27016>
+- [Household Size in ZIP Code 27017 (Dobson, NC): 27.5% Live Alone](household-size-27017.md) — source: <https://www.aptologia.com/us/studies/household-size/27017>
+- [Household Size in ZIP Code 27030 (Mount Airy, NC): 31.4% Live Alone](household-size-27030.md) — source: <https://www.aptologia.com/us/studies/household-size/27030>
+- [Household Size in ZIP Code 27040 (Pfafftown, NC): 16.6% Live Alone](household-size-27040.md) — source: <https://www.aptologia.com/us/studies/household-size/27040>
+- [Household Size in ZIP Code 27041 (Pilot Mountain, NC): 24.0% Live Alone](household-size-27041.md) — source: <https://www.aptologia.com/us/studies/household-size/27041>
+- [Household Size in ZIP Code 27055 (Yadkinville, NC): 26.7% Live Alone](household-size-27055.md) — source: <https://www.aptologia.com/us/studies/household-size/27055>
+- [Household Size in ZIP Code 27101 (Winston-Salem, NC): 51.7% Live Alone](household-size-27101.md) — source: <https://www.aptologia.com/us/studies/household-size/27101>
+- [Household Size in ZIP Code 27103 (Winston-Salem, NC): 38.3% Live Alone](household-size-27103.md) — source: <https://www.aptologia.com/us/studies/household-size/27103>
+- [Household Size in ZIP Code 27105 (Winston-Salem, NC): 31.0% Live Alone](household-size-27105.md) — source: <https://www.aptologia.com/us/studies/household-size/27105>
+- [Household Size in ZIP Code 27106 (Winston-Salem, NC): 35.9% Live Alone](household-size-27106.md) — source: <https://www.aptologia.com/us/studies/household-size/27106>
+- [Household Size in ZIP Code 27107 (Winston-Salem, NC): 26.5% Live Alone](household-size-27107.md) — source: <https://www.aptologia.com/us/studies/household-size/27107>
+- [Household Size in ZIP Code 27127 (Winston-Salem, NC): 33.6% Live Alone](household-size-27127.md) — source: <https://www.aptologia.com/us/studies/household-size/27127>
+- [Household Size in ZIP Code 27215 (Burlington, NC): 35.5% Live Alone](household-size-27215.md) — source: <https://www.aptologia.com/us/studies/household-size/27215>
+- [Household Size in ZIP Code 27233 (Climax, NC): 24.6% Live Alone](household-size-27233.md) — source: <https://www.aptologia.com/us/studies/household-size/27233>
+- [Household Size in ZIP Code 27235 (Colfax, NC): 28.1% Live Alone](household-size-27235.md) — source: <https://www.aptologia.com/us/studies/household-size/27235>
+- [Household Size in ZIP Code 27239 (Denton, NC): 25.5% Live Alone](household-size-27239.md) — source: <https://www.aptologia.com/us/studies/household-size/27239>
+- [Household Size in ZIP Code 27262 (High Point, NC): 32.6% Live Alone](household-size-27262.md) — source: <https://www.aptologia.com/us/studies/household-size/27262>
+- [Household Size in ZIP Code 27263 (High Point, NC): 26.0% Live Alone](household-size-27263.md) — source: <https://www.aptologia.com/us/studies/household-size/27263>
+- [Household Size in ZIP Code 27278 (Hillsborough, NC): 29.4% Live Alone](household-size-27278.md) — source: <https://www.aptologia.com/us/studies/household-size/27278>
+- [Household Size in ZIP Code 27284 (Kernersville, NC): 28.5% Live Alone](household-size-27284.md) — source: <https://www.aptologia.com/us/studies/household-size/27284>
+- [Household Size in ZIP Code 27292 (Lexington, NC): 28.9% Live Alone](household-size-27292.md) — source: <https://www.aptologia.com/us/studies/household-size/27292>
+- [Household Size in ZIP Code 27305 (Milton, NC): 24.4% Live Alone](household-size-27305.md) — source: <https://www.aptologia.com/us/studies/household-size/27305>
+- [Household Size in ZIP Code 27306 (Mount Gilead, NC): 25.9% Live Alone](household-size-27306.md) — source: <https://www.aptologia.com/us/studies/household-size/27306>
+- [Household Size in ZIP Code 27310 (Oak Ridge, NC): 12.6% Live Alone](household-size-27310.md) — source: <https://www.aptologia.com/us/studies/household-size/27310>
+- [Household Size in ZIP Code 27332 (Sanford, NC): 21.5% Live Alone](household-size-27332.md) — source: <https://www.aptologia.com/us/studies/household-size/27332>
+- [Household Size in ZIP Code 27341 (Seagrove, NC): 34.2% Live Alone](household-size-27341.md) — source: <https://www.aptologia.com/us/studies/household-size/27341>
+- [Household Size in ZIP Code 27343 (Semora, NC): 43.0% Live Alone](household-size-27343.md) — source: <https://www.aptologia.com/us/studies/household-size/27343>
+- [Household Size in ZIP Code 27360 (Thomasville, NC): 29.1% Live Alone](household-size-27360.md) — source: <https://www.aptologia.com/us/studies/household-size/27360>
+- [Household Size in ZIP Code 27376 (West End, NC): 19.3% Live Alone](household-size-27376.md) — source: <https://www.aptologia.com/us/studies/household-size/27376>
+- [Household Size in ZIP Code 27377 (Whitsett, NC): 21.0% Live Alone](household-size-27377.md) — source: <https://www.aptologia.com/us/studies/household-size/27377>
+- [Household Size in ZIP Code 27379 (Yanceyville, NC): 36.7% Live Alone](household-size-27379.md) — source: <https://www.aptologia.com/us/studies/household-size/27379>
+- [Household Size in ZIP Code 27405 (Greensboro, NC): 32.6% Live Alone](household-size-27405.md) — source: <https://www.aptologia.com/us/studies/household-size/27405>
+- [Household Size in ZIP Code 27406 (Greensboro, NC): 36.9% Live Alone](household-size-27406.md) — source: <https://www.aptologia.com/us/studies/household-size/27406>
+- [Household Size in ZIP Code 27407 (Greensboro, NC): 31.3% Live Alone](household-size-27407.md) — source: <https://www.aptologia.com/us/studies/household-size/27407>
+- [Household Size in ZIP Code 27410 (Greensboro, NC): 38.4% Live Alone](household-size-27410.md) — source: <https://www.aptologia.com/us/studies/household-size/27410>
+- [Household Size in ZIP Code 27502 (Apex, NC): 18.3% Live Alone](household-size-27502.md) — source: <https://www.aptologia.com/us/studies/household-size/27502>
+- [Household Size in ZIP Code 27507 (Bullock, NC): 26.7% Live Alone](household-size-27507.md) — source: <https://www.aptologia.com/us/studies/household-size/27507>
+- [Household Size in ZIP Code 27508 (Bunn, NC): 42.4% Live Alone](household-size-27508.md) — source: <https://www.aptologia.com/us/studies/household-size/27508>
+- [Household Size in ZIP Code 27509 (Butner, NC): 20.1% Live Alone](household-size-27509.md) — source: <https://www.aptologia.com/us/studies/household-size/27509>
+- [Household Size in ZIP Code 27513 (Cary, NC): 27.9% Live Alone](household-size-27513.md) — source: <https://www.aptologia.com/us/studies/household-size/27513>
+- [Household Size in ZIP Code 27519 (Cary, NC): 16.8% Live Alone](household-size-27519.md) — source: <https://www.aptologia.com/us/studies/household-size/27519>
+- [Household Size in ZIP Code 27520 (Clayton, NC): 23.1% Live Alone](household-size-27520.md) — source: <https://www.aptologia.com/us/studies/household-size/27520>
+- [Household Size in ZIP Code 27525 (Franklinton, NC): 23.2% Live Alone](household-size-27525.md) — source: <https://www.aptologia.com/us/studies/household-size/27525>
+- [Household Size in ZIP Code 27527 (Clayton, NC): 17.8% Live Alone](household-size-27527.md) — source: <https://www.aptologia.com/us/studies/household-size/27527>
+- [Household Size in ZIP Code 27530 (Goldsboro, NC): 32.9% Live Alone](household-size-27530.md) — source: <https://www.aptologia.com/us/studies/household-size/27530>
+- [Household Size in ZIP Code 27549 (Louisburg, NC): 26.9% Live Alone](household-size-27549.md) — source: <https://www.aptologia.com/us/studies/household-size/27549>
+- [Household Size in ZIP Code 27551 (Macon, NC): 32.4% Live Alone](household-size-27551.md) — source: <https://www.aptologia.com/us/studies/household-size/27551>
+- [Household Size in ZIP Code 27553 (Manson, NC): 24.3% Live Alone](household-size-27553.md) — source: <https://www.aptologia.com/us/studies/household-size/27553>
+- [Household Size in ZIP Code 27560 (Morrisville, NC): 29.0% Live Alone](household-size-27560.md) — source: <https://www.aptologia.com/us/studies/household-size/27560>
+- [Household Size in ZIP Code 27573 (Roxboro, NC): 32.3% Live Alone](household-size-27573.md) — source: <https://www.aptologia.com/us/studies/household-size/27573>
+- [Household Size in ZIP Code 27574 (Roxboro, NC): 24.7% Live Alone](household-size-27574.md) — source: <https://www.aptologia.com/us/studies/household-size/27574>
+- [Household Size in ZIP Code 27576 (Selma, NC): 22.7% Live Alone](household-size-27576.md) — source: <https://www.aptologia.com/us/studies/household-size/27576>
+- [Household Size in ZIP Code 27587 (Wake Forest, NC): 17.0% Live Alone](household-size-27587.md) — source: <https://www.aptologia.com/us/studies/household-size/27587>
+- [Household Size in ZIP Code 27603 (Raleigh, NC): 30.4% Live Alone](household-size-27603.md) — source: <https://www.aptologia.com/us/studies/household-size/27603>
+- [Household Size in ZIP Code 27604 (Raleigh, NC): 34.2% Live Alone](household-size-27604.md) — source: <https://www.aptologia.com/us/studies/household-size/27604>
+- [Household Size in ZIP Code 27605 (Raleigh, NC): 49.7% Live Alone](household-size-27605.md) — source: <https://www.aptologia.com/us/studies/household-size/27605>
+- [Household Size in ZIP Code 27606 (Raleigh, NC): 35.8% Live Alone](household-size-27606.md) — source: <https://www.aptologia.com/us/studies/household-size/27606>
+- [Household Size in ZIP Code 27607 (Raleigh, NC): 44.6% Live Alone](household-size-27607.md) — source: <https://www.aptologia.com/us/studies/household-size/27607>
+- [Household Size in ZIP Code 27608 (Raleigh, NC): 31.4% Live Alone](household-size-27608.md) — source: <https://www.aptologia.com/us/studies/household-size/27608>
+- [Household Size in ZIP Code 27610 (Raleigh, NC): 25.1% Live Alone](household-size-27610.md) — source: <https://www.aptologia.com/us/studies/household-size/27610>
+- [Household Size in ZIP Code 27613 (Raleigh, NC): 26.9% Live Alone](household-size-27613.md) — source: <https://www.aptologia.com/us/studies/household-size/27613>
+- [Household Size in ZIP Code 27615 (Raleigh, NC): 25.2% Live Alone](household-size-27615.md) — source: <https://www.aptologia.com/us/studies/household-size/27615>
+- [Household Size in ZIP Code 27704 (Durham, NC): 30.6% Live Alone](household-size-27704.md) — source: <https://www.aptologia.com/us/studies/household-size/27704>
+- [Household Size in ZIP Code 27705 (Durham, NC): 39.9% Live Alone](household-size-27705.md) — source: <https://www.aptologia.com/us/studies/household-size/27705>
+- [Household Size in ZIP Code 27707 (Durham, NC): 39.8% Live Alone](household-size-27707.md) — source: <https://www.aptologia.com/us/studies/household-size/27707>
+- [Household Size in ZIP Code 27713 (Durham, NC): 34.0% Live Alone](household-size-27713.md) — source: <https://www.aptologia.com/us/studies/household-size/27713>
+- [Household Size in ZIP Code 27806 (Aurora, NC): 31.2% Live Alone](household-size-27806.md) — source: <https://www.aptologia.com/us/studies/household-size/27806>
+- [Household Size in ZIP Code 27807 (Bailey, NC): 23.7% Live Alone](household-size-27807.md) — source: <https://www.aptologia.com/us/studies/household-size/27807>
+- [Household Size in ZIP Code 27808 (Bath, NC): 22.5% Live Alone](household-size-27808.md) — source: <https://www.aptologia.com/us/studies/household-size/27808>
+- [Household Size in ZIP Code 27824 (Engelhard, NC): 34.5% Live Alone](household-size-27824.md) — source: <https://www.aptologia.com/us/studies/household-size/27824>
+- [Household Size in ZIP Code 27828 (Farmville, NC): 37.2% Live Alone](household-size-27828.md) — source: <https://www.aptologia.com/us/studies/household-size/27828>
+- [Household Size in ZIP Code 27829 (Fountain, NC): 49.3% Live Alone](household-size-27829.md) — source: <https://www.aptologia.com/us/studies/household-size/27829>
+- [Household Size in ZIP Code 27834 (Greenville, NC): 35.4% Live Alone](household-size-27834.md) — source: <https://www.aptologia.com/us/studies/household-size/27834>
+- [Household Size in ZIP Code 27850 (Littleton, NC): 31.4% Live Alone](household-size-27850.md) — source: <https://www.aptologia.com/us/studies/household-size/27850>
+- [Household Size in ZIP Code 27851 (Lucama, NC): 21.0% Live Alone](household-size-27851.md) — source: <https://www.aptologia.com/us/studies/household-size/27851>
+- [Household Size in ZIP Code 27852 (Macclesfield, NC): 33.5% Live Alone](household-size-27852.md) — source: <https://www.aptologia.com/us/studies/household-size/27852>
+- [Household Size in ZIP Code 27858 (Greenville, NC): 34.5% Live Alone](household-size-27858.md) — source: <https://www.aptologia.com/us/studies/household-size/27858>
+- [Household Size in ZIP Code 27874 (Scotland Neck, NC): 50.1% Live Alone](household-size-27874.md) — source: <https://www.aptologia.com/us/studies/household-size/27874>
+- [Household Size in ZIP Code 27876 (Seaboard, NC): 50.9% Live Alone](household-size-27876.md) — source: <https://www.aptologia.com/us/studies/household-size/27876>
+- [Household Size in ZIP Code 27880 (Sims, NC): 13.0% Live Alone](household-size-27880.md) — source: <https://www.aptologia.com/us/studies/household-size/27880>
+- [Household Size in ZIP Code 27893 (Wilson, NC): 36.7% Live Alone](household-size-27893.md) — source: <https://www.aptologia.com/us/studies/household-size/27893>
+- [Household Size in ZIP Code 27896 (Wilson, NC): 29.0% Live Alone](household-size-27896.md) — source: <https://www.aptologia.com/us/studies/household-size/27896>
+- [Household Size in ZIP Code 27897 (Woodland, NC): 34.7% Live Alone](household-size-27897.md) — source: <https://www.aptologia.com/us/studies/household-size/27897>
+- [Household Size in ZIP Code 27929 (Currituck, NC): 14.7% Live Alone](household-size-27929.md) — source: <https://www.aptologia.com/us/studies/household-size/27929>
+- [Household Size in ZIP Code 27932 (Edenton, NC): 30.6% Live Alone](household-size-27932.md) — source: <https://www.aptologia.com/us/studies/household-size/27932>
+- [Household Size in ZIP Code 27935 (Eure, NC): 22.0% Live Alone](household-size-27935.md) — source: <https://www.aptologia.com/us/studies/household-size/27935>
+- [Household Size in ZIP Code 27954 (Manteo, NC): 27.9% Live Alone](household-size-27954.md) — source: <https://www.aptologia.com/us/studies/household-size/27954>
+- [Household Size in ZIP Code 27957 (Merry Hill, NC): 42.0% Live Alone](household-size-27957.md) — source: <https://www.aptologia.com/us/studies/household-size/27957>
+- [Household Size in ZIP Code 27958 (Moyock, NC): 13.8% Live Alone](household-size-27958.md) — source: <https://www.aptologia.com/us/studies/household-size/27958>
+- [Household Size in ZIP Code 28006 (Alexis, NC): 22.0% Live Alone](household-size-28006.md) — source: <https://www.aptologia.com/us/studies/household-size/28006>
+- [Household Size in ZIP Code 28009 (Badin, NC): 26.7% Live Alone](household-size-28009.md) — source: <https://www.aptologia.com/us/studies/household-size/28009>
+- [Household Size in ZIP Code 28012 (Belmont, NC): 31.9% Live Alone](household-size-28012.md) — source: <https://www.aptologia.com/us/studies/household-size/28012>
+- [Household Size in ZIP Code 28027 (Concord, NC): 22.8% Live Alone](household-size-28027.md) — source: <https://www.aptologia.com/us/studies/household-size/28027>
+- [Household Size in ZIP Code 28036 (Davidson, NC): 22.5% Live Alone](household-size-28036.md) — source: <https://www.aptologia.com/us/studies/household-size/28036>
+- [Household Size in ZIP Code 28037 (Denver, NC): 20.8% Live Alone](household-size-28037.md) — source: <https://www.aptologia.com/us/studies/household-size/28037>
+- [Household Size in ZIP Code 28040 (Ellenboro, NC): 29.3% Live Alone](household-size-28040.md) — source: <https://www.aptologia.com/us/studies/household-size/28040>
+- [Household Size in ZIP Code 28054 (Gastonia, NC): 32.9% Live Alone](household-size-28054.md) — source: <https://www.aptologia.com/us/studies/household-size/28054>
+- [Household Size in ZIP Code 28086 (Kings Mountain, NC): 24.3% Live Alone](household-size-28086.md) — source: <https://www.aptologia.com/us/studies/household-size/28086>
+- [Household Size in ZIP Code 28088 (Landis, NC): 29.0% Live Alone](household-size-28088.md) — source: <https://www.aptologia.com/us/studies/household-size/28088>
+- [Household Size in ZIP Code 28090 (Lawndale, NC): 25.4% Live Alone](household-size-28090.md) — source: <https://www.aptologia.com/us/studies/household-size/28090>
+- [Household Size in ZIP Code 28092 (Lincolnton, NC): 25.2% Live Alone](household-size-28092.md) — source: <https://www.aptologia.com/us/studies/household-size/28092>
+- [Household Size in ZIP Code 28105 (Matthews, NC): 25.1% Live Alone](household-size-28105.md) — source: <https://www.aptologia.com/us/studies/household-size/28105>
+- [Household Size in ZIP Code 28110 (Monroe, NC): 19.8% Live Alone](household-size-28110.md) — source: <https://www.aptologia.com/us/studies/household-size/28110>
+- [Household Size in ZIP Code 28115 (Mooresville, NC): 23.7% Live Alone](household-size-28115.md) — source: <https://www.aptologia.com/us/studies/household-size/28115>
+- [Household Size in ZIP Code 28117 (Mooresville, NC): 22.5% Live Alone](household-size-28117.md) — source: <https://www.aptologia.com/us/studies/household-size/28117>
+- [Household Size in ZIP Code 28120 (Mount Holly, NC): 24.3% Live Alone](household-size-28120.md) — source: <https://www.aptologia.com/us/studies/household-size/28120>
+- [Household Size in ZIP Code 28124 (Mount Pleasant, NC): 20.3% Live Alone](household-size-28124.md) — source: <https://www.aptologia.com/us/studies/household-size/28124>
+- [Household Size in ZIP Code 28125 (Mount Ulla, NC): 14.1% Live Alone](household-size-28125.md) — source: <https://www.aptologia.com/us/studies/household-size/28125>
+- [Household Size in ZIP Code 28144 (Salisbury, NC): 33.0% Live Alone](household-size-28144.md) — source: <https://www.aptologia.com/us/studies/household-size/28144>
+- [Household Size in ZIP Code 28146 (Salisbury, NC): 27.9% Live Alone](household-size-28146.md) — source: <https://www.aptologia.com/us/studies/household-size/28146>
+- [Household Size in ZIP Code 28147 (Salisbury, NC): 23.8% Live Alone](household-size-28147.md) — source: <https://www.aptologia.com/us/studies/household-size/28147>
+- [Household Size in ZIP Code 28170 (Wadesboro, NC): 39.2% Live Alone](household-size-28170.md) — source: <https://www.aptologia.com/us/studies/household-size/28170>
+- [Household Size in ZIP Code 28173 (Waxhaw, NC): 9.9% Live Alone](household-size-28173.md) — source: <https://www.aptologia.com/us/studies/household-size/28173>
+- [Household Size in ZIP Code 28174 (Wingate, NC): 25.4% Live Alone](household-size-28174.md) — source: <https://www.aptologia.com/us/studies/household-size/28174>
+- [Household Size in ZIP Code 28202 (Charlotte, NC): 59.1% Live Alone](household-size-28202.md) — source: <https://www.aptologia.com/us/studies/household-size/28202>
+- [Household Size in ZIP Code 28205 (Charlotte, NC): 39.3% Live Alone](household-size-28205.md) — source: <https://www.aptologia.com/us/studies/household-size/28205>
+- [Household Size in ZIP Code 28210 (Charlotte, NC): 35.6% Live Alone](household-size-28210.md) — source: <https://www.aptologia.com/us/studies/household-size/28210>
+- [Household Size in ZIP Code 28212 (Charlotte, NC): 32.9% Live Alone](household-size-28212.md) — source: <https://www.aptologia.com/us/studies/household-size/28212>
+- [Household Size in ZIP Code 28216 (Charlotte, NC): 36.3% Live Alone](household-size-28216.md) — source: <https://www.aptologia.com/us/studies/household-size/28216>
+- [Household Size in ZIP Code 28226 (Charlotte, NC): 27.8% Live Alone](household-size-28226.md) — source: <https://www.aptologia.com/us/studies/household-size/28226>
+- [Household Size in ZIP Code 28227 (Charlotte, NC): 22.2% Live Alone](household-size-28227.md) — source: <https://www.aptologia.com/us/studies/household-size/28227>
+- [Household Size in ZIP Code 28262 (Charlotte, NC): 47.4% Live Alone](household-size-28262.md) — source: <https://www.aptologia.com/us/studies/household-size/28262>
+- [Household Size in ZIP Code 28269 (Charlotte, NC): 32.8% Live Alone](household-size-28269.md) — source: <https://www.aptologia.com/us/studies/household-size/28269>
+- [Household Size in ZIP Code 28273 (Charlotte, NC): 31.4% Live Alone](household-size-28273.md) — source: <https://www.aptologia.com/us/studies/household-size/28273>
+- [Household Size in ZIP Code 28301 (Fayetteville, NC): 46.7% Live Alone](household-size-28301.md) — source: <https://www.aptologia.com/us/studies/household-size/28301>
+- [Household Size in ZIP Code 28303 (Fayetteville, NC): 41.3% Live Alone](household-size-28303.md) — source: <https://www.aptologia.com/us/studies/household-size/28303>
+- [Household Size in ZIP Code 28304 (Fayetteville, NC): 32.3% Live Alone](household-size-28304.md) — source: <https://www.aptologia.com/us/studies/household-size/28304>
+- [Household Size in ZIP Code 28306 (Fayetteville, NC): 27.0% Live Alone](household-size-28306.md) — source: <https://www.aptologia.com/us/studies/household-size/28306>
+- [Household Size in ZIP Code 28314 (Fayetteville, NC): 33.0% Live Alone](household-size-28314.md) — source: <https://www.aptologia.com/us/studies/household-size/28314>
+- [Household Size in ZIP Code 28327 (Carthage, NC): 22.5% Live Alone](household-size-28327.md) — source: <https://www.aptologia.com/us/studies/household-size/28327>
+- [Household Size in ZIP Code 28328 (Clinton, NC): 30.1% Live Alone](household-size-28328.md) — source: <https://www.aptologia.com/us/studies/household-size/28328>
+- [Household Size in ZIP Code 28333 (Dudley, NC): 21.5% Live Alone](household-size-28333.md) — source: <https://www.aptologia.com/us/studies/household-size/28333>
+- [Household Size in ZIP Code 28348 (Hope Mills, NC): 24.5% Live Alone](household-size-28348.md) — source: <https://www.aptologia.com/us/studies/household-size/28348>
+- [Household Size in ZIP Code 28349 (Kenansville, NC): 34.5% Live Alone](household-size-28349.md) — source: <https://www.aptologia.com/us/studies/household-size/28349>
+- [Household Size in ZIP Code 28351 (Laurel Hill, NC): 23.6% Live Alone](household-size-28351.md) — source: <https://www.aptologia.com/us/studies/household-size/28351>
+- [Household Size in ZIP Code 28371 (Parkton, NC): 21.6% Live Alone](household-size-28371.md) — source: <https://www.aptologia.com/us/studies/household-size/28371>
+- [Household Size in ZIP Code 28372 (Pembroke, NC): 33.7% Live Alone](household-size-28372.md) — source: <https://www.aptologia.com/us/studies/household-size/28372>
+- [Household Size in ZIP Code 28373 (Pinebluff, NC): 33.8% Live Alone](household-size-28373.md) — source: <https://www.aptologia.com/us/studies/household-size/28373>
+- [Household Size in ZIP Code 28390 (Spring Lake, NC): 28.6% Live Alone](household-size-28390.md) — source: <https://www.aptologia.com/us/studies/household-size/28390>
+- [Household Size in ZIP Code 28391 (Stedman, NC): 26.0% Live Alone](household-size-28391.md) — source: <https://www.aptologia.com/us/studies/household-size/28391>
+- [Household Size in ZIP Code 28392 (Tar Heel, NC): 22.8% Live Alone](household-size-28392.md) — source: <https://www.aptologia.com/us/studies/household-size/28392>
+- [Household Size in ZIP Code 28411 (Wilmington, NC): 28.1% Live Alone](household-size-28411.md) — source: <https://www.aptologia.com/us/studies/household-size/28411>
+- [Household Size in ZIP Code 28412 (Wilmington, NC): 34.7% Live Alone](household-size-28412.md) — source: <https://www.aptologia.com/us/studies/household-size/28412>
+- [Household Size in ZIP Code 28420 (Ash, NC): 32.0% Live Alone](household-size-28420.md) — source: <https://www.aptologia.com/us/studies/household-size/28420>
+- [Household Size in ZIP Code 28421 (Atkinson, NC): 33.2% Live Alone](household-size-28421.md) — source: <https://www.aptologia.com/us/studies/household-size/28421>
+- [Household Size in ZIP Code 28435 (Currie, NC): 42.7% Live Alone](household-size-28435.md) — source: <https://www.aptologia.com/us/studies/household-size/28435>
+- [Household Size in ZIP Code 28436 (Delco, NC): 16.1% Live Alone](household-size-28436.md) — source: <https://www.aptologia.com/us/studies/household-size/28436>
+- [Household Size in ZIP Code 28438 (Evergreen, NC): 5.1% Live Alone](household-size-28438.md) — source: <https://www.aptologia.com/us/studies/household-size/28438>
+- [Household Size in ZIP Code 28451 (Leland, NC): 25.3% Live Alone](household-size-28451.md) — source: <https://www.aptologia.com/us/studies/household-size/28451>
+- [Household Size in ZIP Code 28455 (Nakina, NC): 37.6% Live Alone](household-size-28455.md) — source: <https://www.aptologia.com/us/studies/household-size/28455>
+- [Household Size in ZIP Code 28456 (Riegelwood, NC): 36.1% Live Alone](household-size-28456.md) — source: <https://www.aptologia.com/us/studies/household-size/28456>
+- [Household Size in ZIP Code 28457 (Rocky Point, NC): 30.1% Live Alone](household-size-28457.md) — source: <https://www.aptologia.com/us/studies/household-size/28457>
+- [Household Size in ZIP Code 28468 (Sunset Beach, NC): 29.6% Live Alone](household-size-28468.md) — source: <https://www.aptologia.com/us/studies/household-size/28468>
+- [Household Size in ZIP Code 28469 (Ocean Isle Beach, NC): 26.1% Live Alone](household-size-28469.md) — source: <https://www.aptologia.com/us/studies/household-size/28469>
+- [Household Size in ZIP Code 28470 (Shallotte, NC): 26.6% Live Alone](household-size-28470.md) — source: <https://www.aptologia.com/us/studies/household-size/28470>
+- [Household Size in ZIP Code 28513 (Ayden, NC): 29.4% Live Alone](household-size-28513.md) — source: <https://www.aptologia.com/us/studies/household-size/28513>
+- [Household Size in ZIP Code 28515 (Bayboro, NC): 41.7% Live Alone](household-size-28515.md) — source: <https://www.aptologia.com/us/studies/household-size/28515>
+- [Household Size in ZIP Code 28516 (Beaufort, NC): 37.0% Live Alone](household-size-28516.md) — source: <https://www.aptologia.com/us/studies/household-size/28516>
+- [Household Size in ZIP Code 28538 (Hookerton, NC): 46.3% Live Alone](household-size-28538.md) — source: <https://www.aptologia.com/us/studies/household-size/28538>
+- [Household Size in ZIP Code 28539 (Hubert, NC): 26.8% Live Alone](household-size-28539.md) — source: <https://www.aptologia.com/us/studies/household-size/28539>
+- [Household Size in ZIP Code 28540 (Jacksonville, NC): 24.9% Live Alone](household-size-28540.md) — source: <https://www.aptologia.com/us/studies/household-size/28540>
+- [Household Size in ZIP Code 28543 (Tarawa Terrace, NC): 7.2% Live Alone](household-size-28543.md) — source: <https://www.aptologia.com/us/studies/household-size/28543>
+- [Household Size in ZIP Code 28546 (Jacksonville, NC): 28.8% Live Alone](household-size-28546.md) — source: <https://www.aptologia.com/us/studies/household-size/28546>
+- [Household Size in ZIP Code 28572 (Pink Hill, NC): 29.8% Live Alone](household-size-28572.md) — source: <https://www.aptologia.com/us/studies/household-size/28572>
+- [Household Size in ZIP Code 28573 (Pollocksville, NC): 35.4% Live Alone](household-size-28573.md) — source: <https://www.aptologia.com/us/studies/household-size/28573>
+- [Household Size in ZIP Code 28574 (Richlands, NC): 17.9% Live Alone](household-size-28574.md) — source: <https://www.aptologia.com/us/studies/household-size/28574>
+- [Household Size in ZIP Code 28601 (Hickory, NC): 29.9% Live Alone](household-size-28601.md) — source: <https://www.aptologia.com/us/studies/household-size/28601>
+- [Household Size in ZIP Code 28604 (Banner Elk, NC): 32.6% Live Alone](household-size-28604.md) — source: <https://www.aptologia.com/us/studies/household-size/28604>
+- [Household Size in ZIP Code 28605 (Blowing Rock, NC): 25.9% Live Alone](household-size-28605.md) — source: <https://www.aptologia.com/us/studies/household-size/28605>
+- [Household Size in ZIP Code 28606 (Boomer, NC): 25.6% Live Alone](household-size-28606.md) — source: <https://www.aptologia.com/us/studies/household-size/28606>
+- [Household Size in ZIP Code 28622 (Elk Park, NC): 28.2% Live Alone](household-size-28622.md) — source: <https://www.aptologia.com/us/studies/household-size/28622>
+- [Household Size in ZIP Code 28623 (Ennice, NC): 24.2% Live Alone](household-size-28623.md) — source: <https://www.aptologia.com/us/studies/household-size/28623>
+- [Household Size in ZIP Code 28624 (Ferguson, NC): 26.7% Live Alone](household-size-28624.md) — source: <https://www.aptologia.com/us/studies/household-size/28624>
+- [Household Size in ZIP Code 28625 (Statesville, NC): 29.2% Live Alone](household-size-28625.md) — source: <https://www.aptologia.com/us/studies/household-size/28625>
+- [Household Size in ZIP Code 28642 (Jonesville, NC): 39.5% Live Alone](household-size-28642.md) — source: <https://www.aptologia.com/us/studies/household-size/28642>
+- [Household Size in ZIP Code 28643 (Lansing, NC): 26.3% Live Alone](household-size-28643.md) — source: <https://www.aptologia.com/us/studies/household-size/28643>
+- [Household Size in ZIP Code 28644 (Laurel Springs, NC): 36.3% Live Alone](household-size-28644.md) — source: <https://www.aptologia.com/us/studies/household-size/28644>
+- [Household Size in ZIP Code 28670 (Ronda, NC): 26.9% Live Alone](household-size-28670.md) — source: <https://www.aptologia.com/us/studies/household-size/28670>
+- [Household Size in ZIP Code 28673 (Sherrills Ford, NC): 26.8% Live Alone](household-size-28673.md) — source: <https://www.aptologia.com/us/studies/household-size/28673>
+- [Household Size in ZIP Code 28675 (Sparta, NC): 30.6% Live Alone](household-size-28675.md) — source: <https://www.aptologia.com/us/studies/household-size/28675>
+- [Household Size in ZIP Code 28689 (Union Grove, NC): 15.7% Live Alone](household-size-28689.md) — source: <https://www.aptologia.com/us/studies/household-size/28689>
+- [Household Size in ZIP Code 28690 (Valdese, NC): 36.3% Live Alone](household-size-28690.md) — source: <https://www.aptologia.com/us/studies/household-size/28690>
+- [Household Size in ZIP Code 28692 (Vilas, NC): 40.2% Live Alone](household-size-28692.md) — source: <https://www.aptologia.com/us/studies/household-size/28692>
+- [Household Size in ZIP Code 28713 (Bryson City, NC): 28.3% Live Alone](household-size-28713.md) — source: <https://www.aptologia.com/us/studies/household-size/28713>
+- [Household Size in ZIP Code 28714 (Burnsville, NC): 29.1% Live Alone](household-size-28714.md) — source: <https://www.aptologia.com/us/studies/household-size/28714>
+- [Household Size in ZIP Code 28715 (Candler, NC): 22.6% Live Alone](household-size-28715.md) — source: <https://www.aptologia.com/us/studies/household-size/28715>
+- [Household Size in ZIP Code 28731 (Flat Rock, NC): 29.6% Live Alone](household-size-28731.md) — source: <https://www.aptologia.com/us/studies/household-size/28731>
+- [Household Size in ZIP Code 28732 (Fletcher, NC): 22.7% Live Alone](household-size-28732.md) — source: <https://www.aptologia.com/us/studies/household-size/28732>
+- [Household Size in ZIP Code 28734 (Franklin, NC): 33.2% Live Alone](household-size-28734.md) — source: <https://www.aptologia.com/us/studies/household-size/28734>
+- [Household Size in ZIP Code 28752 (Marion, NC): 26.2% Live Alone](household-size-28752.md) — source: <https://www.aptologia.com/us/studies/household-size/28752>
+- [Household Size in ZIP Code 28753 (Marshall, NC): 33.6% Live Alone](household-size-28753.md) — source: <https://www.aptologia.com/us/studies/household-size/28753>
+- [Household Size in ZIP Code 28754 (Mars Hill, NC): 28.9% Live Alone](household-size-28754.md) — source: <https://www.aptologia.com/us/studies/household-size/28754>
+- [Household Size in ZIP Code 28773 (Saluda, NC): 20.8% Live Alone](household-size-28773.md) — source: <https://www.aptologia.com/us/studies/household-size/28773>
+- [Household Size in ZIP Code 28774 (Sapphire, NC): 21.5% Live Alone](household-size-28774.md) — source: <https://www.aptologia.com/us/studies/household-size/28774>
+- [Household Size in ZIP Code 28777 (Spruce Pine, NC): 33.1% Live Alone](household-size-28777.md) — source: <https://www.aptologia.com/us/studies/household-size/28777>
+- [Household Size in ZIP Code 28791 (Hendersonville, NC): 28.8% Live Alone](household-size-28791.md) — source: <https://www.aptologia.com/us/studies/household-size/28791>
+- [Household Size in ZIP Code 28792 (Hendersonville, NC): 31.6% Live Alone](household-size-28792.md) — source: <https://www.aptologia.com/us/studies/household-size/28792>
+- [Household Size in ZIP Code 28801 (Asheville, NC): 47.5% Live Alone](household-size-28801.md) — source: <https://www.aptologia.com/us/studies/household-size/28801>
+- [Household Size in ZIP Code 28806 (Asheville, NC): 34.2% Live Alone](household-size-28806.md) — source: <https://www.aptologia.com/us/studies/household-size/28806>
+- [Household Size in ZIP Code 29006 (Batesburg, SC): 27.2% Live Alone](household-size-29006.md) — source: <https://www.aptologia.com/us/studies/household-size/29006>
+- [Household Size in ZIP Code 29009 (Bethune, SC): 25.1% Live Alone](household-size-29009.md) — source: <https://www.aptologia.com/us/studies/household-size/29009>
+- [Household Size in ZIP Code 29010 (Bishopville, SC): 40.9% Live Alone](household-size-29010.md) — source: <https://www.aptologia.com/us/studies/household-size/29010>
+- [Household Size in ZIP Code 29016 (Blythewood, SC): 25.0% Live Alone](household-size-29016.md) — source: <https://www.aptologia.com/us/studies/household-size/29016>
+- [Household Size in ZIP Code 29040 (Dalzell, SC): 27.1% Live Alone](household-size-29040.md) — source: <https://www.aptologia.com/us/studies/household-size/29040>
+- [Household Size in ZIP Code 29042 (Denmark, SC): 43.8% Live Alone](household-size-29042.md) — source: <https://www.aptologia.com/us/studies/household-size/29042>
+- [Household Size in ZIP Code 29044 (Eastover, SC): 30.6% Live Alone](household-size-29044.md) — source: <https://www.aptologia.com/us/studies/household-size/29044>
+- [Household Size in ZIP Code 29061 (Hopkins, SC): 31.6% Live Alone](household-size-29061.md) — source: <https://www.aptologia.com/us/studies/household-size/29061>
+- [Household Size in ZIP Code 29063 (Irmo, SC): 22.1% Live Alone](household-size-29063.md) — source: <https://www.aptologia.com/us/studies/household-size/29063>
+- [Household Size in ZIP Code 29067 (Kershaw, SC): 30.2% Live Alone](household-size-29067.md) — source: <https://www.aptologia.com/us/studies/household-size/29067>
+- [Household Size in ZIP Code 29069 (Lamar, SC): 28.3% Live Alone](household-size-29069.md) — source: <https://www.aptologia.com/us/studies/household-size/29069>
+- [Household Size in ZIP Code 29072 (Lexington, SC): 20.5% Live Alone](household-size-29072.md) — source: <https://www.aptologia.com/us/studies/household-size/29072>
+- [Household Size in ZIP Code 29073 (Lexington, SC): 23.8% Live Alone](household-size-29073.md) — source: <https://www.aptologia.com/us/studies/household-size/29073>
+- [Household Size in ZIP Code 29107 (Neeses, SC): 27.4% Live Alone](household-size-29107.md) — source: <https://www.aptologia.com/us/studies/household-size/29107>
+- [Household Size in ZIP Code 29108 (Newberry, SC): 31.8% Live Alone](household-size-29108.md) — source: <https://www.aptologia.com/us/studies/household-size/29108>
+- [Household Size in ZIP Code 29111 (New Zion, SC): 33.9% Live Alone](household-size-29111.md) — source: <https://www.aptologia.com/us/studies/household-size/29111>
+- [Household Size in ZIP Code 29115 (Orangeburg, SC): 40.9% Live Alone](household-size-29115.md) — source: <https://www.aptologia.com/us/studies/household-size/29115>
+- [Household Size in ZIP Code 29129 (Ridge Spring, SC): 30.0% Live Alone](household-size-29129.md) — source: <https://www.aptologia.com/us/studies/household-size/29129>
+- [Household Size in ZIP Code 29130 (Ridgeway, SC): 34.7% Live Alone](household-size-29130.md) — source: <https://www.aptologia.com/us/studies/household-size/29130>
+- [Household Size in ZIP Code 29135 (Saint Matthews, SC): 31.9% Live Alone](household-size-29135.md) — source: <https://www.aptologia.com/us/studies/household-size/29135>
+- [Household Size in ZIP Code 29150 (Sumter, SC): 37.2% Live Alone](household-size-29150.md) — source: <https://www.aptologia.com/us/studies/household-size/29150>
+- [Household Size in ZIP Code 29154 (Sumter, SC): 27.9% Live Alone](household-size-29154.md) — source: <https://www.aptologia.com/us/studies/household-size/29154>
+- [Household Size in ZIP Code 29162 (Turbeville, SC): 25.2% Live Alone](household-size-29162.md) — source: <https://www.aptologia.com/us/studies/household-size/29162>
+- [Household Size in ZIP Code 29163 (Vance, SC): 36.9% Live Alone](household-size-29163.md) — source: <https://www.aptologia.com/us/studies/household-size/29163>
+- [Household Size in ZIP Code 29164 (Wagener, SC): 25.1% Live Alone](household-size-29164.md) — source: <https://www.aptologia.com/us/studies/household-size/29164>
+- [Household Size in ZIP Code 29201 (Columbia, SC): 49.7% Live Alone](household-size-29201.md) — source: <https://www.aptologia.com/us/studies/household-size/29201>
+- [Household Size in ZIP Code 29209 (Columbia, SC): 31.2% Live Alone](household-size-29209.md) — source: <https://www.aptologia.com/us/studies/household-size/29209>
+- [Household Size in ZIP Code 29210 (Columbia, SC): 45.1% Live Alone](household-size-29210.md) — source: <https://www.aptologia.com/us/studies/household-size/29210>
+- [Household Size in ZIP Code 29301 (Spartanburg, SC): 25.7% Live Alone](household-size-29301.md) — source: <https://www.aptologia.com/us/studies/household-size/29301>
+- [Household Size in ZIP Code 29302 (Spartanburg, SC): 27.9% Live Alone](household-size-29302.md) — source: <https://www.aptologia.com/us/studies/household-size/29302>
+- [Household Size in ZIP Code 29303 (Spartanburg, SC): 31.4% Live Alone](household-size-29303.md) — source: <https://www.aptologia.com/us/studies/household-size/29303>
+- [Household Size in ZIP Code 29306 (Spartanburg, SC): 37.3% Live Alone](household-size-29306.md) — source: <https://www.aptologia.com/us/studies/household-size/29306>
+- [Household Size in ZIP Code 29307 (Spartanburg, SC): 34.5% Live Alone](household-size-29307.md) — source: <https://www.aptologia.com/us/studies/household-size/29307>
+- [Household Size in ZIP Code 29316 (Boiling Springs, SC): 20.9% Live Alone](household-size-29316.md) — source: <https://www.aptologia.com/us/studies/household-size/29316>
+- [Household Size in ZIP Code 29341 (Gaffney, SC): 30.4% Live Alone](household-size-29341.md) — source: <https://www.aptologia.com/us/studies/household-size/29341>
+- [Household Size in ZIP Code 29349 (Inman, SC): 20.6% Live Alone](household-size-29349.md) — source: <https://www.aptologia.com/us/studies/household-size/29349>
+- [Household Size in ZIP Code 29351 (Joanna, SC): 34.7% Live Alone](household-size-29351.md) — source: <https://www.aptologia.com/us/studies/household-size/29351>
+- [Household Size in ZIP Code 29353 (Jonesville, SC): 26.0% Live Alone](household-size-29353.md) — source: <https://www.aptologia.com/us/studies/household-size/29353>
+- [Household Size in ZIP Code 29385 (Wellford, SC): 25.5% Live Alone](household-size-29385.md) — source: <https://www.aptologia.com/us/studies/household-size/29385>
+- [Household Size in ZIP Code 29388 (Woodruff, SC): 23.2% Live Alone](household-size-29388.md) — source: <https://www.aptologia.com/us/studies/household-size/29388>
+- [Household Size in ZIP Code 29401 (Charleston, SC): 41.2% Live Alone](household-size-29401.md) — source: <https://www.aptologia.com/us/studies/household-size/29401>
+- [Household Size in ZIP Code 29405 (North Charleston, SC): 45.3% Live Alone](household-size-29405.md) — source: <https://www.aptologia.com/us/studies/household-size/29405>
+- [Household Size in ZIP Code 29406 (Charleston, SC): 39.8% Live Alone](household-size-29406.md) — source: <https://www.aptologia.com/us/studies/household-size/29406>
+- [Household Size in ZIP Code 29412 (Charleston, SC): 30.3% Live Alone](household-size-29412.md) — source: <https://www.aptologia.com/us/studies/household-size/29412>
+- [Household Size in ZIP Code 29414 (Charleston, SC): 28.4% Live Alone](household-size-29414.md) — source: <https://www.aptologia.com/us/studies/household-size/29414>
+- [Household Size in ZIP Code 29437 (Dorchester, SC): 33.2% Live Alone](household-size-29437.md) — source: <https://www.aptologia.com/us/studies/household-size/29437>
+- [Household Size in ZIP Code 29438 (Edisto Island, SC): 33.1% Live Alone](household-size-29438.md) — source: <https://www.aptologia.com/us/studies/household-size/29438>
+- [Household Size in ZIP Code 29439 (Folly Beach, SC): 23.9% Live Alone](household-size-29439.md) — source: <https://www.aptologia.com/us/studies/household-size/29439>
+- [Household Size in ZIP Code 29440 (Georgetown, SC): 27.0% Live Alone](household-size-29440.md) — source: <https://www.aptologia.com/us/studies/household-size/29440>
+- [Household Size in ZIP Code 29445 (Goose Creek, SC): 24.8% Live Alone](household-size-29445.md) — source: <https://www.aptologia.com/us/studies/household-size/29445>
+- [Household Size in ZIP Code 29455 (Johns Island, SC): 24.4% Live Alone](household-size-29455.md) — source: <https://www.aptologia.com/us/studies/household-size/29455>
+- [Household Size in ZIP Code 29456 (Ladson, SC): 28.6% Live Alone](household-size-29456.md) — source: <https://www.aptologia.com/us/studies/household-size/29456>
+- [Household Size in ZIP Code 29461 (Moncks Corner, SC): 23.5% Live Alone](household-size-29461.md) — source: <https://www.aptologia.com/us/studies/household-size/29461>
+- [Household Size in ZIP Code 29464 (Mount Pleasant, SC): 37.3% Live Alone](household-size-29464.md) — source: <https://www.aptologia.com/us/studies/household-size/29464>
+- [Household Size in ZIP Code 29472 (Ridgeville, SC): 23.9% Live Alone](household-size-29472.md) — source: <https://www.aptologia.com/us/studies/household-size/29472>
+- [Household Size in ZIP Code 29474 (Round O, SC): 38.3% Live Alone](household-size-29474.md) — source: <https://www.aptologia.com/us/studies/household-size/29474>
+- [Household Size in ZIP Code 29475 (Ruffin, SC): 45.8% Live Alone](household-size-29475.md) — source: <https://www.aptologia.com/us/studies/household-size/29475>
+- [Household Size in ZIP Code 29485 (Summerville, SC): 26.2% Live Alone](household-size-29485.md) — source: <https://www.aptologia.com/us/studies/household-size/29485>
+- [Household Size in ZIP Code 29486 (Summerville, SC): 21.4% Live Alone](household-size-29486.md) — source: <https://www.aptologia.com/us/studies/household-size/29486>
+- [Household Size in ZIP Code 29511 (Aynor, SC): 18.5% Live Alone](household-size-29511.md) — source: <https://www.aptologia.com/us/studies/household-size/29511>
+- [Household Size in ZIP Code 29512 (Bennettsville, SC): 49.2% Live Alone](household-size-29512.md) — source: <https://www.aptologia.com/us/studies/household-size/29512>
+- [Household Size in ZIP Code 29520 (Cheraw, SC): 35.0% Live Alone](household-size-29520.md) — source: <https://www.aptologia.com/us/studies/household-size/29520>
+- [Household Size in ZIP Code 29526 (Conway, SC): 26.5% Live Alone](household-size-29526.md) — source: <https://www.aptologia.com/us/studies/household-size/29526>
+- [Household Size in ZIP Code 29527 (Conway, SC): 29.6% Live Alone](household-size-29527.md) — source: <https://www.aptologia.com/us/studies/household-size/29527>
+- [Household Size in ZIP Code 29547 (Hamer, SC): 28.2% Live Alone](household-size-29547.md) — source: <https://www.aptologia.com/us/studies/household-size/29547>
+- [Household Size in ZIP Code 29550 (Hartsville, SC): 33.5% Live Alone](household-size-29550.md) — source: <https://www.aptologia.com/us/studies/household-size/29550>
+- [Household Size in ZIP Code 29554 (Hemingway, SC): 29.4% Live Alone](household-size-29554.md) — source: <https://www.aptologia.com/us/studies/household-size/29554>
+- [Household Size in ZIP Code 29555 (Johnsonville, SC): 28.6% Live Alone](household-size-29555.md) — source: <https://www.aptologia.com/us/studies/household-size/29555>
+- [Household Size in ZIP Code 29572 (Myrtle Beach, SC): 40.9% Live Alone](household-size-29572.md) — source: <https://www.aptologia.com/us/studies/household-size/29572>
+- [Household Size in ZIP Code 29574 (Mullins, SC): 46.7% Live Alone](household-size-29574.md) — source: <https://www.aptologia.com/us/studies/household-size/29574>
+- [Household Size in ZIP Code 29575 (Myrtle Beach, SC): 30.7% Live Alone](household-size-29575.md) — source: <https://www.aptologia.com/us/studies/household-size/29575>
+- [Household Size in ZIP Code 29576 (Murrells Inlet, SC): 32.3% Live Alone](household-size-29576.md) — source: <https://www.aptologia.com/us/studies/household-size/29576>
+- [Household Size in ZIP Code 29577 (Myrtle Beach, SC): 35.9% Live Alone](household-size-29577.md) — source: <https://www.aptologia.com/us/studies/household-size/29577>
+- [Household Size in ZIP Code 29579 (Myrtle Beach, SC): 22.3% Live Alone](household-size-29579.md) — source: <https://www.aptologia.com/us/studies/household-size/29579>
+- [Household Size in ZIP Code 29588 (Myrtle Beach, SC): 25.0% Live Alone](household-size-29588.md) — source: <https://www.aptologia.com/us/studies/household-size/29588>
+- [Household Size in ZIP Code 29596 (Wallace, SC): 35.5% Live Alone](household-size-29596.md) — source: <https://www.aptologia.com/us/studies/household-size/29596>
+- [Household Size in ZIP Code 29601 (Greenville, SC): 53.9% Live Alone](household-size-29601.md) — source: <https://www.aptologia.com/us/studies/household-size/29601>
+- [Household Size in ZIP Code 29607 (Greenville, SC): 34.7% Live Alone](household-size-29607.md) — source: <https://www.aptologia.com/us/studies/household-size/29607>
+- [Household Size in ZIP Code 29609 (Greenville, SC): 32.6% Live Alone](household-size-29609.md) — source: <https://www.aptologia.com/us/studies/household-size/29609>
+- [Household Size in ZIP Code 29620 (Abbeville, SC): 31.7% Live Alone](household-size-29620.md) — source: <https://www.aptologia.com/us/studies/household-size/29620>
+- [Household Size in ZIP Code 29621 (Anderson, SC): 29.3% Live Alone](household-size-29621.md) — source: <https://www.aptologia.com/us/studies/household-size/29621>
+- [Household Size in ZIP Code 29625 (Anderson, SC): 34.4% Live Alone](household-size-29625.md) — source: <https://www.aptologia.com/us/studies/household-size/29625>
+- [Household Size in ZIP Code 29640 (Easley, SC): 26.3% Live Alone](household-size-29640.md) — source: <https://www.aptologia.com/us/studies/household-size/29640>
+- [Household Size in ZIP Code 29642 (Easley, SC): 27.2% Live Alone](household-size-29642.md) — source: <https://www.aptologia.com/us/studies/household-size/29642>
+- [Household Size in ZIP Code 29645 (Gray Court, SC): 24.1% Live Alone](household-size-29645.md) — source: <https://www.aptologia.com/us/studies/household-size/29645>
+- [Household Size in ZIP Code 29646 (Greenwood, SC): 37.2% Live Alone](household-size-29646.md) — source: <https://www.aptologia.com/us/studies/household-size/29646>
+- [Household Size in ZIP Code 29649 (Greenwood, SC): 37.8% Live Alone](household-size-29649.md) — source: <https://www.aptologia.com/us/studies/household-size/29649>
+- [Household Size in ZIP Code 29651 (Greer, SC): 23.0% Live Alone](household-size-29651.md) — source: <https://www.aptologia.com/us/studies/household-size/29651>
+- [Household Size in ZIP Code 29653 (Hodges, SC): 30.7% Live Alone](household-size-29653.md) — source: <https://www.aptologia.com/us/studies/household-size/29653>
+- [Household Size in ZIP Code 29654 (Honea Path, SC): 23.0% Live Alone](household-size-29654.md) — source: <https://www.aptologia.com/us/studies/household-size/29654>
+- [Household Size in ZIP Code 29672 (Seneca, SC): 23.6% Live Alone](household-size-29672.md) — source: <https://www.aptologia.com/us/studies/household-size/29672>
+- [Household Size in ZIP Code 29673 (Piedmont, SC): 26.5% Live Alone](household-size-29673.md) — source: <https://www.aptologia.com/us/studies/household-size/29673>
+- [Household Size in ZIP Code 29676 (Salem, SC): 23.6% Live Alone](household-size-29676.md) — source: <https://www.aptologia.com/us/studies/household-size/29676>
+- [Household Size in ZIP Code 29678 (Seneca, SC): 30.7% Live Alone](household-size-29678.md) — source: <https://www.aptologia.com/us/studies/household-size/29678>
+- [Household Size in ZIP Code 29687 (Taylors, SC): 21.2% Live Alone](household-size-29687.md) — source: <https://www.aptologia.com/us/studies/household-size/29687>
+- [Household Size in ZIP Code 29690 (Travelers Rest, SC): 20.8% Live Alone](household-size-29690.md) — source: <https://www.aptologia.com/us/studies/household-size/29690>
+- [Household Size in ZIP Code 29702 (Blacksburg, SC): 27.6% Live Alone](household-size-29702.md) — source: <https://www.aptologia.com/us/studies/household-size/29702>
+- [Household Size in ZIP Code 29704 (Catawba, SC): 18.5% Live Alone](household-size-29704.md) — source: <https://www.aptologia.com/us/studies/household-size/29704>
+- [Household Size in ZIP Code 29706 (Chester, SC): 31.7% Live Alone](household-size-29706.md) — source: <https://www.aptologia.com/us/studies/household-size/29706>
+- [Household Size in ZIP Code 29707 (Fort Mill, SC): 25.6% Live Alone](household-size-29707.md) — source: <https://www.aptologia.com/us/studies/household-size/29707>
+- [Household Size in ZIP Code 29708 (Fort Mill, SC): 16.4% Live Alone](household-size-29708.md) — source: <https://www.aptologia.com/us/studies/household-size/29708>
+- [Household Size in ZIP Code 29710 (Clover, SC): 20.5% Live Alone](household-size-29710.md) — source: <https://www.aptologia.com/us/studies/household-size/29710>
+- [Household Size in ZIP Code 29715 (Fort Mill, SC): 21.6% Live Alone](household-size-29715.md) — source: <https://www.aptologia.com/us/studies/household-size/29715>
+- [Household Size in ZIP Code 29732 (Rock Hill, SC): 26.3% Live Alone](household-size-29732.md) — source: <https://www.aptologia.com/us/studies/household-size/29732>
+- [Household Size in ZIP Code 29741 (Ruby, SC): 41.5% Live Alone](household-size-29741.md) — source: <https://www.aptologia.com/us/studies/household-size/29741>
+- [Household Size in ZIP Code 29742 (Sharon, SC): 21.8% Live Alone](household-size-29742.md) — source: <https://www.aptologia.com/us/studies/household-size/29742>
+- [Household Size in ZIP Code 29743 (Smyrna, SC): 17.4% Live Alone](household-size-29743.md) — source: <https://www.aptologia.com/us/studies/household-size/29743>
+- [Household Size in ZIP Code 29745 (York, SC): 18.5% Live Alone](household-size-29745.md) — source: <https://www.aptologia.com/us/studies/household-size/29745>
+- [Household Size in ZIP Code 29832 (Johnston, SC): 35.1% Live Alone](household-size-29832.md) — source: <https://www.aptologia.com/us/studies/household-size/29832>
+- [Household Size in ZIP Code 29835 (Mc Cormick, SC): 29.6% Live Alone](household-size-29835.md) — source: <https://www.aptologia.com/us/studies/household-size/29835>
+- [Household Size in ZIP Code 29841 (North Augusta, SC): 28.8% Live Alone](household-size-29841.md) — source: <https://www.aptologia.com/us/studies/household-size/29841>
+- [Household Size in ZIP Code 29842 (Beech Island, SC): 26.9% Live Alone](household-size-29842.md) — source: <https://www.aptologia.com/us/studies/household-size/29842>
+- [Household Size in ZIP Code 29906 (Beaufort, SC): 23.4% Live Alone](household-size-29906.md) — source: <https://www.aptologia.com/us/studies/household-size/29906>
+- [Household Size in ZIP Code 29909 (Okatie, SC): 25.9% Live Alone](household-size-29909.md) — source: <https://www.aptologia.com/us/studies/household-size/29909>
+- [Household Size in ZIP Code 29910 (Bluffton, SC): 18.7% Live Alone](household-size-29910.md) — source: <https://www.aptologia.com/us/studies/household-size/29910>
+- [Household Size in ZIP Code 29918 (Estill, SC): 32.4% Live Alone](household-size-29918.md) — source: <https://www.aptologia.com/us/studies/household-size/29918>
+- [Household Size in ZIP Code 29920 (Saint Helena Island, SC): 30.7% Live Alone](household-size-29920.md) — source: <https://www.aptologia.com/us/studies/household-size/29920>
+- [Household Size in ZIP Code 29924 (Hampton, SC): 37.6% Live Alone](household-size-29924.md) — source: <https://www.aptologia.com/us/studies/household-size/29924>
+- [Household Size in ZIP Code 29926 (Hilton Head Island, SC): 27.4% Live Alone](household-size-29926.md) — source: <https://www.aptologia.com/us/studies/household-size/29926>
+- [Household Size in ZIP Code 30004 (Alpharetta, GA): 18.5% Live Alone](household-size-30004.md) — source: <https://www.aptologia.com/us/studies/household-size/30004>
+- [Household Size in ZIP Code 30005 (Alpharetta, GA): 15.5% Live Alone](household-size-30005.md) — source: <https://www.aptologia.com/us/studies/household-size/30005>
+- [Household Size in ZIP Code 30009 (Alpharetta, GA): 27.2% Live Alone](household-size-30009.md) — source: <https://www.aptologia.com/us/studies/household-size/30009>
+- [Household Size in ZIP Code 30011 (Auburn, GA): 17.2% Live Alone](household-size-30011.md) — source: <https://www.aptologia.com/us/studies/household-size/30011>
+- [Household Size in ZIP Code 30012 (Conyers, GA): 29.2% Live Alone](household-size-30012.md) — source: <https://www.aptologia.com/us/studies/household-size/30012>
+- [Household Size in ZIP Code 30019 (Dacula, GA): 14.6% Live Alone](household-size-30019.md) — source: <https://www.aptologia.com/us/studies/household-size/30019>
+- [Household Size in ZIP Code 30022 (Alpharetta, GA): 19.7% Live Alone](household-size-30022.md) — source: <https://www.aptologia.com/us/studies/household-size/30022>
+- [Household Size in ZIP Code 30038 (Lithonia, GA): 27.2% Live Alone](household-size-30038.md) — source: <https://www.aptologia.com/us/studies/household-size/30038>
+- [Household Size in ZIP Code 30039 (Snellville, GA): 18.0% Live Alone](household-size-30039.md) — source: <https://www.aptologia.com/us/studies/household-size/30039>
+- [Household Size in ZIP Code 30040 (Cumming, GA): 16.8% Live Alone](household-size-30040.md) — source: <https://www.aptologia.com/us/studies/household-size/30040>
+- [Household Size in ZIP Code 30041 (Cumming, GA): 15.3% Live Alone](household-size-30041.md) — source: <https://www.aptologia.com/us/studies/household-size/30041>
+- [Household Size in ZIP Code 30043 (Lawrenceville, GA): 22.0% Live Alone](household-size-30043.md) — source: <https://www.aptologia.com/us/studies/household-size/30043>
+- [Household Size in ZIP Code 30044 (Lawrenceville, GA): 19.9% Live Alone](household-size-30044.md) — source: <https://www.aptologia.com/us/studies/household-size/30044>
+- [Household Size in ZIP Code 30046 (Lawrenceville, GA): 24.9% Live Alone](household-size-30046.md) — source: <https://www.aptologia.com/us/studies/household-size/30046>
+- [Household Size in ZIP Code 30047 (Lilburn, GA): 16.8% Live Alone](household-size-30047.md) — source: <https://www.aptologia.com/us/studies/household-size/30047>
+- [Household Size in ZIP Code 30054 (Oxford, GA): 24.6% Live Alone](household-size-30054.md) — source: <https://www.aptologia.com/us/studies/household-size/30054>
+- [Household Size in ZIP Code 30055 (Mansfield, GA): 25.7% Live Alone](household-size-30055.md) — source: <https://www.aptologia.com/us/studies/household-size/30055>
+- [Household Size in ZIP Code 30056 (Newborn, GA): 16.9% Live Alone](household-size-30056.md) — source: <https://www.aptologia.com/us/studies/household-size/30056>
+- [Household Size in ZIP Code 30062 (Marietta, GA): 18.8% Live Alone](household-size-30062.md) — source: <https://www.aptologia.com/us/studies/household-size/30062>
+- [Household Size in ZIP Code 30064 (Marietta, GA): 23.6% Live Alone](household-size-30064.md) — source: <https://www.aptologia.com/us/studies/household-size/30064>
+- [Household Size in ZIP Code 30066 (Marietta, GA): 21.2% Live Alone](household-size-30066.md) — source: <https://www.aptologia.com/us/studies/household-size/30066>
+- [Household Size in ZIP Code 30067 (Marietta, GA): 31.2% Live Alone](household-size-30067.md) — source: <https://www.aptologia.com/us/studies/household-size/30067>
+- [Household Size in ZIP Code 30075 (Roswell, GA): 22.9% Live Alone](household-size-30075.md) — source: <https://www.aptologia.com/us/studies/household-size/30075>
+- [Household Size in ZIP Code 30076 (Roswell, GA): 23.1% Live Alone](household-size-30076.md) — source: <https://www.aptologia.com/us/studies/household-size/30076>
+- [Household Size in ZIP Code 30083 (Stone Mountain, GA): 31.4% Live Alone](household-size-30083.md) — source: <https://www.aptologia.com/us/studies/household-size/30083>
+- [Household Size in ZIP Code 30093 (Norcross, GA): 34.6% Live Alone](household-size-30093.md) — source: <https://www.aptologia.com/us/studies/household-size/30093>
+- [Household Size in ZIP Code 30094 (Conyers, GA): 22.2% Live Alone](household-size-30094.md) — source: <https://www.aptologia.com/us/studies/household-size/30094>
+- [Household Size in ZIP Code 30101 (Acworth, GA): 21.9% Live Alone](household-size-30101.md) — source: <https://www.aptologia.com/us/studies/household-size/30101>
+- [Household Size in ZIP Code 30102 (Acworth, GA): 16.9% Live Alone](household-size-30102.md) — source: <https://www.aptologia.com/us/studies/household-size/30102>
+- [Household Size in ZIP Code 30103 (Adairsville, GA): 22.2% Live Alone](household-size-30103.md) — source: <https://www.aptologia.com/us/studies/household-size/30103>
+- [Household Size in ZIP Code 30104 (Aragon, GA): 15.3% Live Alone](household-size-30104.md) — source: <https://www.aptologia.com/us/studies/household-size/30104>
+- [Household Size in ZIP Code 30114 (Canton, GA): 19.7% Live Alone](household-size-30114.md) — source: <https://www.aptologia.com/us/studies/household-size/30114>
+- [Household Size in ZIP Code 30115 (Canton, GA): 15.1% Live Alone](household-size-30115.md) — source: <https://www.aptologia.com/us/studies/household-size/30115>
+- [Household Size in ZIP Code 30120 (Cartersville, GA): 18.2% Live Alone](household-size-30120.md) — source: <https://www.aptologia.com/us/studies/household-size/30120>
+- [Household Size in ZIP Code 30122 (Lithia Springs, GA): 38.1% Live Alone](household-size-30122.md) — source: <https://www.aptologia.com/us/studies/household-size/30122>
+- [Household Size in ZIP Code 30124 (Cave Spring, GA): 25.5% Live Alone](household-size-30124.md) — source: <https://www.aptologia.com/us/studies/household-size/30124>
+- [Household Size in ZIP Code 30125 (Cedartown, GA): 22.6% Live Alone](household-size-30125.md) — source: <https://www.aptologia.com/us/studies/household-size/30125>
+- [Household Size in ZIP Code 30126 (Mableton, GA): 26.8% Live Alone](household-size-30126.md) — source: <https://www.aptologia.com/us/studies/household-size/30126>
+- [Household Size in ZIP Code 30127 (Powder Springs, GA): 18.7% Live Alone](household-size-30127.md) — source: <https://www.aptologia.com/us/studies/household-size/30127>
+- [Household Size in ZIP Code 30134 (Douglasville, GA): 20.7% Live Alone](household-size-30134.md) — source: <https://www.aptologia.com/us/studies/household-size/30134>
+- [Household Size in ZIP Code 30135 (Douglasville, GA): 18.2% Live Alone](household-size-30135.md) — source: <https://www.aptologia.com/us/studies/household-size/30135>
+- [Household Size in ZIP Code 30165 (Rome, GA): 26.8% Live Alone](household-size-30165.md) — source: <https://www.aptologia.com/us/studies/household-size/30165>
+- [Household Size in ZIP Code 30170 (Roopville, GA): 15.7% Live Alone](household-size-30170.md) — source: <https://www.aptologia.com/us/studies/household-size/30170>
+- [Household Size in ZIP Code 30171 (Rydal, GA): 16.3% Live Alone](household-size-30171.md) — source: <https://www.aptologia.com/us/studies/household-size/30171>
+- [Household Size in ZIP Code 30173 (Silver Creek, GA): 13.8% Live Alone](household-size-30173.md) — source: <https://www.aptologia.com/us/studies/household-size/30173>
+- [Household Size in ZIP Code 30180 (Villa Rica, GA): 20.5% Live Alone](household-size-30180.md) — source: <https://www.aptologia.com/us/studies/household-size/30180>
+- [Household Size in ZIP Code 30188 (Woodstock, GA): 24.2% Live Alone](household-size-30188.md) — source: <https://www.aptologia.com/us/studies/household-size/30188>
+- [Household Size in ZIP Code 30189 (Woodstock, GA): 18.0% Live Alone](household-size-30189.md) — source: <https://www.aptologia.com/us/studies/household-size/30189>
+- [Household Size in ZIP Code 30204 (Barnesville, GA): 31.7% Live Alone](household-size-30204.md) — source: <https://www.aptologia.com/us/studies/household-size/30204>
+- [Household Size in ZIP Code 30205 (Brooks, GA): 16.2% Live Alone](household-size-30205.md) — source: <https://www.aptologia.com/us/studies/household-size/30205>
+- [Household Size in ZIP Code 30213 (Fairburn, GA): 24.8% Live Alone](household-size-30213.md) — source: <https://www.aptologia.com/us/studies/household-size/30213>
+- [Household Size in ZIP Code 30224 (Griffin, GA): 28.5% Live Alone](household-size-30224.md) — source: <https://www.aptologia.com/us/studies/household-size/30224>
+- [Household Size in ZIP Code 30228 (Hampton, GA): 23.5% Live Alone](household-size-30228.md) — source: <https://www.aptologia.com/us/studies/household-size/30228>
+- [Household Size in ZIP Code 30230 (Hogansville, GA): 29.4% Live Alone](household-size-30230.md) — source: <https://www.aptologia.com/us/studies/household-size/30230>
+- [Household Size in ZIP Code 30233 (Jackson, GA): 21.0% Live Alone](household-size-30233.md) — source: <https://www.aptologia.com/us/studies/household-size/30233>
+- [Household Size in ZIP Code 30236 (Jonesboro, GA): 29.7% Live Alone](household-size-30236.md) — source: <https://www.aptologia.com/us/studies/household-size/30236>
+- [Household Size in ZIP Code 30252 (Mcdonough, GA): 17.4% Live Alone](household-size-30252.md) — source: <https://www.aptologia.com/us/studies/household-size/30252>
+- [Household Size in ZIP Code 30253 (Mcdonough, GA): 24.2% Live Alone](household-size-30253.md) — source: <https://www.aptologia.com/us/studies/household-size/30253>
+- [Household Size in ZIP Code 30260 (Morrow, GA): 26.8% Live Alone](household-size-30260.md) — source: <https://www.aptologia.com/us/studies/household-size/30260>
+- [Household Size in ZIP Code 30265 (Newnan, GA): 26.0% Live Alone](household-size-30265.md) — source: <https://www.aptologia.com/us/studies/household-size/30265>
+- [Household Size in ZIP Code 30268 (Palmetto, GA): 20.5% Live Alone](household-size-30268.md) — source: <https://www.aptologia.com/us/studies/household-size/30268>
+- [Household Size in ZIP Code 30292 (Williamson, GA): 17.2% Live Alone](household-size-30292.md) — source: <https://www.aptologia.com/us/studies/household-size/30292>
+- [Household Size in ZIP Code 30293 (Woodbury, GA): 25.2% Live Alone](household-size-30293.md) — source: <https://www.aptologia.com/us/studies/household-size/30293>
+- [Household Size in ZIP Code 30294 (Ellenwood, GA): 30.0% Live Alone](household-size-30294.md) — source: <https://www.aptologia.com/us/studies/household-size/30294>
+- [Household Size in ZIP Code 30295 (Zebulon, GA): 21.4% Live Alone](household-size-30295.md) — source: <https://www.aptologia.com/us/studies/household-size/30295>
+- [Household Size in ZIP Code 30311 (Atlanta, GA): 40.0% Live Alone](household-size-30311.md) — source: <https://www.aptologia.com/us/studies/household-size/30311>
+- [Household Size in ZIP Code 30312 (Atlanta, GA): 52.9% Live Alone](household-size-30312.md) — source: <https://www.aptologia.com/us/studies/household-size/30312>
+- [Household Size in ZIP Code 30313 (Atlanta, GA): 64.3% Live Alone](household-size-30313.md) — source: <https://www.aptologia.com/us/studies/household-size/30313>
+- [Household Size in ZIP Code 30318 (Atlanta, GA): 46.3% Live Alone](household-size-30318.md) — source: <https://www.aptologia.com/us/studies/household-size/30318>
+- [Household Size in ZIP Code 30319 (Atlanta, GA): 39.6% Live Alone](household-size-30319.md) — source: <https://www.aptologia.com/us/studies/household-size/30319>
+- [Household Size in ZIP Code 30331 (Atlanta, GA): 39.3% Live Alone](household-size-30331.md) — source: <https://www.aptologia.com/us/studies/household-size/30331>
+- [Household Size in ZIP Code 30337 (Atlanta, GA): 38.6% Live Alone](household-size-30337.md) — source: <https://www.aptologia.com/us/studies/household-size/30337>
+- [Household Size in ZIP Code 30338 (Atlanta, GA): 34.0% Live Alone](household-size-30338.md) — source: <https://www.aptologia.com/us/studies/household-size/30338>
+- [Household Size in ZIP Code 30339 (Atlanta, GA): 47.7% Live Alone](household-size-30339.md) — source: <https://www.aptologia.com/us/studies/household-size/30339>
+- [Household Size in ZIP Code 30349 (Atlanta, GA): 33.2% Live Alone](household-size-30349.md) — source: <https://www.aptologia.com/us/studies/household-size/30349>
+- [Household Size in ZIP Code 30363 (Atlanta, GA): 52.7% Live Alone](household-size-30363.md) — source: <https://www.aptologia.com/us/studies/household-size/30363>
+- [Household Size in ZIP Code 30401 (Swainsboro, GA): 27.7% Live Alone](household-size-30401.md) — source: <https://www.aptologia.com/us/studies/household-size/30401>
+- [Household Size in ZIP Code 30410 (Ailey, GA): 24.5% Live Alone](household-size-30410.md) — source: <https://www.aptologia.com/us/studies/household-size/30410>
+- [Household Size in ZIP Code 30434 (Louisville, GA): 20.0% Live Alone](household-size-30434.md) — source: <https://www.aptologia.com/us/studies/household-size/30434>
+- [Household Size in ZIP Code 30436 (Lyons, GA): 29.7% Live Alone](household-size-30436.md) — source: <https://www.aptologia.com/us/studies/household-size/30436>
+- [Household Size in ZIP Code 30439 (Metter, GA): 33.8% Live Alone](household-size-30439.md) — source: <https://www.aptologia.com/us/studies/household-size/30439>
+- [Household Size in ZIP Code 30458 (Statesboro, GA): 31.4% Live Alone](household-size-30458.md) — source: <https://www.aptologia.com/us/studies/household-size/30458>
+- [Household Size in ZIP Code 30467 (Sylvania, GA): 32.5% Live Alone](household-size-30467.md) — source: <https://www.aptologia.com/us/studies/household-size/30467>
+- [Household Size in ZIP Code 30471 (Twin City, GA): 39.5% Live Alone](household-size-30471.md) — source: <https://www.aptologia.com/us/studies/household-size/30471>
+- [Household Size in ZIP Code 30473 (Uvalda, GA): 15.9% Live Alone](household-size-30473.md) — source: <https://www.aptologia.com/us/studies/household-size/30473>
+- [Household Size in ZIP Code 30516 (Bowersville, GA): 32.2% Live Alone](household-size-30516.md) — source: <https://www.aptologia.com/us/studies/household-size/30516>
+- [Household Size in ZIP Code 30517 (Braselton, GA): 13.5% Live Alone](household-size-30517.md) — source: <https://www.aptologia.com/us/studies/household-size/30517>
+- [Household Size in ZIP Code 30519 (Buford, GA): 15.0% Live Alone](household-size-30519.md) — source: <https://www.aptologia.com/us/studies/household-size/30519>
+- [Household Size in ZIP Code 30520 (Canon, GA): 26.5% Live Alone](household-size-30520.md) — source: <https://www.aptologia.com/us/studies/household-size/30520>
+- [Household Size in ZIP Code 30534 (Dawsonville, GA): 20.3% Live Alone](household-size-30534.md) — source: <https://www.aptologia.com/us/studies/household-size/30534>
+- [Household Size in ZIP Code 30535 (Demorest, GA): 22.7% Live Alone](household-size-30535.md) — source: <https://www.aptologia.com/us/studies/household-size/30535>
+- [Household Size in ZIP Code 30536 (Ellijay, GA): 21.3% Live Alone](household-size-30536.md) — source: <https://www.aptologia.com/us/studies/household-size/30536>
+- [Household Size in ZIP Code 30549 (Jefferson, GA): 15.6% Live Alone](household-size-30549.md) — source: <https://www.aptologia.com/us/studies/household-size/30549>
+- [Household Size in ZIP Code 30552 (Lakemont, GA): 25.3% Live Alone](household-size-30552.md) — source: <https://www.aptologia.com/us/studies/household-size/30552>
+- [Household Size in ZIP Code 30553 (Lavonia, GA): 26.7% Live Alone](household-size-30553.md) — source: <https://www.aptologia.com/us/studies/household-size/30553>
+- [Household Size in ZIP Code 30566 (Oakwood, GA): 32.0% Live Alone](household-size-30566.md) — source: <https://www.aptologia.com/us/studies/household-size/30566>
+- [Household Size in ZIP Code 30567 (Pendergrass, GA): 11.2% Live Alone](household-size-30567.md) — source: <https://www.aptologia.com/us/studies/household-size/30567>
+- [Household Size in ZIP Code 30568 (Rabun Gap, GA): 29.0% Live Alone](household-size-30568.md) — source: <https://www.aptologia.com/us/studies/household-size/30568>
+- [Household Size in ZIP Code 30606 (Athens, GA): 35.8% Live Alone](household-size-30606.md) — source: <https://www.aptologia.com/us/studies/household-size/30606>
+- [Household Size in ZIP Code 30620 (Bethlehem, GA): 12.5% Live Alone](household-size-30620.md) — source: <https://www.aptologia.com/us/studies/household-size/30620>
+- [Household Size in ZIP Code 30621 (Bishop, GA): 11.5% Live Alone](household-size-30621.md) — source: <https://www.aptologia.com/us/studies/household-size/30621>
+- [Household Size in ZIP Code 30622 (Bogart, GA): 14.5% Live Alone](household-size-30622.md) — source: <https://www.aptologia.com/us/studies/household-size/30622>
+- [Household Size in ZIP Code 30635 (Elberton, GA): 30.2% Live Alone](household-size-30635.md) — source: <https://www.aptologia.com/us/studies/household-size/30635>
+- [Household Size in ZIP Code 30641 (Good Hope, GA): 31.4% Live Alone](household-size-30641.md) — source: <https://www.aptologia.com/us/studies/household-size/30641>
+- [Household Size in ZIP Code 30642 (Greensboro, GA): 25.0% Live Alone](household-size-30642.md) — source: <https://www.aptologia.com/us/studies/household-size/30642>
+- [Household Size in ZIP Code 30668 (Tignall, GA): 23.0% Live Alone](household-size-30668.md) — source: <https://www.aptologia.com/us/studies/household-size/30668>
+- [Household Size in ZIP Code 30669 (Union Point, GA): 17.1% Live Alone](household-size-30669.md) — source: <https://www.aptologia.com/us/studies/household-size/30669>
+- [Household Size in ZIP Code 30673 (Washington, GA): 42.2% Live Alone](household-size-30673.md) — source: <https://www.aptologia.com/us/studies/household-size/30673>
+- [Household Size in ZIP Code 30721 (Dalton, GA): 24.2% Live Alone](household-size-30721.md) — source: <https://www.aptologia.com/us/studies/household-size/30721>
+- [Household Size in ZIP Code 30728 (La Fayette, GA): 30.5% Live Alone](household-size-30728.md) — source: <https://www.aptologia.com/us/studies/household-size/30728>
+- [Household Size in ZIP Code 30730 (Lyerly, GA): 18.7% Live Alone](household-size-30730.md) — source: <https://www.aptologia.com/us/studies/household-size/30730>
+- [Household Size in ZIP Code 30731 (Menlo, GA): 38.2% Live Alone](household-size-30731.md) — source: <https://www.aptologia.com/us/studies/household-size/30731>
+- [Household Size in ZIP Code 30736 (Ringgold, GA): 21.1% Live Alone](household-size-30736.md) — source: <https://www.aptologia.com/us/studies/household-size/30736>
+- [Household Size in ZIP Code 30750 (Lookout Mountain, GA): 20.9% Live Alone](household-size-30750.md) — source: <https://www.aptologia.com/us/studies/household-size/30750>
+- [Household Size in ZIP Code 30752 (Trenton, GA): 27.3% Live Alone](household-size-30752.md) — source: <https://www.aptologia.com/us/studies/household-size/30752>
+- [Household Size in ZIP Code 30753 (Trion, GA): 20.5% Live Alone](household-size-30753.md) — source: <https://www.aptologia.com/us/studies/household-size/30753>
+- [Household Size in ZIP Code 30809 (Evans, GA): 17.9% Live Alone](household-size-30809.md) — source: <https://www.aptologia.com/us/studies/household-size/30809>
+- [Household Size in ZIP Code 30813 (Grovetown, GA): 23.2% Live Alone](household-size-30813.md) — source: <https://www.aptologia.com/us/studies/household-size/30813>
+- [Household Size in ZIP Code 30815 (Hephzibah, GA): 24.6% Live Alone](household-size-30815.md) — source: <https://www.aptologia.com/us/studies/household-size/30815>
+- [Household Size in ZIP Code 30823 (Stapleton, GA): 26.1% Live Alone](household-size-30823.md) — source: <https://www.aptologia.com/us/studies/household-size/30823>
+- [Household Size in ZIP Code 30824 (Thomson, GA): 27.1% Live Alone](household-size-30824.md) — source: <https://www.aptologia.com/us/studies/household-size/30824>
+- [Household Size in ZIP Code 30828 (Warrenton, GA): 34.7% Live Alone](household-size-30828.md) — source: <https://www.aptologia.com/us/studies/household-size/30828>
+- [Household Size in ZIP Code 30906 (Augusta, GA): 31.1% Live Alone](household-size-30906.md) — source: <https://www.aptologia.com/us/studies/household-size/30906>
+- [Household Size in ZIP Code 30907 (Augusta, GA): 31.8% Live Alone](household-size-30907.md) — source: <https://www.aptologia.com/us/studies/household-size/30907>
+- [Household Size in ZIP Code 31008 (Byron, GA): 20.9% Live Alone](household-size-31008.md) — source: <https://www.aptologia.com/us/studies/household-size/31008>
+- [Household Size in ZIP Code 31012 (Chester, GA): 26.0% Live Alone](household-size-31012.md) — source: <https://www.aptologia.com/us/studies/household-size/31012>
+- [Household Size in ZIP Code 31014 (Cochran, GA): 24.1% Live Alone](household-size-31014.md) — source: <https://www.aptologia.com/us/studies/household-size/31014>
+- [Household Size in ZIP Code 31024 (Eatonton, GA): 28.7% Live Alone](household-size-31024.md) — source: <https://www.aptologia.com/us/studies/household-size/31024>
+- [Household Size in ZIP Code 31025 (Elko, GA): 20.4% Live Alone](household-size-31025.md) — source: <https://www.aptologia.com/us/studies/household-size/31025>
+- [Household Size in ZIP Code 31027 (East Dublin, GA): 28.5% Live Alone](household-size-31027.md) — source: <https://www.aptologia.com/us/studies/household-size/31027>
+- [Household Size in ZIP Code 31042 (Irwinton, GA): 49.6% Live Alone](household-size-31042.md) — source: <https://www.aptologia.com/us/studies/household-size/31042>
+- [Household Size in ZIP Code 31044 (Jeffersonville, GA): 47.0% Live Alone](household-size-31044.md) — source: <https://www.aptologia.com/us/studies/household-size/31044>
+- [Household Size in ZIP Code 31046 (Juliette, GA): 21.0% Live Alone](household-size-31046.md) — source: <https://www.aptologia.com/us/studies/household-size/31046>
+- [Household Size in ZIP Code 31061 (Milledgeville, GA): 32.6% Live Alone](household-size-31061.md) — source: <https://www.aptologia.com/us/studies/household-size/31061>
+- [Household Size in ZIP Code 31064 (Monticello, GA): 25.1% Live Alone](household-size-31064.md) — source: <https://www.aptologia.com/us/studies/household-size/31064>
+- [Household Size in ZIP Code 31068 (Oglethorpe, GA): 39.5% Live Alone](household-size-31068.md) — source: <https://www.aptologia.com/us/studies/household-size/31068>
+- [Household Size in ZIP Code 31069 (Perry, GA): 33.3% Live Alone](household-size-31069.md) — source: <https://www.aptologia.com/us/studies/household-size/31069>
+- [Household Size in ZIP Code 31088 (Warner Robins, GA): 25.8% Live Alone](household-size-31088.md) — source: <https://www.aptologia.com/us/studies/household-size/31088>
+- [Household Size in ZIP Code 31093 (Warner Robins, GA): 36.3% Live Alone](household-size-31093.md) — source: <https://www.aptologia.com/us/studies/household-size/31093>
+- [Household Size in ZIP Code 31096 (Wrightsville, GA): 34.5% Live Alone](household-size-31096.md) — source: <https://www.aptologia.com/us/studies/household-size/31096>
+- [Household Size in ZIP Code 31097 (Yatesville, GA): 26.6% Live Alone](household-size-31097.md) — source: <https://www.aptologia.com/us/studies/household-size/31097>
+- [Household Size in ZIP Code 31301 (Allenhurst, GA): 22.2% Live Alone](household-size-31301.md) — source: <https://www.aptologia.com/us/studies/household-size/31301>
+- [Household Size in ZIP Code 31302 (Bloomingdale, GA): 20.3% Live Alone](household-size-31302.md) — source: <https://www.aptologia.com/us/studies/household-size/31302>
+- [Household Size in ZIP Code 31303 (Clyo, GA): 25.7% Live Alone](household-size-31303.md) — source: <https://www.aptologia.com/us/studies/household-size/31303>
