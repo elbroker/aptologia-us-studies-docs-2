@@ -1,0 +1,96 @@
+---
+title: "Household Size in Goodhue County, MN: 31.0% Live Alone"
+description: "In Goodhue County, MN, 31.0% of households are one person living alone. That is 2.3 percentage points above the U.S. share (28.7%). Goodhue County has"
+---
+
+# Household Size in Goodhue County, MN: 31.0% Live Alone
+
+In Goodhue County, MN, 31.0% of households are one person living alone. That is 2.3 percentage points above the U.S. share (28.7%). Goodhue County has the…
+
+## Household Size in Goodhue County, MN
+
+In Goodhue County, MN, 31.0% of households are one person living alone. That is 2.3 percentage points above the U.S. share (28.7%).
+
+Goodhue County has the 31st highest share of 87 Minnesota counties.
+
+## How it compares
+
+Goodhue County 31.0% Minnesota 29.7% United States 28.7%
+
+## The full picture in Goodhue County
+
+The dark line marks the U.S. share.
+
+1 person 31.0% 2 people 36.6% 3 people 13.0% 4 people 11.5% 5 people 5.5% 6 people 1.7% 7 or more 0.7% Group Households Share Minnesota U.S.
+
+1 person 6,115 31.0% 29.7% 28.7%
+
+2 people 7,215 36.6% 35.6% 33.8%
+
+3 people 2,566 13.0% 13.4% 15.3%
+
+4 people 2,259 11.5% 12.3% 12.6%
+
+5 people 1,093 5.5% 5.6% 5.9%
+
+6 people 341 1.7% 2.0% 2.2%
+
+7 or more 138 0.7% 1.4% 1.4%
+
+## Where Goodhue County falls among Minnesota counties
+
+Each bar counts Minnesota counties. The purple bar is where Goodhue County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 87 Minnesota counties with 1,000 or more residents, those with a higher median household income tend to have a lower share of one-person households (correlation -0.68). Goodhue County's median household income is $84,171. Going by that alone, you would expect its share of one-person households to be about 28.5%. It is 31.0%.
+
+↑ Share of one-person households (19.2% to 39.5%) Median household income ($59,441 to $125,946) → Each dot is one of the Minnesota counties. The purple dot is Goodhue County. Two things moving together does not mean one causes the other.
+
+## Goodhue County's statistical twins
+
+We compared Goodhue County with 86 other Minnesota counties across up to 35 measures of housing, income, work and daily life. The closest match is Steele County.
+
+County Residents Share of one-person households
+
+Goodhue County 47,943 31.0%
+
+Steele County 37,439 30.2%
+
+Rice County 67,917 29.0%
+
+Fillmore County 21,414 27.7%
+
+Mower County 40,343 27.0%
+
+Le Sueur County 29,113 24.7%
+
+## What else is unusual about Goodhue County
+
+Measure Goodhue County Against U.S. counties
+
+Income gap between owners and renters 2.78 times higher than about 98%
+
+## Cities and towns in Goodhue County
+
+City or town Residents Share of one-person households
+
+Red Wing 16,758 38.4%
+
+Cannon Falls 4,227 34.5%
+
+Zumbrota 3,914 30.9%
+
+Pine Island 3,580 24.3%
+
+Kenyon 1,824 33.4%
+
+Wanamingo 1,389 36.6%
+
+Goodhue 1,074 22.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/goodhue-county-mn](https://www.aptologia.com/us/studies/household-size/goodhue-county-mn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
