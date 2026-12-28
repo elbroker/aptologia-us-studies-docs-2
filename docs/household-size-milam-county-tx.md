@@ -1,0 +1,96 @@
+---
+title: "Household Size in Milam County, TX: 27.9% Live Alone"
+description: "In Milam County, TX, 27.9% of households are one person living alone. That is about the same as the U.S. share (28.7%). Milam County has the 98th high"
+---
+
+# Household Size in Milam County, TX: 27.9% Live Alone
+
+In Milam County, TX, 27.9% of households are one person living alone. That is about the same as the U.S. share (28.7%). Milam County has the 98th highest…
+
+## Household Size in Milam County, TX
+
+In Milam County, TX, 27.9% of households are one person living alone. That is about the same as the U.S. share (28.7%).
+
+Milam County has the 98th highest share of 241 Texas counties.
+
+## How it compares
+
+Milam County 27.9% Texas 26.2% United States 28.7%
+
+## The full picture in Milam County
+
+The dark line marks the U.S. share.
+
+1 person 27.9% 2 people 32.4% 3 people 15.0% 4 people 15.2% 5 people 6.4% 6 people 2.1% 7 or more 1.0% Group Households Share Texas U.S.
+
+1 person 2,830 27.9% 26.2% 28.7%
+
+2 people 3,287 32.4% 31.4% 33.8%
+
+3 people 1,527 15.0% 16.3% 15.3%
+
+4 people 1,542 15.2% 14.2% 12.6%
+
+5 people 653 6.4% 7.3% 5.9%
+
+6 people 216 2.1% 2.9% 2.2%
+
+7 or more 97 1.0% 1.7% 1.4%
+
+## Where Milam County falls among Texas counties
+
+Each bar counts Texas counties. The purple bar is where Milam County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 245 Texas counties with 1,000 or more residents, those with a higher share of homes with four or more bedrooms tend to have a lower share of one-person households (correlation -0.48). Milam County's share of homes with four or more bedrooms is 15.4%. Going by that alone, you would expect its share of one-person households to be about 27.6%. It is 27.9%, close to what you would expect.
+
+↑ Share of one-person households (15.8% to 41.4%) Share of homes with four or more bedrooms (6.5% to 42.1%) → Each dot is one of the Texas counties. The purple dot is Milam County. Two things moving together does not mean one causes the other.
+
+## Milam County's statistical twins
+
+We compared Milam County with 244 other Texas counties across up to 35 measures of housing, income, work and daily life. The closest match is Hill County.
+
+County Residents Share of one-person households
+
+Milam County 25,567 27.9%
+
+Hill County 37,328 29.6%
+
+Henderson County 84,862 26.2%
+
+Lavaca County 20,552 31.2%
+
+Navarro County 54,711 24.1%
+
+Eastland County 18,011 29.0%
+
+## What else is unusual about Milam County
+
+Measure Milam County Against U.S. counties
+
+Share of commuters traveling an hour or more 18.0% higher than about 95%
+
+## Cities and towns in Milam County
+
+City or town Residents Share of one-person households
+
+Rockdale 5,523 36.2%
+
+Cameron 5,416 25.1%
+
+Thorndale 1,113 33.2%
+
+Milano 487 26.9%
+
+Buckholts 374 26.1%
+
+Gause 312 58.9%
+
+Praesel 265 35.6%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/milam-county-tx](https://www.aptologia.com/us/studies/household-size/milam-county-tx)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

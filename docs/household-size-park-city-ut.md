@@ -1,0 +1,116 @@
+---
+title: "Household Size in Park City, UT: 33.6% Live Alone"
+description: "In Park City, UT, 33.6% of households are one person living alone. That is 4.8 percentage points above the U.S. share (28.7%). Park City has the 7th h"
+---
+
+# Household Size in Park City, UT: 33.6% Live Alone
+
+In Park City, UT, 33.6% of households are one person living alone. That is 4.8 percentage points above the U.S. share (28.7%). Park City has the 7th highes
+
+In Park City, UT, 33.6% of households are one person living alone. That is 4.8 percentage points above the U.S. share (28.7%). Park City has the 7th highest…
+
+## Household Size in Park City, UT
+
+In Park City, UT, 33.6% of households are one person living alone. That is 4.8 percentage points above the U.S. share (28.7%).
+
+Park City has the 7th highest share of 146 Utah cities and towns.
+
+It is the highest of the 8 cities and towns measured in Summit County.
+
+It also stands out on “2 people”: 38.5%, against 33.8% nationwide.
+
+## How it compares
+
+Park City 33.6% Summit County 21.5% Utah 20.4% United States 28.7%
+
+## The full picture in Park City
+
+The dark line marks the U.S. share.
+
+1 person 33.6% 2 people 38.5% 3 people 11.7% 4 people 10.1% 5 people 6.0% 6 people 0.1% 7 or more 0.0% Group Households Share Utah U.S.
+
+1 person 1,207 33.6% 20.4% 28.7%
+
+2 people 1,384 38.5% 31.6% 33.8%
+
+3 people 421 11.7% 15.6% 15.3%
+
+4 people 363 10.1% 14.3% 12.6%
+
+5 people 217 6.0% 9.3% 5.9%
+
+6 people 4 0.1% 5.3% 2.2%
+
+7 or more 0 0.0% 3.5% 1.4%
+
+## Where Park City falls among Utah cities and towns
+
+Each bar counts Utah cities and towns. The purple bar is where Park City falls. The ends group the lowest and highest 1%.
+
+## Park City breaks a Utah pattern
+
+Across 175 Utah cities and towns with 1,000 or more residents, those with a higher share of homes with four or more bedrooms tend to have a lower share of one-person households (correlation -0.69). Park City's share of homes with four or more bedrooms is 36.2%. Going by that alone, you would expect its share of one-person households to be about 21.4%. It is 33.6%, much higher than expected.
+
+↑ Share of one-person households (3.3% to 38.2%) Share of homes with four or more bedrooms (8.9% to 84.7%) → Each dot is one of the Utah cities and towns. The purple dot is Park City. Two things moving together does not mean one causes the other.
+
+## Park City's statistical twins
+
+We compared Park City with 174 other Utah cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Snyderville.
+
+City or town Residents Share of one-person households
+
+Park City 8,362 33.6%
+
+Snyderville 5,948 31.0%
+
+Summit Park 8,537 13.1%
+
+Holladay 31,099 26.8%
+
+Draper 50,278 20.8%
+
+East Basin 4,002 9.2%
+
+## What else is unusual about Park City
+
+Measure Park City Against U.S. cities and towns
+
+Median home value $1,757,800 higher than about 99%
+
+Share of remote workers aged 25 to 44 23.0% lower than about 97%
+
+Share of adults with a bachelor's degree 67.2% higher than about 96%
+
+Share of commuters who leave before 6 a.m. 4.3% lower than about 96%
+
+Share of households earning $200,000 or more 34.8% higher than about 94%
+
+Share of homes in buildings with 10 or more units 24.3% higher than about 94%
+
+## Highest and lowest in Summit County
+
+City or town Share of one-person households
+
+Park City 33.6%
+
+Snyderville 31.0%
+
+Coalville 16.8%
+
+Kamas 16.4%
+
+Silver Summit 16.0%
+
+Francis 14.8%
+
+Summit Park 13.1%
+
+East Basin 9.2%
+
+8 cities and towns in Summit County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/park-city-ut](https://www.aptologia.com/us/studies/household-size/park-city-ut)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
