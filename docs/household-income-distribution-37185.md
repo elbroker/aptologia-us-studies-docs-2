@@ -1,0 +1,80 @@
+---
+title: "Household Income Distribution in ZIP Code 37185 (Waverly, TN)"
+description: "In ZIP Code 37185 (Waverly, TN), 6.0% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…"
+---
+
+# Household Income Distribution in ZIP Code 37185 (Waverly, TN)
+
+In ZIP Code 37185 (Waverly, TN), 6.0% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…
+
+In ZIP Code 37185 (Waverly, TN), 6.0% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “$25,000–$49,999”: 28.1%, against 16.7% nationwide.
+
+ZIP 37185 has the 214th highest share of 503 Tennessee ZIP codes.
+
+## How it compares
+
+ZIP 37185 6.0% Humphreys County 5.1% Tennessee 9.0% United States 13.4%
+
+## The full picture in ZIP 37185
+
+The dark line marks the U.S. share.
+
+Under $25,000 20.9% $25,000–$49,999 28.1% $50,000–$74,999 16.3% $75,000–$99,999 10.7% $100,000–$149,999 14.8% $150,000–$199,999 3.3% $200,000 or more 6.0% Group Households Share Tennessee U.S.
+
+Under $25,000 796 20.9% 16.6% 14.6%
+
+$25,000–$49,999 1,070 28.1% 19.4% 16.7%
+
+$50,000–$74,999 621 16.3% 17.3% 15.5%
+
+$75,000–$99,999 410 10.7% 13.2% 12.6%
+
+$100,000–$149,999 563 14.8% 16.8% 17.5%
+
+$150,000–$199,999 126 3.3% 7.7% 9.6%
+
+$200,000 or more 228 6.0% 9.0% 13.4%
+
+## Where ZIP 37185 falls among Tennessee ZIP codes
+
+Each bar counts Tennessee ZIP codes. The purple bar is where ZIP 37185 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 528 Tennessee ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.84). ZIP 37185's median home value is $181,800. Going by that alone, you would expect its share of households earning $200,000 or more to be about 3.9%. It is 6.0%.
+
+↑ Share of households earning $200,000 or more (0.0% to 38.3%) Median home value ($82,000 to $907,500) → Each dot is one of the Tennessee ZIP codes; 176 of 528 are drawn. The purple dot is ZIP 37185. Two things moving together does not mean one causes the other.
+
+## ZIP 37185's statistical twins
+
+We compared ZIP 37185 with 536 other Tennessee ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 38320.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 37185 9,072 6.0%
+
+ZIP 38320 10,430 2.9%
+
+ZIP 37857 21,657 2.6%
+
+ZIP 37097 2,473 1.0%
+
+ZIP 37334 23,790 5.8%
+
+ZIP 37058 7,623 3.5%
+
+## What else is unusual about ZIP 37185
+
+Measure ZIP 37185 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 24.9% lower than about 96%
+
+Share of commuters traveling an hour or more 20.2% higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/37185](https://www.aptologia.com/us/studies/household-income-distribution/37185)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

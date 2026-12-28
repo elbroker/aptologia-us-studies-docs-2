@@ -1,0 +1,98 @@
+---
+title: "Household Income Distribution in ZIP Code 32707 (Casselberry, FL)"
+description: "In ZIP Code 32707 (Casselberry, FL), 5.7% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…"
+---
+
+# Household Income Distribution in ZIP Code 32707 (Casselberry, FL)
+
+In ZIP Code 32707 (Casselberry, FL), 5.7% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…
+
+In ZIP Code 32707 (Casselberry, FL), 5.7% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “$50,000–$74,999”: 24.0%, against 15.5% nationwide.
+
+ZIP 32707 has the 280th lowest share of 896 Florida ZIP codes.
+
+## How it compares
+
+ZIP 32707 5.7% Seminole County 13.3% Florida 11.0% United States 13.4%
+
+## The full picture in ZIP 32707
+
+The dark line marks the U.S. share.
+
+Under $25,000 13.0% $25,000–$49,999 16.4% $50,000–$74,999 24.0% $75,000–$99,999 15.0% $100,000–$149,999 19.8% $150,000–$199,999 6.0% $200,000 or more 5.7% Group Households Share Florida U.S.
+
+Under $25,000 2,179 13.0% 15.0% 14.6%
+
+$25,000–$49,999 2,745 16.4% 18.4% 16.7%
+
+$50,000–$74,999 4,020 24.0% 16.8% 15.5%
+
+$75,000–$99,999 2,514 15.0% 13.1% 12.6%
+
+$100,000–$149,999 3,321 19.8% 17.2% 17.5%
+
+$150,000–$199,999 1,011 6.0% 8.4% 9.6%
+
+$200,000 or more 952 5.7% 11.0% 13.4%
+
+## Where ZIP 32707 falls among Florida ZIP codes
+
+Each bar counts Florida ZIP codes. The purple bar is where ZIP 32707 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 895 Florida ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.85). ZIP 32707's median home value is $329,500. Going by that alone, you would expect its share of households earning $200,000 or more to be about 9.5%. It is 5.7%.
+
+↑ Share of households earning $200,000 or more (0.5% to 39.0%) Median home value ($99,000 to $1,052,700) → Each dot is one of the Florida ZIP codes; 224 of 895 are drawn. The purple dot is ZIP 32707. Two things moving together does not mean one causes the other.
+
+## ZIP 32707's statistical twins
+
+We compared ZIP 32707 with 914 other Florida ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 33625.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 32707 39,493 5.7%
+
+ZIP 33625 29,967 12.4%
+
+ZIP 33713 31,729 9.5%
+
+ZIP 33511 62,138 12.1%
+
+ZIP 32703 59,269 8.2%
+
+ZIP 32812 34,686 9.9%
+
+## Highest and lowest in Seminole County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 32766 30.8%
+
+ZIP 32732 29.9%
+
+ZIP 32779 27.2%
+
+ZIP 32746 20.1%
+
+ZIP 32765 16.7%
+
+ZIP 32714 7.2%
+
+ZIP 32730 5.9%
+
+ZIP 32707 5.7%
+
+ZIP 32773 5.4%
+
+ZIP 32701 5.2%
+
+14 ZIP codes in Seminole County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/32707](https://www.aptologia.com/us/studies/household-income-distribution/32707)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

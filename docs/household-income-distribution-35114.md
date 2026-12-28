@@ -1,0 +1,112 @@
+---
+title: "Household Income Distribution in ZIP Code 35114 (Maylene, AL)"
+description: "In ZIP Code 35114 (Maylene, AL), 14.8% of households earn $200,000 or more. That is 1.5 percentage points above the U.S. share (13.4%). It also stands"
+---
+
+# Household Income Distribution in ZIP Code 35114 (Maylene, AL)
+
+In ZIP Code 35114 (Maylene, AL), 14.8% of households earn $200,000 or more. That is 1.5 percentage points above the U.S. share (13.4%). It also stands out
+
+In ZIP Code 35114 (Maylene, AL), 14.8% of households earn $200,000 or more. That is 1.5 percentage points above the U.S. share (13.4%). It also stands out on…
+
+In ZIP Code 35114 (Maylene, AL), 14.8% of households earn $200,000 or more. That is 1.5 percentage points above the U.S. share (13.4%).
+
+It also stands out on “$150,000–$199,999”: 17.8%, against 9.6% nationwide.
+
+ZIP 35114 has the 38th highest share of 484 Alabama ZIP codes.
+
+## How it compares
+
+ZIP 35114 14.8% Shelby County 16.3% Alabama 7.8% United States 13.4%
+
+## The full picture in ZIP 35114
+
+The dark line marks the U.S. share.
+
+Under $25,000 13.3% $25,000–$49,999 12.9% $50,000–$74,999 12.6% $75,000–$99,999 11.8% $100,000–$149,999 16.9% $150,000–$199,999 17.8% $200,000 or more 14.8% Group Households Share Alabama U.S.
+
+Under $25,000 348 13.3% 19.7% 14.6%
+
+$25,000–$49,999 337 12.9% 20.3% 16.7%
+
+$50,000–$74,999 329 12.6% 16.7% 15.5%
+
+$75,000–$99,999 309 11.8% 12.7% 12.6%
+
+$100,000–$149,999 443 16.9% 15.5% 17.5%
+
+$150,000–$199,999 466 17.8% 7.4% 9.6%
+
+$200,000 or more 389 14.8% 7.8% 13.4%
+
+## Where ZIP 35114 falls among Alabama ZIP codes
+
+Each bar counts Alabama ZIP codes. The purple bar is where ZIP 35114 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 496 Alabama ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.77). ZIP 35114's median home value is $310,200. Going by that alone, you would expect its share of households earning $200,000 or more to be about 12.2%. It is 14.8%.
+
+↑ Share of households earning $200,000 or more (0.0% to 28.4%) Median home value ($64,700 to $504,600) → Each dot is one of the Alabama ZIP codes; 248 of 496 are drawn. The purple dot is ZIP 35114. Two things moving together does not mean one causes the other.
+
+## ZIP 35114's statistical twins
+
+We compared ZIP 35114 with 511 other Alabama ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 35749.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 35114 7,922 14.8%
+
+ZIP 35749 30,710 14.2%
+
+ZIP 35173 31,603 21.4%
+
+ZIP 35475 20,745 13.4%
+
+ZIP 35748 7,578 21.1%
+
+ZIP 35124 25,238 15.4%
+
+## What else is unusual about ZIP 35114
+
+Measure ZIP 35114 Against U.S. ZIP codes
+
+Share of homes with nine or more rooms 33.0% higher than about 97%
+
+Share of households that rent 7.7% lower than about 95%
+
+Share of homes built since 2010 25.0% higher than about 94%
+
+Share of one-person households 15.3% lower than about 94%
+
+## Highest and lowest in Shelby County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 35242 26.2%
+
+ZIP 35080 19.7%
+
+ZIP 35244 19.5%
+
+ZIP 35043 18.5%
+
+ZIP 35124 15.4%
+
+ZIP 35186 7.2%
+
+ZIP 35040 6.6%
+
+ZIP 35078 5.8%
+
+ZIP 35178 5.5%
+
+ZIP 35115 4.6%
+
+15 ZIP codes in Shelby County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/35114](https://www.aptologia.com/us/studies/household-income-distribution/35114)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
