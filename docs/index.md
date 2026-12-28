@@ -17021,3 +17021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Home Value Distribution in Whitwell, TN: 0.0% Worth $1 Million or More](home-value-distribution-whitwell-tn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/whitwell-tn>
 - [Home Value Distribution in Wichita County, KS: 0.0% Worth $1 Million or More](home-value-distribution-wichita-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wichita-county-ks>
 - [Home Value Distribution in Wichita, KS: 1.1% Worth $1 Million or More](home-value-distribution-wichita-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wichita-ks>
+- [Home Value Distribution in Wickenburg, AZ: 4.4% Worth $1 Million or More](home-value-distribution-wickenburg-az.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wickenburg-az>
+- [Home Value Distribution in Wickerham Manor-Fisher, PA](home-value-distribution-wickerham-manor-fisher-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wickerham-manor-fisher-pa>
+- [Home Value Distribution in Wickliffe, OH: 0.2% Worth $1 Million or More](home-value-distribution-wickliffe-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wickliffe-oh>
+- [Home Value Distribution in Wicomico County, MD: 1.5% Worth $1 Million or More](home-value-distribution-wicomico-county-md.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wicomico-county-md>
+- [Home Value Distribution in Wiggins, MS: 0.0% Worth $1 Million or More](home-value-distribution-wiggins-ms.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wiggins-ms>
+- [Home Value Distribution in Wilbarger County, TX: 0.2% Worth $1 Million or More](home-value-distribution-wilbarger-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilbarger-county-tx>
+- [Home Value Distribution in Wilbraham, MA: 0.0% Worth $1 Million or More](home-value-distribution-wilbraham-ma.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilbraham-ma>
+- [Home Value Distribution in Wilburton, OK: 0.0% Worth $1 Million or More](home-value-distribution-wilburton-ok.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilburton-ok>
+- [Home Value Distribution in Wilcox County, AL: 0.0% Worth $1 Million or More](home-value-distribution-wilcox-county-al.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilcox-county-al>
+- [Home Value Distribution in Wilcox County, GA: 0.0% Worth $1 Million or More](home-value-distribution-wilcox-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilcox-county-ga>
+- [Home Value Distribution in Wild Peach Village, TX](home-value-distribution-wild-peach-village-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wild-peach-village-tx>
+- [Home Value Distribution in Wilder, KY: 0.0% Worth $1 Million or More](home-value-distribution-wilder-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilder-ky>
+- [Home Value Distribution in Wilderness Rim, WA: 0.0% Worth $1 Million or More](home-value-distribution-wilderness-rim-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilderness-rim-wa>
+- [Home Value Distribution in Wildewood, MD: 1.2% Worth $1 Million or More](home-value-distribution-wildewood-md.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wildewood-md>
+- [Home Value Distribution in Wildomar, CA: 3.2% Worth $1 Million or More](home-value-distribution-wildomar-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wildomar-ca>
+- [Home Value Distribution in Wildwood Crest, NJ: 17.6% Worth $1 Million or More](home-value-distribution-wildwood-crest-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wildwood-crest-nj>
+- [Home Value Distribution in Wildwood, FL: 4.6% Worth $1 Million or More](home-value-distribution-wildwood-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wildwood-fl>
+- [Home Value Distribution in Wildwood Lake, TN: 3.2% Worth $1 Million or More](home-value-distribution-wildwood-lake-tn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wildwood-lake-tn>
+- [Home Value Distribution in Wildwood, MO: 4.0% Worth $1 Million or More](home-value-distribution-wildwood-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wildwood-mo>
+- [Home Value Distribution in Wildwood, NJ: 0.9% Worth $1 Million or More](home-value-distribution-wildwood-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wildwood-nj>
+- [Home Value Distribution in Wilkes-Barre, PA: 0.4% Worth $1 Million or More](home-value-distribution-wilkes-barre-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilkes-barre-pa>
+- [Home Value Distribution in Wilkesboro, NC: 0.0% Worth $1 Million or More](home-value-distribution-wilkesboro-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilkesboro-nc>
+- [Home Value Distribution in Wilkinsburg, PA: 0.7% Worth $1 Million or More](home-value-distribution-wilkinsburg-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilkinsburg-pa>
+- [Home Value Distribution in Wilkinson County, GA: 0.0% Worth $1 Million or More](home-value-distribution-wilkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilkinson-county-ga>
+- [Home Value Distribution in Wilkinson County, MS: 0.8% Worth $1 Million or More](home-value-distribution-wilkinson-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilkinson-county-ms>
+- [Home Value Distribution in Wilkshire Hills, OH: 2.6% Worth $1 Million or More](home-value-distribution-wilkshire-hills-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilkshire-hills-oh>
+- [Home Value Distribution in Will County, IL: 1.1% Worth $1 Million or More](home-value-distribution-will-county-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/will-county-il>
+- [Home Value Distribution in Willacy County, TX: 0.3% Worth $1 Million or More](home-value-distribution-willacy-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willacy-county-tx>
+- [Home Value Distribution in Willard, MO: 0.0% Worth $1 Million or More](home-value-distribution-willard-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willard-mo>
+- [Home Value Distribution in Willard, OH: 2.1% Worth $1 Million or More](home-value-distribution-willard-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willard-oh>
+- [Home Value Distribution in Willard, UT: 1.6% Worth $1 Million or More](home-value-distribution-willard-ut.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willard-ut>
+- [Home Value Distribution in Willcox, AZ: 0.0% Worth $1 Million or More](home-value-distribution-willcox-az.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willcox-az>
+- [Home Value Distribution in Williams Bay, WI: 8.1% Worth $1 Million or More](home-value-distribution-williams-bay-wi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williams-bay-wi>
+- [Home Value Distribution in Williams, CA: 0.0% Worth $1 Million or More](home-value-distribution-williams-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williams-ca>
+- [Home Value Distribution in Williams County, ND: 0.5% Worth $1 Million or More](home-value-distribution-williams-county-nd.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williams-county-nd>
+- [Home Value Distribution in Williams County, OH: 0.2% Worth $1 Million or More](home-value-distribution-williams-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williams-county-oh>
+- [Home Value Distribution in Williamsburg, FL: 0.3% Worth $1 Million or More](home-value-distribution-williamsburg-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamsburg-fl>
+- [Home Value Distribution in Williamsburg, IA: 0.0% Worth $1 Million or More](home-value-distribution-williamsburg-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamsburg-ia>
+- [Home Value Distribution in Williamsburg, KY: 0.0% Worth $1 Million or More](home-value-distribution-williamsburg-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamsburg-ky>
+- [Home Value Distribution in Williamsburg, OH: 0.0% Worth $1 Million or More](home-value-distribution-williamsburg-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamsburg-oh>
+- [Home Value Distribution in Williamsburg, VA: 7.7% Worth $1 Million or More](home-value-distribution-williamsburg-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamsburg-va>
+- [Home Value Distribution in Williamson, AZ: 25.0% Worth $1 Million or More](home-value-distribution-williamson-az.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamson-az>
+- [Home Value Distribution in Williamson County, IL](home-value-distribution-williamson-county-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamson-county-il>
+- [Home Value Distribution in Williamson County, TN](home-value-distribution-williamson-county-tn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamson-county-tn>
+- [Home Value Distribution in Williamson County, TX](home-value-distribution-williamson-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamson-county-tx>
+- [Home Value Distribution in Williamson, NY: 0.0% Worth $1 Million or More](home-value-distribution-williamson-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamson-ny>
+- [Home Value Distribution in Williamson, WV: 0.0% Worth $1 Million or More](home-value-distribution-williamson-wv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamson-wv>
+- [Home Value Distribution in Williamsport, IN: 0.0% Worth $1 Million or More](home-value-distribution-williamsport-in.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamsport-in>
+- [Home Value Distribution in Williamsport, PA: 0.0% Worth $1 Million or More](home-value-distribution-williamsport-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamsport-pa>
+- [Home Value Distribution in Williamston, MI: 0.0% Worth $1 Million or More](home-value-distribution-williamston-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamston-mi>
+- [Home Value Distribution in Williamstown, KY: 0.0% Worth $1 Million or More](home-value-distribution-williamstown-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamstown-ky>
+- [Home Value Distribution in Williamstown, MA: 5.8% Worth $1 Million or More](home-value-distribution-williamstown-ma.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamstown-ma>
+- [Home Value Distribution in Williamstown, NJ: 0.1% Worth $1 Million or More](home-value-distribution-williamstown-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamstown-nj>
+- [Home Value Distribution in Williamstown, VT: 0.0% Worth $1 Million or More](home-value-distribution-williamstown-vt.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamstown-vt>
+- [Home Value Distribution in Williamstown, WV: 0.0% Worth $1 Million or More](home-value-distribution-williamstown-wv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamstown-wv>
+- [Home Value Distribution in Williamsville, NY: 0.0% Worth $1 Million or More](home-value-distribution-williamsville-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williamsville-ny>
+- [Home Value Distribution in Williston, FL: 0.0% Worth $1 Million or More](home-value-distribution-williston-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williston-fl>
+- [Home Value Distribution in Williston Highlands, FL](home-value-distribution-williston-highlands-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williston-highlands-fl>
+- [Home Value Distribution in Williston, ND: 0.0% Worth $1 Million or More](home-value-distribution-williston-nd.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williston-nd>
+- [Home Value Distribution in Williston Park, NY: 5.1% Worth $1 Million or More](home-value-distribution-williston-park-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williston-park-ny>
+- [Home Value Distribution in Williston, SC: 0.0% Worth $1 Million or More](home-value-distribution-williston-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/williston-sc>
+- [Home Value Distribution in Willits, CA: 0.0% Worth $1 Million or More](home-value-distribution-willits-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willits-ca>
+- [Home Value Distribution in Willmar, MN: 0.5% Worth $1 Million or More](home-value-distribution-willmar-mn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willmar-mn>
+- [Home Value Distribution in Willoughby Hills, OH: 0.5% Worth $1 Million or More](home-value-distribution-willoughby-hills-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willoughby-hills-oh>
+- [Home Value Distribution in Willoughby, OH: 0.5% Worth $1 Million or More](home-value-distribution-willoughby-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willoughby-oh>
+- [Home Value Distribution in Willow, AK: 0.0% Worth $1 Million or More](home-value-distribution-willow-ak.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willow-ak>
+- [Home Value Distribution in Willow Grove, PA: 3.1% Worth $1 Million or More](home-value-distribution-willow-grove-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willow-grove-pa>
+- [Home Value Distribution in Willow Grove, TX: 1.5% Worth $1 Million or More](home-value-distribution-willow-grove-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willow-grove-tx>
+- [Home Value Distribution in Willow Oak, FL: 0.5% Worth $1 Million or More](home-value-distribution-willow-oak-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willow-oak-fl>
+- [Home Value Distribution in Willow Park, TX: 1.1% Worth $1 Million or More](home-value-distribution-willow-park-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willow-park-tx>
+- [Home Value Distribution in Willow Springs, IL: 2.5% Worth $1 Million or More](home-value-distribution-willow-springs-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willow-springs-il>
+- [Home Value Distribution in Willow Street, PA: 0.0% Worth $1 Million or More](home-value-distribution-willow-street-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willow-street-pa>
+- [Home Value Distribution in Willowbrook, CA: 3.5% Worth $1 Million or More](home-value-distribution-willowbrook-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willowbrook-ca>
+- [Home Value Distribution in Willowbrook, IL: 3.9% Worth $1 Million or More](home-value-distribution-willowbrook-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willowbrook-il>
+- [Home Value Distribution in Willowbrook, IL: 0.0% Worth $1 Million or More](home-value-distribution-willowbrook-il-1781938.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willowbrook-il-1781938>
+- [Home Value Distribution in Willowick, OH: 0.2% Worth $1 Million or More](home-value-distribution-willowick-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willowick-oh>
+- [Home Value Distribution in Willows, CA: 1.3% Worth $1 Million or More](home-value-distribution-willows-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willows-ca>
+- [Home Value Distribution in Wills Point, TX: 0.0% Worth $1 Million or More](home-value-distribution-wills-point-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wills-point-tx>
+- [Home Value Distribution in Wilmer, TX: 4.3% Worth $1 Million or More](home-value-distribution-wilmer-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilmer-tx>
+- [Home Value Distribution in Wilmette, IL: 36.5% Worth $1 Million or More](home-value-distribution-wilmette-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilmette-il>
+- [Home Value Distribution in Wilmington, DE: 1.3% Worth $1 Million or More](home-value-distribution-wilmington-de.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilmington-de>
+- [Home Value Distribution in Wilmington, IL: 0.0% Worth $1 Million or More](home-value-distribution-wilmington-il-1782101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilmington-il-1782101>
+- [Home Value Distribution in Wilmington, MA: 9.4% Worth $1 Million or More](home-value-distribution-wilmington-ma.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilmington-ma>
+- [Home Value Distribution in Wilmington Manor, DE: 0.5% Worth $1 Million or More](home-value-distribution-wilmington-manor-de.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilmington-manor-de>
+- [Home Value Distribution in Wilmington, NC: 7.2% Worth $1 Million or More](home-value-distribution-wilmington-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilmington-nc>
+- [Home Value Distribution in Wilmore, KY: 0.1% Worth $1 Million or More](home-value-distribution-wilmore-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilmore-ky>
+- [Home Value Distribution in Wilson County, TN: 4.1% Worth $1 Million or More](home-value-distribution-wilson-county-tn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilson-county-tn>
+- [Home Value Distribution in Wilson County, TX: 1.6% Worth $1 Million or More](home-value-distribution-wilson-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilson-county-tx>
+- [Home Value Distribution in Wilson, NC: 0.1% Worth $1 Million or More](home-value-distribution-wilson-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilson-nc>
+- [Home Value Distribution in Wilson, NY: 0.0% Worth $1 Million or More](home-value-distribution-wilson-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilson-ny>
+- [Home Value Distribution in Wilson, OK: 0.0% Worth $1 Million or More](home-value-distribution-wilson-ok.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilson-ok>
+- [Home Value Distribution in Wilson, PA: 1.5% Worth $1 Million or More](home-value-distribution-wilson-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilson-pa>
+- [Home Value Distribution in Wilson's Mills, NC: 0.0% Worth $1 Million or More](home-value-distribution-wilsons-mills-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilsons-mills-nc>
+- [Home Value Distribution in Wilsonville, AL: 1.9% Worth $1 Million or More](home-value-distribution-wilsonville-al.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilsonville-al>
+- [Home Value Distribution in Wilsonville, OR: 3.8% Worth $1 Million or More](home-value-distribution-wilsonville-or.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilsonville-or>
+- [Home Value Distribution in Wilton, CA: 41.4% Worth $1 Million or More](home-value-distribution-wilton-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilton-ca>
+- [Home Value Distribution in Wilton Center, CT: 17.9% Worth $1 Million or More](home-value-distribution-wilton-center-ct.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilton-center-ct>
+- [Home Value Distribution in Wilton, IA: 0.0% Worth $1 Million or More](home-value-distribution-wilton-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilton-ia>
+- [Home Value Distribution in Wilton Manors, FL: 11.8% Worth $1 Million or More](home-value-distribution-wilton-manors-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wilton-manors-fl>
+- [Home Value Distribution in Wimauma, FL: 7.2% Worth $1 Million or More](home-value-distribution-wimauma-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wimauma-fl>
+- [Home Value Distribution in Wimberley, TX: 22.5% Worth $1 Million or More](home-value-distribution-wimberley-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wimberley-tx>
+- [Home Value Distribution in Winamac, IN: 0.9% Worth $1 Million or More](home-value-distribution-winamac-in.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winamac-in>
+- [Home Value Distribution in Winchendon, MA: 1.2% Worth $1 Million or More](home-value-distribution-winchendon-ma.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winchendon-ma>
+- [Home Value Distribution in Winchester, CA: 0.0% Worth $1 Million or More](home-value-distribution-winchester-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winchester-ca>
+- [Home Value Distribution in Winchester city, VA: 2.5% Worth $1 Million or More](home-value-distribution-winchester-city-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winchester-city-va>
+- [Home Value Distribution in Winchester, IN: 0.0% Worth $1 Million or More](home-value-distribution-winchester-in.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winchester-in>
+- [Home Value Distribution in Winchester, MA: 69.6% Worth $1 Million or More](home-value-distribution-winchester-ma.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winchester-ma>
+- [Home Value Distribution in Winchester, MO: 0.3% Worth $1 Million or More](home-value-distribution-winchester-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winchester-mo>
+- [Home Value Distribution in Winchester, NV: 3.5% Worth $1 Million or More](home-value-distribution-winchester-nv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winchester-nv>
+- [Home Value Distribution in Winchester, TN: 0.5% Worth $1 Million or More](home-value-distribution-winchester-tn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winchester-tn>
+- [Home Value Distribution in Wind Gap, PA: 0.0% Worth $1 Million or More](home-value-distribution-wind-gap-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wind-gap-pa>
+- [Home Value Distribution in Wind Lake, WI: 1.1% Worth $1 Million or More](home-value-distribution-wind-lake-wi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wind-lake-wi>
+- [Home Value Distribution in Wind Point, WI: 2.3% Worth $1 Million or More](home-value-distribution-wind-point-wi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wind-point-wi>
+- [Home Value Distribution in Windber, PA: 1.2% Worth $1 Million or More](home-value-distribution-windber-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windber-pa>
+- [Home Value Distribution in Windcrest, TX: 2.1% Worth $1 Million or More](home-value-distribution-windcrest-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windcrest-tx>
+- [Home Value Distribution in Windermere, FL: 48.4% Worth $1 Million or More](home-value-distribution-windermere-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windermere-fl>
+- [Home Value Distribution in Windham County, VT: 2.7% Worth $1 Million or More](home-value-distribution-windham-county-vt.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windham-county-vt>
+- [Home Value Distribution in Winding Cypress, FL: 49.0% Worth $1 Million or More](home-value-distribution-winding-cypress-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winding-cypress-fl>
+- [Home Value Distribution in Windom, MN: 0.0% Worth $1 Million or More](home-value-distribution-windom-mn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windom-mn>
+- [Home Value Distribution in Windsor, CA: 15.9% Worth $1 Million or More](home-value-distribution-windsor-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windsor-ca>
+- [Home Value Distribution in Windsor, CO: 5.6% Worth $1 Million or More](home-value-distribution-windsor-co.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windsor-co>
+- [Home Value Distribution in Windsor County, VT: 4.5% Worth $1 Million or More](home-value-distribution-windsor-county-vt.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windsor-county-vt>
+- [Home Value Distribution in Windsor Heights, IA: 0.0% Worth $1 Million or More](home-value-distribution-windsor-heights-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windsor-heights-ia>
+- [Home Value Distribution in Windsor, MO: 0.0% Worth $1 Million or More](home-value-distribution-windsor-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windsor-mo>
+- [Home Value Distribution in Windsor, VA: 1.0% Worth $1 Million or More](home-value-distribution-windsor-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windsor-va>
+- [Home Value Distribution in Windsor, VT: 0.0% Worth $1 Million or More](home-value-distribution-windsor-vt.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windsor-vt>
+- [Home Value Distribution in Windsor, WI: 1.4% Worth $1 Million or More](home-value-distribution-windsor-wi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windsor-wi>
+- [Home Value Distribution in Windy Hills, KY: 2.5% Worth $1 Million or More](home-value-distribution-windy-hills-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/windy-hills-ky>
+- [Home Value Distribution in Winfield, IL: 2.0% Worth $1 Million or More](home-value-distribution-winfield-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winfield-il>
+- [Home Value Distribution in Winfield, IN: 1.4% Worth $1 Million or More](home-value-distribution-winfield-in.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winfield-in>
+- [Home Value Distribution in Winfield, KS: 0.3% Worth $1 Million or More](home-value-distribution-winfield-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winfield-ks>
+- [Home Value Distribution in Winfield, WV: 3.6% Worth $1 Million or More](home-value-distribution-winfield-wv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winfield-wv>
+- [Home Value Distribution in Wingate, NC: 0.8% Worth $1 Million or More](home-value-distribution-wingate-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wingate-nc>
+- [Home Value Distribution in Winkler County, TX: 1.1% Worth $1 Million or More](home-value-distribution-winkler-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winkler-county-tx>
+- [Home Value Distribution in Winlock, WA: 0.0% Worth $1 Million or More](home-value-distribution-winlock-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winlock-wa>
+- [Home Value Distribution in Winnebago County, IL: 0.3% Worth $1 Million or More](home-value-distribution-winnebago-county-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winnebago-county-il>
+- [Home Value Distribution in Winnebago County, WI: 1.3% Worth $1 Million or More](home-value-distribution-winnebago-county-wi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winnebago-county-wi>
+- [Home Value Distribution in Winnebago, IL: 0.4% Worth $1 Million or More](home-value-distribution-winnebago-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winnebago-il>
+- [Home Value Distribution in Winneconne, WI: 2.4% Worth $1 Million or More](home-value-distribution-winneconne-wi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winneconne-wi>
+- [Home Value Distribution in Winnemucca, NV: 2.3% Worth $1 Million or More](home-value-distribution-winnemucca-nv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winnemucca-nv>
+- [Home Value Distribution in Winner, SD: 0.0% Worth $1 Million or More](home-value-distribution-winner-sd.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winner-sd>
+- [Home Value Distribution in Winneshiek County, IA](home-value-distribution-winneshiek-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winneshiek-county-ia>
+- [Home Value Distribution in Winnetka, IL: 70.3% Worth $1 Million or More](home-value-distribution-winnetka-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winnetka-il>
+- [Home Value Distribution in Winnfield, LA: 0.0% Worth $1 Million or More](home-value-distribution-winnfield-la.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winnfield-la>
+- [Home Value Distribution in Winnie, TX: 0.0% Worth $1 Million or More](home-value-distribution-winnie-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winnie-tx>
+- [Home Value Distribution in Winnsboro, LA: 0.0% Worth $1 Million or More](home-value-distribution-winnsboro-la.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winnsboro-la>
+- [Home Value Distribution in Winnsboro, SC: 0.0% Worth $1 Million or More](home-value-distribution-winnsboro-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winnsboro-sc>
+- [Home Value Distribution in Winnsboro, TX: 0.8% Worth $1 Million or More](home-value-distribution-winnsboro-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winnsboro-tx>
+- [Home Value Distribution in Winona County, MN: 2.0% Worth $1 Million or More](home-value-distribution-winona-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winona-county-mn>
+- [Home Value Distribution in Winona Lake, IN: 2.8% Worth $1 Million or More](home-value-distribution-winona-lake-in.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winona-lake-in>
+- [Home Value Distribution in Winona, MS: 0.0% Worth $1 Million or More](home-value-distribution-winona-ms.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winona-ms>
+- [Home Value Distribution in Winooski, VT: 0.0% Worth $1 Million or More](home-value-distribution-winooski-vt.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winooski-vt>
+- [Home Value Distribution in Winslow, AZ: 1.7% Worth $1 Million or More](home-value-distribution-winslow-az.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winslow-az>
+- [Home Value Distribution in Winsted, MN: 0.0% Worth $1 Million or More](home-value-distribution-winsted-mn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winsted-mn>
+- [Home Value Distribution in Winston County, MS: 0.2% Worth $1 Million or More](home-value-distribution-winston-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winston-county-ms>
+- [Home Value Distribution in Winston, OR: 0.0% Worth $1 Million or More](home-value-distribution-winston-or.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winston-or>
+- [Home Value Distribution in Winston-Salem, NC: 2.3% Worth $1 Million or More](home-value-distribution-winston-salem-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winston-salem-nc>
+- [Home Value Distribution in Winter Beach, FL: 2.5% Worth $1 Million or More](home-value-distribution-winter-beach-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winter-beach-fl>
+- [Home Value Distribution in Winter Garden, FL: 4.7% Worth $1 Million or More](home-value-distribution-winter-garden-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winter-garden-fl>
+- [Home Value Distribution in Winter Gardens, CA: 5.2% Worth $1 Million or More](home-value-distribution-winter-gardens-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winter-gardens-ca>
+- [Home Value Distribution in Winter Haven, FL: 1.0% Worth $1 Million or More](home-value-distribution-winter-haven-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winter-haven-fl>
+- [Home Value Distribution in Winter Park, FL: 33.1% Worth $1 Million or More](home-value-distribution-winter-park-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winter-park-fl>
+- [Home Value Distribution in Winter Springs, FL: 1.2% Worth $1 Million or More](home-value-distribution-winter-springs-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winter-springs-fl>
+- [Home Value Distribution in Winters, CA: 6.0% Worth $1 Million or More](home-value-distribution-winters-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winters-ca>
+- [Home Value Distribution in Winters, TX: 0.0% Worth $1 Million or More](home-value-distribution-winters-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winters-tx>
+- [Home Value Distribution in Winterset, IA: 0.0% Worth $1 Million or More](home-value-distribution-winterset-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winterset-ia>
+- [Home Value Distribution in Wintersville, OH: 0.0% Worth $1 Million or More](home-value-distribution-wintersville-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wintersville-oh>
+- [Home Value Distribution in Winterville, GA: 0.0% Worth $1 Million or More](home-value-distribution-winterville-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winterville-ga>
+- [Home Value Distribution in Winterville, NC: 0.0% Worth $1 Million or More](home-value-distribution-winterville-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winterville-nc>
+- [Home Value Distribution in Winthrop, ME: 2.7% Worth $1 Million or More](home-value-distribution-winthrop-me.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winthrop-me>
+- [Home Value Distribution in Winthrop Town, MA: 8.5% Worth $1 Million or More](home-value-distribution-winthrop-town-ma.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winthrop-town-ma>
+- [Home Value Distribution in Winton, CA: 0.8% Worth $1 Million or More](home-value-distribution-winton-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winton-ca>
+- [Home Value Distribution in Wirt County, WV: 0.0% Worth $1 Million or More](home-value-distribution-wirt-county-wv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wirt-county-wv>
+- [Home Value Distribution in Wisconsin Dells, WI: 0.0% Worth $1 Million or More](home-value-distribution-wisconsin-dells-wi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wisconsin-dells-wi>
+- [Home Value Distribution in Wise County, VA: 0.1% Worth $1 Million or More](home-value-distribution-wise-county-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wise-county-va>
+- [Home Value Distribution in Wise, VA: 0.0% Worth $1 Million or More](home-value-distribution-wise-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wise-va>
+- [Home Value Distribution in Withamsville, OH: 0.0% Worth $1 Million or More](home-value-distribution-withamsville-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/withamsville-oh>
+- [Home Value Distribution in Wixom, MI: 0.8% Worth $1 Million or More](home-value-distribution-wixom-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wixom-mi>
+- [Home Value Distribution in Woburn, MA: 8.0% Worth $1 Million or More](home-value-distribution-woburn-ma.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woburn-ma>
+- [Home Value Distribution in Wofford Heights, CA: 0.0% Worth $1 Million or More](home-value-distribution-wofford-heights-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wofford-heights-ca>
+- [Home Value Distribution in Wolf Lake, MI: 1.0% Worth $1 Million or More](home-value-distribution-wolf-lake-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wolf-lake-mi>
+- [Home Value Distribution in Wolf Trap, VA: 76.9% Worth $1 Million or More](home-value-distribution-wolf-trap-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wolf-trap-va>
+- [Home Value Distribution in Wolfdale, PA: 1.3% Worth $1 Million or More](home-value-distribution-wolfdale-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wolfdale-pa>
+- [Home Value Distribution in Wolfe County, KY: 0.4% Worth $1 Million or More](home-value-distribution-wolfe-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wolfe-county-ky>
+- [Home Value Distribution in Wollochet, WA: 33.8% Worth $1 Million or More](home-value-distribution-wollochet-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wollochet-wa>
+- [Home Value Distribution in Wolverine Lake, MI: 6.3% Worth $1 Million or More](home-value-distribution-wolverine-lake-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wolverine-lake-mi>
+- [Home Value Distribution in Womelsdorf, PA: 0.0% Worth $1 Million or More](home-value-distribution-womelsdorf-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/womelsdorf-pa>
+- [Home Value Distribution in Wonder Lake, IL: 0.6% Worth $1 Million or More](home-value-distribution-wonder-lake-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wonder-lake-il>
+- [Home Value Distribution in Wood County, OH: 0.8% Worth $1 Million or More](home-value-distribution-wood-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wood-county-oh>
+- [Home Value Distribution in Wood County, WV: 0.7% Worth $1 Million or More](home-value-distribution-wood-county-wv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wood-county-wv>
+- [Home Value Distribution in Wood Dale, IL: 0.2% Worth $1 Million or More](home-value-distribution-wood-dale-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wood-dale-il>
+- [Home Value Distribution in Wood-Ridge, NJ: 4.1% Worth $1 Million or More](home-value-distribution-wood-ridge-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wood-ridge-nj>
+- [Home Value Distribution in Wood River, IL: 0.0% Worth $1 Million or More](home-value-distribution-wood-river-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wood-river-il>
+- [Home Value Distribution in Wood Village, OR: 0.0% Worth $1 Million or More](home-value-distribution-wood-village-or.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wood-village-or>
+- [Home Value Distribution in Woodacre, CA: 55.3% Worth $1 Million or More](home-value-distribution-woodacre-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodacre-ca>
+- [Home Value Distribution in Woodbourne, PA: 5.7% Worth $1 Million or More](home-value-distribution-woodbourne-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodbourne-pa>
+- [Home Value Distribution in Woodbranch, TX: 0.0% Worth $1 Million or More](home-value-distribution-woodbranch-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodbranch-tx>
+- [Home Value Distribution in Woodbridge, CA: 6.3% Worth $1 Million or More](home-value-distribution-woodbridge-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodbridge-ca>
+- [Home Value Distribution in Woodbridge, NJ: 0.1% Worth $1 Million or More](home-value-distribution-woodbridge-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodbridge-nj>
+- [Home Value Distribution in Woodbridge, VA: 3.0% Worth $1 Million or More](home-value-distribution-woodbridge-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodbridge-va>
+- [Home Value Distribution in Woodburn, OR: 1.1% Worth $1 Million or More](home-value-distribution-woodburn-or.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodburn-or>
+- [Home Value Distribution in Woodburn, VA: 14.3% Worth $1 Million or More](home-value-distribution-woodburn-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodburn-va>
+- [Home Value Distribution in Woodbury County, IA: 0.2% Worth $1 Million or More](home-value-distribution-woodbury-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodbury-county-ia>
+- [Home Value Distribution in Woodbury Heights, NJ: 0.0% Worth $1 Million or More](home-value-distribution-woodbury-heights-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodbury-heights-nj>
+- [Home Value Distribution in Woodbury, NJ: 0.0% Worth $1 Million or More](home-value-distribution-woodbury-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodbury-nj>
+- [Home Value Distribution in Woodbury, NY: 50.3% Worth $1 Million or More](home-value-distribution-woodbury-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodbury-ny>
+- [Home Value Distribution in Woodbury, NY: 4.0% Worth $1 Million or More](home-value-distribution-woodbury-ny-3682750.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodbury-ny-3682750>
+- [Home Value Distribution in Woodbury, TN: 0.0% Worth $1 Million or More](home-value-distribution-woodbury-tn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodbury-tn>
+- [Home Value Distribution in Woodcliff Lake, NJ: 41.1% Worth $1 Million or More](home-value-distribution-woodcliff-lake-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodcliff-lake-nj>
+- [Home Value Distribution in Woodcreek, TX: 1.3% Worth $1 Million or More](home-value-distribution-woodcreek-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodcreek-tx>
+- [Home Value Distribution in Woodcrest, CA: 22.4% Worth $1 Million or More](home-value-distribution-woodcrest-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodcrest-ca>
+- [Home Value Distribution in Woodfield, SC: 0.0% Worth $1 Million or More](home-value-distribution-woodfield-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodfield-sc>
+- [Home Value Distribution in Woodhaven, MI: 0.0% Worth $1 Million or More](home-value-distribution-woodhaven-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodhaven-mi>
+- [Home Value Distribution in Woodinville, WA: 61.9% Worth $1 Million or More](home-value-distribution-woodinville-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodinville-wa>
+- [Home Value Distribution in Woodlake, CA: 2.2% Worth $1 Million or More](home-value-distribution-woodlake-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodlake-ca>
+- [Home Value Distribution in Woodlake, VA: 2.6% Worth $1 Million or More](home-value-distribution-woodlake-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodlake-va>
+- [Home Value Distribution in Woodland Beach, MI: 0.0% Worth $1 Million or More](home-value-distribution-woodland-beach-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodland-beach-mi>
+- [Home Value Distribution in Woodland, CA: 3.2% Worth $1 Million or More](home-value-distribution-woodland-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodland-ca>
+- [Home Value Distribution in Woodland Park, CO: 6.1% Worth $1 Million or More](home-value-distribution-woodland-park-co.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodland-park-co>
+- [Home Value Distribution in Woodland Park, NE: 0.0% Worth $1 Million or More](home-value-distribution-woodland-park-ne.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodland-park-ne>
+- [Home Value Distribution in Woodland Park, NJ: 0.0% Worth $1 Million or More](home-value-distribution-woodland-park-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodland-park-nj>
+- [Home Value Distribution in Woodland, WA: 2.7% Worth $1 Million or More](home-value-distribution-woodland-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodland-wa>
+- [Home Value Distribution in Woodlands, CA: 64.1% Worth $1 Million or More](home-value-distribution-woodlands-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodlands-ca>
+- [Home Value Distribution in Woodlawn Beach, FL: 2.6% Worth $1 Million or More](home-value-distribution-woodlawn-beach-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodlawn-beach-fl>
+- [Home Value Distribution in Woodlawn CDP (Baltimore County), MD](home-value-distribution-woodlawn-cdp-baltimore-county-md.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodlawn-cdp-baltimore-county-md>
+- [Home Value Distribution in Woodlawn CDP (Carroll County), VA](home-value-distribution-woodlawn-cdp-carroll-county-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodlawn-cdp-carroll-county-va>
+- [Home Value Distribution in Woodlawn CDP (Fairfax County), VA](home-value-distribution-woodlawn-cdp-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodlawn-cdp-fairfax-county-va>
+- [Home Value Distribution in Woodlawn CDP (Prince George's County), MD](home-value-distribution-woodlawn-cdp-prince-georges-county-md.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodlawn-cdp-prince-georges-county-md>
+- [Home Value Distribution in Woodlawn, OH: 0.0% Worth $1 Million or More](home-value-distribution-woodlawn-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodlawn-oh>
+- [Home Value Distribution in Woodmere, LA: 0.0% Worth $1 Million or More](home-value-distribution-woodmere-la.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodmere-la>
+- [Home Value Distribution in Woodmere, NY: 46.2% Worth $1 Million or More](home-value-distribution-woodmere-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodmere-ny>
+- [Home Value Distribution in Woodmont, CT: 10.4% Worth $1 Million or More](home-value-distribution-woodmont-ct.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodmont-ct>
+- [Home Value Distribution in Woodmoor, CO: 14.4% Worth $1 Million or More](home-value-distribution-woodmoor-co.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodmoor-co>
+- [Home Value Distribution in Woodmore, MD: 11.1% Worth $1 Million or More](home-value-distribution-woodmore-md.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodmore-md>
+- [Home Value Distribution in Woodridge, IL: 0.2% Worth $1 Million or More](home-value-distribution-woodridge-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodridge-il>
+- [Home Value Distribution in Woods County, OK: 0.0% Worth $1 Million or More](home-value-distribution-woods-county-ok.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woods-county-ok>
+- [Home Value Distribution in Woods Creek, WA: 19.5% Worth $1 Million or More](home-value-distribution-woods-creek-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woods-creek-wa>
+- [Home Value Distribution in Woods Cross, UT: 2.3% Worth $1 Million or More](home-value-distribution-woods-cross-ut.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woods-cross-ut>
+- [Home Value Distribution in Woodsfield, OH: 0.0% Worth $1 Million or More](home-value-distribution-woodsfield-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodsfield-oh>
+- [Home Value Distribution in Woodside, CA: 97.6% Worth $1 Million or More](home-value-distribution-woodside-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodside-ca>
+- [Home Value Distribution in Woodside East, DE: 0.0% Worth $1 Million or More](home-value-distribution-woodside-east-de.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodside-east-de>
+- [Home Value Distribution in Woodside, PA: 1.3% Worth $1 Million or More](home-value-distribution-woodside-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodside-pa>
+- [Home Value Distribution in Woodson County, KS: 0.3% Worth $1 Million or More](home-value-distribution-woodson-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodson-county-ks>
+- [Home Value Distribution in Woodson Terrace, MO: 0.0% Worth $1 Million or More](home-value-distribution-woodson-terrace-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodson-terrace-mo>
+- [Home Value Distribution in Woodstock, GA: 1.9% Worth $1 Million or More](home-value-distribution-woodstock-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodstock-ga>
+- [Home Value Distribution in Woodstock, IL: 0.5% Worth $1 Million or More](home-value-distribution-woodstock-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodstock-il>
+- [Home Value Distribution in Woodstock, NY: 13.4% Worth $1 Million or More](home-value-distribution-woodstock-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodstock-ny>
+- [Home Value Distribution in Woodstock, VA: 2.7% Worth $1 Million or More](home-value-distribution-woodstock-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodstock-va>
+- [Home Value Distribution in Woodstown, NJ: 0.0% Worth $1 Million or More](home-value-distribution-woodstown-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodstown-nj>
+- [Home Value Distribution in Woodville, FL: 3.6% Worth $1 Million or More](home-value-distribution-woodville-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodville-fl>
+- [Home Value Distribution in Woodville, OH: 0.0% Worth $1 Million or More](home-value-distribution-woodville-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodville-oh>
+- [Home Value Distribution in Woodville, TX: 3.5% Worth $1 Million or More](home-value-distribution-woodville-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodville-tx>
+- [Home Value Distribution in Woodway, TX: 3.0% Worth $1 Million or More](home-value-distribution-woodway-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodway-tx>
+- [Home Value Distribution in Woodworth, LA: 0.0% Worth $1 Million or More](home-value-distribution-woodworth-la.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodworth-la>
+- [Home Value Distribution in Woonsocket, RI: 0.2% Worth $1 Million or More](home-value-distribution-woonsocket-ri.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woonsocket-ri>
+- [Home Value Distribution in Wooster, OH: 2.4% Worth $1 Million or More](home-value-distribution-wooster-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wooster-oh>
+- [Home Value Distribution in Worcester, MA: 1.1% Worth $1 Million or More](home-value-distribution-worcester-ma.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/worcester-ma>
+- [Home Value Distribution in Worland, WY: 0.0% Worth $1 Million or More](home-value-distribution-worland-wy.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/worland-wy>
+- [Home Value Distribution in World Golf Village, FL](home-value-distribution-world-golf-village-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/world-golf-village-fl>
+- [Home Value Distribution in Wormleysburg, PA: 0.0% Worth $1 Million or More](home-value-distribution-wormleysburg-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wormleysburg-pa>
+- [Home Value Distribution in Worth County, GA: 0.2% Worth $1 Million or More](home-value-distribution-worth-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/worth-county-ga>
+- [Home Value Distribution in Worth County, IA: 0.2% Worth $1 Million or More](home-value-distribution-worth-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/worth-county-ia>
+- [Home Value Distribution in Worth County, MO: 0.7% Worth $1 Million or More](home-value-distribution-worth-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/worth-county-mo>
+- [Home Value Distribution in Worth, IL: 0.0% Worth $1 Million or More](home-value-distribution-worth-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/worth-il>
+- [Home Value Distribution in Worthington, IN: 0.0% Worth $1 Million or More](home-value-distribution-worthington-in.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/worthington-in>
+- [Home Value Distribution in Worthington, KY: 0.0% Worth $1 Million or More](home-value-distribution-worthington-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/worthington-ky>
+- [Home Value Distribution in Worthington, MN: 0.0% Worth $1 Million or More](home-value-distribution-worthington-mn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/worthington-mn>
+- [Home Value Distribution in Worthington, OH: 1.3% Worth $1 Million or More](home-value-distribution-worthington-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/worthington-oh>
+- [Home Value Distribution in Wrangell, AK: 0.0% Worth $1 Million or More](home-value-distribution-wrangell-ak.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wrangell-ak>
+- [Home Value Distribution in Wray, CO: 0.0% Worth $1 Million or More](home-value-distribution-wray-co.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wray-co>
+- [Home Value Distribution in Wright City, MO: 0.0% Worth $1 Million or More](home-value-distribution-wright-city-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wright-city-mo>
+- [Home Value Distribution in Wright County, IA: 0.4% Worth $1 Million or More](home-value-distribution-wright-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wright-county-ia>
+- [Home Value Distribution in Wright, FL: 2.5% Worth $1 Million or More](home-value-distribution-wright-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wright-fl>
+- [Home Value Distribution in Wright, WY: 0.0% Worth $1 Million or More](home-value-distribution-wright-wy.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wright-wy>
+- [Home Value Distribution in Wrightstown, WI: 0.0% Worth $1 Million or More](home-value-distribution-wrightstown-wi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wrightstown-wi>
+- [Home Value Distribution in Wrightsville Beach, NC](home-value-distribution-wrightsville-beach-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wrightsville-beach-nc>
+- [Home Value Distribution in Wrightsville, GA: 1.4% Worth $1 Million or More](home-value-distribution-wrightsville-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wrightsville-ga>
+- [Home Value Distribution in Wrightsville, PA: 0.0% Worth $1 Million or More](home-value-distribution-wrightsville-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wrightsville-pa>
+- [Home Value Distribution in Wrightwood, CA: 0.9% Worth $1 Million or More](home-value-distribution-wrightwood-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wrightwood-ca>
+- [Home Value Distribution in Wyandot County, OH: 0.3% Worth $1 Million or More](home-value-distribution-wyandot-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyandot-county-oh>
+- [Home Value Distribution in Wyandotte County, KS: 0.9% Worth $1 Million or More](home-value-distribution-wyandotte-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyandotte-county-ks>
+- [Home Value Distribution in Wyandotte, MI: 0.3% Worth $1 Million or More](home-value-distribution-wyandotte-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyandotte-mi>
+- [Home Value Distribution in Wyboo, SC: 0.0% Worth $1 Million or More](home-value-distribution-wyboo-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyboo-sc>
+- [Home Value Distribution in Wylie, TX: 1.5% Worth $1 Million or More](home-value-distribution-wylie-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wylie-tx>
+- [Home Value Distribution in Wynantskill, NY: 0.0% Worth $1 Million or More](home-value-distribution-wynantskill-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wynantskill-ny>
+- [Home Value Distribution in Wyncote, PA: 0.8% Worth $1 Million or More](home-value-distribution-wyncote-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyncote-pa>
+- [Home Value Distribution in Wyndham, VA: 9.8% Worth $1 Million or More](home-value-distribution-wyndham-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyndham-va>
+- [Home Value Distribution in Wyndmoor, PA: 8.2% Worth $1 Million or More](home-value-distribution-wyndmoor-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyndmoor-pa>
+- [Home Value Distribution in Wynnewood, PA: 26.9% Worth $1 Million or More](home-value-distribution-wynnewood-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wynnewood-pa>
+- [Home Value Distribution in Wyoming County, PA: 1.9% Worth $1 Million or More](home-value-distribution-wyoming-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyoming-county-pa>
+- [Home Value Distribution in Wyoming County, WV: 0.2% Worth $1 Million or More](home-value-distribution-wyoming-county-wv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyoming-county-wv>
+- [Home Value Distribution in Wyoming, DE: 0.0% Worth $1 Million or More](home-value-distribution-wyoming-de.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyoming-de>
+- [Home Value Distribution in Wyoming, IL: 0.7% Worth $1 Million or More](home-value-distribution-wyoming-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyoming-il>
+- [Home Value Distribution in Wyoming, MI: 0.2% Worth $1 Million or More](home-value-distribution-wyoming-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyoming-mi>
+- [Home Value Distribution in Wyoming, MN: 0.3% Worth $1 Million or More](home-value-distribution-wyoming-mn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyoming-mn>
+- [Home Value Distribution in Wyoming, OH: 3.8% Worth $1 Million or More](home-value-distribution-wyoming-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyoming-oh>
+- [Home Value Distribution in Wyoming, PA: 1.1% Worth $1 Million or More](home-value-distribution-wyoming-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyoming-pa>
+- [Home Value Distribution in Wyomissing, PA: 0.3% Worth $1 Million or More](home-value-distribution-wyomissing-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyomissing-pa>
+- [Home Value Distribution in Wythe County, VA: 1.8% Worth $1 Million or More](home-value-distribution-wythe-county-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wythe-county-va>
+- [Home Value Distribution in Wytheville, VA: 5.5% Worth $1 Million or More](home-value-distribution-wytheville-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wytheville-va>
+- [Home Value Distribution in Xenia, OH: 1.0% Worth $1 Million or More](home-value-distribution-xenia-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/xenia-oh>
+- [Home Value Distribution in Yacolt, WA: 4.3% Worth $1 Million or More](home-value-distribution-yacolt-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yacolt-wa>
+- [Home Value Distribution in Yadkin County, NC: 0.9% Worth $1 Million or More](home-value-distribution-yadkin-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yadkin-county-nc>
+- [Home Value Distribution in Yadkinville, NC: 0.7% Worth $1 Million or More](home-value-distribution-yadkinville-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yadkinville-nc>
+- [Home Value Distribution in Yalaha, FL: 9.3% Worth $1 Million or More](home-value-distribution-yalaha-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yalaha-fl>
+- [Home Value Distribution in Yale, MI: 0.0% Worth $1 Million or More](home-value-distribution-yale-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yale-mi>
+- [Home Value Distribution in Yalobusha County, MS: 0.5% Worth $1 Million or More](home-value-distribution-yalobusha-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yalobusha-county-ms>
+- [Home Value Distribution in Yankton County, SD: 1.4% Worth $1 Million or More](home-value-distribution-yankton-county-sd.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yankton-county-sd>
+- [Home Value Distribution in Yankton, SD: 0.3% Worth $1 Million or More](home-value-distribution-yankton-sd.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yankton-sd>
+- [Home Value Distribution in Yaphank, NY: 1.3% Worth $1 Million or More](home-value-distribution-yaphank-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yaphank-ny>
+- [Home Value Distribution in Yardley, PA: 1.8% Worth $1 Million or More](home-value-distribution-yardley-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yardley-pa>
+- [Home Value Distribution in Yardville, NJ: 1.6% Worth $1 Million or More](home-value-distribution-yardville-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yardville-nj>
+- [Home Value Distribution in Yarmouth, ME: 8.9% Worth $1 Million or More](home-value-distribution-yarmouth-me.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yarmouth-me>
+- [Home Value Distribution in Yarmouth Port, MA: 7.3% Worth $1 Million or More](home-value-distribution-yarmouth-port-ma.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yarmouth-port-ma>
+- [Home Value Distribution in Yates County, NY: 4.3% Worth $1 Million or More](home-value-distribution-yates-county-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yates-county-ny>
+- [Home Value Distribution in Yavapai County, AZ: 6.1% Worth $1 Million or More](home-value-distribution-yavapai-county-az.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yavapai-county-az>
+- [Home Value Distribution in Yazoo City, MS: 0.0% Worth $1 Million or More](home-value-distribution-yazoo-city-ms.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yazoo-city-ms>
+- [Home Value Distribution in Yazoo County, MS: 0.6% Worth $1 Million or More](home-value-distribution-yazoo-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yazoo-county-ms>
+- [Home Value Distribution in Yeadon, PA: 0.7% Worth $1 Million or More](home-value-distribution-yeadon-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yeadon-pa>
+- [Home Value Distribution in Yellow Medicine County, MN](home-value-distribution-yellow-medicine-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yellow-medicine-county-mn>
+- [Home Value Distribution in Yellow Springs, OH: 0.0% Worth $1 Million or More](home-value-distribution-yellow-springs-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yellow-springs-oh>
+- [Home Value Distribution in Yelm, WA: 2.0% Worth $1 Million or More](home-value-distribution-yelm-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yelm-wa>
+- [Home Value Distribution in Yerington, NV: 0.0% Worth $1 Million or More](home-value-distribution-yerington-nv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yerington-nv>
+- [Home Value Distribution in Yolo County, CA: 14.0% Worth $1 Million or More](home-value-distribution-yolo-county-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yolo-county-ca>
+- [Home Value Distribution in Yonkers, NY: 5.4% Worth $1 Million or More](home-value-distribution-yonkers-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yonkers-ny>
+- [Home Value Distribution in Yorba Linda, CA: 64.1% Worth $1 Million or More](home-value-distribution-yorba-linda-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yorba-linda-ca>
+- [Home Value Distribution in York, AL: 0.0% Worth $1 Million or More](home-value-distribution-york-al.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/york-al>
+- [Home Value Distribution in York County, ME: 4.8% Worth $1 Million or More](home-value-distribution-york-county-me.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/york-county-me>
+- [Home Value Distribution in York County, NE: 1.1% Worth $1 Million or More](home-value-distribution-york-county-ne.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/york-county-ne>
+- [Home Value Distribution in York County, PA: 0.8% Worth $1 Million or More](home-value-distribution-york-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/york-county-pa>
+- [Home Value Distribution in York County, SC: 2.7% Worth $1 Million or More](home-value-distribution-york-county-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/york-county-sc>
+- [Home Value Distribution in York Harbor, ME: 19.7% Worth $1 Million or More](home-value-distribution-york-harbor-me.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/york-harbor-me>
+- [Home Value Distribution in York, NE: 1.3% Worth $1 Million or More](home-value-distribution-york-ne.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/york-ne>
+- [Home Value Distribution in York, SC: 1.5% Worth $1 Million or More](home-value-distribution-york-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/york-sc>
+- [Home Value Distribution in Yorketown, NJ: 3.5% Worth $1 Million or More](home-value-distribution-yorketown-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yorketown-nj>
+- [Home Value Distribution in Yorktown Heights, NY: 0.0% Worth $1 Million or More](home-value-distribution-yorktown-heights-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yorktown-heights-ny>
+- [Home Value Distribution in Yorktown, IN: 0.3% Worth $1 Million or More](home-value-distribution-yorktown-in.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yorktown-in>
+- [Home Value Distribution in Yorktown, TX: 0.0% Worth $1 Million or More](home-value-distribution-yorktown-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yorktown-tx>
+- [Home Value Distribution in Yorkville, IL: 0.0% Worth $1 Million or More](home-value-distribution-yorkville-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yorkville-il>
+- [Home Value Distribution in Yorkville, NY: 0.0% Worth $1 Million or More](home-value-distribution-yorkville-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yorkville-ny>
+- [Home Value Distribution in Yorkville, WI: 5.8% Worth $1 Million or More](home-value-distribution-yorkville-wi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yorkville-wi>
+- [Home Value Distribution in Yosemite Lakes, CA: 1.6% Worth $1 Million or More](home-value-distribution-yosemite-lakes-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yosemite-lakes-ca>
+- [Home Value Distribution in Young County, TX: 1.4% Worth $1 Million or More](home-value-distribution-young-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/young-county-tx>
+- [Home Value Distribution in Youngstown, NY: 1.0% Worth $1 Million or More](home-value-distribution-youngstown-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/youngstown-ny>
+- [Home Value Distribution in Youngstown, OH: 0.1% Worth $1 Million or More](home-value-distribution-youngstown-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/youngstown-oh>
+- [Home Value Distribution in Youngsville, LA: 0.2% Worth $1 Million or More](home-value-distribution-youngsville-la.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/youngsville-la>
+- [Home Value Distribution in Youngsville, NC: 0.0% Worth $1 Million or More](home-value-distribution-youngsville-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/youngsville-nc>
+- [Home Value Distribution in Youngsville, PA: 0.0% Worth $1 Million or More](home-value-distribution-youngsville-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/youngsville-pa>
+- [Home Value Distribution in Youngtown, AZ: 0.0% Worth $1 Million or More](home-value-distribution-youngtown-az.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/youngtown-az>
+- [Home Value Distribution in Youngwood, PA: 0.0% Worth $1 Million or More](home-value-distribution-youngwood-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/youngwood-pa>
+- [Home Value Distribution in Yountville, CA: 33.6% Worth $1 Million or More](home-value-distribution-yountville-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yountville-ca>
+- [Home Value Distribution in Yreka, CA: 1.2% Worth $1 Million or More](home-value-distribution-yreka-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yreka-ca>
+- [Home Value Distribution in Yuba City, CA: 2.1% Worth $1 Million or More](home-value-distribution-yuba-city-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yuba-city-ca>
+- [Home Value Distribution in Yucaipa, CA: 5.1% Worth $1 Million or More](home-value-distribution-yucaipa-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yucaipa-ca>
+- [Home Value Distribution in Yucca Valley, CA: 1.9% Worth $1 Million or More](home-value-distribution-yucca-valley-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yucca-valley-ca>
+- [Home Value Distribution in Yukon-Koyukuk Census Area, AK](home-value-distribution-yukon-koyukuk-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yukon-koyukuk-census-area-ak>
+- [Home Value Distribution in Yukon, OK: 0.3% Worth $1 Million or More](home-value-distribution-yukon-ok.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yukon-ok>
+- [Home Value Distribution in Yulee, FL: 0.7% Worth $1 Million or More](home-value-distribution-yulee-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yulee-fl>
+- [Home Value Distribution in Yuma, CO: 4.3% Worth $1 Million or More](home-value-distribution-yuma-co.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yuma-co>
+- [Home Value Distribution in Yuma County, CO: 1.7% Worth $1 Million or More](home-value-distribution-yuma-county-co.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/yuma-county-co>
+- [Home Value Distribution in Zachary, LA: 0.2% Worth $1 Million or More](home-value-distribution-zachary-la.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zachary-la>
+- [Home Value Distribution in Zanesville, OH: 0.2% Worth $1 Million or More](home-value-distribution-zanesville-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zanesville-oh>
+- [Home Value Distribution in Zapata County, TX: 2.3% Worth $1 Million or More](home-value-distribution-zapata-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zapata-county-tx>
+- [Home Value Distribution in Zapata, TX: 2.9% Worth $1 Million or More](home-value-distribution-zapata-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zapata-tx>
+- [Home Value Distribution in Zavala County, TX: 0.3% Worth $1 Million or More](home-value-distribution-zavala-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zavala-county-tx>
+- [Home Value Distribution in Zebulon, NC: 0.0% Worth $1 Million or More](home-value-distribution-zebulon-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zebulon-nc>
+- [Home Value Distribution in Zeeland, MI: 0.0% Worth $1 Million or More](home-value-distribution-zeeland-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zeeland-mi>
+- [Home Value Distribution in Zelienople, PA: 0.0% Worth $1 Million or More](home-value-distribution-zelienople-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zelienople-pa>
+- [Home Value Distribution in Zellwood, FL: 0.0% Worth $1 Million or More](home-value-distribution-zellwood-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zellwood-fl>
+- [Home Value Distribution in Zephyrhills North, FL](home-value-distribution-zephyrhills-north-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zephyrhills-north-fl>
+- [Home Value Distribution in Zephyrhills South, FL](home-value-distribution-zephyrhills-south-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zephyrhills-south-fl>
+- [Home Value Distribution in Zephyrhills West, FL: 0.4% Worth $1 Million or More](home-value-distribution-zephyrhills-west-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zephyrhills-west-fl>
+- [Home Value Distribution in Zillah, WA: 0.0% Worth $1 Million or More](home-value-distribution-zillah-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zillah-wa>
+- [Home Value Distribution in Zilwaukee, MI: 0.0% Worth $1 Million or More](home-value-distribution-zilwaukee-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zilwaukee-mi>
+- [Home Value Distribution in Zion, IL: 0.1% Worth $1 Million or More](home-value-distribution-zion-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zion-il>
+- [Home Value Distribution in Zion, PA: 1.7% Worth $1 Million or More](home-value-distribution-zion-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zion-pa>
+- [Home Value Distribution in Zuni Pueblo, NM: 0.0% Worth $1 Million or More](home-value-distribution-zuni-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/zuni-pueblo-nm>
+- [Homeowner Cost Burden in ZIP Code 01001 (Agawam, MA): 26.8% Spend 30% or More](homeowner-cost-burden-01001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01001>
+- [Homeowner Cost Burden in ZIP Code 01002 (Amherst, MA): 22.6% Spend 30% or More](homeowner-cost-burden-01002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01002>
+- [Homeowner Cost Burden in ZIP Code 01005 (Barre, MA): 23.5% Spend 30% or More](homeowner-cost-burden-01005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01005>
+- [Homeowner Cost Burden in ZIP Code 01007 (Belchertown, MA)](homeowner-cost-burden-01007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01007>
+- [Homeowner Cost Burden in ZIP Code 01008 (Blandford, MA)](homeowner-cost-burden-01008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01008>
+- [Homeowner Cost Burden in ZIP Code 01010 (Brimfield, MA)](homeowner-cost-burden-01010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01010>
+- [Homeowner Cost Burden in ZIP Code 01013 (Chicopee, MA)](homeowner-cost-burden-01013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01013>
+- [Homeowner Cost Burden in ZIP Code 01020 (Chicopee, MA)](homeowner-cost-burden-01020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01020>
+- [Homeowner Cost Burden in ZIP Code 01022 (Chicopee, MA)](homeowner-cost-burden-01022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01022>
+- [Homeowner Cost Burden in ZIP Code 01027 (Easthampton, MA)](homeowner-cost-burden-01027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01027>
+- [Homeowner Cost Burden in ZIP Code 01028 (East Longmeadow, MA)](homeowner-cost-burden-01028.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01028>
+- [Homeowner Cost Burden in ZIP Code 01030 (Feeding Hills, MA)](homeowner-cost-burden-01030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01030>
+- [Homeowner Cost Burden in ZIP Code 01033 (Granby, MA): 17.7% Spend 30% or More](homeowner-cost-burden-01033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01033>
+- [Homeowner Cost Burden in ZIP Code 01034 (Granville, MA)](homeowner-cost-burden-01034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01034>
+- [Homeowner Cost Burden in ZIP Code 01035 (Hadley, MA): 14.9% Spend 30% or More](homeowner-cost-burden-01035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01035>
+- [Homeowner Cost Burden in ZIP Code 01036 (Hampden, MA): 23.9% Spend 30% or More](homeowner-cost-burden-01036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01036>
+- [Homeowner Cost Burden in ZIP Code 01038 (Hatfield, MA)](homeowner-cost-burden-01038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01038>
+- [Homeowner Cost Burden in ZIP Code 01039 (Haydenville, MA)](homeowner-cost-burden-01039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01039>
+- [Homeowner Cost Burden in ZIP Code 01040 (Holyoke, MA): 24.6% Spend 30% or More](homeowner-cost-burden-01040.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01040>
+- [Homeowner Cost Burden in ZIP Code 01050 (Huntington, MA)](homeowner-cost-burden-01050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01050>
+- [Homeowner Cost Burden in ZIP Code 01053 (Leeds, MA): 35.7% Spend 30% or More](homeowner-cost-burden-01053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01053>
+- [Homeowner Cost Burden in ZIP Code 01054 (Leverett, MA)](homeowner-cost-burden-01054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01054>
+- [Homeowner Cost Burden in ZIP Code 01056 (Ludlow, MA): 22.0% Spend 30% or More](homeowner-cost-burden-01056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01056>
+- [Homeowner Cost Burden in ZIP Code 01057 (Monson, MA): 23.6% Spend 30% or More](homeowner-cost-burden-01057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01057>
+- [Homeowner Cost Burden in ZIP Code 01060 (Northampton, MA)](homeowner-cost-burden-01060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01060>
+- [Homeowner Cost Burden in ZIP Code 01062 (Florence, MA)](homeowner-cost-burden-01062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01062>
+- [Homeowner Cost Burden in ZIP Code 01068 (Oakham, MA): 19.7% Spend 30% or More](homeowner-cost-burden-01068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01068>
+- [Homeowner Cost Burden in ZIP Code 01069 (Palmer, MA): 27.4% Spend 30% or More](homeowner-cost-burden-01069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01069>
+- [Homeowner Cost Burden in ZIP Code 01072 (Shutesbury, MA)](homeowner-cost-burden-01072.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01072>
+- [Homeowner Cost Burden in ZIP Code 01073 (Southampton, MA)](homeowner-cost-burden-01073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01073>
+- [Homeowner Cost Burden in ZIP Code 01075 (South Hadley, MA)](homeowner-cost-burden-01075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01075>
+- [Homeowner Cost Burden in ZIP Code 01077 (Southwick, MA)](homeowner-cost-burden-01077.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01077>
+- [Homeowner Cost Burden in ZIP Code 01080 (Three Rivers, MA)](homeowner-cost-burden-01080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01080>
+- [Homeowner Cost Burden in ZIP Code 01081 (Wales, MA): 24.5% Spend 30% or More](homeowner-cost-burden-01081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01081>
+- [Homeowner Cost Burden in ZIP Code 01082 (Ware, MA): 25.0% Spend 30% or More](homeowner-cost-burden-01082.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01082>
+- [Homeowner Cost Burden in ZIP Code 01083 (Warren, MA): 32.4% Spend 30% or More](homeowner-cost-burden-01083.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01083>
+- [Homeowner Cost Burden in ZIP Code 01085 (Westfield, MA)](homeowner-cost-burden-01085.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01085>
+- [Homeowner Cost Burden in ZIP Code 01089 (West Springfield, MA)](homeowner-cost-burden-01089.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01089>
+- [Homeowner Cost Burden in ZIP Code 01095 (Wilbraham, MA)](homeowner-cost-burden-01095.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01095>
+- [Homeowner Cost Burden in ZIP Code 01096 (Williamsburg, MA)](homeowner-cost-burden-01096.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01096>
+- [Homeowner Cost Burden in ZIP Code 01104 (Springfield, MA)](homeowner-cost-burden-01104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01104>
+- [Homeowner Cost Burden in ZIP Code 01105 (Springfield, MA)](homeowner-cost-burden-01105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01105>
+- [Homeowner Cost Burden in ZIP Code 01106 (Longmeadow, MA)](homeowner-cost-burden-01106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01106>
+- [Homeowner Cost Burden in ZIP Code 01107 (Springfield, MA)](homeowner-cost-burden-01107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01107>
+- [Homeowner Cost Burden in ZIP Code 01108 (Springfield, MA)](homeowner-cost-burden-01108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01108>
+- [Homeowner Cost Burden in ZIP Code 01118 (Springfield, MA)](homeowner-cost-burden-01118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01118>
+- [Homeowner Cost Burden in ZIP Code 01119 (Springfield, MA)](homeowner-cost-burden-01119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01119>
+- [Homeowner Cost Burden in ZIP Code 01128 (Springfield, MA)](homeowner-cost-burden-01128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01128>
+- [Homeowner Cost Burden in ZIP Code 01129 (Springfield, MA)](homeowner-cost-burden-01129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01129>
+- [Homeowner Cost Burden in ZIP Code 01151 (Indian Orchard, MA)](homeowner-cost-burden-01151.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01151>
+- [Homeowner Cost Burden in ZIP Code 01201 (Pittsfield, MA)](homeowner-cost-burden-01201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01201>
+- [Homeowner Cost Burden in ZIP Code 01220 (Adams, MA): 25.8% Spend 30% or More](homeowner-cost-burden-01220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01220>
+- [Homeowner Cost Burden in ZIP Code 01223 (Becket, MA): 35.5% Spend 30% or More](homeowner-cost-burden-01223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01223>
+- [Homeowner Cost Burden in ZIP Code 01225 (Cheshire, MA)](homeowner-cost-burden-01225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01225>
+- [Homeowner Cost Burden in ZIP Code 01226 (Dalton, MA): 22.3% Spend 30% or More](homeowner-cost-burden-01226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01226>
+- [Homeowner Cost Burden in ZIP Code 01230 (Great Barrington, MA)](homeowner-cost-burden-01230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01230>
+- [Homeowner Cost Burden in ZIP Code 01235 (Hinsdale, MA)](homeowner-cost-burden-01235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01235>
+- [Homeowner Cost Burden in ZIP Code 01237 (Lanesborough, MA)](homeowner-cost-burden-01237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01237>
+- [Homeowner Cost Burden in ZIP Code 01238 (Lee, MA): 26.0% Spend 30% or More](homeowner-cost-burden-01238.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01238>
+- [Homeowner Cost Burden in ZIP Code 01240 (Lenox, MA): 21.9% Spend 30% or More](homeowner-cost-burden-01240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01240>
+- [Homeowner Cost Burden in ZIP Code 01247 (North Adams, MA)](homeowner-cost-burden-01247.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01247>
+- [Homeowner Cost Burden in ZIP Code 01257 (Sheffield, MA)](homeowner-cost-burden-01257.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01257>
+- [Homeowner Cost Burden in ZIP Code 01262 (Stockbridge, MA)](homeowner-cost-burden-01262.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01262>
+- [Homeowner Cost Burden in ZIP Code 01267 (Williamstown, MA)](homeowner-cost-burden-01267.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01267>
+- [Homeowner Cost Burden in ZIP Code 01301 (Greenfield, MA)](homeowner-cost-burden-01301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01301>
+- [Homeowner Cost Burden in ZIP Code 01330 (Ashfield, MA)](homeowner-cost-burden-01330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01330>
+- [Homeowner Cost Burden in ZIP Code 01331 (Athol, MA): 25.9% Spend 30% or More](homeowner-cost-burden-01331.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01331>
+- [Homeowner Cost Burden in ZIP Code 01337 (Bernardston, MA)](homeowner-cost-burden-01337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01337>
+- [Homeowner Cost Burden in ZIP Code 01339 (Charlemont, MA)](homeowner-cost-burden-01339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01339>
+- [Homeowner Cost Burden in ZIP Code 01340 (Colrain, MA): 28.3% Spend 30% or More](homeowner-cost-burden-01340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01340>
+- [Homeowner Cost Burden in ZIP Code 01341 (Conway, MA): 23.5% Spend 30% or More](homeowner-cost-burden-01341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01341>
+- [Homeowner Cost Burden in ZIP Code 01344 (Erving, MA): 18.5% Spend 30% or More](homeowner-cost-burden-01344.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01344>
+- [Homeowner Cost Burden in ZIP Code 01351 (Montague, MA)](homeowner-cost-burden-01351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01351>
+- [Homeowner Cost Burden in ZIP Code 01354 (Gill, MA): 29.4% Spend 30% or More](homeowner-cost-burden-01354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01354>
+- [Homeowner Cost Burden in ZIP Code 01360 (Northfield, MA)](homeowner-cost-burden-01360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01360>
+- [Homeowner Cost Burden in ZIP Code 01364 (Orange, MA): 34.9% Spend 30% or More](homeowner-cost-burden-01364.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01364>
+- [Homeowner Cost Burden in ZIP Code 01370 (Shelburne Falls, MA)](homeowner-cost-burden-01370.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01370>
+- [Homeowner Cost Burden in ZIP Code 01373 (South Deerfield, MA)](homeowner-cost-burden-01373.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01373>
+- [Homeowner Cost Burden in ZIP Code 01375 (Sunderland, MA)](homeowner-cost-burden-01375.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01375>
+- [Homeowner Cost Burden in ZIP Code 01376 (Turners Falls, MA)](homeowner-cost-burden-01376.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01376>
+- [Homeowner Cost Burden in ZIP Code 01420 (Fitchburg, MA)](homeowner-cost-burden-01420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01420>
+- [Homeowner Cost Burden in ZIP Code 01430 (Ashburnham, MA)](homeowner-cost-burden-01430.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01430>
+- [Homeowner Cost Burden in ZIP Code 01431 (Ashby, MA): 24.9% Spend 30% or More](homeowner-cost-burden-01431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01431>
+- [Homeowner Cost Burden in ZIP Code 01432 (Ayer, MA): 21.5% Spend 30% or More](homeowner-cost-burden-01432.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01432>
+- [Homeowner Cost Burden in ZIP Code 01436 (Baldwinville, MA)](homeowner-cost-burden-01436.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01436>
+- [Homeowner Cost Burden in ZIP Code 01440 (Gardner, MA): 31.4% Spend 30% or More](homeowner-cost-burden-01440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01440>
+- [Homeowner Cost Burden in ZIP Code 01450 (Groton, MA): 20.0% Spend 30% or More](homeowner-cost-burden-01450.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01450>
+- [Homeowner Cost Burden in ZIP Code 01451 (Harvard, MA): 23.5% Spend 30% or More](homeowner-cost-burden-01451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01451>
+- [Homeowner Cost Burden in ZIP Code 01452 (Hubbardston, MA)](homeowner-cost-burden-01452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01452>
+- [Homeowner Cost Burden in ZIP Code 01460 (Littleton, MA)](homeowner-cost-burden-01460.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01460>
+- [Homeowner Cost Burden in ZIP Code 01462 (Lunenburg, MA)](homeowner-cost-burden-01462.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01462>
+- [Homeowner Cost Burden in ZIP Code 01463 (Pepperell, MA)](homeowner-cost-burden-01463.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01463>
+- [Homeowner Cost Burden in ZIP Code 01464 (Shirley, MA): 16.6% Spend 30% or More](homeowner-cost-burden-01464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01464>
+- [Homeowner Cost Burden in ZIP Code 01468 (Templeton, MA)](homeowner-cost-burden-01468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01468>
+- [Homeowner Cost Burden in ZIP Code 01469 (Townsend, MA)](homeowner-cost-burden-01469.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01469>
+- [Homeowner Cost Burden in ZIP Code 01473 (Westminster, MA)](homeowner-cost-burden-01473.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01473>
+- [Homeowner Cost Burden in ZIP Code 01474 (West Townsend, MA)](homeowner-cost-burden-01474.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01474>
+- [Homeowner Cost Burden in ZIP Code 01475 (Winchendon, MA)](homeowner-cost-burden-01475.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01475>
+- [Homeowner Cost Burden in ZIP Code 01501 (Auburn, MA): 22.2% Spend 30% or More](homeowner-cost-burden-01501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01501>
+- [Homeowner Cost Burden in ZIP Code 01503 (Berlin, MA): 32.8% Spend 30% or More](homeowner-cost-burden-01503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01503>
+- [Homeowner Cost Burden in ZIP Code 01504 (Blackstone, MA)](homeowner-cost-burden-01504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01504>
+- [Homeowner Cost Burden in ZIP Code 01505 (Boylston, MA)](homeowner-cost-burden-01505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01505>
+- [Homeowner Cost Burden in ZIP Code 01506 (Brookfield, MA)](homeowner-cost-burden-01506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01506>
+- [Homeowner Cost Burden in ZIP Code 01507 (Charlton, MA)](homeowner-cost-burden-01507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01507>
+- [Homeowner Cost Burden in ZIP Code 01510 (Clinton, MA): 26.5% Spend 30% or More](homeowner-cost-burden-01510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01510>
+- [Homeowner Cost Burden in ZIP Code 01515 (East Brookfield, MA)](homeowner-cost-burden-01515.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01515>
+- [Homeowner Cost Burden in ZIP Code 01516 (Douglas, MA): 15.9% Spend 30% or More](homeowner-cost-burden-01516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01516>
+- [Homeowner Cost Burden in ZIP Code 01518 (Fiskdale, MA)](homeowner-cost-burden-01518.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01518>
+- [Homeowner Cost Burden in ZIP Code 01519 (Grafton, MA): 14.6% Spend 30% or More](homeowner-cost-burden-01519.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01519>
+- [Homeowner Cost Burden in ZIP Code 01520 (Holden, MA): 21.5% Spend 30% or More](homeowner-cost-burden-01520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01520>
+- [Homeowner Cost Burden in ZIP Code 01521 (Holland, MA): 26.0% Spend 30% or More](homeowner-cost-burden-01521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01521>
+- [Homeowner Cost Burden in ZIP Code 01522 (Jefferson, MA)](homeowner-cost-burden-01522.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01522>
+- [Homeowner Cost Burden in ZIP Code 01523 (Lancaster, MA)](homeowner-cost-burden-01523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01523>
+- [Homeowner Cost Burden in ZIP Code 01524 (Leicester, MA)](homeowner-cost-burden-01524.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01524>
+- [Homeowner Cost Burden in ZIP Code 01527 (Millbury, MA)](homeowner-cost-burden-01527.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01527>
+- [Homeowner Cost Burden in ZIP Code 01529 (Millville, MA)](homeowner-cost-burden-01529.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01529>
+- [Homeowner Cost Burden in ZIP Code 01532 (Northborough, MA)](homeowner-cost-burden-01532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01532>
+- [Homeowner Cost Burden in ZIP Code 01534 (Northbridge, MA)](homeowner-cost-burden-01534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01534>
+- [Homeowner Cost Burden in ZIP Code 01535 (North Brookfield, MA)](homeowner-cost-burden-01535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01535>
+- [Homeowner Cost Burden in ZIP Code 01536 (North Grafton, MA)](homeowner-cost-burden-01536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01536>
+- [Homeowner Cost Burden in ZIP Code 01537 (North Oxford, MA)](homeowner-cost-burden-01537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01537>
+- [Homeowner Cost Burden in ZIP Code 01540 (Oxford, MA): 21.4% Spend 30% or More](homeowner-cost-burden-01540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01540>
+- [Homeowner Cost Burden in ZIP Code 01541 (Princeton, MA)](homeowner-cost-burden-01541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01541>
+- [Homeowner Cost Burden in ZIP Code 01542 (Rochdale, MA)](homeowner-cost-burden-01542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01542>
+- [Homeowner Cost Burden in ZIP Code 01543 (Rutland, MA): 19.0% Spend 30% or More](homeowner-cost-burden-01543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01543>
+- [Homeowner Cost Burden in ZIP Code 01550 (Southbridge, MA)](homeowner-cost-burden-01550.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01550>
+- [Homeowner Cost Burden in ZIP Code 01560 (South Grafton, MA)](homeowner-cost-burden-01560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01560>
+- [Homeowner Cost Burden in ZIP Code 01562 (Spencer, MA): 17.2% Spend 30% or More](homeowner-cost-burden-01562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01562>
+- [Homeowner Cost Burden in ZIP Code 01564 (Sterling, MA)](homeowner-cost-burden-01564.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01564>
+- [Homeowner Cost Burden in ZIP Code 01566 (Sturbridge, MA)](homeowner-cost-burden-01566.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01566>
+- [Homeowner Cost Burden in ZIP Code 01568 (Upton, MA): 21.3% Spend 30% or More](homeowner-cost-burden-01568.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01568>
+- [Homeowner Cost Burden in ZIP Code 01569 (Uxbridge, MA)](homeowner-cost-burden-01569.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01569>
+- [Homeowner Cost Burden in ZIP Code 01570 (Webster, MA): 29.0% Spend 30% or More](homeowner-cost-burden-01570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01570>
+- [Homeowner Cost Burden in ZIP Code 01571 (Dudley, MA): 33.4% Spend 30% or More](homeowner-cost-burden-01571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01571>
+- [Homeowner Cost Burden in ZIP Code 01581 (Westborough, MA)](homeowner-cost-burden-01581.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01581>
+- [Homeowner Cost Burden in ZIP Code 01583 (West Boylston, MA)](homeowner-cost-burden-01583.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01583>
+- [Homeowner Cost Burden in ZIP Code 01585 (West Brookfield, MA)](homeowner-cost-burden-01585.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01585>
+- [Homeowner Cost Burden in ZIP Code 01588 (Whitinsville, MA)](homeowner-cost-burden-01588.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01588>
+- [Homeowner Cost Burden in ZIP Code 01590 (Sutton, MA): 17.6% Spend 30% or More](homeowner-cost-burden-01590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01590>
+- [Homeowner Cost Burden in ZIP Code 01602 (Worcester, MA)](homeowner-cost-burden-01602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01602>
+- [Homeowner Cost Burden in ZIP Code 01603 (Worcester, MA)](homeowner-cost-burden-01603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01603>
+- [Homeowner Cost Burden in ZIP Code 01604 (Worcester, MA)](homeowner-cost-burden-01604.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01604>
+- [Homeowner Cost Burden in ZIP Code 01605 (Worcester, MA)](homeowner-cost-burden-01605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01605>
+- [Homeowner Cost Burden in ZIP Code 01606 (Worcester, MA)](homeowner-cost-burden-01606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01606>
+- [Homeowner Cost Burden in ZIP Code 01607 (Worcester, MA)](homeowner-cost-burden-01607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01607>
+- [Homeowner Cost Burden in ZIP Code 01609 (Worcester, MA)](homeowner-cost-burden-01609.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01609>
+- [Homeowner Cost Burden in ZIP Code 01610 (Worcester, MA)](homeowner-cost-burden-01610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01610>
+- [Homeowner Cost Burden in ZIP Code 01611 (Cherry Valley, MA)](homeowner-cost-burden-01611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01611>
+- [Homeowner Cost Burden in ZIP Code 01612 (Paxton, MA): 20.7% Spend 30% or More](homeowner-cost-burden-01612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01612>
+- [Homeowner Cost Burden in ZIP Code 01701 (Framingham, MA)](homeowner-cost-burden-01701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01701>
+- [Homeowner Cost Burden in ZIP Code 01702 (Framingham, MA)](homeowner-cost-burden-01702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01702>
+- [Homeowner Cost Burden in ZIP Code 01719 (Boxborough, MA)](homeowner-cost-burden-01719.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01719>
+- [Homeowner Cost Burden in ZIP Code 01720 (Acton, MA): 21.7% Spend 30% or More](homeowner-cost-burden-01720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01720>
+- [Homeowner Cost Burden in ZIP Code 01721 (Ashland, MA): 19.9% Spend 30% or More](homeowner-cost-burden-01721.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01721>
+- [Homeowner Cost Burden in ZIP Code 01730 (Bedford, MA): 22.7% Spend 30% or More](homeowner-cost-burden-01730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01730>
+- [Homeowner Cost Burden in ZIP Code 01740 (Bolton, MA): 19.0% Spend 30% or More](homeowner-cost-burden-01740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01740>
+- [Homeowner Cost Burden in ZIP Code 01741 (Carlisle, MA)](homeowner-cost-burden-01741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01741>
+- [Homeowner Cost Burden in ZIP Code 01742 (Concord, MA): 24.9% Spend 30% or More](homeowner-cost-burden-01742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01742>
+- [Homeowner Cost Burden in ZIP Code 01746 (Holliston, MA)](homeowner-cost-burden-01746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01746>
+- [Homeowner Cost Burden in ZIP Code 01747 (Hopedale, MA)](homeowner-cost-burden-01747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01747>
+- [Homeowner Cost Burden in ZIP Code 01748 (Hopkinton, MA)](homeowner-cost-burden-01748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01748>
+- [Homeowner Cost Burden in ZIP Code 01749 (Hudson, MA): 24.1% Spend 30% or More](homeowner-cost-burden-01749.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01749>
+- [Homeowner Cost Burden in ZIP Code 01752 (Marlborough, MA)](homeowner-cost-burden-01752.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01752>
+- [Homeowner Cost Burden in ZIP Code 01754 (Maynard, MA): 25.9% Spend 30% or More](homeowner-cost-burden-01754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01754>
+- [Homeowner Cost Burden in ZIP Code 01756 (Mendon, MA): 28.4% Spend 30% or More](homeowner-cost-burden-01756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01756>
+- [Homeowner Cost Burden in ZIP Code 01770 (Sherborn, MA)](homeowner-cost-burden-01770.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01770>
+- [Homeowner Cost Burden in ZIP Code 01772 (Southborough, MA)](homeowner-cost-burden-01772.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01772>
+- [Homeowner Cost Burden in ZIP Code 01773 (Lincoln, MA): 22.7% Spend 30% or More](homeowner-cost-burden-01773.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01773>
+- [Homeowner Cost Burden in ZIP Code 01775 (Stow, MA): 20.3% Spend 30% or More](homeowner-cost-burden-01775.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01775>
+- [Homeowner Cost Burden in ZIP Code 01776 (Sudbury, MA): 24.2% Spend 30% or More](homeowner-cost-burden-01776.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01776>
+- [Homeowner Cost Burden in ZIP Code 01778 (Wayland, MA): 23.6% Spend 30% or More](homeowner-cost-burden-01778.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01778>
+- [Homeowner Cost Burden in ZIP Code 01801 (Woburn, MA): 23.0% Spend 30% or More](homeowner-cost-burden-01801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01801>
+- [Homeowner Cost Burden in ZIP Code 01803 (Burlington, MA)](homeowner-cost-burden-01803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01803>
+- [Homeowner Cost Burden in ZIP Code 01810 (Andover, MA): 24.8% Spend 30% or More](homeowner-cost-burden-01810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01810>
+- [Homeowner Cost Burden in ZIP Code 01824 (Chelmsford, MA)](homeowner-cost-burden-01824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01824>
+- [Homeowner Cost Burden in ZIP Code 01827 (Dunstable, MA)](homeowner-cost-burden-01827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01827>
+- [Homeowner Cost Burden in ZIP Code 01830 (Haverhill, MA)](homeowner-cost-burden-01830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01830>
+- [Homeowner Cost Burden in ZIP Code 01832 (Haverhill, MA)](homeowner-cost-burden-01832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01832>
+- [Homeowner Cost Burden in ZIP Code 01833 (Georgetown, MA)](homeowner-cost-burden-01833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01833>
+- [Homeowner Cost Burden in ZIP Code 01834 (Groveland, MA)](homeowner-cost-burden-01834.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01834>
+- [Homeowner Cost Burden in ZIP Code 01835 (Haverhill, MA)](homeowner-cost-burden-01835.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01835>
+- [Homeowner Cost Burden in ZIP Code 01841 (Lawrence, MA)](homeowner-cost-burden-01841.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01841>
+- [Homeowner Cost Burden in ZIP Code 01843 (Lawrence, MA)](homeowner-cost-burden-01843.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01843>
+- [Homeowner Cost Burden in ZIP Code 01844 (Methuen, MA): 27.9% Spend 30% or More](homeowner-cost-burden-01844.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01844>
+- [Homeowner Cost Burden in ZIP Code 01845 (North Andover, MA)](homeowner-cost-burden-01845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01845>
+- [Homeowner Cost Burden in ZIP Code 01850 (Lowell, MA): 52.2% Spend 30% or More](homeowner-cost-burden-01850.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01850>
+- [Homeowner Cost Burden in ZIP Code 01851 (Lowell, MA): 29.3% Spend 30% or More](homeowner-cost-burden-01851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01851>
+- [Homeowner Cost Burden in ZIP Code 01852 (Lowell, MA): 30.4% Spend 30% or More](homeowner-cost-burden-01852.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01852>
+- [Homeowner Cost Burden in ZIP Code 01854 (Lowell, MA): 30.7% Spend 30% or More](homeowner-cost-burden-01854.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01854>
+- [Homeowner Cost Burden in ZIP Code 01860 (Merrimac, MA)](homeowner-cost-burden-01860.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01860>
+- [Homeowner Cost Burden in ZIP Code 01862 (North Billerica, MA)](homeowner-cost-burden-01862.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01862>
+- [Homeowner Cost Burden in ZIP Code 01863 (North Chelmsford, MA)](homeowner-cost-burden-01863.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01863>
+- [Homeowner Cost Burden in ZIP Code 01864 (North Reading, MA)](homeowner-cost-burden-01864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01864>
+- [Homeowner Cost Burden in ZIP Code 01867 (Reading, MA): 22.5% Spend 30% or More](homeowner-cost-burden-01867.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01867>
+- [Homeowner Cost Burden in ZIP Code 01879 (Tyngsboro, MA)](homeowner-cost-burden-01879.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01879>
+- [Homeowner Cost Burden in ZIP Code 01880 (Wakefield, MA)](homeowner-cost-burden-01880.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01880>
+- [Homeowner Cost Burden in ZIP Code 01886 (Westford, MA)](homeowner-cost-burden-01886.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01886>
+- [Homeowner Cost Burden in ZIP Code 01887 (Wilmington, MA)](homeowner-cost-burden-01887.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01887>
+- [Homeowner Cost Burden in ZIP Code 01890 (Winchester, MA)](homeowner-cost-burden-01890.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01890>
+- [Homeowner Cost Burden in ZIP Code 01902 (Lynn, MA): 43.4% Spend 30% or More](homeowner-cost-burden-01902.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01902>
+- [Homeowner Cost Burden in ZIP Code 01904 (Lynn, MA): 37.8% Spend 30% or More](homeowner-cost-burden-01904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01904>
+- [Homeowner Cost Burden in ZIP Code 01907 (Swampscott, MA)](homeowner-cost-burden-01907.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01907>
+- [Homeowner Cost Burden in ZIP Code 01908 (Nahant, MA): 40.5% Spend 30% or More](homeowner-cost-burden-01908.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01908>
+- [Homeowner Cost Burden in ZIP Code 01913 (Amesbury, MA)](homeowner-cost-burden-01913.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01913>
+- [Homeowner Cost Burden in ZIP Code 01921 (Boxford, MA): 24.1% Spend 30% or More](homeowner-cost-burden-01921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01921>
+- [Homeowner Cost Burden in ZIP Code 01922 (Byfield, MA): 23.5% Spend 30% or More](homeowner-cost-burden-01922.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01922>
+- [Homeowner Cost Burden in ZIP Code 01923 (Danvers, MA): 21.7% Spend 30% or More](homeowner-cost-burden-01923.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01923>
+- [Homeowner Cost Burden in ZIP Code 01929 (Essex, MA): 31.0% Spend 30% or More](homeowner-cost-burden-01929.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01929>
+- [Homeowner Cost Burden in ZIP Code 01930 (Gloucester, MA)](homeowner-cost-burden-01930.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01930>
+- [Homeowner Cost Burden in ZIP Code 01938 (Ipswich, MA): 23.9% Spend 30% or More](homeowner-cost-burden-01938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01938>
+- [Homeowner Cost Burden in ZIP Code 01940 (Lynnfield, MA)](homeowner-cost-burden-01940.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01940>
+- [Homeowner Cost Burden in ZIP Code 01944 (Manchester, MA)](homeowner-cost-burden-01944.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01944>
+- [Homeowner Cost Burden in ZIP Code 01945 (Marblehead, MA)](homeowner-cost-burden-01945.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01945>
+- [Homeowner Cost Burden in ZIP Code 01949 (Middleton, MA)](homeowner-cost-burden-01949.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01949>
+- [Homeowner Cost Burden in ZIP Code 01950 (Newburyport, MA)](homeowner-cost-burden-01950.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01950>
+- [Homeowner Cost Burden in ZIP Code 01951 (Newbury, MA): 23.3% Spend 30% or More](homeowner-cost-burden-01951.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01951>
+- [Homeowner Cost Burden in ZIP Code 01952 (Salisbury, MA)](homeowner-cost-burden-01952.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01952>
+- [Homeowner Cost Burden in ZIP Code 01960 (Peabody, MA): 28.1% Spend 30% or More](homeowner-cost-burden-01960.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01960>
+- [Homeowner Cost Burden in ZIP Code 01966 (Rockport, MA)](homeowner-cost-burden-01966.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01966>
+- [Homeowner Cost Burden in ZIP Code 01969 (Rowley, MA): 19.7% Spend 30% or More](homeowner-cost-burden-01969.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01969>
+- [Homeowner Cost Burden in ZIP Code 01970 (Salem, MA): 32.6% Spend 30% or More](homeowner-cost-burden-01970.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01970>
+- [Homeowner Cost Burden in ZIP Code 01982 (South Hamilton, MA)](homeowner-cost-burden-01982.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01982>
+- [Homeowner Cost Burden in ZIP Code 01983 (Topsfield, MA)](homeowner-cost-burden-01983.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01983>
+- [Homeowner Cost Burden in ZIP Code 01984 (Wenham, MA): 36.4% Spend 30% or More](homeowner-cost-burden-01984.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01984>
+- [Homeowner Cost Burden in ZIP Code 01985 (West Newbury, MA)](homeowner-cost-burden-01985.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01985>
+- [Homeowner Cost Burden in ZIP Code 02019 (Bellingham, MA)](homeowner-cost-burden-02019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02019>
+- [Homeowner Cost Burden in ZIP Code 02021 (Canton, MA): 21.5% Spend 30% or More](homeowner-cost-burden-02021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02021>
+- [Homeowner Cost Burden in ZIP Code 02025 (Cohasset, MA)](homeowner-cost-burden-02025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02025>
+- [Homeowner Cost Burden in ZIP Code 02026 (Dedham, MA): 29.2% Spend 30% or More](homeowner-cost-burden-02026.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02026>
+- [Homeowner Cost Burden in ZIP Code 02030 (Dover, MA): 25.0% Spend 30% or More](homeowner-cost-burden-02030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02030>
+- [Homeowner Cost Burden in ZIP Code 02032 (East Walpole, MA)](homeowner-cost-burden-02032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02032>
+- [Homeowner Cost Burden in ZIP Code 02035 (Foxboro, MA): 25.7% Spend 30% or More](homeowner-cost-burden-02035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02035>
+- [Homeowner Cost Burden in ZIP Code 02038 (Franklin, MA)](homeowner-cost-burden-02038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02038>
+- [Homeowner Cost Burden in ZIP Code 02043 (Hingham, MA): 21.6% Spend 30% or More](homeowner-cost-burden-02043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02043>
+- [Homeowner Cost Burden in ZIP Code 02045 (Hull, MA): 28.7% Spend 30% or More](homeowner-cost-burden-02045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02045>
+- [Homeowner Cost Burden in ZIP Code 02048 (Mansfield, MA)](homeowner-cost-burden-02048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02048>
+- [Homeowner Cost Burden in ZIP Code 02050 (Marshfield, MA)](homeowner-cost-burden-02050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02050>
+- [Homeowner Cost Burden in ZIP Code 02052 (Medfield, MA)](homeowner-cost-burden-02052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02052>
+- [Homeowner Cost Burden in ZIP Code 02053 (Medway, MA): 19.6% Spend 30% or More](homeowner-cost-burden-02053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02053>
+- [Homeowner Cost Burden in ZIP Code 02054 (Millis, MA): 18.9% Spend 30% or More](homeowner-cost-burden-02054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02054>
+- [Homeowner Cost Burden in ZIP Code 02056 (Norfolk, MA): 22.0% Spend 30% or More](homeowner-cost-burden-02056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02056>
+- [Homeowner Cost Burden in ZIP Code 02061 (Norwell, MA): 26.8% Spend 30% or More](homeowner-cost-burden-02061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02061>
+- [Homeowner Cost Burden in ZIP Code 02062 (Norwood, MA): 20.9% Spend 30% or More](homeowner-cost-burden-02062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02062>
+- [Homeowner Cost Burden in ZIP Code 02066 (Scituate, MA)](homeowner-cost-burden-02066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02066>
+- [Homeowner Cost Burden in ZIP Code 02067 (Sharon, MA): 19.4% Spend 30% or More](homeowner-cost-burden-02067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02067>
+- [Homeowner Cost Burden in ZIP Code 02071 (South Walpole, MA)](homeowner-cost-burden-02071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02071>
+- [Homeowner Cost Burden in ZIP Code 02081 (Walpole, MA): 25.4% Spend 30% or More](homeowner-cost-burden-02081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02081>
+- [Homeowner Cost Burden in ZIP Code 02090 (Westwood, MA)](homeowner-cost-burden-02090.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02090>
+- [Homeowner Cost Burden in ZIP Code 02093 (Wrentham, MA)](homeowner-cost-burden-02093.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02093>
+- [Homeowner Cost Burden in ZIP Code 02108 (Boston, MA): 8.8% Spend 30% or More](homeowner-cost-burden-02108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02108>
+- [Homeowner Cost Burden in ZIP Code 02109 (Boston, MA): 37.8% Spend 30% or More](homeowner-cost-burden-02109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02109>
+- [Homeowner Cost Burden in ZIP Code 02110 (Boston, MA): 40.0% Spend 30% or More](homeowner-cost-burden-02110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02110>
+- [Homeowner Cost Burden in ZIP Code 02111 (Boston, MA): 25.2% Spend 30% or More](homeowner-cost-burden-02111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02111>
+- [Homeowner Cost Burden in ZIP Code 02113 (Boston, MA): 27.9% Spend 30% or More](homeowner-cost-burden-02113.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02113>
+- [Homeowner Cost Burden in ZIP Code 02114 (Boston, MA): 24.0% Spend 30% or More](homeowner-cost-burden-02114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02114>
+- [Homeowner Cost Burden in ZIP Code 02115 (Boston, MA): 22.4% Spend 30% or More](homeowner-cost-burden-02115.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02115>
+- [Homeowner Cost Burden in ZIP Code 02116 (Boston, MA): 28.2% Spend 30% or More](homeowner-cost-burden-02116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02116>
+- [Homeowner Cost Burden in ZIP Code 02118 (Boston, MA): 22.8% Spend 30% or More](homeowner-cost-burden-02118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02118>
+- [Homeowner Cost Burden in ZIP Code 02122 (Dorchester, MA)](homeowner-cost-burden-02122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02122>
+- [Homeowner Cost Burden in ZIP Code 02124 (Dorchester Center, MA)](homeowner-cost-burden-02124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02124>
+- [Homeowner Cost Burden in ZIP Code 02125 (Dorchester, MA)](homeowner-cost-burden-02125.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02125>
+- [Homeowner Cost Burden in ZIP Code 02126 (Mattapan, MA)](homeowner-cost-burden-02126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02126>
+- [Homeowner Cost Burden in ZIP Code 02127 (Boston, MA): 21.3% Spend 30% or More](homeowner-cost-burden-02127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02127>
+- [Homeowner Cost Burden in ZIP Code 02128 (Boston, MA): 29.1% Spend 30% or More](homeowner-cost-burden-02128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02128>
+- [Homeowner Cost Burden in ZIP Code 02129 (Charlestown, MA)](homeowner-cost-burden-02129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02129>
+- [Homeowner Cost Burden in ZIP Code 02130 (Jamaica Plain, MA)](homeowner-cost-burden-02130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02130>
+- [Homeowner Cost Burden in ZIP Code 02131 (Roslindale, MA)](homeowner-cost-burden-02131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02131>
+- [Homeowner Cost Burden in ZIP Code 02132 (West Roxbury, MA)](homeowner-cost-burden-02132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02132>
+- [Homeowner Cost Burden in ZIP Code 02134 (Allston, MA): 45.3% Spend 30% or More](homeowner-cost-burden-02134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02134>
+- [Homeowner Cost Burden in ZIP Code 02138 (Cambridge, MA)](homeowner-cost-burden-02138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02138>
+- [Homeowner Cost Burden in ZIP Code 02139 (Cambridge, MA)](homeowner-cost-burden-02139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02139>
+- [Homeowner Cost Burden in ZIP Code 02140 (Cambridge, MA)](homeowner-cost-burden-02140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02140>
+- [Homeowner Cost Burden in ZIP Code 02141 (Cambridge, MA)](homeowner-cost-burden-02141.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02141>
+- [Homeowner Cost Burden in ZIP Code 02143 (Somerville, MA)](homeowner-cost-burden-02143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02143>
+- [Homeowner Cost Burden in ZIP Code 02144 (Somerville, MA)](homeowner-cost-burden-02144.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02144>
+- [Homeowner Cost Burden in ZIP Code 02149 (Everett, MA): 37.4% Spend 30% or More](homeowner-cost-burden-02149.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02149>
+- [Homeowner Cost Burden in ZIP Code 02150 (Chelsea, MA): 32.4% Spend 30% or More](homeowner-cost-burden-02150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02150>
+- [Homeowner Cost Burden in ZIP Code 02151 (Revere, MA): 35.7% Spend 30% or More](homeowner-cost-burden-02151.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02151>
+- [Homeowner Cost Burden in ZIP Code 02152 (Winthrop, MA)](homeowner-cost-burden-02152.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02152>
+- [Homeowner Cost Burden in ZIP Code 02155 (Medford, MA): 28.9% Spend 30% or More](homeowner-cost-burden-02155.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02155>
+- [Homeowner Cost Burden in ZIP Code 02169 (Quincy, MA): 28.3% Spend 30% or More](homeowner-cost-burden-02169.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02169>
+- [Homeowner Cost Burden in ZIP Code 02170 (Quincy, MA): 32.5% Spend 30% or More](homeowner-cost-burden-02170.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02170>
+- [Homeowner Cost Burden in ZIP Code 02171 (Quincy, MA): 30.3% Spend 30% or More](homeowner-cost-burden-02171.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02171>
+- [Homeowner Cost Burden in ZIP Code 02176 (Melrose, MA): 21.3% Spend 30% or More](homeowner-cost-burden-02176.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02176>
+- [Homeowner Cost Burden in ZIP Code 02180 (Stoneham, MA)](homeowner-cost-burden-02180.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02180>
+- [Homeowner Cost Burden in ZIP Code 02184 (Braintree, MA)](homeowner-cost-burden-02184.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02184>
+- [Homeowner Cost Burden in ZIP Code 02188 (Weymouth, MA)](homeowner-cost-burden-02188.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02188>
+- [Homeowner Cost Burden in ZIP Code 02189 (East Weymouth, MA)](homeowner-cost-burden-02189.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02189>
+- [Homeowner Cost Burden in ZIP Code 02190 (South Weymouth, MA)](homeowner-cost-burden-02190.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02190>
+- [Homeowner Cost Burden in ZIP Code 02191 (North Weymouth, MA)](homeowner-cost-burden-02191.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02191>
+- [Homeowner Cost Burden in ZIP Code 02210 (Boston, MA): 44.6% Spend 30% or More](homeowner-cost-burden-02210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02210>
+- [Homeowner Cost Burden in ZIP Code 02215 (Boston, MA): 28.4% Spend 30% or More](homeowner-cost-burden-02215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02215>
+- [Homeowner Cost Burden in ZIP Code 02301 (Brockton, MA)](homeowner-cost-burden-02301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02301>
+- [Homeowner Cost Burden in ZIP Code 02302 (Brockton, MA)](homeowner-cost-burden-02302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02302>
+- [Homeowner Cost Burden in ZIP Code 02322 (Avon, MA): 23.1% Spend 30% or More](homeowner-cost-burden-02322.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02322>
+- [Homeowner Cost Burden in ZIP Code 02324 (Bridgewater, MA)](homeowner-cost-burden-02324.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02324>
+- [Homeowner Cost Burden in ZIP Code 02330 (Carver, MA): 35.5% Spend 30% or More](homeowner-cost-burden-02330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02330>
+- [Homeowner Cost Burden in ZIP Code 02332 (Duxbury, MA): 27.0% Spend 30% or More](homeowner-cost-burden-02332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02332>
+- [Homeowner Cost Burden in ZIP Code 02333 (East Bridgewater, MA)](homeowner-cost-burden-02333.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02333>
+- [Homeowner Cost Burden in ZIP Code 02338 (Halifax, MA): 31.0% Spend 30% or More](homeowner-cost-burden-02338.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02338>
+- [Homeowner Cost Burden in ZIP Code 02339 (Hanover, MA): 18.6% Spend 30% or More](homeowner-cost-burden-02339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02339>
+- [Homeowner Cost Burden in ZIP Code 02341 (Hanson, MA): 29.2% Spend 30% or More](homeowner-cost-burden-02341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02341>
+- [Homeowner Cost Burden in ZIP Code 02343 (Holbrook, MA)](homeowner-cost-burden-02343.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02343>
+- [Homeowner Cost Burden in ZIP Code 02346 (Middleboro, MA)](homeowner-cost-burden-02346.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02346>
+- [Homeowner Cost Burden in ZIP Code 02347 (Lakeville, MA)](homeowner-cost-burden-02347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02347>
+- [Homeowner Cost Burden in ZIP Code 02351 (Abington, MA)](homeowner-cost-burden-02351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02351>
+- [Homeowner Cost Burden in ZIP Code 02356 (North Easton, MA)](homeowner-cost-burden-02356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02356>
+- [Homeowner Cost Burden in ZIP Code 02359 (Pembroke, MA)](homeowner-cost-burden-02359.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02359>
+- [Homeowner Cost Burden in ZIP Code 02364 (Kingston, MA)](homeowner-cost-burden-02364.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02364>
+- [Homeowner Cost Burden in ZIP Code 02367 (Plympton, MA)](homeowner-cost-burden-02367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02367>
+- [Homeowner Cost Burden in ZIP Code 02370 (Rockland, MA)](homeowner-cost-burden-02370.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02370>
+- [Homeowner Cost Burden in ZIP Code 02375 (South Easton, MA)](homeowner-cost-burden-02375.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02375>
+- [Homeowner Cost Burden in ZIP Code 02379 (West Bridgewater, MA)](homeowner-cost-burden-02379.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02379>
+- [Homeowner Cost Burden in ZIP Code 02382 (Whitman, MA): 25.2% Spend 30% or More](homeowner-cost-burden-02382.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02382>
+- [Homeowner Cost Burden in ZIP Code 02420 (Lexington, MA)](homeowner-cost-burden-02420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02420>
+- [Homeowner Cost Burden in ZIP Code 02421 (Lexington, MA)](homeowner-cost-burden-02421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02421>
+- [Homeowner Cost Burden in ZIP Code 02445 (Brookline, MA)](homeowner-cost-burden-02445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02445>
+- [Homeowner Cost Burden in ZIP Code 02451 (Waltham, MA): 28.0% Spend 30% or More](homeowner-cost-burden-02451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02451>
+- [Homeowner Cost Burden in ZIP Code 02452 (Waltham, MA): 25.6% Spend 30% or More](homeowner-cost-burden-02452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02452>
+- [Homeowner Cost Burden in ZIP Code 02453 (Waltham, MA): 24.3% Spend 30% or More](homeowner-cost-burden-02453.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02453>
+- [Homeowner Cost Burden in ZIP Code 02458 (Newton, MA): 31.6% Spend 30% or More](homeowner-cost-burden-02458.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02458>
+- [Homeowner Cost Burden in ZIP Code 02459 (Newton Center, MA)](homeowner-cost-burden-02459.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02459>
+- [Homeowner Cost Burden in ZIP Code 02460 (Newtonville, MA)](homeowner-cost-burden-02460.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02460>
+- [Homeowner Cost Burden in ZIP Code 02461 (Newton Highlands, MA)](homeowner-cost-burden-02461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02461>
+- [Homeowner Cost Burden in ZIP Code 02464 (Newton Upper Falls, MA)](homeowner-cost-burden-02464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02464>
+- [Homeowner Cost Burden in ZIP Code 02465 (West Newton, MA)](homeowner-cost-burden-02465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02465>
+- [Homeowner Cost Burden in ZIP Code 02466 (Auburndale, MA)](homeowner-cost-burden-02466.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02466>
+- [Homeowner Cost Burden in ZIP Code 02467 (Chestnut Hill, MA)](homeowner-cost-burden-02467.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02467>
+- [Homeowner Cost Burden in ZIP Code 02468 (Waban, MA): 22.6% Spend 30% or More](homeowner-cost-burden-02468.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02468>
+- [Homeowner Cost Burden in ZIP Code 02472 (Watertown, MA)](homeowner-cost-burden-02472.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02472>
+- [Homeowner Cost Burden in ZIP Code 02474 (Arlington, MA)](homeowner-cost-burden-02474.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02474>
+- [Homeowner Cost Burden in ZIP Code 02476 (Arlington, MA)](homeowner-cost-burden-02476.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02476>
+- [Homeowner Cost Burden in ZIP Code 02478 (Belmont, MA): 22.9% Spend 30% or More](homeowner-cost-burden-02478.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02478>
+- [Homeowner Cost Burden in ZIP Code 02481 (Wellesley Hills, MA)](homeowner-cost-burden-02481.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02481>
+- [Homeowner Cost Burden in ZIP Code 02482 (Wellesley, MA)](homeowner-cost-burden-02482.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02482>
+- [Homeowner Cost Burden in ZIP Code 02492 (Needham, MA): 26.0% Spend 30% or More](homeowner-cost-burden-02492.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02492>
+- [Homeowner Cost Burden in ZIP Code 02493 (Weston, MA): 30.5% Spend 30% or More](homeowner-cost-burden-02493.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02493>
+- [Homeowner Cost Burden in ZIP Code 02494 (Needham Heights, MA)](homeowner-cost-burden-02494.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02494>
+- [Homeowner Cost Burden in ZIP Code 02532 (Buzzards Bay, MA)](homeowner-cost-burden-02532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02532>
+- [Homeowner Cost Burden in ZIP Code 02535 (Chilmark, MA)](homeowner-cost-burden-02535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02535>
+- [Homeowner Cost Burden in ZIP Code 02536 (East Falmouth, MA)](homeowner-cost-burden-02536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02536>
+- [Homeowner Cost Burden in ZIP Code 02537 (East Sandwich, MA)](homeowner-cost-burden-02537.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02537>
+- [Homeowner Cost Burden in ZIP Code 02538 (East Wareham, MA)](homeowner-cost-burden-02538.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02538>
+- [Homeowner Cost Burden in ZIP Code 02539 (Edgartown, MA)](homeowner-cost-burden-02539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02539>
+- [Homeowner Cost Burden in ZIP Code 02540 (Falmouth, MA)](homeowner-cost-burden-02540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02540>
+- [Homeowner Cost Burden in ZIP Code 02554 (Nantucket, MA)](homeowner-cost-burden-02554.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02554>
+- [Homeowner Cost Burden in ZIP Code 02556 (North Falmouth, MA)](homeowner-cost-burden-02556.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02556>
+- [Homeowner Cost Burden in ZIP Code 02557 (Oak Bluffs, MA)](homeowner-cost-burden-02557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02557>
+- [Homeowner Cost Burden in ZIP Code 02558 (Onset, MA): 29.0% Spend 30% or More](homeowner-cost-burden-02558.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02558>
+- [Homeowner Cost Burden in ZIP Code 02559 (Pocasset, MA)](homeowner-cost-burden-02559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02559>
+- [Homeowner Cost Burden in ZIP Code 02562 (Sagamore Beach, MA)](homeowner-cost-burden-02562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02562>
+- [Homeowner Cost Burden in ZIP Code 02563 (Sandwich, MA)](homeowner-cost-burden-02563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02563>
+- [Homeowner Cost Burden in ZIP Code 02568 (Vineyard Haven, MA)](homeowner-cost-burden-02568.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02568>
+- [Homeowner Cost Burden in ZIP Code 02571 (Wareham, MA): 30.7% Spend 30% or More](homeowner-cost-burden-02571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02571>
+- [Homeowner Cost Burden in ZIP Code 02575 (West Tisbury, MA)](homeowner-cost-burden-02575.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02575>
+- [Homeowner Cost Burden in ZIP Code 02576 (West Wareham, MA)](homeowner-cost-burden-02576.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02576>
+- [Homeowner Cost Burden in ZIP Code 02601 (Hyannis, MA): 39.6% Spend 30% or More](homeowner-cost-burden-02601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02601>
+- [Homeowner Cost Burden in ZIP Code 02630 (Barnstable, MA)](homeowner-cost-burden-02630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02630>
+- [Homeowner Cost Burden in ZIP Code 02631 (Brewster, MA)](homeowner-cost-burden-02631.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02631>
+- [Homeowner Cost Burden in ZIP Code 02632 (Centerville, MA)](homeowner-cost-burden-02632.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02632>
+- [Homeowner Cost Burden in ZIP Code 02633 (Chatham, MA): 35.6% Spend 30% or More](homeowner-cost-burden-02633.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02633>
+- [Homeowner Cost Burden in ZIP Code 02635 (Cotuit, MA): 26.3% Spend 30% or More](homeowner-cost-burden-02635.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02635>
+- [Homeowner Cost Burden in ZIP Code 02638 (Dennis, MA): 22.9% Spend 30% or More](homeowner-cost-burden-02638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02638>
+- [Homeowner Cost Burden in ZIP Code 02639 (Dennis Port, MA)](homeowner-cost-burden-02639.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02639>
+- [Homeowner Cost Burden in ZIP Code 02642 (Eastham, MA): 32.4% Spend 30% or More](homeowner-cost-burden-02642.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02642>
+- [Homeowner Cost Burden in ZIP Code 02644 (Forestdale, MA)](homeowner-cost-burden-02644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02644>
+- [Homeowner Cost Burden in ZIP Code 02645 (Harwich, MA): 24.3% Spend 30% or More](homeowner-cost-burden-02645.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02645>
+- [Homeowner Cost Burden in ZIP Code 02646 (Harwich Port, MA)](homeowner-cost-burden-02646.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02646>
+- [Homeowner Cost Burden in ZIP Code 02648 (Marstons Mills, MA)](homeowner-cost-burden-02648.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02648>
+- [Homeowner Cost Burden in ZIP Code 02649 (Mashpee, MA): 30.1% Spend 30% or More](homeowner-cost-burden-02649.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02649>
+- [Homeowner Cost Burden in ZIP Code 02653 (Orleans, MA): 34.0% Spend 30% or More](homeowner-cost-burden-02653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02653>
+- [Homeowner Cost Burden in ZIP Code 02655 (Osterville, MA)](homeowner-cost-burden-02655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02655>
+- [Homeowner Cost Burden in ZIP Code 02657 (Provincetown, MA)](homeowner-cost-burden-02657.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02657>
+- [Homeowner Cost Burden in ZIP Code 02660 (South Dennis, MA)](homeowner-cost-burden-02660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02660>
+- [Homeowner Cost Burden in ZIP Code 02664 (South Yarmouth, MA)](homeowner-cost-burden-02664.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02664>
+- [Homeowner Cost Burden in ZIP Code 02667 (Wellfleet, MA)](homeowner-cost-burden-02667.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02667>
+- [Homeowner Cost Burden in ZIP Code 02668 (West Barnstable, MA)](homeowner-cost-burden-02668.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02668>
+- [Homeowner Cost Burden in ZIP Code 02670 (West Dennis, MA)](homeowner-cost-burden-02670.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02670>
+- [Homeowner Cost Burden in ZIP Code 02673 (West Yarmouth, MA)](homeowner-cost-burden-02673.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02673>
+- [Homeowner Cost Burden in ZIP Code 02675 (Yarmouth Port, MA)](homeowner-cost-burden-02675.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02675>
+- [Homeowner Cost Burden in ZIP Code 02702 (Assonet, MA): 16.8% Spend 30% or More](homeowner-cost-burden-02702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02702>
+- [Homeowner Cost Burden in ZIP Code 02703 (Attleboro, MA)](homeowner-cost-burden-02703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02703>
+- [Homeowner Cost Burden in ZIP Code 02715 (Dighton, MA): 24.5% Spend 30% or More](homeowner-cost-burden-02715.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02715>
+- [Homeowner Cost Burden in ZIP Code 02717 (East Freetown, MA)](homeowner-cost-burden-02717.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02717>
+- [Homeowner Cost Burden in ZIP Code 02718 (East Taunton, MA)](homeowner-cost-burden-02718.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02718>
+- [Homeowner Cost Burden in ZIP Code 02719 (Fairhaven, MA)](homeowner-cost-burden-02719.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02719>
+- [Homeowner Cost Burden in ZIP Code 02720 (Fall River, MA)](homeowner-cost-burden-02720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02720>
+- [Homeowner Cost Burden in ZIP Code 02721 (Fall River, MA)](homeowner-cost-burden-02721.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02721>
+- [Homeowner Cost Burden in ZIP Code 02723 (Fall River, MA)](homeowner-cost-burden-02723.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02723>
+- [Homeowner Cost Burden in ZIP Code 02724 (Fall River, MA)](homeowner-cost-burden-02724.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02724>
+- [Homeowner Cost Burden in ZIP Code 02725 (Somerset, MA)](homeowner-cost-burden-02725.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02725>
+- [Homeowner Cost Burden in ZIP Code 02726 (Somerset, MA)](homeowner-cost-burden-02726.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02726>
+- [Homeowner Cost Burden in ZIP Code 02738 (Marion, MA): 25.3% Spend 30% or More](homeowner-cost-burden-02738.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02738>
+- [Homeowner Cost Burden in ZIP Code 02739 (Mattapoisett, MA)](homeowner-cost-burden-02739.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02739>
+- [Homeowner Cost Burden in ZIP Code 02743 (Acushnet, MA)](homeowner-cost-burden-02743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02743>
+- [Homeowner Cost Burden in ZIP Code 02744 (New Bedford, MA)](homeowner-cost-burden-02744.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02744>
+- [Homeowner Cost Burden in ZIP Code 02745 (New Bedford, MA)](homeowner-cost-burden-02745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02745>
+- [Homeowner Cost Burden in ZIP Code 02746 (New Bedford, MA)](homeowner-cost-burden-02746.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02746>
+- [Homeowner Cost Burden in ZIP Code 02747 (North Dartmouth, MA)](homeowner-cost-burden-02747.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02747>
+- [Homeowner Cost Burden in ZIP Code 02748 (South Dartmouth, MA)](homeowner-cost-burden-02748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02748>
+- [Homeowner Cost Burden in ZIP Code 02760 (North Attleboro, MA)](homeowner-cost-burden-02760.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02760>
+- [Homeowner Cost Burden in ZIP Code 02762 (Plainville, MA)](homeowner-cost-burden-02762.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02762>
+- [Homeowner Cost Burden in ZIP Code 02764 (North Dighton, MA)](homeowner-cost-burden-02764.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02764>
+- [Homeowner Cost Burden in ZIP Code 02766 (Norton, MA): 21.6% Spend 30% or More](homeowner-cost-burden-02766.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02766>
+- [Homeowner Cost Burden in ZIP Code 02767 (Raynham, MA): 21.1% Spend 30% or More](homeowner-cost-burden-02767.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02767>
+- [Homeowner Cost Burden in ZIP Code 02769 (Rehoboth, MA)](homeowner-cost-burden-02769.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02769>
+- [Homeowner Cost Burden in ZIP Code 02770 (Rochester, MA)](homeowner-cost-burden-02770.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02770>
+- [Homeowner Cost Burden in ZIP Code 02771 (Seekonk, MA): 29.6% Spend 30% or More](homeowner-cost-burden-02771.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02771>
+- [Homeowner Cost Burden in ZIP Code 02777 (Swansea, MA): 22.1% Spend 30% or More](homeowner-cost-burden-02777.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02777>
+- [Homeowner Cost Burden in ZIP Code 02779 (Berkley, MA): 20.8% Spend 30% or More](homeowner-cost-burden-02779.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02779>
+- [Homeowner Cost Burden in ZIP Code 02780 (Taunton, MA): 25.3% Spend 30% or More](homeowner-cost-burden-02780.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02780>
+- [Homeowner Cost Burden in ZIP Code 02790 (Westport, MA)](homeowner-cost-burden-02790.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02790>
+- [Homeowner Cost Burden in ZIP Code 02808 (Bradford, RI)](homeowner-cost-burden-02808.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02808>
+- [Homeowner Cost Burden in ZIP Code 02809 (Bristol, RI): 29.4% Spend 30% or More](homeowner-cost-burden-02809.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02809>
+- [Homeowner Cost Burden in ZIP Code 02813 (Charlestown, RI)](homeowner-cost-burden-02813.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02813>
+- [Homeowner Cost Burden in ZIP Code 02814 (Chepachet, RI)](homeowner-cost-burden-02814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02814>
+- [Homeowner Cost Burden in ZIP Code 02816 (Coventry, RI)](homeowner-cost-burden-02816.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02816>
+- [Homeowner Cost Burden in ZIP Code 02817 (West Greenwich, RI)](homeowner-cost-burden-02817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02817>
+- [Homeowner Cost Burden in ZIP Code 02825 (Foster, RI): 31.1% Spend 30% or More](homeowner-cost-burden-02825.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02825>
+- [Homeowner Cost Burden in ZIP Code 02827 (Greene, RI): 13.1% Spend 30% or More](homeowner-cost-burden-02827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02827>
+- [Homeowner Cost Burden in ZIP Code 02831 (Hope, RI): 24.4% Spend 30% or More](homeowner-cost-burden-02831.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02831>
+- [Homeowner Cost Burden in ZIP Code 02832 (Hope Valley, RI)](homeowner-cost-burden-02832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02832>
+- [Homeowner Cost Burden in ZIP Code 02835 (Jamestown, RI)](homeowner-cost-burden-02835.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02835>
+- [Homeowner Cost Burden in ZIP Code 02837 (Little Compton, RI)](homeowner-cost-burden-02837.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02837>
+- [Homeowner Cost Burden in ZIP Code 02838 (Manville, RI)](homeowner-cost-burden-02838.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02838>
+- [Homeowner Cost Burden in ZIP Code 02839 (Mapleville, RI)](homeowner-cost-burden-02839.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02839>
+- [Homeowner Cost Burden in ZIP Code 02840 (Newport, RI): 33.0% Spend 30% or More](homeowner-cost-burden-02840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02840>
+- [Homeowner Cost Burden in ZIP Code 02852 (North Kingstown, RI)](homeowner-cost-burden-02852.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02852>
+- [Homeowner Cost Burden in ZIP Code 02857 (North Scituate, RI)](homeowner-cost-burden-02857.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02857>
+- [Homeowner Cost Burden in ZIP Code 02863 (Central Falls, RI)](homeowner-cost-burden-02863.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02863>
+- [Homeowner Cost Burden in ZIP Code 02864 (Cumberland, RI)](homeowner-cost-burden-02864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02864>
+- [Homeowner Cost Burden in ZIP Code 02865 (Lincoln, RI): 22.8% Spend 30% or More](homeowner-cost-burden-02865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02865>
+- [Homeowner Cost Burden in ZIP Code 02871 (Portsmouth, RI)](homeowner-cost-burden-02871.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02871>
+- [Homeowner Cost Burden in ZIP Code 02874 (Saunderstown, RI)](homeowner-cost-burden-02874.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02874>
+- [Homeowner Cost Burden in ZIP Code 02878 (Tiverton, RI)](homeowner-cost-burden-02878.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02878>
+- [Homeowner Cost Burden in ZIP Code 02882 (Narragansett, RI)](homeowner-cost-burden-02882.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02882>
+- [Homeowner Cost Burden in ZIP Code 02885 (Warren, RI): 21.1% Spend 30% or More](homeowner-cost-burden-02885.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02885>
+- [Homeowner Cost Burden in ZIP Code 02889 (Warwick, RI): 29.3% Spend 30% or More](homeowner-cost-burden-02889.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02889>
+- [Homeowner Cost Burden in ZIP Code 02891 (Westerly, RI)](homeowner-cost-burden-02891.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02891>
+- [Homeowner Cost Burden in ZIP Code 02892 (West Kingston, RI)](homeowner-cost-burden-02892.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02892>
+- [Homeowner Cost Burden in ZIP Code 02893 (West Warwick, RI)](homeowner-cost-burden-02893.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02893>
+- [Homeowner Cost Burden in ZIP Code 02895 (Woonsocket, RI)](homeowner-cost-burden-02895.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02895>
+- [Homeowner Cost Burden in ZIP Code 02896 (North Smithfield, RI)](homeowner-cost-burden-02896.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02896>
+- [Homeowner Cost Burden in ZIP Code 02904 (Providence, RI)](homeowner-cost-burden-02904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02904>
+- [Homeowner Cost Burden in ZIP Code 02905 (Providence, RI)](homeowner-cost-burden-02905.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02905>
+- [Homeowner Cost Burden in ZIP Code 02908 (Providence, RI)](homeowner-cost-burden-02908.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02908>
+- [Homeowner Cost Burden in ZIP Code 02909 (Providence, RI)](homeowner-cost-burden-02909.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02909>
+- [Homeowner Cost Burden in ZIP Code 02910 (Cranston, RI)](homeowner-cost-burden-02910.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02910>
+- [Homeowner Cost Burden in ZIP Code 02911 (North Providence, RI)](homeowner-cost-burden-02911.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02911>
+- [Homeowner Cost Burden in ZIP Code 02914 (East Providence, RI)](homeowner-cost-burden-02914.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02914>
+- [Homeowner Cost Burden in ZIP Code 02915 (Riverside, RI)](homeowner-cost-burden-02915.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02915>
+- [Homeowner Cost Burden in ZIP Code 02916 (Rumford, RI): 22.9% Spend 30% or More](homeowner-cost-burden-02916.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02916>
+- [Homeowner Cost Burden in ZIP Code 02919 (Johnston, RI)](homeowner-cost-burden-02919.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02919>
+- [Homeowner Cost Burden in ZIP Code 02920 (Cranston, RI)](homeowner-cost-burden-02920.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02920>
+- [Homeowner Cost Burden in ZIP Code 03033 (Brookline, NH)](homeowner-cost-burden-03033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03033>
+- [Homeowner Cost Burden in ZIP Code 03034 (Candia, NH): 20.3% Spend 30% or More](homeowner-cost-burden-03034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03034>
+- [Homeowner Cost Burden in ZIP Code 03036 (Chester, NH): 22.2% Spend 30% or More](homeowner-cost-burden-03036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03036>
+- [Homeowner Cost Burden in ZIP Code 03037 (Deerfield, NH)](homeowner-cost-burden-03037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03037>
+- [Homeowner Cost Burden in ZIP Code 03038 (Derry, NH): 27.9% Spend 30% or More](homeowner-cost-burden-03038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03038>
+- [Homeowner Cost Burden in ZIP Code 03042 (Epping, NH): 26.7% Spend 30% or More](homeowner-cost-burden-03042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03042>
+- [Homeowner Cost Burden in ZIP Code 03043 (Francestown, NH)](homeowner-cost-burden-03043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03043>
+- [Homeowner Cost Burden in ZIP Code 03044 (Fremont, NH): 23.7% Spend 30% or More](homeowner-cost-burden-03044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03044>
+- [Homeowner Cost Burden in ZIP Code 03045 (Goffstown, NH)](homeowner-cost-burden-03045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03045>
+- [Homeowner Cost Burden in ZIP Code 03046 (Dunbarton, NH)](homeowner-cost-burden-03046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03046>
+- [Homeowner Cost Burden in ZIP Code 03047 (Greenfield, NH)](homeowner-cost-burden-03047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03047>
+- [Homeowner Cost Burden in ZIP Code 03048 (Greenville, NH)](homeowner-cost-burden-03048.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03048>
+- [Homeowner Cost Burden in ZIP Code 03049 (Hollis, NH): 19.1% Spend 30% or More](homeowner-cost-burden-03049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03049>
+- [Homeowner Cost Burden in ZIP Code 03052 (Litchfield, NH)](homeowner-cost-burden-03052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03052>
+- [Homeowner Cost Burden in ZIP Code 03053 (Londonderry, NH)](homeowner-cost-burden-03053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03053>
+- [Homeowner Cost Burden in ZIP Code 03057 (Mont Vernon, NH)](homeowner-cost-burden-03057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03057>
+- [Homeowner Cost Burden in ZIP Code 03060 (Nashua, NH): 23.4% Spend 30% or More](homeowner-cost-burden-03060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03060>
+- [Homeowner Cost Burden in ZIP Code 03062 (Nashua, NH): 26.3% Spend 30% or More](homeowner-cost-burden-03062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03062>
+- [Homeowner Cost Burden in ZIP Code 03063 (Nashua, NH): 20.6% Spend 30% or More](homeowner-cost-burden-03063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03063>
+- [Homeowner Cost Burden in ZIP Code 03064 (Nashua, NH): 26.0% Spend 30% or More](homeowner-cost-burden-03064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03064>
+- [Homeowner Cost Burden in ZIP Code 03070 (New Boston, NH)](homeowner-cost-burden-03070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03070>
+- [Homeowner Cost Burden in ZIP Code 03071 (New Ipswich, NH)](homeowner-cost-burden-03071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03071>
+- [Homeowner Cost Burden in ZIP Code 03079 (Salem, NH): 25.3% Spend 30% or More](homeowner-cost-burden-03079.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03079>
+- [Homeowner Cost Burden in ZIP Code 03082 (Lyndeborough, NH)](homeowner-cost-burden-03082.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03082>
+- [Homeowner Cost Burden in ZIP Code 03086 (Wilton, NH): 24.5% Spend 30% or More](homeowner-cost-burden-03086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03086>
+- [Homeowner Cost Burden in ZIP Code 03087 (Windham, NH): 19.9% Spend 30% or More](homeowner-cost-burden-03087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03087>
+- [Homeowner Cost Burden in ZIP Code 03104 (Manchester, NH)](homeowner-cost-burden-03104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03104>
+- [Homeowner Cost Burden in ZIP Code 03106 (Hooksett, NH)](homeowner-cost-burden-03106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03106>
+- [Homeowner Cost Burden in ZIP Code 03109 (Manchester, NH)](homeowner-cost-burden-03109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03109>
+- [Homeowner Cost Burden in ZIP Code 03110 (Bedford, NH): 20.8% Spend 30% or More](homeowner-cost-burden-03110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03110>
+- [Homeowner Cost Burden in ZIP Code 03216 (Andover, NH): 21.7% Spend 30% or More](homeowner-cost-burden-03216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03216>
+- [Homeowner Cost Burden in ZIP Code 03217 (Ashland, NH): 38.8% Spend 30% or More](homeowner-cost-burden-03217.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03217>
+- [Homeowner Cost Burden in ZIP Code 03220 (Belmont, NH): 28.1% Spend 30% or More](homeowner-cost-burden-03220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03220>
+- [Homeowner Cost Burden in ZIP Code 03221 (Bradford, NH)](homeowner-cost-burden-03221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03221>
+- [Homeowner Cost Burden in ZIP Code 03222 (Bristol, NH): 22.8% Spend 30% or More](homeowner-cost-burden-03222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03222>
+- [Homeowner Cost Burden in ZIP Code 03223 (Campton, NH): 22.5% Spend 30% or More](homeowner-cost-burden-03223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03223>
+- [Homeowner Cost Burden in ZIP Code 03224 (Canterbury, NH)](homeowner-cost-burden-03224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03224>
+- [Homeowner Cost Burden in ZIP Code 03225 (Center Barnstead, NH)](homeowner-cost-burden-03225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03225>
+- [Homeowner Cost Burden in ZIP Code 03227 (Center Sandwich, NH)](homeowner-cost-burden-03227.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03227>
+- [Homeowner Cost Burden in ZIP Code 03229 (Contoocook, NH)](homeowner-cost-burden-03229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03229>
+- [Homeowner Cost Burden in ZIP Code 03230 (Danbury, NH): 34.4% Spend 30% or More](homeowner-cost-burden-03230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03230>
+- [Homeowner Cost Burden in ZIP Code 03234 (Epsom, NH): 24.8% Spend 30% or More](homeowner-cost-burden-03234.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03234>
+- [Homeowner Cost Burden in ZIP Code 03237 (Gilmanton, NH)](homeowner-cost-burden-03237.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03237>
+- [Homeowner Cost Burden in ZIP Code 03242 (Henniker, NH)](homeowner-cost-burden-03242.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03242>
+- [Homeowner Cost Burden in ZIP Code 03244 (Hillsborough, NH)](homeowner-cost-burden-03244.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03244>
+- [Homeowner Cost Burden in ZIP Code 03245 (Holderness, NH)](homeowner-cost-burden-03245.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03245>
+- [Homeowner Cost Burden in ZIP Code 03254 (Moultonborough, NH)](homeowner-cost-burden-03254.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03254>
+- [Homeowner Cost Burden in ZIP Code 03255 (Newbury, NH): 14.9% Spend 30% or More](homeowner-cost-burden-03255.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03255>
+- [Homeowner Cost Burden in ZIP Code 03256 (New Hampton, NH)](homeowner-cost-burden-03256.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03256>
+- [Homeowner Cost Burden in ZIP Code 03257 (New London, NH)](homeowner-cost-burden-03257.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03257>
+- [Homeowner Cost Burden in ZIP Code 03258 (Chichester, NH)](homeowner-cost-burden-03258.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03258>
+- [Homeowner Cost Burden in ZIP Code 03261 (Northwood, NH)](homeowner-cost-burden-03261.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03261>
+- [Homeowner Cost Burden in ZIP Code 03263 (Pittsfield, NH)](homeowner-cost-burden-03263.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03263>
+- [Homeowner Cost Burden in ZIP Code 03264 (Plymouth, NH)](homeowner-cost-burden-03264.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03264>
+- [Homeowner Cost Burden in ZIP Code 03266 (Rumney, NH): 24.4% Spend 30% or More](homeowner-cost-burden-03266.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03266>
+- [Homeowner Cost Burden in ZIP Code 03268 (Salisbury, NH)](homeowner-cost-burden-03268.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03268>
+- [Homeowner Cost Burden in ZIP Code 03269 (Sanbornton, NH)](homeowner-cost-burden-03269.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03269>
+- [Homeowner Cost Burden in ZIP Code 03275 (Suncook, NH): 24.5% Spend 30% or More](homeowner-cost-burden-03275.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03275>
+- [Homeowner Cost Burden in ZIP Code 03276 (Tilton, NH): 25.4% Spend 30% or More](homeowner-cost-burden-03276.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03276>
+- [Homeowner Cost Burden in ZIP Code 03278 (Warner, NH): 25.2% Spend 30% or More](homeowner-cost-burden-03278.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03278>
+- [Homeowner Cost Burden in ZIP Code 03281 (Weare, NH): 31.2% Spend 30% or More](homeowner-cost-burden-03281.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03281>
+- [Homeowner Cost Burden in ZIP Code 03285 (Thornton, NH)](homeowner-cost-burden-03285.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03285>
+- [Homeowner Cost Burden in ZIP Code 03287 (Wilmot, NH): 27.1% Spend 30% or More](homeowner-cost-burden-03287.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03287>
+- [Homeowner Cost Burden in ZIP Code 03290 (Nottingham, NH)](homeowner-cost-burden-03290.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03290>
+- [Homeowner Cost Burden in ZIP Code 03303 (Concord, NH): 30.3% Spend 30% or More](homeowner-cost-burden-03303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03303>
+- [Homeowner Cost Burden in ZIP Code 03304 (Bow, NH): 15.8% Spend 30% or More](homeowner-cost-burden-03304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03304>
+- [Homeowner Cost Burden in ZIP Code 03440 (Antrim, NH): 20.0% Spend 30% or More](homeowner-cost-burden-03440.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03440>
+- [Homeowner Cost Burden in ZIP Code 03444 (Dublin, NH): 24.4% Spend 30% or More](homeowner-cost-burden-03444.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03444>
+- [Homeowner Cost Burden in ZIP Code 03446 (Swanzey, NH): 23.4% Spend 30% or More](homeowner-cost-burden-03446.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03446>
+- [Homeowner Cost Burden in ZIP Code 03447 (Fitzwilliam, NH)](homeowner-cost-burden-03447.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03447>
+- [Homeowner Cost Burden in ZIP Code 03449 (Hancock, NH): 31.3% Spend 30% or More](homeowner-cost-burden-03449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03449>
+- [Homeowner Cost Burden in ZIP Code 03451 (Hinsdale, NH)](homeowner-cost-burden-03451.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03451>
+- [Homeowner Cost Burden in ZIP Code 03452 (Jaffrey, NH): 16.0% Spend 30% or More](homeowner-cost-burden-03452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03452>
+- [Homeowner Cost Burden in ZIP Code 03455 (Marlborough, NH)](homeowner-cost-burden-03455.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03455>
+- [Homeowner Cost Burden in ZIP Code 03458 (Peterborough, NH)](homeowner-cost-burden-03458.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03458>
+- [Homeowner Cost Burden in ZIP Code 03461 (Rindge, NH): 26.5% Spend 30% or More](homeowner-cost-burden-03461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03461>
+- [Homeowner Cost Burden in ZIP Code 03462 (Spofford, NH)](homeowner-cost-burden-03462.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03462>
+- [Homeowner Cost Burden in ZIP Code 03465 (Troy, NH): 29.2% Spend 30% or More](homeowner-cost-burden-03465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03465>
+- [Homeowner Cost Burden in ZIP Code 03467 (Westmoreland, NH)](homeowner-cost-burden-03467.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03467>
+- [Homeowner Cost Burden in ZIP Code 03470 (Winchester, NH)](homeowner-cost-burden-03470.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03470>
+- [Homeowner Cost Burden in ZIP Code 03561 (Littleton, NH)](homeowner-cost-burden-03561.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03561>
+- [Homeowner Cost Burden in ZIP Code 03570 (Berlin, NH): 32.4% Spend 30% or More](homeowner-cost-burden-03570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03570>
+- [Homeowner Cost Burden in ZIP Code 03574 (Bethlehem, NH)](homeowner-cost-burden-03574.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03574>
+- [Homeowner Cost Burden in ZIP Code 03576 (Colebrook, NH)](homeowner-cost-burden-03576.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03576>
+- [Homeowner Cost Burden in ZIP Code 03580 (Franconia, NH)](homeowner-cost-burden-03580.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03580>
+- [Homeowner Cost Burden in ZIP Code 03581 (Gorham, NH): 16.0% Spend 30% or More](homeowner-cost-burden-03581.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03581>
+- [Homeowner Cost Burden in ZIP Code 03582 (Groveton, NH)](homeowner-cost-burden-03582.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03582>
+- [Homeowner Cost Burden in ZIP Code 03584 (Lancaster, NH)](homeowner-cost-burden-03584.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03584>
+- [Homeowner Cost Burden in ZIP Code 03585 (Lisbon, NH): 31.6% Spend 30% or More](homeowner-cost-burden-03585.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03585>
+- [Homeowner Cost Burden in ZIP Code 03588 (Milan, NH): 23.6% Spend 30% or More](homeowner-cost-burden-03588.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03588>
+- [Homeowner Cost Burden in ZIP Code 03598 (Whitefield, NH)](homeowner-cost-burden-03598.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03598>
+- [Homeowner Cost Burden in ZIP Code 03602 (Alstead, NH): 23.7% Spend 30% or More](homeowner-cost-burden-03602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03602>
+- [Homeowner Cost Burden in ZIP Code 03608 (Walpole, NH): 27.3% Spend 30% or More](homeowner-cost-burden-03608.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03608>
+- [Homeowner Cost Burden in ZIP Code 03741 (Canaan, NH): 16.0% Spend 30% or More](homeowner-cost-burden-03741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03741>
+- [Homeowner Cost Burden in ZIP Code 03745 (Cornish, NH): 23.3% Spend 30% or More](homeowner-cost-burden-03745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03745>
+- [Homeowner Cost Burden in ZIP Code 03748 (Enfield, NH): 34.7% Spend 30% or More](homeowner-cost-burden-03748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03748>
+- [Homeowner Cost Burden in ZIP Code 03753 (Grantham, NH)](homeowner-cost-burden-03753.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03753>
+- [Homeowner Cost Burden in ZIP Code 03755 (Hanover, NH): 18.2% Spend 30% or More](homeowner-cost-burden-03755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03755>
+- [Homeowner Cost Burden in ZIP Code 03766 (Lebanon, NH): 22.4% Spend 30% or More](homeowner-cost-burden-03766.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03766>
+- [Homeowner Cost Burden in ZIP Code 03768 (Lyme, NH): 30.6% Spend 30% or More](homeowner-cost-burden-03768.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03768>
+- [Homeowner Cost Burden in ZIP Code 03774 (North Haverhill, NH)](homeowner-cost-burden-03774.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03774>
+- [Homeowner Cost Burden in ZIP Code 03781 (Plainfield, NH)](homeowner-cost-burden-03781.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03781>
+- [Homeowner Cost Burden in ZIP Code 03782 (Sunapee, NH): 25.9% Spend 30% or More](homeowner-cost-burden-03782.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03782>
+- [Homeowner Cost Burden in ZIP Code 03784 (West Lebanon, NH)](homeowner-cost-burden-03784.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03784>
+- [Homeowner Cost Burden in ZIP Code 03809 (Alton, NH): 28.0% Spend 30% or More](homeowner-cost-burden-03809.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03809>
+- [Homeowner Cost Burden in ZIP Code 03810 (Alton Bay, NH)](homeowner-cost-burden-03810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03810>
+- [Homeowner Cost Burden in ZIP Code 03811 (Atkinson, NH)](homeowner-cost-burden-03811.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03811>
+- [Homeowner Cost Burden in ZIP Code 03813 (Center Conway, NH)](homeowner-cost-burden-03813.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03813>
+- [Homeowner Cost Burden in ZIP Code 03814 (Center Ossipee, NH)](homeowner-cost-burden-03814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03814>
+- [Homeowner Cost Burden in ZIP Code 03816 (Center Tuftonboro, NH)](homeowner-cost-burden-03816.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03816>
+- [Homeowner Cost Burden in ZIP Code 03818 (Conway, NH): 17.4% Spend 30% or More](homeowner-cost-burden-03818.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03818>
+- [Homeowner Cost Burden in ZIP Code 03819 (Danville, NH)](homeowner-cost-burden-03819.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03819>
+- [Homeowner Cost Burden in ZIP Code 03820 (Dover, NH): 26.4% Spend 30% or More](homeowner-cost-burden-03820.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03820>
+- [Homeowner Cost Burden in ZIP Code 03823 (Madbury, NH): 21.6% Spend 30% or More](homeowner-cost-burden-03823.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03823>
+- [Homeowner Cost Burden in ZIP Code 03824 (Durham, NH): 18.6% Spend 30% or More](homeowner-cost-burden-03824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03824>
+- [Homeowner Cost Burden in ZIP Code 03825 (Barrington, NH)](homeowner-cost-burden-03825.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03825>
+- [Homeowner Cost Burden in ZIP Code 03826 (East Hampstead, NH)](homeowner-cost-burden-03826.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03826>
+- [Homeowner Cost Burden in ZIP Code 03827 (East Kingston, NH)](homeowner-cost-burden-03827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03827>
+- [Homeowner Cost Burden in ZIP Code 03830 (East Wakefield, NH)](homeowner-cost-burden-03830.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03830>
+- [Homeowner Cost Burden in ZIP Code 03833 (Exeter, NH): 24.2% Spend 30% or More](homeowner-cost-burden-03833.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03833>
+- [Homeowner Cost Burden in ZIP Code 03835 (Farmington, NH)](homeowner-cost-burden-03835.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03835>
+- [Homeowner Cost Burden in ZIP Code 03836 (Freedom, NH): 25.7% Spend 30% or More](homeowner-cost-burden-03836.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03836>
+- [Homeowner Cost Burden in ZIP Code 03837 (Gilmanton Iron Works, NH)](homeowner-cost-burden-03837.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03837>
+- [Homeowner Cost Burden in ZIP Code 03839 (Rochester, NH)](homeowner-cost-burden-03839.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03839>
+- [Homeowner Cost Burden in ZIP Code 03840 (Greenland, NH)](homeowner-cost-burden-03840.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03840>
+- [Homeowner Cost Burden in ZIP Code 03841 (Hampstead, NH)](homeowner-cost-burden-03841.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03841>
+- [Homeowner Cost Burden in ZIP Code 03844 (Hampton Falls, NH)](homeowner-cost-burden-03844.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03844>
+- [Homeowner Cost Burden in ZIP Code 03848 (Kingston, NH)](homeowner-cost-burden-03848.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03848>
+- [Homeowner Cost Burden in ZIP Code 03851 (Milton, NH): 24.6% Spend 30% or More](homeowner-cost-burden-03851.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03851>
+- [Homeowner Cost Burden in ZIP Code 03855 (New Durham, NH)](homeowner-cost-burden-03855.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03855>
+- [Homeowner Cost Burden in ZIP Code 03856 (Newfields, NH)](homeowner-cost-burden-03856.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03856>
+- [Homeowner Cost Burden in ZIP Code 03857 (Newmarket, NH)](homeowner-cost-burden-03857.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03857>
+- [Homeowner Cost Burden in ZIP Code 03858 (Newton, NH): 23.3% Spend 30% or More](homeowner-cost-burden-03858.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03858>
+- [Homeowner Cost Burden in ZIP Code 03860 (North Conway, NH)](homeowner-cost-burden-03860.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03860>
+- [Homeowner Cost Burden in ZIP Code 03861 (Lee, NH): 22.9% Spend 30% or More](homeowner-cost-burden-03861.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03861>
+- [Homeowner Cost Burden in ZIP Code 03862 (North Hampton, NH)](homeowner-cost-burden-03862.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03862>
+- [Homeowner Cost Burden in ZIP Code 03864 (Ossipee, NH): 24.3% Spend 30% or More](homeowner-cost-burden-03864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03864>
+- [Homeowner Cost Burden in ZIP Code 03869 (Rollinsford, NH)](homeowner-cost-burden-03869.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03869>
+- [Homeowner Cost Burden in ZIP Code 03870 (Rye, NH): 19.4% Spend 30% or More](homeowner-cost-burden-03870.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03870>
+- [Homeowner Cost Burden in ZIP Code 03872 (Sanbornville, NH)](homeowner-cost-burden-03872.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03872>
+- [Homeowner Cost Burden in ZIP Code 03873 (Sandown, NH): 21.2% Spend 30% or More](homeowner-cost-burden-03873.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03873>
+- [Homeowner Cost Burden in ZIP Code 03874 (Seabrook, NH)](homeowner-cost-burden-03874.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03874>
+- [Homeowner Cost Burden in ZIP Code 03878 (Somersworth, NH)](homeowner-cost-burden-03878.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03878>
+- [Homeowner Cost Burden in ZIP Code 03882 (Effingham, NH)](homeowner-cost-burden-03882.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03882>
+- [Homeowner Cost Burden in ZIP Code 03884 (Strafford, NH)](homeowner-cost-burden-03884.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03884>
+- [Homeowner Cost Burden in ZIP Code 03885 (Stratham, NH)](homeowner-cost-burden-03885.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03885>
+- [Homeowner Cost Burden in ZIP Code 03886 (Tamworth, NH)](homeowner-cost-burden-03886.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03886>
+- [Homeowner Cost Burden in ZIP Code 03887 (Union, NH): 27.5% Spend 30% or More](homeowner-cost-burden-03887.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03887>
+- [Homeowner Cost Burden in ZIP Code 03894 (Wolfeboro, NH)](homeowner-cost-burden-03894.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03894>
+- [Homeowner Cost Burden in ZIP Code 03902 (Cape Neddick, ME)](homeowner-cost-burden-03902.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03902>
+- [Homeowner Cost Burden in ZIP Code 03903 (Eliot, ME): 19.6% Spend 30% or More](homeowner-cost-burden-03903.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03903>
+- [Homeowner Cost Burden in ZIP Code 03904 (Kittery, ME): 30.7% Spend 30% or More](homeowner-cost-burden-03904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03904>
+- [Homeowner Cost Burden in ZIP Code 03905 (Kittery Point, ME)](homeowner-cost-burden-03905.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03905>
+- [Homeowner Cost Burden in ZIP Code 03907 (Ogunquit, ME)](homeowner-cost-burden-03907.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03907>
+- [Homeowner Cost Burden in ZIP Code 03909 (York, ME): 22.6% Spend 30% or More](homeowner-cost-burden-03909.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03909>
+- [Homeowner Cost Burden in ZIP Code 04001 (Acton, ME): 27.6% Spend 30% or More](homeowner-cost-burden-04001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04001>
+- [Homeowner Cost Burden in ZIP Code 04002 (Alfred, ME): 26.6% Spend 30% or More](homeowner-cost-burden-04002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04002>
+- [Homeowner Cost Burden in ZIP Code 04005 (Biddeford, ME)](homeowner-cost-burden-04005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04005>
+- [Homeowner Cost Burden in ZIP Code 04008 (Bowdoinham, ME)](homeowner-cost-burden-04008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04008>
+- [Homeowner Cost Burden in ZIP Code 04009 (Bridgton, ME)](homeowner-cost-burden-04009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04009>
+- [Homeowner Cost Burden in ZIP Code 04010 (Brownfield, ME)](homeowner-cost-burden-04010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04010>
+- [Homeowner Cost Burden in ZIP Code 04011 (Brunswick, ME)](homeowner-cost-burden-04011.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04011>
+- [Homeowner Cost Burden in ZIP Code 04015 (Casco, ME): 27.1% Spend 30% or More](homeowner-cost-burden-04015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04015>
+- [Homeowner Cost Burden in ZIP Code 04020 (Cornish, ME): 18.6% Spend 30% or More](homeowner-cost-burden-04020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04020>
+- [Homeowner Cost Burden in ZIP Code 04021 (Cumberland Center, ME)](homeowner-cost-burden-04021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04021>
+- [Homeowner Cost Burden in ZIP Code 04029 (Sebago, ME): 27.9% Spend 30% or More](homeowner-cost-burden-04029.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04029>
+- [Homeowner Cost Burden in ZIP Code 04030 (East Waterboro, ME)](homeowner-cost-burden-04030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04030>
+- [Homeowner Cost Burden in ZIP Code 04037 (Fryeburg, ME)](homeowner-cost-burden-04037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04037>
+- [Homeowner Cost Burden in ZIP Code 04038 (Gorham, ME): 22.5% Spend 30% or More](homeowner-cost-burden-04038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04038>
