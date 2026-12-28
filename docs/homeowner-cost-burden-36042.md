@@ -1,0 +1,76 @@
+---
+title: "Homeowner Cost Burden in ZIP Code 36042 (Honoraville, AL)"
+description: "In ZIP Code 36042 (Honoraville, AL), 20.8% of homeowners spend 30% or more of income on housing. That is 1.9 percentage points below the U.S. share (2"
+---
+
+# Homeowner Cost Burden in ZIP Code 36042 (Honoraville, AL)
+
+In ZIP Code 36042 (Honoraville, AL), 20.8% of homeowners spend 30% or more of income on housing. That is 1.9 percentage points below the U.S. share (22.7%)
+
+It also stands out on “20–29.9%”: 9.5%, against 19.2% nationwide.
+
+ZIP 36042 has the 123rd highest share of 457 Alabama ZIP codes.
+
+## How it compares
+
+ZIP 36042 20.8% Crenshaw County 20.4% Alabama 17.9% United States 22.7%
+
+## The full picture in ZIP 36042
+
+The dark line marks the U.S. share.
+
+Under 20% of income 69.7% 20–29.9% 9.5% 30–49.9% 7.5% 50% or more 13.3% Group Owner-occupied homes Share Alabama U.S.
+
+Under 20% of income 382 69.7% 66.0% 58.1%
+
+20–29.9% 52 9.5% 16.0% 19.2%
+
+30–49.9% 41 7.5% 10.0% 13.0%
+
+50% or more 73 13.3% 7.9% 9.7%
+
+## Where ZIP 36042 falls among Alabama ZIP codes
+
+Each bar counts Alabama ZIP codes. The purple bar is where ZIP 36042 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 501 Alabama ZIP codes with 1,000 or more residents, those with a higher share of one-person households tend to have a higher share of homeowners spending 30% or more on housing (correlation 0.40). ZIP 36042's share of one-person households is 19.7%. Going by that alone, you would expect its share of homeowners spending 30% or more on housing to be about 15.3%. It is 20.8%.
+
+↑ Share of homeowners spending 30% or more on housing (5.9% to 37.0%) Share of one-person households (12.7% to 57.0%) → Each dot is one of the Alabama ZIP codes; 251 of 501 are drawn. The purple dot is ZIP 36042. Two things moving together does not mean one causes the other.
+
+## ZIP 36042's statistical twins
+
+We compared ZIP 36042 with 511 other Alabama ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 35049.
+
+ZIP code Residents Share of homeowners spending 30% or more on housing
+
+ZIP 36042 1,781 20.8%
+
+ZIP 35049 4,021 19.0%
+
+ZIP 35085 8,683 12.2%
+
+ZIP 35058 11,545 17.3%
+
+ZIP 35619 5,343 16.7%
+
+ZIP 35031 7,973 11.8%
+
+## What else is unusual about ZIP 36042
+
+Measure ZIP 36042 Against U.S. ZIP codes
+
+Share of commuters traveling an hour or more 29.1% higher than about 99%
+
+Income gap between owners and renters 3.14 times higher than about 95%
+
+Share of workers in management, science and arts 21.2% lower than about 95%
+
+Median home value $111,000 lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/36042](https://www.aptologia.com/us/studies/homeowner-cost-burden/36042)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
