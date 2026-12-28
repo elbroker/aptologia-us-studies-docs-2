@@ -1,0 +1,80 @@
+---
+title: "Household Income Distribution in ZIP Code 58622 (Belfield, ND)"
+description: "In ZIP Code 58622 (Belfield, ND), 12.0% of households earn $200,000 or more. That is 1.3 percentage points below the U.S. share (13.4%). It also stand"
+---
+
+# Household Income Distribution in ZIP Code 58622 (Belfield, ND)
+
+In ZIP Code 58622 (Belfield, ND), 12.0% of households earn $200,000 or more. That is 1.3 percentage points below the U.S. share (13.4%). It also stands out
+
+In ZIP Code 58622 (Belfield, ND), 12.0% of households earn $200,000 or more. That is 1.3 percentage points below the U.S. share (13.4%).
+
+It also stands out on “$50,000–$74,999”: 4.7%, against 15.5% nationwide.
+
+ZIP 58622 has the 18th highest share of 78 North Dakota ZIP codes.
+
+## How it compares
+
+ZIP 58622 12.0% Billings County 11.5% North Dakota 9.6% United States 13.4%
+
+## The full picture in ZIP 58622
+
+The dark line marks the U.S. share.
+
+Under $25,000 18.9% $25,000–$49,999 18.3% $50,000–$74,999 4.7% $75,000–$99,999 22.3% $100,000–$149,999 14.7% $150,000–$199,999 9.1% $200,000 or more 12.0% Group Households Share North Dakota U.S.
+
+Under $25,000 129 18.9% 14.4% 14.6%
+
+$25,000–$49,999 125 18.3% 17.9% 16.7%
+
+$50,000–$74,999 32 4.7% 16.6% 15.5%
+
+$75,000–$99,999 152 22.3% 13.9% 12.6%
+
+$100,000–$149,999 100 14.7% 18.6% 17.5%
+
+$150,000–$199,999 62 9.1% 9.0% 9.6%
+
+$200,000 or more 82 12.0% 9.6% 13.4%
+
+## Where ZIP 58622 falls among North Dakota ZIP codes
+
+Each bar counts North Dakota ZIP codes. The purple bar is where ZIP 58622 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 92 North Dakota ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.66). ZIP 58622's median home value is $239,000. Going by that alone, you would expect its share of households earning $200,000 or more to be about 10.7%. It is 12.0%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (1.4% to 32.2%) Median home value ($22,800 to $432,200) → Each dot is one of the North Dakota ZIP codes. The purple dot is ZIP 58622. Two things moving together does not mean one causes the other.
+
+## ZIP 58622's statistical twins
+
+We compared ZIP 58622 with 95 other North Dakota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 58790.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 58622 1,653 12.0%
+
+ZIP 58790 1,638 5.6%
+
+ZIP 58563 1,961 9.1%
+
+ZIP 58579 1,001 10.7%
+
+ZIP 58474 2,656 8.0%
+
+ZIP 58504 30,212 9.9%
+
+## What else is unusual about ZIP 58622
+
+Measure ZIP 58622 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 18.9% lower than about 99%
+
+Income gap between owners and renters 1.09 times lower than about 96%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/58622](https://www.aptologia.com/us/studies/household-income-distribution/58622)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

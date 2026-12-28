@@ -1,0 +1,116 @@
+---
+title: "Household Income Distribution in ZIP Code 55115 (Saint Paul, MN)"
+description: "In ZIP Code 55115 (Saint Paul, MN), 29.8% of households earn $200,000 or more. That is 2.2 times the U.S. share (13.4%). It is higher than in about 93"
+---
+
+# Household Income Distribution in ZIP Code 55115 (Saint Paul, MN)
+
+In ZIP Code 55115 (Saint Paul, MN), 29.8% of households earn $200,000 or more. That is 2.2 times the U.S. share (13.4%). It is higher than in about 93% of…
+
+In ZIP Code 55115 (Saint Paul, MN), 29.8% of households earn $200,000 or more. That is 2.2 times the U.S. share (13.4%).
+
+It is higher than in about 93% of U.S. ZIP codes.
+
+It also stands out on “$25,000–$49,999”: 7.7%, against 16.7% nationwide.
+
+ZIP 55115 has the 26th highest share of 518 Minnesota ZIP codes.
+
+## How it compares
+
+ZIP 55115 29.8% Washington County 21.8% Minnesota 13.8% United States 13.4%
+
+## The full picture in ZIP 55115
+
+The dark line marks the U.S. share.
+
+Under $25,000 9.5% $25,000–$49,999 7.7% $50,000–$74,999 12.4% $75,000–$99,999 10.4% $100,000–$149,999 17.5% $150,000–$199,999 12.8% $200,000 or more 29.8% Group Households Share Minnesota U.S.
+
+Under $25,000 308 9.5% 11.7% 14.6%
+
+$25,000–$49,999 249 7.7% 14.9% 16.7%
+
+$50,000–$74,999 402 12.4% 15.6% 15.5%
+
+$75,000–$99,999 338 10.4% 13.2% 12.6%
+
+$100,000–$149,999 569 17.5% 19.6% 17.5%
+
+$150,000–$199,999 415 12.8% 11.2% 9.6%
+
+$200,000 or more 968 29.8% 13.8% 13.4%
+
+## Where ZIP 55115 falls among Minnesota ZIP codes
+
+Each bar counts Minnesota ZIP codes. The purple bar is where ZIP 55115 falls. The ends group the lowest and highest 1%.
+
+## ZIP 55115 breaks a Minnesota pattern
+
+Across 562 Minnesota ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.85). ZIP 55115's median home value is $488,400. Going by that alone, you would expect its share of households earning $200,000 or more to be about 22.9%. It is 29.8%, much higher than expected.
+
+↑ Share of households earning $200,000 or more (1.8% to 41.4%) Median home value ($103,800 to $661,600) → Each dot is one of the Minnesota ZIP codes; 188 of 562 are drawn. The purple dot is ZIP 55115. Two things moving together does not mean one causes the other.
+
+## ZIP 55115's statistical twins
+
+We compared ZIP 55115 with 564 other Minnesota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 55345.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 55115 8,949 29.8%
+
+ZIP 55345 20,789 33.6%
+
+ZIP 55044 64,762 30.1%
+
+ZIP 55317 22,299 35.1%
+
+ZIP 55082 36,277 24.2%
+
+ZIP 55359 6,997 35.3%
+
+## What else is unusual about ZIP 55115
+
+Measure ZIP 55115 Against U.S. ZIP codes
+
+Income gap between owners and renters 4.83 times higher than about 99%
+
+Share of renters spending 30% or more on rent 70.8% higher than about 99%
+
+Share of homes with nine or more rooms 34.2% higher than about 97%
+
+Share of workers who work from home 31.2% higher than about 97%
+
+Share of adults with a bachelor's degree 64.9% higher than about 95%
+
+Share of residents without health insurance 1.4% lower than about 95%
+
+## Highest and lowest in Washington County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 55042 37.2%
+
+ZIP 55129 34.8%
+
+ZIP 55115 29.8%
+
+ZIP 55038 25.7%
+
+ZIP 55001 25.0%
+
+ZIP 55043 16.7%
+
+ZIP 55003 14.3%
+
+ZIP 55128 12.3%
+
+ZIP 55055 9.4%
+
+ZIP 55071 4.9%
+
+15 ZIP codes in Washington County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/55115](https://www.aptologia.com/us/studies/household-income-distribution/55115)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,100 @@
+---
+title: "Household Income Distribution in ZIP Code 55009 (Cannon Falls, MN)"
+description: "In ZIP Code 55009 (Cannon Falls, MN), 9.9% of households earn $200,000 or more. That is 3.5 percentage points below the U.S. share (13.4%). It also st"
+---
+
+# Household Income Distribution in ZIP Code 55009 (Cannon Falls, MN)
+
+In ZIP Code 55009 (Cannon Falls, MN), 9.9% of households earn $200,000 or more. That is 3.5 percentage points below the U.S. share (13.4%). It also stands…
+
+In ZIP Code 55009 (Cannon Falls, MN), 9.9% of households earn $200,000 or more. That is 3.5 percentage points below the U.S. share (13.4%).
+
+It also stands out on “$25,000–$49,999”: 11.1%, against 16.7% nationwide.
+
+ZIP 55009 has the 209th highest share of 518 Minnesota ZIP codes.
+
+## How it compares
+
+ZIP 55009 9.9% Goodhue County 9.3% Minnesota 13.8% United States 13.4%
+
+## The full picture in ZIP 55009
+
+The dark line marks the U.S. share.
+
+Under $25,000 12.6% $25,000–$49,999 11.1% $50,000–$74,999 15.9% $75,000–$99,999 16.4% $100,000–$149,999 21.1% $150,000–$199,999 13.1% $200,000 or more 9.9% Group Households Share Minnesota U.S.
+
+Under $25,000 414 12.6% 11.7% 14.6%
+
+$25,000–$49,999 366 11.1% 14.9% 16.7%
+
+$50,000–$74,999 521 15.9% 15.6% 15.5%
+
+$75,000–$99,999 538 16.4% 13.2% 12.6%
+
+$100,000–$149,999 694 21.1% 19.6% 17.5%
+
+$150,000–$199,999 430 13.1% 11.2% 9.6%
+
+$200,000 or more 324 9.9% 13.8% 13.4%
+
+## Where ZIP 55009 falls among Minnesota ZIP codes
+
+Each bar counts Minnesota ZIP codes. The purple bar is where ZIP 55009 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 562 Minnesota ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.85). ZIP 55009's median home value is $331,300. Going by that alone, you would expect its share of households earning $200,000 or more to be about 13.4%. It is 9.9%.
+
+↑ Share of households earning $200,000 or more (1.8% to 41.4%) Median home value ($103,800 to $661,600) → Each dot is one of the Minnesota ZIP codes; 188 of 562 are drawn. The purple dot is ZIP 55009. Two things moving together does not mean one causes the other.
+
+## ZIP 55009's statistical twins
+
+We compared ZIP 55009 with 564 other Minnesota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 55969.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 55009 8,127 9.9%
+
+ZIP 55969 1,169 11.6%
+
+ZIP 55956 2,199 12.3%
+
+ZIP 55935 1,006 11.2%
+
+ZIP 55079 8,508 13.9%
+
+ZIP 56044 2,370 12.7%
+
+## What else is unusual about ZIP 55009
+
+Measure ZIP 55009 Against U.S. ZIP codes
+
+Income gap between owners and renters 4.06 times higher than about 99%
+
+## Highest and lowest in Goodhue County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 55089 22.4%
+
+ZIP 55963 14.0%
+
+ZIP 55992 11.2%
+
+ZIP 55027 10.8%
+
+ZIP 55009 9.9%
+
+ZIP 55983 8.2%
+
+ZIP 55066 8.1%
+
+ZIP 55946 6.5%
+
+8 ZIP codes in Goodhue County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/55009](https://www.aptologia.com/us/studies/household-income-distribution/55009)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

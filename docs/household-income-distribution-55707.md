@@ -1,0 +1,96 @@
+---
+title: "Household Income Distribution in ZIP Code 55707 (Barnum, MN)"
+description: "In ZIP Code 55707 (Barnum, MN), 6.2% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…"
+---
+
+# Household Income Distribution in ZIP Code 55707 (Barnum, MN)
+
+In ZIP Code 55707 (Barnum, MN), 6.2% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…
+
+In ZIP Code 55707 (Barnum, MN), 6.2% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “$100,000–$149,999”: 22.5%, against 17.5% nationwide.
+
+ZIP 55707 has the 159th lowest share of 518 Minnesota ZIP codes.
+
+## How it compares
+
+ZIP 55707 6.2% Carlton County 7.3% Minnesota 13.8% United States 13.4%
+
+## The full picture in ZIP 55707
+
+The dark line marks the U.S. share.
+
+Under $25,000 13.7% $25,000–$49,999 17.7% $50,000–$74,999 14.0% $75,000–$99,999 14.8% $100,000–$149,999 22.5% $150,000–$199,999 11.2% $200,000 or more 6.2% Group Households Share Minnesota U.S.
+
+Under $25,000 188 13.7% 11.7% 14.6%
+
+$25,000–$49,999 243 17.7% 14.9% 16.7%
+
+$50,000–$74,999 193 14.0% 15.6% 15.5%
+
+$75,000–$99,999 204 14.8% 13.2% 12.6%
+
+$100,000–$149,999 309 22.5% 19.6% 17.5%
+
+$150,000–$199,999 154 11.2% 11.2% 9.6%
+
+$200,000 or more 85 6.2% 13.8% 13.4%
+
+## Where ZIP 55707 falls among Minnesota ZIP codes
+
+Each bar counts Minnesota ZIP codes. The purple bar is where ZIP 55707 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 562 Minnesota ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.85). ZIP 55707's median home value is $246,400. Going by that alone, you would expect its share of households earning $200,000 or more to be about 8.3%. It is 6.2%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (1.8% to 41.4%) Median home value ($103,800 to $661,600) → Each dot is one of the Minnesota ZIP codes; 188 of 562 are drawn. The purple dot is ZIP 55707. Two things moving together does not mean one causes the other.
+
+## ZIP 55707's statistical twins
+
+We compared ZIP 55707 with 564 other Minnesota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 55797.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 55707 3,470 6.2%
+
+ZIP 55797 1,457 3.1%
+
+ZIP 55769 2,219 4.5%
+
+ZIP 55718 3,111 8.4%
+
+ZIP 55710 1,362 10.9%
+
+ZIP 56551 2,387 5.2%
+
+## What else is unusual about ZIP 55707
+
+Measure ZIP 55707 Against U.S. ZIP codes
+
+Income gap between owners and renters 3.27 times higher than about 96%
+
+## Highest and lowest in Carlton County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 55733 15.0%
+
+ZIP 55718 8.4%
+
+ZIP 55767 6.8%
+
+ZIP 55707 6.2%
+
+ZIP 55720 5.9%
+
+ZIP 55797 3.1%
+
+6 ZIP codes in Carlton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/55707](https://www.aptologia.com/us/studies/household-income-distribution/55707)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
