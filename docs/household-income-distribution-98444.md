@@ -1,0 +1,110 @@
+---
+title: "Household Income Distribution in ZIP Code 98444 (Tacoma, WA)"
+description: "In ZIP Code 98444 (Tacoma, WA), 5.1% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…"
+---
+
+# Household Income Distribution in ZIP Code 98444 (Tacoma, WA)
+
+In ZIP Code 98444 (Tacoma, WA), 5.1% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…
+
+In ZIP Code 98444 (Tacoma, WA), 5.1% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “$25,000–$49,999”: 22.0%, against 16.7% nationwide.
+
+ZIP 98444 has the 52nd lowest share of 401 Washington ZIP codes.
+
+## How it compares
+
+ZIP 98444 5.1% Pierce County 15.6% Washington 18.5% United States 13.4%
+
+## The full picture in ZIP 98444
+
+The dark line marks the U.S. share.
+
+Under $25,000 13.7% $25,000–$49,999 22.0% $50,000–$74,999 20.3% $75,000–$99,999 12.4% $100,000–$149,999 16.6% $150,000–$199,999 9.8% $200,000 or more 5.1% Group Households Share Washington U.S.
+
+Under $25,000 1,790 13.7% 11.1% 14.6%
+
+$25,000–$49,999 2,887 22.0% 13.2% 16.7%
+
+$50,000–$74,999 2,663 20.3% 14.1% 15.5%
+
+$75,000–$99,999 1,629 12.4% 12.4% 12.6%
+
+$100,000–$149,999 2,174 16.6% 19.2% 17.5%
+
+$150,000–$199,999 1,284 9.8% 11.4% 9.6%
+
+$200,000 or more 667 5.1% 18.5% 13.4%
+
+## Where ZIP 98444 falls among Washington ZIP codes
+
+Each bar counts Washington ZIP codes. The purple bar is where ZIP 98444 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 414 Washington ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.90). ZIP 98444's median home value is $416,400. Going by that alone, you would expect its share of households earning $200,000 or more to be about 10.1%. It is 5.1%.
+
+↑ Share of households earning $200,000 or more (1.1% to 49.7%) Median home value ($177,000 to $1,549,100) → Each dot is one of the Washington ZIP codes; 207 of 414 are drawn. The purple dot is ZIP 98444. Two things moving together does not mean one causes the other.
+
+## ZIP 98444's statistical twins
+
+We compared ZIP 98444 with 422 other Washington ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 98002.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 98444 35,754 5.1%
+
+ZIP 98002 37,509 5.1%
+
+ZIP 98003 51,619 8.2%
+
+ZIP 98409 27,843 5.7%
+
+ZIP 98499 32,464 10.7%
+
+ZIP 98310 22,643 6.8%
+
+## What else is unusual about ZIP 98444
+
+Measure ZIP 98444 Against U.S. ZIP codes
+
+Share of workers in management, science and arts 20.6% lower than about 96%
+
+Share of remote workers aged 25 to 44 65.0% higher than about 95%
+
+Share of renters spending 30% or more on rent 64.8% higher than about 94%
+
+Share of households that rent 56.0% higher than about 94%
+
+## Highest and lowest in Pierce County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 98333 43.8%
+
+ZIP 98351 42.1%
+
+ZIP 98332 32.4%
+
+ZIP 98335 29.2%
+
+ZIP 98321 26.4%
+
+ZIP 98409 5.7%
+
+ZIP 98418 5.2%
+
+ZIP 98444 5.1%
+
+ZIP 98433 2.4%
+
+ZIP 98439 1.2%
+
+45 ZIP codes in Pierce County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/98444](https://www.aptologia.com/us/studies/household-income-distribution/98444)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

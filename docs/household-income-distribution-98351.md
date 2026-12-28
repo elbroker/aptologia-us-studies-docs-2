@@ -1,0 +1,116 @@
+---
+title: "Household Income Distribution in ZIP Code 98351 (Longbranch, WA)"
+description: "In ZIP Code 98351 (Longbranch, WA), 42.1% of households earn $200,000 or more. That is 3.1 times the U.S. share (13.4%). It is higher than in about 98"
+---
+
+# Household Income Distribution in ZIP Code 98351 (Longbranch, WA)
+
+In ZIP Code 98351 (Longbranch, WA), 42.1% of households earn $200,000 or more. That is 3.1 times the U.S. share (13.4%). It is higher than in about 98% of…
+
+In ZIP Code 98351 (Longbranch, WA), 42.1% of households earn $200,000 or more. That is 3.1 times the U.S. share (13.4%).
+
+It is higher than in about 98% of U.S. ZIP codes.
+
+It also stands out on “$50,000–$74,999”: 3.2%, against 15.5% nationwide.
+
+ZIP 98351 has the 23rd highest share of 401 Washington ZIP codes.
+
+## How it compares
+
+ZIP 98351 42.1% Pierce County 15.6% Washington 18.5% United States 13.4%
+
+## The full picture in ZIP 98351
+
+The dark line marks the U.S. share.
+
+Under $25,000 3.6% $25,000–$49,999 22.4% $50,000–$74,999 3.2% $75,000–$99,999 8.3% $100,000–$149,999 6.6% $150,000–$199,999 13.8% $200,000 or more 42.1% Group Households Share Washington U.S.
+
+Under $25,000 25 3.6% 11.1% 14.6%
+
+$25,000–$49,999 154 22.4% 13.2% 16.7%
+
+$50,000–$74,999 22 3.2% 14.1% 15.5%
+
+$75,000–$99,999 57 8.3% 12.4% 12.6%
+
+$100,000–$149,999 45 6.6% 19.2% 17.5%
+
+$150,000–$199,999 95 13.8% 11.4% 9.6%
+
+$200,000 or more 289 42.1% 18.5% 13.4%
+
+## Where ZIP 98351 falls among Washington ZIP codes
+
+Each bar counts Washington ZIP codes. The purple bar is where ZIP 98351 falls. The ends group the lowest and highest 1%.
+
+## ZIP 98351 breaks a Washington pattern
+
+Across 414 Washington ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.90). ZIP 98351's median home value is $752,100. Going by that alone, you would expect its share of households earning $200,000 or more to be about 22.6%. It is 42.1%, much higher than expected.
+
+↑ Share of households earning $200,000 or more (1.1% to 49.7%) Median home value ($177,000 to $1,549,100) → Each dot is one of the Washington ZIP codes; 207 of 414 are drawn. The purple dot is ZIP 98351. Two things moving together does not mean one causes the other.
+
+## ZIP 98351's statistical twins
+
+We compared ZIP 98351 with 422 other Washington ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 98346.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 98351 1,891 42.1%
+
+ZIP 98346 9,920 18.7%
+
+ZIP 98282 17,303 12.3%
+
+ZIP 98236 7,199 17.3%
+
+ZIP 98333 3,414 43.8%
+
+ZIP 98070 9,934 24.0%
+
+## What else is unusual about ZIP 98351
+
+Measure ZIP 98351 Against U.S. ZIP codes
+
+Share of vacant homes kept for seasonal use 100.0% higher than about 99%
+
+Share of households that moved in since 2020 3.5% lower than about 99%
+
+Share of commuters traveling an hour or more 34.6% higher than about 99%
+
+Share of adults who are veterans 19.3% higher than about 99%
+
+Share of households with only a smartphone 0.9% lower than about 99%
+
+Share of workers in education and health care 9.7% lower than about 99%
+
+## Highest and lowest in Pierce County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 98333 43.8%
+
+ZIP 98351 42.1%
+
+ZIP 98332 32.4%
+
+ZIP 98335 29.2%
+
+ZIP 98321 26.4%
+
+ZIP 98409 5.7%
+
+ZIP 98418 5.2%
+
+ZIP 98444 5.1%
+
+ZIP 98433 2.4%
+
+ZIP 98439 1.2%
+
+45 ZIP codes in Pierce County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/98351](https://www.aptologia.com/us/studies/household-income-distribution/98351)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
