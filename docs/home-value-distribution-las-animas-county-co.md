@@ -1,0 +1,90 @@
+---
+title: "Home Value Distribution in Las Animas County, CO"
+description: "In Las Animas County, CO, 1.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out "
+---
+
+# Home Value Distribution in Las Animas County, CO
+
+In Las Animas County, CO, 1.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on…
+
+In Las Animas County, CO, 1.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$500,000–$749,999”: 5.5%, against 14.2% nationwide.
+
+Las Animas County has the 13th lowest share of 59 Colorado counties.
+
+## How it compares
+
+Las Animas County 1.4% Colorado 11.1% United States 7.1%
+
+## The full picture in Las Animas County
+
+The dark line marks the U.S. share.
+
+Under $100,000 17.5% $100,000–$199,999 22.4% $200,000–$299,999 23.4% $300,000–$399,999 16.2% $400,000–$499,999 10.5% $500,000–$749,999 5.5% $750,000–$999,999 3.1% $1 million or more 1.4% Group Owner-occupied homes Share Colorado U.S.
+
+Under $100,000 780 17.5% 4.8% 11.4%
+
+$100,000–$199,999 1,000 22.4% 3.6% 15.8%
+
+$200,000–$299,999 1,044 23.4% 6.8% 17.8%
+
+$300,000–$399,999 725 16.2% 12.1% 15.2%
+
+$400,000–$499,999 471 10.5% 17.9% 11.7%
+
+$500,000–$749,999 245 5.5% 29.9% 14.2%
+
+$750,000–$999,999 137 3.1% 13.7% 6.8%
+
+$1 million or more 64 1.4% 11.1% 7.1%
+
+## Where Las Animas County falls among Colorado counties
+
+Each bar counts Colorado counties. The purple bar is where Las Animas County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 62 Colorado counties with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of homes worth $1 million or more (correlation 0.73). Las Animas County's share of adults with a bachelor's degree is 19.3%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 0.0%. It is 1.4%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 53.2%) Share of adults with a bachelor's degree (12.4% to 64.9%) → Each dot is one of the Colorado counties. The purple dot is Las Animas County. Two things moving together does not mean one causes the other.
+
+## Las Animas County's statistical twins
+
+We compared Las Animas County with 61 other Colorado counties across up to 35 measures of housing, income, work and daily life. The closest match is Logan County.
+
+County Residents Share of homes worth $1 million or more
+
+Las Animas County 14,413 1.4%
+
+Logan County 20,892 2.1%
+
+Fremont County 49,634 1.6%
+
+Montezuma County 26,412 3.0%
+
+Delta County 31,598 4.3%
+
+Pueblo County 169,356 0.9%
+
+## What else is unusual about Las Animas County
+
+Measure Las Animas County Against U.S. counties
+
+Share of remote workers aged 25 to 44 22.7% lower than about 98%
+
+Share of homeowners spending 30% or more on housing 27.6% higher than about 95%
+
+## Cities and towns in Las Animas County
+
+City or town Residents Share of homes worth $1 million or more
+
+Trinidad 8,286 0.2%
+
+Aguilar 401 3.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/las-animas-county-co](https://www.aptologia.com/us/studies/home-value-distribution/las-animas-county-co)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

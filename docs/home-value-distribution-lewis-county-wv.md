@@ -1,0 +1,92 @@
+---
+title: "Home Value Distribution in Lewis County, WV: 0.6% Worth $1 Million or More"
+description: "In Lewis County, WV, 0.6% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on “U"
+---
+
+# Home Value Distribution in Lewis County, WV: 0.6% Worth $1 Million or More
+
+In Lewis County, WV, 0.6% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on “Under…
+
+## Home Value Distribution in Lewis County, WV
+
+In Lewis County, WV, 0.6% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “Under $100,000”: 31.0%, against 11.4% nationwide.
+
+Lewis County has the 27th highest share of 55 West Virginia counties.
+
+## How it compares
+
+Lewis County 0.6% West Virginia 0.8% United States 7.1%
+
+## The full picture in Lewis County
+
+The dark line marks the U.S. share.
+
+Under $100,000 31.0% $100,000–$199,999 37.8% $200,000–$299,999 14.2% $300,000–$399,999 9.2% $400,000–$499,999 3.3% $500,000–$749,999 3.7% $750,000–$999,999 0.2% $1 million or more 0.6% Group Owner-occupied homes Share West Virginia U.S.
+
+Under $100,000 1,559 31.0% 30.4% 11.4%
+
+$100,000–$199,999 1,904 37.8% 30.2% 15.8%
+
+$200,000–$299,999 712 14.2% 20.2% 17.8%
+
+$300,000–$399,999 463 9.2% 9.6% 15.2%
+
+$400,000–$499,999 168 3.3% 4.6% 11.7%
+
+$500,000–$749,999 185 3.7% 3.5% 14.2%
+
+$750,000–$999,999 8 0.2% 0.8% 6.8%
+
+$1 million or more 32 0.6% 0.8% 7.1%
+
+## Where Lewis County falls among West Virginia counties
+
+Each bar counts West Virginia counties. The purple bar is where Lewis County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 55 West Virginia counties with 1,000 or more residents, those with a higher share of residents who came from another state tend to have a higher share of homes worth $1 million or more (correlation 0.40). Lewis County's share of residents who came from another state is 0.6%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 0.5%. It is 0.6%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 1.9%) Share of residents who came from another state (0.2% to 6.6%) → Each dot is one of the West Virginia counties. The purple dot is Lewis County. Two things moving together does not mean one causes the other.
+
+## Lewis County's statistical twins
+
+We compared Lewis County with 54 other West Virginia counties across up to 35 measures of housing, income, work and daily life. The closest match is Randolph County.
+
+County Residents Share of homes worth $1 million or more
+
+Lewis County 16,740 0.6%
+
+Randolph County 27,576 0.2%
+
+Wood County 83,407 0.7%
+
+Fayette County 39,519 0.7%
+
+Marshall County 29,865 0.4%
+
+Harrison County 64,984 0.3%
+
+## What else is unusual about Lewis County
+
+Measure Lewis County Against U.S. counties
+
+Share of homeowners spending 30% or more on housing 9.8% lower than about 99%
+
+Income gap between owners and renters 2.62 times higher than about 95%
+
+## Cities and towns in Lewis County
+
+City or town Residents Share of homes worth $1 million or more
+
+Weston 3,840 0.0%
+
+Jane Lew 480 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/lewis-county-wv](https://www.aptologia.com/us/studies/home-value-distribution/lewis-county-wv)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
