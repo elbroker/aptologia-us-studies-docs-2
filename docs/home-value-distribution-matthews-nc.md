@@ -1,0 +1,102 @@
+---
+title: "Home Value Distribution in Matthews, NC: 1.9% Worth $1 Million or More"
+description: "In Matthews, NC, 1.9% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on…"
+---
+
+# Home Value Distribution in Matthews, NC: 1.9% Worth $1 Million or More
+
+In Matthews, NC, 1.9% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on…
+
+## Home Value Distribution in Matthews, NC
+
+In Matthews, NC, 1.9% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$400,000–$499,999”: 27.6%, against 11.7% nationwide.
+
+Matthews has the 100th highest share of 347 North Carolina cities and towns.
+
+## How it compares
+
+Matthews 1.9% Mecklenburg County 8.2% North Carolina 3.3% United States 7.1%
+
+## The full picture in Matthews
+
+The dark line marks the U.S. share.
+
+Under $100,000 1.6% $100,000–$199,999 1.2% $200,000–$299,999 9.4% $300,000–$399,999 25.4% $400,000–$499,999 27.6% $500,000–$749,999 27.1% $750,000–$999,999 5.9% $1 million or more 1.9% Group Owner-occupied homes Share North Carolina U.S.
+
+Under $100,000 120 1.6% 12.7% 11.4%
+
+$100,000–$199,999 89 1.2% 18.8% 15.8%
+
+$200,000–$299,999 720 9.4% 20.5% 17.8%
+
+$300,000–$399,999 1,942 25.4% 16.7% 15.2%
+
+$400,000–$499,999 2,106 27.6% 11.6% 11.7%
+
+$500,000–$749,999 2,071 27.1% 11.9% 14.2%
+
+$750,000–$999,999 453 5.9% 4.4% 6.8%
+
+$1 million or more 142 1.9% 3.3% 7.1%
+
+## Where Matthews falls among North Carolina cities and towns
+
+Each bar counts North Carolina cities and towns. The purple bar is where Matthews falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 457 North Carolina cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.64). Matthews's share of households earning $200,000 or more is 17.1%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 6.6%. It is 1.9%.
+
+↑ Share of homes worth $1 million or more (0.0% to 35.5%) Share of households earning $200,000 or more (0.0% to 44.9%) → Each dot is one of the North Carolina cities and towns; 229 of 457 are drawn. The purple dot is Matthews. Two things moving together does not mean one causes the other.
+
+## Matthews's statistical twins
+
+We compared Matthews with 457 other North Carolina cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Mooresville.
+
+City or town Residents Share of homes worth $1 million or more
+
+Matthews 30,577 1.9%
+
+Mooresville 52,381 1.0%
+
+Raleigh 481,031 6.9%
+
+Concord 108,719 0.9%
+
+Huntersville 63,969 4.2%
+
+Charlotte 903,844 8.5%
+
+## What else is unusual about Matthews
+
+Measure Matthews Against U.S. cities and towns
+
+Share of homes in buildings with 10 or more units 28.5% higher than about 96%
+
+## Highest and lowest in Mecklenburg County
+
+City or town Share of homes worth $1 million or more
+
+Cornelius 24.5%
+
+Davidson 21.2%
+
+Charlotte 8.5%
+
+Huntersville 4.2%
+
+Matthews 1.9%
+
+Mint Hill 1.6%
+
+Pineville 0.2%
+
+7 cities and towns in Mecklenburg County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/matthews-nc](https://www.aptologia.com/us/studies/home-value-distribution/matthews-nc)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,96 @@
+---
+title: "Home Value Distribution in Logan County, AR: 0.7% Worth $1 Million or More"
+description: "In Logan County, AR, 0.7% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on “U"
+---
+
+# Home Value Distribution in Logan County, AR: 0.7% Worth $1 Million or More
+
+In Logan County, AR, 0.7% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on “Under…
+
+## Home Value Distribution in Logan County, AR
+
+In Logan County, AR, 0.7% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “Under $100,000”: 34.2%, against 11.4% nationwide.
+
+Logan County has the 29th highest share of 75 Arkansas counties.
+
+## How it compares
+
+Logan County 0.7% Arkansas 1.4% United States 7.1%
+
+## The full picture in Logan County
+
+The dark line marks the U.S. share.
+
+Under $100,000 34.2% $100,000–$199,999 36.9% $200,000–$299,999 15.0% $300,000–$399,999 7.4% $400,000–$499,999 3.1% $500,000–$749,999 1.6% $750,000–$999,999 1.1% $1 million or more 0.7% Group Owner-occupied homes Share Arkansas U.S.
+
+Under $100,000 2,283 34.2% 24.4% 11.4%
+
+$100,000–$199,999 2,464 36.9% 28.6% 15.8%
+
+$200,000–$299,999 1,000 15.0% 21.7% 17.8%
+
+$300,000–$399,999 497 7.4% 11.5% 15.2%
+
+$400,000–$499,999 204 3.1% 5.7% 11.7%
+
+$500,000–$749,999 110 1.6% 5.0% 14.2%
+
+$750,000–$999,999 74 1.1% 1.7% 6.8%
+
+$1 million or more 48 0.7% 1.4% 7.1%
+
+## Where Logan County falls among Arkansas counties
+
+Each bar counts Arkansas counties. The purple bar is where Logan County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 75 Arkansas counties with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.52). Logan County's share of households earning $200,000 or more is 4.5%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 0.8%. It is 0.7%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 4.7%) Share of households earning $200,000 or more (1.2% to 15.5%) → Each dot is one of the Arkansas counties. The purple dot is Logan County. Two things moving together does not mean one causes the other.
+
+## Logan County's statistical twins
+
+We compared Logan County with 74 other Arkansas counties across up to 35 measures of housing, income, work and daily life. The closest match is Hot Spring County.
+
+County Residents Share of homes worth $1 million or more
+
+Logan County 21,277 0.7%
+
+Hot Spring County 33,180 0.2%
+
+Independence County 38,175 0.3%
+
+Polk County 19,361 0.7%
+
+Conway County 21,054 1.4%
+
+Pope County 64,131 0.3%
+
+## What else is unusual about Logan County
+
+Measure Logan County Against U.S. counties
+
+Share of residents who came from another state 4.7% higher than about 95%
+
+## Cities and towns in Logan County
+
+City or town Residents Share of homes worth $1 million or more
+
+Booneville 3,798 0.0%
+
+Paris 3,284 0.0%
+
+Magazine 986 0.0%
+
+New Blaine 533 0.0%
+
+Subiaco 405 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/logan-county-ar](https://www.aptologia.com/us/studies/home-value-distribution/logan-county-ar)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

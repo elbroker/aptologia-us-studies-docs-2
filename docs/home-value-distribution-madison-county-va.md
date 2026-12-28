@@ -1,0 +1,88 @@
+---
+title: "Home Value Distribution in Madison County, VA: 3.6% Worth $1 Million or More"
+description: "In Madison County, VA, 3.6% of owner-occupied homes are worth $1 million or more. That is 3.5 percentage points below the U.S. share (7.1%). It also s"
+---
+
+# Home Value Distribution in Madison County, VA: 3.6% Worth $1 Million or More
+
+In Madison County, VA, 3.6% of owner-occupied homes are worth $1 million or more. That is 3.5 percentage points below the U.S. share (7.1%). It also stands
+
+## Home Value Distribution in Madison County, VA
+
+In Madison County, VA, 3.6% of owner-occupied homes are worth $1 million or more. That is 3.5 percentage points below the U.S. share (7.1%).
+
+It also stands out on “Under $100,000”: 5.8%, against 11.4% nationwide.
+
+Madison County has the 28th highest share of 133 Virginia counties.
+
+## How it compares
+
+Madison County 3.6% Virginia 7.2% United States 7.1%
+
+## The full picture in Madison County
+
+The dark line marks the U.S. share.
+
+Under $100,000 5.8% $100,000–$199,999 10.2% $200,000–$299,999 18.9% $300,000–$399,999 21.3% $400,000–$499,999 17.1% $500,000–$749,999 12.8% $750,000–$999,999 10.1% $1 million or more 3.6% Group Owner-occupied homes Share Virginia U.S.
+
+Under $100,000 248 5.8% 7.6% 11.4%
+
+$100,000–$199,999 437 10.2% 11.5% 15.8%
+
+$200,000–$299,999 808 18.9% 17.2% 17.8%
+
+$300,000–$399,999 910 21.3% 16.4% 15.2%
+
+$400,000–$499,999 730 17.1% 13.3% 11.7%
+
+$500,000–$749,999 548 12.8% 17.6% 14.2%
+
+$750,000–$999,999 432 10.1% 9.2% 6.8%
+
+$1 million or more 152 3.6% 7.2% 7.1%
+
+## Where Madison County falls among Virginia counties
+
+Each bar counts Virginia counties. The purple bar is where Madison County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 133 Virginia counties with 1,000 or more residents, those with a higher share of workers who work from home tend to have a higher share of homes worth $1 million or more (correlation 0.72). Madison County's share of workers who work from home is 11.7%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 3.0%. It is 3.6%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 41.4%) Share of workers who work from home (3.2% to 32.7%) → Each dot is one of the Virginia counties. The purple dot is Madison County. Two things moving together does not mean one causes the other.
+
+## Madison County's statistical twins
+
+We compared Madison County with 132 other Virginia counties across up to 35 measures of housing, income, work and daily life. The closest match is Augusta County.
+
+County Residents Share of homes worth $1 million or more
+
+Madison County 14,044 3.6%
+
+Augusta County 78,033 1.6%
+
+Bedford County 80,894 2.3%
+
+Botetourt County 34,004 1.2%
+
+Rockbridge County 22,531 2.0%
+
+Orange County 37,822 2.5%
+
+## What else is unusual about Madison County
+
+Measure Madison County Against U.S. counties
+
+Share of households without a car 2.3% lower than about 96%
+
+## Cities and towns in Madison County
+
+City or town Residents Share of homes worth $1 million or more
+
+Brightwood 1,325 1.3%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/madison-county-va](https://www.aptologia.com/us/studies/home-value-distribution/madison-county-va)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
