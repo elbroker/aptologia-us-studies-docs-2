@@ -1,0 +1,84 @@
+---
+title: "Household Income Distribution in Las Vegas, NM: 1.9% Earn $200,000 or More"
+description: "In Las Vegas, NM, 1.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under $25,000”: 36.4"
+---
+
+# Household Income Distribution in Las Vegas, NM: 1.9% Earn $200,000 or More
+
+In Las Vegas, NM, 1.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under $25,000”: 36.4%…
+
+## Household Income Distribution in Las Vegas, NM
+
+In Las Vegas, NM, 1.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “Under $25,000”: 36.4%, against 14.6% nationwide.
+
+Las Vegas has the 31st lowest share of 127 New Mexico cities and towns.
+
+## How it compares
+
+Las Vegas 1.9% San Miguel County 2.4% New Mexico 7.8% United States 13.4%
+
+## The full picture in Las Vegas
+
+The dark line marks the U.S. share.
+
+Under $25,000 36.4% $25,000–$49,999 18.8% $50,000–$74,999 16.7% $75,000–$99,999 8.1% $100,000–$149,999 14.9% $150,000–$199,999 3.2% $200,000 or more 1.9% Group Households Share New Mexico U.S.
+
+Under $25,000 2,164 36.4% 20.2% 14.6%
+
+$25,000–$49,999 1,119 18.8% 19.6% 16.7%
+
+$50,000–$74,999 996 16.7% 16.9% 15.5%
+
+$75,000–$99,999 480 8.1% 12.4% 12.6%
+
+$100,000–$149,999 884 14.9% 15.5% 17.5%
+
+$150,000–$199,999 190 3.2% 7.6% 9.6%
+
+$200,000 or more 115 1.9% 7.8% 13.4%
+
+## Where Las Vegas falls among New Mexico cities and towns
+
+Each bar counts New Mexico cities and towns. The purple bar is where Las Vegas falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 149 New Mexico cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.78). Las Vegas's median home value is $155,300. Going by that alone, you would expect its share of households earning $200,000 or more to be about 4.2%. It is 1.9%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.0% to 43.1%) Median home value ($39,100 to $1,133,900) → Each dot is one of the New Mexico cities and towns. The purple dot is Las Vegas. Two things moving together does not mean one causes the other.
+
+## Las Vegas's statistical twins
+
+We compared Las Vegas with 162 other New Mexico cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Grants.
+
+City or town Residents Share of households earning $200,000 or more
+
+Las Vegas 13,000 1.9%
+
+Grants 8,951 7.2%
+
+Socorro 8,481 2.9%
+
+Tucumcari 5,160 1.5%
+
+Truth or Consequences 6,019 0.3%
+
+Deming 15,221 2.4%
+
+## What else is unusual about Las Vegas
+
+Measure Las Vegas Against U.S. cities and towns
+
+Share of workers in education and health care 45.9% higher than about 99%
+
+Income gap between owners and renters 3.51 times higher than about 96%
+
+Share of one-person households 46.0% higher than about 96%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/las-vegas-nm](https://www.aptologia.com/us/studies/household-income-distribution/las-vegas-nm)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

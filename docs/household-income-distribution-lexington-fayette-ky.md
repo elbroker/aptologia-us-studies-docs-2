@@ -1,0 +1,70 @@
+---
+title: "Household Income Distribution in Lexington-Fayette, KY"
+description: "In Lexington-Fayette, KY, 10.9% of households earn $200,000 or more. That is 2.5 percentage points below the U.S. share (13.4%). Lexington-Fayette has"
+---
+
+# Household Income Distribution in Lexington-Fayette, KY
+
+In Lexington-Fayette, KY, 10.9% of households earn $200,000 or more. That is 2.5 percentage points below the U.S. share (13.4%). Lexington-Fayette has the…
+
+In Lexington-Fayette, KY, 10.9% of households earn $200,000 or more. That is 2.5 percentage points below the U.S. share (13.4%).
+
+Lexington-Fayette has the 43rd highest share of 219 Kentucky cities and towns.
+
+## How it compares
+
+Lexington-Fayette 10.9% Kentucky 7.2% United States 13.4%
+
+## The full picture in Lexington-Fayette
+
+The dark line marks the U.S. share.
+
+Under $25,000 16.2% $25,000–$49,999 20.4% $50,000–$74,999 16.6% $75,000–$99,999 12.3% $100,000–$149,999 15.1% $150,000–$199,999 8.6% $200,000 or more 10.9% Group Households Share Kentucky U.S.
+
+Under $25,000 22,597 16.2% 19.6% 14.6%
+
+$25,000–$49,999 28,538 20.4% 20.4% 16.7%
+
+$50,000–$74,999 23,191 16.6% 17.1% 15.5%
+
+$75,000–$99,999 17,151 12.3% 12.8% 12.6%
+
+$100,000–$149,999 21,077 15.1% 15.9% 17.5%
+
+$150,000–$199,999 11,980 8.6% 7.1% 9.6%
+
+$200,000 or more 15,181 10.9% 7.2% 13.4%
+
+## Where Lexington-Fayette falls among Kentucky cities and towns
+
+Each bar counts Kentucky cities and towns. The purple bar is where Lexington-Fayette falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 239 Kentucky cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.87). Lexington-Fayette's median home value is $293,500. Going by that alone, you would expect its share of households earning $200,000 or more to be about 13.2%. It is 10.9%.
+
+↑ Share of households earning $200,000 or more (0.0% to 40.4%) Median home value ($63,500 to $545,500) → Each dot is one of the Kentucky cities and towns. The purple dot is Lexington-Fayette. Two things moving together does not mean one causes the other.
+
+## Lexington-Fayette's statistical twins
+
+We compared Lexington-Fayette with 242 other Kentucky cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Louisville/Jefferson County metro government (balance).
+
+City or town Residents Share of households earning $200,000 or more
+
+Lexington-Fayette 323,725 10.9%
+
+Louisville/Jefferson County metro government (balance) 631,818 8.7%
+
+Lyndon 11,030 4.7%
+
+Nicholasville 32,197 3.5%
+
+Covington 41,110 6.6%
+
+La Grange 10,311 5.7%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/lexington-fayette-ky](https://www.aptologia.com/us/studies/household-income-distribution/lexington-fayette-ky)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

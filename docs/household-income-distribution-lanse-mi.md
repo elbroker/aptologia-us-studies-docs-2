@@ -1,0 +1,84 @@
+---
+title: "Household Income Distribution in L'Anse, MI: 1.3% Earn $200,000 or More"
+description: "In L'Anse, MI, 1.3% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “$25,000–$49,999”: 26.2%"
+---
+
+# Household Income Distribution in L'Anse, MI: 1.3% Earn $200,000 or More
+
+In L'Anse, MI, 1.3% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “$25,000–$49,999”: 26.2%…
+
+## Household Income Distribution in L'Anse, MI
+
+In L'Anse, MI, 1.3% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “$25,000–$49,999”: 26.2%, against 16.7% nationwide.
+
+L'Anse has the 61st lowest share of 411 Michigan cities and towns.
+
+## How it compares
+
+L'Anse 1.3% Michigan 9.5% United States 13.4%
+
+## The full picture in L'Anse
+
+The dark line marks the U.S. share.
+
+Under $25,000 19.4% $25,000–$49,999 26.2% $50,000–$74,999 16.4% $75,000–$99,999 14.9% $100,000–$149,999 12.6% $150,000–$199,999 9.2% $200,000 or more 1.3% Group Households Share Michigan U.S.
+
+Under $25,000 168 19.4% 15.8% 14.6%
+
+$25,000–$49,999 227 26.2% 18.7% 16.7%
+
+$50,000–$74,999 142 16.4% 16.8% 15.5%
+
+$75,000–$99,999 129 14.9% 13.2% 12.6%
+
+$100,000–$149,999 109 12.6% 17.3% 17.5%
+
+$150,000–$199,999 80 9.2% 8.6% 9.6%
+
+$200,000 or more 11 1.3% 9.5% 13.4%
+
+## Where L'Anse falls among Michigan cities and towns
+
+Each bar counts Michigan cities and towns. The purple bar is where L'Anse falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 442 Michigan cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.87). L'Anse's median home value is $104,100. Going by that alone, you would expect its share of households earning $200,000 or more to be about under 0.1%. It is 1.3%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.0% to 47.5%) Median home value ($62,000 to $698,300) → Each dot is one of the Michigan cities and towns; 221 of 442 are drawn. The purple dot is L'Anse. Two things moving together does not mean one causes the other.
+
+## L'Anse's statistical twins
+
+We compared L'Anse with 443 other Michigan cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Tawas City.
+
+City or town Residents Share of households earning $200,000 or more
+
+L'Anse 1,790 1.3%
+
+Tawas City 1,614 3.9%
+
+Ironwood 4,997 2.2%
+
+Lake Linden 1,020 0.4%
+
+Houghton Lake 5,769 2.1%
+
+Alpena 10,154 3.5%
+
+## What else is unusual about L'Anse
+
+Measure L'Anse Against U.S. cities and towns
+
+Median rent $646 lower than about 98%
+
+Share of homes heated with electricity 4.6% lower than about 97%
+
+Median home value $104,100 lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/lanse-mi](https://www.aptologia.com/us/studies/household-income-distribution/lanse-mi)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
