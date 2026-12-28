@@ -1,0 +1,96 @@
+---
+title: "Homeowner Cost Burden in Canyon County, ID: 22.0% Spend 30% or More"
+description: "In Canyon County, ID, 22.0% of homeowners spend 30% or more of income on housing. That is about the same as the U.S. share (22.7%). Canyon County has "
+---
+
+# Homeowner Cost Burden in Canyon County, ID: 22.0% Spend 30% or More
+
+In Canyon County, ID, 22.0% of homeowners spend 30% or more of income on housing. That is about the same as the U.S. share (22.7%). Canyon County has the…
+
+## Homeowner Cost Burden in Canyon County, ID
+
+In Canyon County, ID, 22.0% of homeowners spend 30% or more of income on housing. That is about the same as the U.S. share (22.7%).
+
+Canyon County has the 15th highest share of 42 Idaho counties.
+
+## How it compares
+
+Canyon County 22.0% Idaho 20.8% United States 22.7%
+
+## The full picture in Canyon County
+
+The dark line marks the U.S. share.
+
+Under 20% of income 55.8% 20–29.9% 22.2% 30–49.9% 13.0% 50% or more 9.0% Group Owner-occupied homes Share Idaho U.S.
+
+Under 20% of income 36,022 55.8% 60.8% 58.1%
+
+20–29.9% 14,342 22.2% 18.4% 19.2%
+
+30–49.9% 8,387 13.0% 12.4% 13.0%
+
+50% or more 5,819 9.0% 8.4% 9.7%
+
+## Where Canyon County falls among Idaho counties
+
+Each bar counts Idaho counties. The purple bar is where Canyon County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 43 Idaho counties with 1,000 or more residents, those with a higher share of homes with nine or more rooms tend to have a lower share of homeowners spending 30% or more on housing (correlation -0.51). Canyon County's share of homes with nine or more rooms is 12.6%. Going by that alone, you would expect its share of homeowners spending 30% or more on housing to be about 22.0%. It is 22.0%, close to what you would expect.
+
+↑ Share of homeowners spending 30% or more on housing (16.3% to 30.1%) Share of homes with nine or more rooms (2.8% to 34.3%) → Each dot is one of the Idaho counties. The purple dot is Canyon County. Two things moving together does not mean one causes the other.
+
+## Canyon County's statistical twins
+
+We compared Canyon County with 42 other Idaho counties across up to 35 measures of housing, income, work and daily life. The closest match is Twin Falls County.
+
+County Residents Share of homeowners spending 30% or more on housing
+
+Canyon County 250,790 22.0%
+
+Twin Falls County 93,734 21.7%
+
+Kootenai County 181,996 24.7%
+
+Bonneville County 129,523 19.3%
+
+Jerome County 25,173 22.1%
+
+Payette County 26,771 21.2%
+
+## What else is unusual about Canyon County
+
+Measure Canyon County Against U.S. counties
+
+Share of one-person households 19.5% lower than about 98%
+
+Share of homes built since 2010 23.6% higher than about 97%
+
+Share of homeowners with no mortgage 31.2% lower than about 96%
+
+## Cities and towns in Canyon County
+
+City or town Residents Share of homeowners spending 30% or more on housing
+
+Nampa 110,319 21.7%
+
+Caldwell 66,516 25.9%
+
+Middleton 10,649 18.7%
+
+Wilder 2,074 29.4%
+
+Parma 1,928 33.3%
+
+Greenleaf 1,482 32.2%
+
+Melba 617 38.7%
+
+Notus 573 16.6%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/homeowner-cost-burden/canyon-county-id](https://www.aptologia.com/us/studies/homeowner-cost-burden/canyon-county-id)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
