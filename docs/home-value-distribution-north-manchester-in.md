@@ -1,0 +1,82 @@
+---
+title: "Home Value Distribution in North Manchester, IN: 1.1% Worth $1 Million or More"
+description: "In North Manchester, IN, 1.1% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out o"
+---
+
+# Home Value Distribution in North Manchester, IN: 1.1% Worth $1 Million or More
+
+In North Manchester, IN, 1.1% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on…
+
+## Home Value Distribution in North Manchester, IN
+
+In North Manchester, IN, 1.1% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$100,000–$199,999”: 68.2%, against 15.8% nationwide.
+
+North Manchester has the 42nd highest share of 267 Indiana cities and towns.
+
+## How it compares
+
+North Manchester 1.1% Wabash County 0.5% Indiana 1.2% United States 7.1%
+
+## The full picture in North Manchester
+
+The dark line marks the U.S. share.
+
+Under $100,000 19.0% $100,000–$199,999 68.2% $200,000–$299,999 7.2% $300,000–$399,999 4.6% $400,000–$499,999 0.0% $500,000–$749,999 0.0% $750,000–$999,999 0.0% $1 million or more 1.1% Group Owner-occupied homes Share Indiana U.S.
+
+Under $100,000 278 19.0% 16.1% 11.4%
+
+$100,000–$199,999 999 68.2% 28.5% 15.8%
+
+$200,000–$299,999 105 7.2% 25.1% 17.8%
+
+$300,000–$399,999 67 4.6% 14.2% 15.2%
+
+$400,000–$499,999 0 0.0% 7.5% 11.7%
+
+$500,000–$749,999 0 0.0% 5.7% 14.2%
+
+$750,000–$999,999 0 0.0% 1.6% 6.8%
+
+$1 million or more 16 1.1% 1.2% 7.1%
+
+## Where North Manchester falls among Indiana cities and towns
+
+Each bar counts Indiana cities and towns. The purple bar is where North Manchester falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 351 Indiana cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.68). North Manchester's share of households earning $200,000 or more is 2.2%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 0.0%. It is 1.1%.
+
+↑ Share of homes worth $1 million or more (0.0% to 10.6%) Share of households earning $200,000 or more (0.0% to 35.1%) → Each dot is one of the Indiana cities and towns; 176 of 351 are drawn. The purple dot is North Manchester. Two things moving together does not mean one causes the other.
+
+## North Manchester's statistical twins
+
+We compared North Manchester with 352 other Indiana cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Greentown.
+
+City or town Residents Share of homes worth $1 million or more
+
+North Manchester 4,819 1.1%
+
+Greentown 2,094 0.0%
+
+Bedford 13,837 0.0%
+
+DeMotte 4,234 0.0%
+
+Boonville 6,702 0.7%
+
+Wolcott 1,033 0.0%
+
+## What else is unusual about North Manchester
+
+Measure North Manchester Against U.S. cities and towns
+
+Median rent $660 lower than about 97%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/north-manchester-in](https://www.aptologia.com/us/studies/home-value-distribution/north-manchester-in)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
