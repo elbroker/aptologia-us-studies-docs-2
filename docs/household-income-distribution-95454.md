@@ -1,0 +1,116 @@
+---
+title: "Household Income Distribution in ZIP Code 95454 (Laytonville, CA)"
+description: "In ZIP Code 95454 (Laytonville, CA), 0.0% of households earn $200,000 or more, against 13.4% for the U.S. share. It is the lowest of the 11 ZIP codes…"
+---
+
+# Household Income Distribution in ZIP Code 95454 (Laytonville, CA)
+
+In ZIP Code 95454 (Laytonville, CA), 0.0% of households earn $200,000 or more, against 13.4% for the U.S. share. It is the lowest of the 11 ZIP codes…
+
+In ZIP Code 95454 (Laytonville, CA), 0.0% of households earn $200,000 or more, against 13.4% for the U.S. share.
+
+It is the lowest of the 11 ZIP codes measured in Mendocino County.
+
+It also stands out on “Under $25,000”: 30.7%, against 14.6% nationwide.
+
+It is lower than in about 99% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 95454 0.0% Mendocino County 8.4% California 20.5% United States 13.4%
+
+## The full picture in ZIP 95454
+
+The dark line marks the U.S. share.
+
+Under $25,000 30.7% $25,000–$49,999 30.8% $50,000–$74,999 15.1% $75,000–$99,999 11.3% $100,000–$149,999 12.0% $150,000–$199,999 0.0% $200,000 or more 0.0% Group Households Share California U.S.
+
+Under $25,000 250 30.7% 12.5% 14.6%
+
+$25,000–$49,999 251 30.8% 13.3% 16.7%
+
+$50,000–$74,999 123 15.1% 13.0% 15.5%
+
+$75,000–$99,999 92 11.3% 11.6% 12.6%
+
+$100,000–$149,999 98 12.0% 17.8% 17.5%
+
+$150,000–$199,999 0 0.0% 11.3% 9.6%
+
+$200,000 or more 0 0.0% 20.5% 13.4%
+
+## Where ZIP 95454 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 95454 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,380 California ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.85). ZIP 95454's median home value is $393,700. Going by that alone, you would expect its share of households earning $200,000 or more to be about 8.8%. It is 0.0%.
+
+↑ Share of households earning $200,000 or more (0.0% to 60.1%) Median home value ($170,300 to over $2,000,000) → Each dot is one of the California ZIP codes; 230 of 1,380 are drawn. The purple dot is ZIP 95454. Two things moving together does not mean one causes the other.
+
+## ZIP 95454's statistical twins
+
+We compared ZIP 95454 with 1,418 other California ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 96109.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 95454 1,670 0.0%
+
+ZIP 96109 1,299 0.0%
+
+ZIP 95669 2,118 13.6%
+
+ZIP 95548 1,024 1.4%
+
+ZIP 95428 2,347 2.1%
+
+ZIP 92285 2,764 6.4%
+
+## What else is unusual about ZIP 95454
+
+Measure ZIP 95454 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 43.1% higher than about 99%
+
+Share of homeowners with no mortgage 86.2% higher than about 99%
+
+Share of workers in education and health care 3.1% lower than about 99%
+
+Income gap between owners and renters 0.73 times lower than about 99%
+
+Unemployment rate 19.0% higher than about 99%
+
+Share of adults with a bachelor's degree 7.1% lower than about 98%
+
+## Highest and lowest in Mendocino County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 95470 14.6%
+
+ZIP 95445 13.7%
+
+ZIP 95468 13.2%
+
+ZIP 95490 9.8%
+
+ZIP 95449 9.6%
+
+ZIP 95437 6.2%
+
+ZIP 95460 5.4%
+
+ZIP 95469 4.3%
+
+ZIP 95428 2.1%
+
+ZIP 95454 0.0%
+
+11 ZIP codes in Mendocino County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/95454](https://www.aptologia.com/us/studies/household-income-distribution/95454)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
