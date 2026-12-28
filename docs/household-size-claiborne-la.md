@@ -1,0 +1,100 @@
+---
+title: "Household Size in Claiborne, LA: 24.2% Live Alone"
+description: "In Claiborne, LA, 24.2% of households are one person living alone. That is 4.5 percentage points below the U.S. share (28.7%). It is the lowest of the"
+---
+
+# Household Size in Claiborne, LA: 24.2% Live Alone
+
+In Claiborne, LA, 24.2% of households are one person living alone. That is 4.5 percentage points below the U.S. share (28.7%). It is the lowest of the 9…
+
+## Household Size in Claiborne, LA
+
+In Claiborne, LA, 24.2% of households are one person living alone. That is 4.5 percentage points below the U.S. share (28.7%).
+
+It is the lowest of the 9 cities and towns measured in Ouachita Parish.
+
+It also stands out on “3 people”: 20.8%, against 15.3% nationwide.
+
+Claiborne has the 65th lowest share of 244 Louisiana cities and towns.
+
+## How it compares
+
+Claiborne 24.2% Ouachita Parish 31.6% Louisiana 31.6% United States 28.7%
+
+## The full picture in Claiborne
+
+The dark line marks the U.S. share.
+
+1 person 24.2% 2 people 35.6% 3 people 20.8% 4 people 15.3% 5 people 2.1% 6 people 1.8% 7 or more 0.2% Group Households Share Louisiana U.S.
+
+1 person 1,279 24.2% 31.6% 28.7%
+
+2 people 1,880 35.6% 32.7% 33.8%
+
+3 people 1,099 20.8% 15.8% 15.3%
+
+4 people 809 15.3% 11.6% 12.6%
+
+5 people 109 2.1% 5.5% 5.9%
+
+6 people 93 1.8% 1.8% 2.2%
+
+7 or more 10 0.2% 1.0% 1.4%
+
+## Where Claiborne falls among Louisiana cities and towns
+
+Each bar counts Louisiana cities and towns. The purple bar is where Claiborne falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 270 Louisiana cities and towns with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of one-person households (correlation 0.56). Claiborne's share of households without a car is 2.3%. Going by that alone, you would expect its share of one-person households to be about 25.1%. It is 24.2%, close to what you would expect.
+
+↑ Share of one-person households (7.1% to 56.7%) Share of households without a car (0.0% to 30.9%) → Each dot is one of the Louisiana cities and towns; 135 of 270 are drawn. The purple dot is Claiborne. Two things moving together does not mean one causes the other.
+
+## Claiborne's statistical twins
+
+We compared Claiborne with 269 other Louisiana cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Lafayette.
+
+City or town Residents Share of one-person households
+
+Claiborne 13,308 24.2%
+
+Lafayette 121,715 34.4%
+
+Ball 3,869 27.3%
+
+Swartz 4,110 31.1%
+
+Houma 32,392 29.6%
+
+Chalmette 22,616 24.6%
+
+## Highest and lowest in Ouachita Parish
+
+City or town Share of one-person households
+
+Bawcomville 42.7%
+
+Monroe 38.6%
+
+West Monroe 35.9%
+
+Brownsville 33.4%
+
+Swartz 31.1%
+
+Sterlington 27.2%
+
+Lakeshore 25.8%
+
+Richwood 25.5%
+
+Claiborne 24.2%
+
+9 cities and towns in Ouachita Parish have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/claiborne-la](https://www.aptologia.com/us/studies/household-size/claiborne-la)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
