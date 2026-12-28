@@ -1,0 +1,108 @@
+---
+title: "Home Value Distribution in ZIP Code 93312 (Bakersfield, CA)"
+description: "In ZIP Code 93312 (Bakersfield, CA), 2.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also "
+---
+
+# Home Value Distribution in ZIP Code 93312 (Bakersfield, CA)
+
+In ZIP Code 93312 (Bakersfield, CA), 2.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stand
+
+In ZIP Code 93312 (Bakersfield, CA), 2.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands…
+
+In ZIP Code 93312 (Bakersfield, CA), 2.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$400,000–$499,999”: 38.5%, against 11.7% nationwide.
+
+ZIP 93312 has the 244th lowest share of 1,268 California ZIP codes.
+
+## How it compares
+
+ZIP 93312 2.3% Kern County 2.1% California 29.6% United States 7.1%
+
+## The full picture in ZIP 93312
+
+The dark line marks the U.S. share.
+
+Under $100,000 2.9% $100,000–$199,999 0.3% $200,000–$299,999 4.3% $300,000–$399,999 27.0% $400,000–$499,999 38.5% $500,000–$749,999 21.8% $750,000–$999,999 2.9% $1 million or more 2.3% Group Owner-occupied homes Share California U.S.
+
+Under $100,000 420 2.9% 4.2% 11.4%
+
+$100,000–$199,999 49 0.3% 2.7% 15.8%
+
+$200,000–$299,999 620 4.3% 4.3% 17.8%
+
+$300,000–$399,999 3,931 27.0% 7.2% 15.2%
+
+$400,000–$499,999 5,620 38.5% 9.9% 11.7%
+
+$500,000–$749,999 3,176 21.8% 23.1% 14.2%
+
+$750,000–$999,999 425 2.9% 19.0% 6.8%
+
+$1 million or more 340 2.3% 29.6% 7.1%
+
+## Where ZIP 93312 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 93312 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,382 California ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of homes worth $1 million or more (correlation 0.85). ZIP 93312's share of adults with a bachelor's degree is 34.0%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 24.8%. It is 2.3%.
+
+↑ Share of homes worth $1 million or more (0.0% to 94.3%) Share of adults with a bachelor's degree (3.9% to 82.6%) → Each dot is one of the California ZIP codes; 231 of 1,382 are drawn. The purple dot is ZIP 93312. Two things moving together does not mean one causes the other.
+
+## ZIP 93312's statistical twins
+
+We compared ZIP 93312 with 1,418 other California ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 92506.
+
+ZIP code Residents Share of homes worth $1 million or more
+
+ZIP 93312 58,384 2.3%
+
+ZIP 92506 45,086 12.3%
+
+ZIP 93611 46,624 1.7%
+
+ZIP 95758 65,725 2.3%
+
+ZIP 95382 39,083 1.9%
+
+ZIP 93311 55,555 4.3%
+
+## What else is unusual about ZIP 93312
+
+Measure ZIP 93312 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 26.1% lower than about 94%
+
+## Highest and lowest in Kern County
+
+ZIP code Share of homes worth $1 million or more
+
+ZIP 93314 7.6%
+
+ZIP 93311 4.3%
+
+ZIP 93313 3.7%
+
+ZIP 93301 2.6%
+
+ZIP 93312 2.3%
+
+ZIP 93240 0.0%
+
+ZIP 93241 0.0%
+
+ZIP 93283 0.0%
+
+ZIP 93285 0.0%
+
+ZIP 93516 0.0%
+
+29 ZIP codes in Kern County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/93312](https://www.aptologia.com/us/studies/home-value-distribution/93312)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
