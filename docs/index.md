@@ -1021,3 +1021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Home Value Distribution in ZIP Code 78218 (San Antonio, TX)](home-value-distribution-78218.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78218>
 - [Home Value Distribution in ZIP Code 78219 (San Antonio, TX)](home-value-distribution-78219.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78219>
 - [Home Value Distribution in ZIP Code 78220 (San Antonio, TX)](home-value-distribution-78220.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78220>
+- [Home Value Distribution in ZIP Code 78221 (San Antonio, TX)](home-value-distribution-78221.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78221>
+- [Home Value Distribution in ZIP Code 78222 (San Antonio, TX)](home-value-distribution-78222.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78222>
+- [Home Value Distribution in ZIP Code 78223 (San Antonio, TX)](home-value-distribution-78223.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78223>
+- [Home Value Distribution in ZIP Code 78224 (San Antonio, TX)](home-value-distribution-78224.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78224>
+- [Home Value Distribution in ZIP Code 78225 (San Antonio, TX)](home-value-distribution-78225.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78225>
+- [Home Value Distribution in ZIP Code 78226 (San Antonio, TX)](home-value-distribution-78226.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78226>
+- [Home Value Distribution in ZIP Code 78227 (San Antonio, TX)](home-value-distribution-78227.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78227>
+- [Home Value Distribution in ZIP Code 78228 (San Antonio, TX)](home-value-distribution-78228.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78228>
+- [Home Value Distribution in ZIP Code 78229 (San Antonio, TX)](home-value-distribution-78229.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78229>
+- [Home Value Distribution in ZIP Code 78230 (San Antonio, TX)](home-value-distribution-78230.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78230>
+- [Home Value Distribution in ZIP Code 78231 (San Antonio, TX)](home-value-distribution-78231.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78231>
+- [Home Value Distribution in ZIP Code 78232 (San Antonio, TX)](home-value-distribution-78232.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78232>
+- [Home Value Distribution in ZIP Code 78233 (San Antonio, TX)](home-value-distribution-78233.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78233>
+- [Home Value Distribution in ZIP Code 78237 (San Antonio, TX)](home-value-distribution-78237.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78237>
+- [Home Value Distribution in ZIP Code 78238 (San Antonio, TX)](home-value-distribution-78238.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78238>
+- [Home Value Distribution in ZIP Code 78239 (San Antonio, TX)](home-value-distribution-78239.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78239>
+- [Home Value Distribution in ZIP Code 78240 (San Antonio, TX)](home-value-distribution-78240.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78240>
+- [Home Value Distribution in ZIP Code 78242 (San Antonio, TX)](home-value-distribution-78242.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78242>
+- [Home Value Distribution in ZIP Code 78244 (San Antonio, TX)](home-value-distribution-78244.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78244>
+- [Home Value Distribution in ZIP Code 78245 (San Antonio, TX)](home-value-distribution-78245.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78245>
+- [Home Value Distribution in ZIP Code 78247 (San Antonio, TX)](home-value-distribution-78247.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78247>
+- [Home Value Distribution in ZIP Code 78248 (San Antonio, TX)](home-value-distribution-78248.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78248>
+- [Home Value Distribution in ZIP Code 78250 (San Antonio, TX)](home-value-distribution-78250.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78250>
+- [Home Value Distribution in ZIP Code 78251 (San Antonio, TX)](home-value-distribution-78251.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78251>
+- [Home Value Distribution in ZIP Code 78252 (San Antonio, TX)](home-value-distribution-78252.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78252>
+- [Home Value Distribution in ZIP Code 78253 (San Antonio, TX)](home-value-distribution-78253.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78253>
+- [Home Value Distribution in ZIP Code 78255 (San Antonio, TX)](home-value-distribution-78255.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78255>
+- [Home Value Distribution in ZIP Code 78256 (San Antonio, TX)](home-value-distribution-78256.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78256>
+- [Home Value Distribution in ZIP Code 78257 (San Antonio, TX)](home-value-distribution-78257.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78257>
+- [Home Value Distribution in ZIP Code 78258 (San Antonio, TX)](home-value-distribution-78258.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78258>
+- [Home Value Distribution in ZIP Code 78259 (San Antonio, TX)](home-value-distribution-78259.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78259>
+- [Home Value Distribution in ZIP Code 78260 (San Antonio, TX)](home-value-distribution-78260.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78260>
+- [Home Value Distribution in ZIP Code 78261 (San Antonio, TX)](home-value-distribution-78261.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78261>
+- [Home Value Distribution in ZIP Code 78263 (San Antonio, TX)](home-value-distribution-78263.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78263>
+- [Home Value Distribution in ZIP Code 78264 (San Antonio, TX)](home-value-distribution-78264.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78264>
+- [Home Value Distribution in ZIP Code 78266 (San Antonio, TX)](home-value-distribution-78266.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78266>
+- [Home Value Distribution in ZIP Code 78332 (Alice, TX)](home-value-distribution-78332.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78332>
+- [Home Value Distribution in ZIP Code 78336 (Aransas Pass, TX)](home-value-distribution-78336.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78336>
+- [Home Value Distribution in ZIP Code 78343 (Bishop, TX)](home-value-distribution-78343.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78343>
+- [Home Value Distribution in ZIP Code 78355 (Falfurrias, TX)](home-value-distribution-78355.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78355>
+- [Home Value Distribution in ZIP Code 78357 (Freer, TX)](home-value-distribution-78357.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78357>
+- [Home Value Distribution in ZIP Code 78361 (Hebbronville, TX)](home-value-distribution-78361.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78361>
+- [Home Value Distribution in ZIP Code 78362 (Ingleside, TX)](home-value-distribution-78362.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78362>
+- [Home Value Distribution in ZIP Code 78363 (Kingsville, TX)](home-value-distribution-78363.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78363>
+- [Home Value Distribution in ZIP Code 78368 (Mathis, TX)](home-value-distribution-78368.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78368>
+- [Home Value Distribution in ZIP Code 78370 (Odem, TX)](home-value-distribution-78370.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78370>
+- [Home Value Distribution in ZIP Code 78372 (Orange Grove, TX)](home-value-distribution-78372.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78372>
+- [Home Value Distribution in ZIP Code 78373 (Port Aransas, TX)](home-value-distribution-78373.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78373>
+- [Home Value Distribution in ZIP Code 78374 (Portland, TX)](home-value-distribution-78374.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78374>
+- [Home Value Distribution in ZIP Code 78375 (Premont, TX)](home-value-distribution-78375.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78375>
+- [Home Value Distribution in ZIP Code 78377 (Refugio, TX)](home-value-distribution-78377.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78377>
+- [Home Value Distribution in ZIP Code 78379 (Riviera, TX)](home-value-distribution-78379.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78379>
+- [Home Value Distribution in ZIP Code 78380 (Robstown, TX)](home-value-distribution-78380.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78380>
+- [Home Value Distribution in ZIP Code 78382 (Rockport, TX)](home-value-distribution-78382.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78382>
+- [Home Value Distribution in ZIP Code 78383 (Sandia, TX)](home-value-distribution-78383.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78383>
+- [Home Value Distribution in ZIP Code 78384 (San Diego, TX)](home-value-distribution-78384.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78384>
+- [Home Value Distribution in ZIP Code 78387 (Sinton, TX)](home-value-distribution-78387.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78387>
+- [Home Value Distribution in ZIP Code 78389 (Skidmore, TX)](home-value-distribution-78389.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78389>
+- [Home Value Distribution in ZIP Code 78390 (Taft, TX)](home-value-distribution-78390.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78390>
+- [Home Value Distribution in ZIP Code 78393 (Woodsboro, TX)](home-value-distribution-78393.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78393>
+- [Home Value Distribution in ZIP Code 78404 (Corpus Christi, TX)](home-value-distribution-78404.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78404>
+- [Home Value Distribution in ZIP Code 78405 (Corpus Christi, TX)](home-value-distribution-78405.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78405>
+- [Home Value Distribution in ZIP Code 78408 (Corpus Christi, TX)](home-value-distribution-78408.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78408>
+- [Home Value Distribution in ZIP Code 78409 (Corpus Christi, TX)](home-value-distribution-78409.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78409>
+- [Home Value Distribution in ZIP Code 78410 (Corpus Christi, TX)](home-value-distribution-78410.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78410>
+- [Home Value Distribution in ZIP Code 78411 (Corpus Christi, TX)](home-value-distribution-78411.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78411>
+- [Home Value Distribution in ZIP Code 78412 (Corpus Christi, TX)](home-value-distribution-78412.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78412>
+- [Home Value Distribution in ZIP Code 78413 (Corpus Christi, TX)](home-value-distribution-78413.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78413>
+- [Home Value Distribution in ZIP Code 78414 (Corpus Christi, TX)](home-value-distribution-78414.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78414>
+- [Home Value Distribution in ZIP Code 78415 (Corpus Christi, TX)](home-value-distribution-78415.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78415>
+- [Home Value Distribution in ZIP Code 78416 (Corpus Christi, TX)](home-value-distribution-78416.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78416>
+- [Home Value Distribution in ZIP Code 78417 (Corpus Christi, TX)](home-value-distribution-78417.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78417>
+- [Home Value Distribution in ZIP Code 78418 (Corpus Christi, TX)](home-value-distribution-78418.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78418>
+- [Home Value Distribution in ZIP Code 78501 (Mcallen, TX)](home-value-distribution-78501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78501>
+- [Home Value Distribution in ZIP Code 78503 (Mcallen, TX)](home-value-distribution-78503.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78503>
+- [Home Value Distribution in ZIP Code 78516 (Alamo, TX)](home-value-distribution-78516.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78516>
+- [Home Value Distribution in ZIP Code 78521 (Brownsville, TX)](home-value-distribution-78521.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78521>
+- [Home Value Distribution in ZIP Code 78526 (Brownsville, TX)](home-value-distribution-78526.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78526>
+- [Home Value Distribution in ZIP Code 78537 (Donna, TX)](home-value-distribution-78537.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78537>
+- [Home Value Distribution in ZIP Code 78538 (Edcouch, TX)](home-value-distribution-78538.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78538>
+- [Home Value Distribution in ZIP Code 78539 (Edinburg, TX)](home-value-distribution-78539.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78539>
+- [Home Value Distribution in ZIP Code 78541 (Edinburg, TX)](home-value-distribution-78541.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78541>
+- [Home Value Distribution in ZIP Code 78542 (Edinburg, TX)](home-value-distribution-78542.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78542>
+- [Home Value Distribution in ZIP Code 78543 (Elsa, TX)](home-value-distribution-78543.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78543>
+- [Home Value Distribution in ZIP Code 78550 (Harlingen, TX)](home-value-distribution-78550.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78550>
+- [Home Value Distribution in ZIP Code 78552 (Harlingen, TX)](home-value-distribution-78552.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78552>
+- [Home Value Distribution in ZIP Code 78557 (Hidalgo, TX)](home-value-distribution-78557.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78557>
+- [Home Value Distribution in ZIP Code 78559 (La Feria, TX)](home-value-distribution-78559.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78559>
+- [Home Value Distribution in ZIP Code 78560 (La Joya, TX)](home-value-distribution-78560.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78560>
+- [Home Value Distribution in ZIP Code 78562 (La Villa, TX)](home-value-distribution-78562.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78562>
+- [Home Value Distribution in ZIP Code 78566 (Los Fresnos, TX)](home-value-distribution-78566.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78566>
+- [Home Value Distribution in ZIP Code 78569 (Lyford, TX)](home-value-distribution-78569.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78569>
+- [Home Value Distribution in ZIP Code 78570 (Mercedes, TX)](home-value-distribution-78570.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78570>
+- [Home Value Distribution in ZIP Code 78572 (Mission, TX)](home-value-distribution-78572.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78572>
+- [Home Value Distribution in ZIP Code 78573 (Mission, TX)](home-value-distribution-78573.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78573>
+- [Home Value Distribution in ZIP Code 78574 (Mission, TX)](home-value-distribution-78574.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78574>
+- [Home Value Distribution in ZIP Code 78575 (Olmito, TX)](home-value-distribution-78575.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78575>
+- [Home Value Distribution in ZIP Code 78576 (Penitas, TX)](home-value-distribution-78576.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78576>
+- [Home Value Distribution in ZIP Code 78577 (Pharr, TX)](home-value-distribution-78577.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78577>
+- [Home Value Distribution in ZIP Code 78578 (Port Isabel, TX)](home-value-distribution-78578.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78578>
+- [Home Value Distribution in ZIP Code 78580 (Raymondville, TX)](home-value-distribution-78580.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78580>
+- [Home Value Distribution in ZIP Code 78582 (Rio Grande City, TX)](home-value-distribution-78582.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78582>
+- [Home Value Distribution in ZIP Code 78583 (Rio Hondo, TX)](home-value-distribution-78583.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78583>
+- [Home Value Distribution in ZIP Code 78584 (Roma, TX)](home-value-distribution-78584.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78584>
+- [Home Value Distribution in ZIP Code 78586 (San Benito, TX)](home-value-distribution-78586.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78586>
+- [Home Value Distribution in ZIP Code 78589 (San Juan, TX)](home-value-distribution-78589.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78589>
+- [Home Value Distribution in ZIP Code 78593 (Santa Rosa, TX)](home-value-distribution-78593.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78593>
+- [Home Value Distribution in ZIP Code 78595 (Sullivan City, TX)](home-value-distribution-78595.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78595>
+- [Home Value Distribution in ZIP Code 78596 (Weslaco, TX)](home-value-distribution-78596.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78596>
+- [Home Value Distribution in ZIP Code 78597 (South Padre Island, TX)](home-value-distribution-78597.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78597>
+- [Home Value Distribution in ZIP Code 78599 (Weslaco, TX)](home-value-distribution-78599.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78599>
+- [Home Value Distribution in ZIP Code 78602 (Bastrop, TX)](home-value-distribution-78602.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78602>
+- [Home Value Distribution in ZIP Code 78605 (Bertram, TX)](home-value-distribution-78605.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78605>
+- [Home Value Distribution in ZIP Code 78606 (Blanco, TX)](home-value-distribution-78606.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78606>
+- [Home Value Distribution in ZIP Code 78609 (Buchanan Dam, TX)](home-value-distribution-78609.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78609>
+- [Home Value Distribution in ZIP Code 78610 (Buda, TX)](home-value-distribution-78610.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78610>
+- [Home Value Distribution in ZIP Code 78611 (Burnet, TX)](home-value-distribution-78611.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78611>
+- [Home Value Distribution in ZIP Code 78612 (Cedar Creek, TX)](home-value-distribution-78612.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78612>
+- [Home Value Distribution in ZIP Code 78616 (Dale, TX)](home-value-distribution-78616.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78616>
+- [Home Value Distribution in ZIP Code 78617 (Del Valle, TX)](home-value-distribution-78617.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78617>
+- [Home Value Distribution in ZIP Code 78619 (Driftwood, TX)](home-value-distribution-78619.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78619>
+- [Home Value Distribution in ZIP Code 78620 (Dripping Springs, TX)](home-value-distribution-78620.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78620>
+- [Home Value Distribution in ZIP Code 78621 (Elgin, TX)](home-value-distribution-78621.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78621>
+- [Home Value Distribution in ZIP Code 78623 (Fischer, TX)](home-value-distribution-78623.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78623>
+- [Home Value Distribution in ZIP Code 78624 (Fredericksburg, TX)](home-value-distribution-78624.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78624>
+- [Home Value Distribution in ZIP Code 78626 (Georgetown, TX)](home-value-distribution-78626.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78626>
+- [Home Value Distribution in ZIP Code 78628 (Georgetown, TX)](home-value-distribution-78628.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78628>
+- [Home Value Distribution in ZIP Code 78629 (Gonzales, TX)](home-value-distribution-78629.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78629>
+- [Home Value Distribution in ZIP Code 78631 (Harper, TX)](home-value-distribution-78631.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78631>
+- [Home Value Distribution in ZIP Code 78633 (Georgetown, TX)](home-value-distribution-78633.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78633>
+- [Home Value Distribution in ZIP Code 78634 (Hutto, TX)](home-value-distribution-78634.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78634>
+- [Home Value Distribution in ZIP Code 78636 (Johnson City, TX)](home-value-distribution-78636.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78636>
+- [Home Value Distribution in ZIP Code 78638 (Kingsbury, TX)](home-value-distribution-78638.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78638>
+- [Home Value Distribution in ZIP Code 78639 (Kingsland, TX)](home-value-distribution-78639.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78639>
+- [Home Value Distribution in ZIP Code 78640 (Kyle, TX)](home-value-distribution-78640.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78640>
+- [Home Value Distribution in ZIP Code 78641 (Leander, TX)](home-value-distribution-78641.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78641>
+- [Home Value Distribution in ZIP Code 78642 (Liberty Hill, TX)](home-value-distribution-78642.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78642>
+- [Home Value Distribution in ZIP Code 78643 (Llano, TX)](home-value-distribution-78643.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78643>
+- [Home Value Distribution in ZIP Code 78644 (Lockhart, TX)](home-value-distribution-78644.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78644>
+- [Home Value Distribution in ZIP Code 78645 (Leander, TX)](home-value-distribution-78645.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78645>
+- [Home Value Distribution in ZIP Code 78648 (Luling, TX)](home-value-distribution-78648.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78648>
+- [Home Value Distribution in ZIP Code 78650 (Mc Dade, TX)](home-value-distribution-78650.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78650>
+- [Home Value Distribution in ZIP Code 78652 (Manchaca, TX)](home-value-distribution-78652.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78652>
+- [Home Value Distribution in ZIP Code 78653 (Manor, TX)](home-value-distribution-78653.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78653>
+- [Home Value Distribution in ZIP Code 78654 (Marble Falls, TX)](home-value-distribution-78654.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78654>
+- [Home Value Distribution in ZIP Code 78655 (Martindale, TX)](home-value-distribution-78655.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78655>
+- [Home Value Distribution in ZIP Code 78656 (Maxwell, TX)](home-value-distribution-78656.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78656>
+- [Home Value Distribution in ZIP Code 78657 (Horseshoe Bay, TX)](home-value-distribution-78657.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78657>
+- [Home Value Distribution in ZIP Code 78659 (Paige, TX)](home-value-distribution-78659.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78659>
+- [Home Value Distribution in ZIP Code 78662 (Red Rock, TX)](home-value-distribution-78662.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78662>
+- [Home Value Distribution in ZIP Code 78665 (Round Rock, TX)](home-value-distribution-78665.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78665>
+- [Home Value Distribution in ZIP Code 78666 (San Marcos, TX)](home-value-distribution-78666.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78666>
+- [Home Value Distribution in ZIP Code 78669 (Spicewood, TX)](home-value-distribution-78669.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78669>
+- [Home Value Distribution in ZIP Code 78676 (Wimberley, TX)](home-value-distribution-78676.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78676>
+- [Home Value Distribution in ZIP Code 78681 (Round Rock, TX)](home-value-distribution-78681.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78681>
+- [Home Value Distribution in ZIP Code 78701 (Austin, TX)](home-value-distribution-78701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78701>
+- [Home Value Distribution in ZIP Code 78702 (Austin, TX)](home-value-distribution-78702.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78702>
+- [Home Value Distribution in ZIP Code 78703 (Austin, TX)](home-value-distribution-78703.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78703>
+- [Home Value Distribution in ZIP Code 78704 (Austin, TX)](home-value-distribution-78704.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78704>
+- [Home Value Distribution in ZIP Code 78705 (Austin, TX)](home-value-distribution-78705.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78705>
+- [Home Value Distribution in ZIP Code 78717 (Austin, TX)](home-value-distribution-78717.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78717>
+- [Home Value Distribution in ZIP Code 78721 (Austin, TX)](home-value-distribution-78721.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78721>
+- [Home Value Distribution in ZIP Code 78722 (Austin, TX)](home-value-distribution-78722.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78722>
+- [Home Value Distribution in ZIP Code 78723 (Austin, TX)](home-value-distribution-78723.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78723>
+- [Home Value Distribution in ZIP Code 78724 (Austin, TX)](home-value-distribution-78724.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78724>
+- [Home Value Distribution in ZIP Code 78725 (Austin, TX)](home-value-distribution-78725.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78725>
+- [Home Value Distribution in ZIP Code 78726 (Austin, TX)](home-value-distribution-78726.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78726>
+- [Home Value Distribution in ZIP Code 78727 (Austin, TX)](home-value-distribution-78727.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78727>
+- [Home Value Distribution in ZIP Code 78728 (Austin, TX)](home-value-distribution-78728.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78728>
+- [Home Value Distribution in ZIP Code 78729 (Austin, TX)](home-value-distribution-78729.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78729>
+- [Home Value Distribution in ZIP Code 78730 (Austin, TX)](home-value-distribution-78730.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78730>
+- [Home Value Distribution in ZIP Code 78731 (Austin, TX)](home-value-distribution-78731.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78731>
+- [Home Value Distribution in ZIP Code 78732 (Austin, TX)](home-value-distribution-78732.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78732>
+- [Home Value Distribution in ZIP Code 78733 (Austin, TX)](home-value-distribution-78733.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78733>
+- [Home Value Distribution in ZIP Code 78734 (Austin, TX)](home-value-distribution-78734.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78734>
+- [Home Value Distribution in ZIP Code 78735 (Austin, TX)](home-value-distribution-78735.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78735>
+- [Home Value Distribution in ZIP Code 78736 (Austin, TX)](home-value-distribution-78736.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78736>
+- [Home Value Distribution in ZIP Code 78737 (Austin, TX)](home-value-distribution-78737.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78737>
+- [Home Value Distribution in ZIP Code 78738 (Austin, TX)](home-value-distribution-78738.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78738>
+- [Home Value Distribution in ZIP Code 78739 (Austin, TX)](home-value-distribution-78739.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78739>
+- [Home Value Distribution in ZIP Code 78741 (Austin, TX)](home-value-distribution-78741.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78741>
+- [Home Value Distribution in ZIP Code 78744 (Austin, TX)](home-value-distribution-78744.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78744>
+- [Home Value Distribution in ZIP Code 78745 (Austin, TX)](home-value-distribution-78745.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78745>
+- [Home Value Distribution in ZIP Code 78746 (Austin, TX)](home-value-distribution-78746.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78746>
+- [Home Value Distribution in ZIP Code 78747 (Austin, TX)](home-value-distribution-78747.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78747>
+- [Home Value Distribution in ZIP Code 78748 (Austin, TX)](home-value-distribution-78748.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78748>
+- [Home Value Distribution in ZIP Code 78749 (Austin, TX)](home-value-distribution-78749.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78749>
+- [Home Value Distribution in ZIP Code 78750 (Austin, TX)](home-value-distribution-78750.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78750>
+- [Home Value Distribution in ZIP Code 78751 (Austin, TX)](home-value-distribution-78751.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78751>
+- [Home Value Distribution in ZIP Code 78752 (Austin, TX)](home-value-distribution-78752.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78752>
+- [Home Value Distribution in ZIP Code 78753 (Austin, TX)](home-value-distribution-78753.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78753>
+- [Home Value Distribution in ZIP Code 78754 (Austin, TX)](home-value-distribution-78754.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78754>
+- [Home Value Distribution in ZIP Code 78756 (Austin, TX)](home-value-distribution-78756.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78756>
+- [Home Value Distribution in ZIP Code 78757 (Austin, TX)](home-value-distribution-78757.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78757>
+- [Home Value Distribution in ZIP Code 78758 (Austin, TX)](home-value-distribution-78758.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78758>
+- [Home Value Distribution in ZIP Code 78759 (Austin, TX)](home-value-distribution-78759.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78759>
+- [Home Value Distribution in ZIP Code 78801 (Uvalde, TX)](home-value-distribution-78801.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78801>
+- [Home Value Distribution in ZIP Code 78832 (Brackettville, TX)](home-value-distribution-78832.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78832>
+- [Home Value Distribution in ZIP Code 78834 (Carrizo Springs, TX)](home-value-distribution-78834.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78834>
+- [Home Value Distribution in ZIP Code 78839 (Crystal City, TX)](home-value-distribution-78839.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78839>
+- [Home Value Distribution in ZIP Code 78840 (Del Rio, TX)](home-value-distribution-78840.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78840>
+- [Home Value Distribution in ZIP Code 78852 (Eagle Pass, TX)](home-value-distribution-78852.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78852>
+- [Home Value Distribution in ZIP Code 78861 (Hondo, TX)](home-value-distribution-78861.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78861>
+- [Home Value Distribution in ZIP Code 78873 (Leakey, TX)](home-value-distribution-78873.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78873>
+- [Home Value Distribution in ZIP Code 78934 (Columbus, TX)](home-value-distribution-78934.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78934>
+- [Home Value Distribution in ZIP Code 78940 (Fayetteville, TX)](home-value-distribution-78940.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78940>
+- [Home Value Distribution in ZIP Code 78941 (Flatonia, TX)](home-value-distribution-78941.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78941>
+- [Home Value Distribution in ZIP Code 78942 (Giddings, TX)](home-value-distribution-78942.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78942>
+- [Home Value Distribution in ZIP Code 78945 (La Grange, TX)](home-value-distribution-78945.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78945>
+- [Home Value Distribution in ZIP Code 78947 (Lexington, TX)](home-value-distribution-78947.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78947>
+- [Home Value Distribution in ZIP Code 78950 (New Ulm, TX)](home-value-distribution-78950.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78950>
+- [Home Value Distribution in ZIP Code 78956 (Schulenburg, TX)](home-value-distribution-78956.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78956>
+- [Home Value Distribution in ZIP Code 78957 (Smithville, TX)](home-value-distribution-78957.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78957>
+- [Home Value Distribution in ZIP Code 78962 (Weimar, TX)](home-value-distribution-78962.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78962>
+- [Home Value Distribution in ZIP Code 79007 (Borger, TX)](home-value-distribution-79007.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79007>
+- [Home Value Distribution in ZIP Code 79014 (Canadian, TX)](home-value-distribution-79014.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79014>
+- [Home Value Distribution in ZIP Code 79015 (Canyon, TX)](home-value-distribution-79015.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79015>
+- [Home Value Distribution in ZIP Code 79019 (Claude, TX)](home-value-distribution-79019.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79019>
+- [Home Value Distribution in ZIP Code 79022 (Dalhart, TX)](home-value-distribution-79022.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79022>
+- [Home Value Distribution in ZIP Code 79027 (Dimmitt, TX)](home-value-distribution-79027.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79027>
+- [Home Value Distribution in ZIP Code 79029 (Dumas, TX)](home-value-distribution-79029.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79029>
+- [Home Value Distribution in ZIP Code 79035 (Friona, TX)](home-value-distribution-79035.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79035>
+- [Home Value Distribution in ZIP Code 79036 (Fritch, TX)](home-value-distribution-79036.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79036>
+- [Home Value Distribution in ZIP Code 79040 (Gruver, TX)](home-value-distribution-79040.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79040>
+- [Home Value Distribution in ZIP Code 79041 (Hale Center, TX)](home-value-distribution-79041.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79041>
+- [Home Value Distribution in ZIP Code 79045 (Hereford, TX)](home-value-distribution-79045.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79045>
+- [Home Value Distribution in ZIP Code 79064 (Olton, TX)](home-value-distribution-79064.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79064>
+- [Home Value Distribution in ZIP Code 79065 (Pampa, TX)](home-value-distribution-79065.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79065>
+- [Home Value Distribution in ZIP Code 79068 (Panhandle, TX)](home-value-distribution-79068.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79068>
+- [Home Value Distribution in ZIP Code 79070 (Perryton, TX)](home-value-distribution-79070.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79070>
+- [Home Value Distribution in ZIP Code 79072 (Plainview, TX)](home-value-distribution-79072.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79072>
+- [Home Value Distribution in ZIP Code 79079 (Shamrock, TX)](home-value-distribution-79079.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79079>
+- [Home Value Distribution in ZIP Code 79081 (Spearman, TX)](home-value-distribution-79081.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79081>
+- [Home Value Distribution in ZIP Code 79083 (Stinnett, TX)](home-value-distribution-79083.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79083>
+- [Home Value Distribution in ZIP Code 79086 (Sunray, TX)](home-value-distribution-79086.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79086>
+- [Home Value Distribution in ZIP Code 79088 (Tulia, TX)](home-value-distribution-79088.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79088>
+- [Home Value Distribution in ZIP Code 79095 (Wellington, TX)](home-value-distribution-79095.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79095>
+- [Home Value Distribution in ZIP Code 79096 (Wheeler, TX)](home-value-distribution-79096.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79096>
+- [Home Value Distribution in ZIP Code 79102 (Amarillo, TX)](home-value-distribution-79102.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79102>
+- [Home Value Distribution in ZIP Code 79103 (Amarillo, TX)](home-value-distribution-79103.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79103>
+- [Home Value Distribution in ZIP Code 79104 (Amarillo, TX)](home-value-distribution-79104.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79104>
+- [Home Value Distribution in ZIP Code 79106 (Amarillo, TX)](home-value-distribution-79106.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79106>
+- [Home Value Distribution in ZIP Code 79107 (Amarillo, TX)](home-value-distribution-79107.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79107>
+- [Home Value Distribution in ZIP Code 79108 (Amarillo, TX)](home-value-distribution-79108.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79108>
+- [Home Value Distribution in ZIP Code 79109 (Amarillo, TX)](home-value-distribution-79109.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79109>
+- [Home Value Distribution in ZIP Code 79110 (Amarillo, TX)](home-value-distribution-79110.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79110>
+- [Home Value Distribution in ZIP Code 79118 (Amarillo, TX)](home-value-distribution-79118.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79118>
+- [Home Value Distribution in ZIP Code 79119 (Amarillo, TX)](home-value-distribution-79119.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79119>
+- [Home Value Distribution in ZIP Code 79121 (Amarillo, TX)](home-value-distribution-79121.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79121>
+- [Home Value Distribution in ZIP Code 79124 (Amarillo, TX)](home-value-distribution-79124.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79124>
+- [Home Value Distribution in ZIP Code 79201 (Childress, TX)](home-value-distribution-79201.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79201>
+- [Home Value Distribution in ZIP Code 79226 (Clarendon, TX)](home-value-distribution-79226.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79226>
+- [Home Value Distribution in ZIP Code 79235 (Floydada, TX)](home-value-distribution-79235.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79235>
+- [Home Value Distribution in ZIP Code 79241 (Lockney, TX)](home-value-distribution-79241.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79241>
+- [Home Value Distribution in ZIP Code 79245 (Memphis, TX)](home-value-distribution-79245.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79245>
+- [Home Value Distribution in ZIP Code 79252 (Quanah, TX)](home-value-distribution-79252.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79252>
+- [Home Value Distribution in ZIP Code 79311 (Abernathy, TX)](home-value-distribution-79311.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79311>
+- [Home Value Distribution in ZIP Code 79316 (Brownfield, TX)](home-value-distribution-79316.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79316>
+- [Home Value Distribution in ZIP Code 79323 (Denver City, TX)](home-value-distribution-79323.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79323>
+- [Home Value Distribution in ZIP Code 79329 (Idalou, TX)](home-value-distribution-79329.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79329>
+- [Home Value Distribution in ZIP Code 79331 (Lamesa, TX)](home-value-distribution-79331.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79331>
+- [Home Value Distribution in ZIP Code 79336 (Levelland, TX)](home-value-distribution-79336.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79336>
+- [Home Value Distribution in ZIP Code 79339 (Littlefield, TX)](home-value-distribution-79339.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79339>
+- [Home Value Distribution in ZIP Code 79347 (Muleshoe, TX)](home-value-distribution-79347.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79347>
+- [Home Value Distribution in ZIP Code 79356 (Post, TX)](home-value-distribution-79356.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79356>
+- [Home Value Distribution in ZIP Code 79359 (Seagraves, TX)](home-value-distribution-79359.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79359>
+- [Home Value Distribution in ZIP Code 79360 (Seminole, TX)](home-value-distribution-79360.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79360>
+- [Home Value Distribution in ZIP Code 79363 (Shallowater, TX)](home-value-distribution-79363.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79363>
+- [Home Value Distribution in ZIP Code 79364 (Slaton, TX)](home-value-distribution-79364.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79364>
+- [Home Value Distribution in ZIP Code 79373 (Tahoka, TX)](home-value-distribution-79373.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79373>
+- [Home Value Distribution in ZIP Code 79382 (Wolfforth, TX)](home-value-distribution-79382.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79382>
+- [Home Value Distribution in ZIP Code 79403 (Lubbock, TX)](home-value-distribution-79403.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79403>
+- [Home Value Distribution in ZIP Code 79404 (Lubbock, TX)](home-value-distribution-79404.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79404>
+- [Home Value Distribution in ZIP Code 79407 (Lubbock, TX)](home-value-distribution-79407.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79407>
+- [Home Value Distribution in ZIP Code 79410 (Lubbock, TX)](home-value-distribution-79410.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79410>
+- [Home Value Distribution in ZIP Code 79411 (Lubbock, TX)](home-value-distribution-79411.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79411>
+- [Home Value Distribution in ZIP Code 79412 (Lubbock, TX)](home-value-distribution-79412.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79412>
+- [Home Value Distribution in ZIP Code 79413 (Lubbock, TX)](home-value-distribution-79413.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79413>
+- [Home Value Distribution in ZIP Code 79414 (Lubbock, TX)](home-value-distribution-79414.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79414>
+- [Home Value Distribution in ZIP Code 79415 (Lubbock, TX)](home-value-distribution-79415.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79415>
+- [Home Value Distribution in ZIP Code 79416 (Lubbock, TX)](home-value-distribution-79416.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79416>
+- [Home Value Distribution in ZIP Code 79423 (Lubbock, TX)](home-value-distribution-79423.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79423>
+- [Home Value Distribution in ZIP Code 79424 (Lubbock, TX)](home-value-distribution-79424.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79424>
+- [Home Value Distribution in ZIP Code 79501 (Anson, TX)](home-value-distribution-79501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79501>
+- [Home Value Distribution in ZIP Code 79504 (Baird, TX)](home-value-distribution-79504.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79504>
+- [Home Value Distribution in ZIP Code 79510 (Clyde, TX)](home-value-distribution-79510.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79510>
+- [Home Value Distribution in ZIP Code 79512 (Colorado City, TX)](home-value-distribution-79512.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79512>
+- [Home Value Distribution in ZIP Code 79520 (Hamlin, TX)](home-value-distribution-79520.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79520>
+- [Home Value Distribution in ZIP Code 79521 (Haskell, TX)](home-value-distribution-79521.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79521>
+- [Home Value Distribution in ZIP Code 79525 (Hawley, TX)](home-value-distribution-79525.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79525>
+- [Home Value Distribution in ZIP Code 79536 (Merkel, TX)](home-value-distribution-79536.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79536>
+- [Home Value Distribution in ZIP Code 79541 (Ovalo, TX)](home-value-distribution-79541.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79541>
+- [Home Value Distribution in ZIP Code 79545 (Roscoe, TX)](home-value-distribution-79545.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79545>
+- [Home Value Distribution in ZIP Code 79546 (Rotan, TX)](home-value-distribution-79546.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79546>
+- [Home Value Distribution in ZIP Code 79549 (Snyder, TX)](home-value-distribution-79549.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79549>
+- [Home Value Distribution in ZIP Code 79553 (Stamford, TX)](home-value-distribution-79553.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79553>
+- [Home Value Distribution in ZIP Code 79556 (Sweetwater, TX)](home-value-distribution-79556.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79556>
+- [Home Value Distribution in ZIP Code 79562 (Tuscola, TX)](home-value-distribution-79562.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79562>
+- [Home Value Distribution in ZIP Code 79567 (Winters, TX)](home-value-distribution-79567.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79567>
+- [Home Value Distribution in ZIP Code 79601 (Abilene, TX)](home-value-distribution-79601.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79601>
+- [Home Value Distribution in ZIP Code 79602 (Abilene, TX)](home-value-distribution-79602.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79602>
+- [Home Value Distribution in ZIP Code 79603 (Abilene, TX)](home-value-distribution-79603.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79603>
+- [Home Value Distribution in ZIP Code 79605 (Abilene, TX)](home-value-distribution-79605.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79605>
+- [Home Value Distribution in ZIP Code 79606 (Abilene, TX)](home-value-distribution-79606.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79606>
+- [Home Value Distribution in ZIP Code 79701 (Midland, TX)](home-value-distribution-79701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79701>
+- [Home Value Distribution in ZIP Code 79703 (Midland, TX)](home-value-distribution-79703.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79703>
+- [Home Value Distribution in ZIP Code 79705 (Midland, TX)](home-value-distribution-79705.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79705>
+- [Home Value Distribution in ZIP Code 79706 (Midland, TX)](home-value-distribution-79706.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79706>
+- [Home Value Distribution in ZIP Code 79707 (Midland, TX)](home-value-distribution-79707.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79707>
+- [Home Value Distribution in ZIP Code 79714 (Andrews, TX)](home-value-distribution-79714.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79714>
+- [Home Value Distribution in ZIP Code 79720 (Big Spring, TX)](home-value-distribution-79720.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79720>
+- [Home Value Distribution in ZIP Code 79731 (Crane, TX)](home-value-distribution-79731.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79731>
+- [Home Value Distribution in ZIP Code 79734 (Fort Davis, TX)](home-value-distribution-79734.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79734>
+- [Home Value Distribution in ZIP Code 79735 (Fort Stockton, TX)](home-value-distribution-79735.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79735>
+- [Home Value Distribution in ZIP Code 79745 (Kermit, TX)](home-value-distribution-79745.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79745>
+- [Home Value Distribution in ZIP Code 79752 (Mc Camey, TX)](home-value-distribution-79752.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79752>
+- [Home Value Distribution in ZIP Code 79756 (Monahans, TX)](home-value-distribution-79756.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79756>
+- [Home Value Distribution in ZIP Code 79758 (Gardendale, TX)](home-value-distribution-79758.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79758>
+- [Home Value Distribution in ZIP Code 79761 (Odessa, TX)](home-value-distribution-79761.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79761>
+- [Home Value Distribution in ZIP Code 79762 (Odessa, TX)](home-value-distribution-79762.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79762>
+- [Home Value Distribution in ZIP Code 79763 (Odessa, TX)](home-value-distribution-79763.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79763>
+- [Home Value Distribution in ZIP Code 79764 (Odessa, TX)](home-value-distribution-79764.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79764>
+- [Home Value Distribution in ZIP Code 79765 (Odessa, TX)](home-value-distribution-79765.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79765>
+- [Home Value Distribution in ZIP Code 79766 (Odessa, TX)](home-value-distribution-79766.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79766>
+- [Home Value Distribution in ZIP Code 79772 (Pecos, TX)](home-value-distribution-79772.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79772>
+- [Home Value Distribution in ZIP Code 79782 (Stanton, TX)](home-value-distribution-79782.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79782>
+- [Home Value Distribution in ZIP Code 79821 (Anthony, TX)](home-value-distribution-79821.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79821>
+- [Home Value Distribution in ZIP Code 79830 (Alpine, TX)](home-value-distribution-79830.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79830>
+- [Home Value Distribution in ZIP Code 79835 (Canutillo, TX)](home-value-distribution-79835.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79835>
+- [Home Value Distribution in ZIP Code 79836 (Clint, TX)](home-value-distribution-79836.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79836>
+- [Home Value Distribution in ZIP Code 79838 (Fabens, TX)](home-value-distribution-79838.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79838>
+- [Home Value Distribution in ZIP Code 79843 (Marfa, TX)](home-value-distribution-79843.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79843>
+- [Home Value Distribution in ZIP Code 79845 (Presidio, TX)](home-value-distribution-79845.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79845>
+- [Home Value Distribution in ZIP Code 79849 (San Elizario, TX)](home-value-distribution-79849.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79849>
+- [Home Value Distribution in ZIP Code 79853 (Tornillo, TX)](home-value-distribution-79853.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79853>
+- [Home Value Distribution in ZIP Code 79855 (Van Horn, TX)](home-value-distribution-79855.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79855>
+- [Home Value Distribution in ZIP Code 79902 (El Paso, TX)](home-value-distribution-79902.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79902>
+- [Home Value Distribution in ZIP Code 79903 (El Paso, TX)](home-value-distribution-79903.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79903>
+- [Home Value Distribution in ZIP Code 79904 (El Paso, TX)](home-value-distribution-79904.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79904>
+- [Home Value Distribution in ZIP Code 79905 (El Paso, TX)](home-value-distribution-79905.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79905>
+- [Home Value Distribution in ZIP Code 79907 (El Paso, TX)](home-value-distribution-79907.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79907>
+- [Home Value Distribution in ZIP Code 79911 (El Paso, TX)](home-value-distribution-79911.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79911>
+- [Home Value Distribution in ZIP Code 79912 (El Paso, TX)](home-value-distribution-79912.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79912>
+- [Home Value Distribution in ZIP Code 79915 (El Paso, TX)](home-value-distribution-79915.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79915>
+- [Home Value Distribution in ZIP Code 79922 (El Paso, TX)](home-value-distribution-79922.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79922>
+- [Home Value Distribution in ZIP Code 79924 (El Paso, TX)](home-value-distribution-79924.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79924>
+- [Home Value Distribution in ZIP Code 79925 (El Paso, TX)](home-value-distribution-79925.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79925>
+- [Home Value Distribution in ZIP Code 79927 (El Paso, TX)](home-value-distribution-79927.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79927>
+- [Home Value Distribution in ZIP Code 79928 (El Paso, TX)](home-value-distribution-79928.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79928>
+- [Home Value Distribution in ZIP Code 79930 (El Paso, TX)](home-value-distribution-79930.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79930>
+- [Home Value Distribution in ZIP Code 79932 (El Paso, TX)](home-value-distribution-79932.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79932>
+- [Home Value Distribution in ZIP Code 79934 (El Paso, TX)](home-value-distribution-79934.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79934>
+- [Home Value Distribution in ZIP Code 79935 (El Paso, TX)](home-value-distribution-79935.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/79935>
+- [Home Value Distribution in ZIP Code 80002 (Arvada, CO)](home-value-distribution-80002.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80002>
+- [Home Value Distribution in ZIP Code 80003 (Arvada, CO)](home-value-distribution-80003.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80003>
+- [Home Value Distribution in ZIP Code 80004 (Arvada, CO)](home-value-distribution-80004.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80004>
+- [Home Value Distribution in ZIP Code 80005 (Arvada, CO)](home-value-distribution-80005.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80005>
+- [Home Value Distribution in ZIP Code 80007 (Arvada, CO)](home-value-distribution-80007.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80007>
+- [Home Value Distribution in ZIP Code 80012 (Aurora, CO)](home-value-distribution-80012.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80012>
+- [Home Value Distribution in ZIP Code 80013 (Aurora, CO)](home-value-distribution-80013.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80013>
+- [Home Value Distribution in ZIP Code 80014 (Aurora, CO)](home-value-distribution-80014.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80014>
+- [Home Value Distribution in ZIP Code 80015 (Aurora, CO)](home-value-distribution-80015.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80015>
+- [Home Value Distribution in ZIP Code 80016 (Aurora, CO)](home-value-distribution-80016.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80016>
+- [Home Value Distribution in ZIP Code 80017 (Aurora, CO)](home-value-distribution-80017.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80017>
+- [Home Value Distribution in ZIP Code 80018 (Aurora, CO)](home-value-distribution-80018.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80018>
+- [Home Value Distribution in ZIP Code 80019 (Aurora, CO)](home-value-distribution-80019.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80019>
+- [Home Value Distribution in ZIP Code 80020 (Broomfield, CO)](home-value-distribution-80020.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80020>
+- [Home Value Distribution in ZIP Code 80022 (Commerce City, CO)](home-value-distribution-80022.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80022>
+- [Home Value Distribution in ZIP Code 80023 (Broomfield, CO)](home-value-distribution-80023.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80023>
+- [Home Value Distribution in ZIP Code 80026 (Lafayette, CO)](home-value-distribution-80026.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80026>
+- [Home Value Distribution in ZIP Code 80030 (Westminster, CO)](home-value-distribution-80030.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80030>
+- [Home Value Distribution in ZIP Code 80033 (Wheat Ridge, CO)](home-value-distribution-80033.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80033>
+- [Home Value Distribution in ZIP Code 80102 (Bennett, CO)](home-value-distribution-80102.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80102>
+- [Home Value Distribution in ZIP Code 80103 (Byers, CO)](home-value-distribution-80103.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80103>
+- [Home Value Distribution in ZIP Code 80105 (Deer Trail, CO)](home-value-distribution-80105.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80105>
+- [Home Value Distribution in ZIP Code 80106 (Elbert, CO)](home-value-distribution-80106.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80106>
+- [Home Value Distribution in ZIP Code 80107 (Elizabeth, CO)](home-value-distribution-80107.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80107>
+- [Home Value Distribution in ZIP Code 80108 (Castle Rock, CO)](home-value-distribution-80108.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80108>
+- [Home Value Distribution in ZIP Code 80109 (Castle Rock, CO)](home-value-distribution-80109.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80109>
+- [Home Value Distribution in ZIP Code 80110 (Englewood, CO)](home-value-distribution-80110.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80110>
+- [Home Value Distribution in ZIP Code 80111 (Englewood, CO)](home-value-distribution-80111.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80111>
+- [Home Value Distribution in ZIP Code 80112 (Englewood, CO)](home-value-distribution-80112.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80112>
+- [Home Value Distribution in ZIP Code 80113 (Englewood, CO)](home-value-distribution-80113.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80113>
+- [Home Value Distribution in ZIP Code 80116 (Franktown, CO)](home-value-distribution-80116.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80116>
+- [Home Value Distribution in ZIP Code 80117 (Kiowa, CO)](home-value-distribution-80117.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80117>
+- [Home Value Distribution in ZIP Code 80118 (Larkspur, CO)](home-value-distribution-80118.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80118>
+- [Home Value Distribution in ZIP Code 80120 (Littleton, CO)](home-value-distribution-80120.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80120>
+- [Home Value Distribution in ZIP Code 80121 (Littleton, CO)](home-value-distribution-80121.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80121>
+- [Home Value Distribution in ZIP Code 80122 (Littleton, CO)](home-value-distribution-80122.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80122>
+- [Home Value Distribution in ZIP Code 80123 (Littleton, CO)](home-value-distribution-80123.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80123>
+- [Home Value Distribution in ZIP Code 80124 (Lone Tree, CO)](home-value-distribution-80124.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80124>
+- [Home Value Distribution in ZIP Code 80125 (Littleton, CO)](home-value-distribution-80125.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80125>
+- [Home Value Distribution in ZIP Code 80126 (Littleton, CO)](home-value-distribution-80126.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80126>
+- [Home Value Distribution in ZIP Code 80128 (Littleton, CO)](home-value-distribution-80128.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80128>
+- [Home Value Distribution in ZIP Code 80129 (Littleton, CO)](home-value-distribution-80129.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80129>
+- [Home Value Distribution in ZIP Code 80130 (Littleton, CO)](home-value-distribution-80130.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80130>
+- [Home Value Distribution in ZIP Code 80133 (Palmer Lake, CO)](home-value-distribution-80133.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80133>
+- [Home Value Distribution in ZIP Code 80135 (Sedalia, CO)](home-value-distribution-80135.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80135>
+- [Home Value Distribution in ZIP Code 80136 (Strasburg, CO)](home-value-distribution-80136.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80136>
+- [Home Value Distribution in ZIP Code 80137 (Watkins, CO)](home-value-distribution-80137.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80137>
+- [Home Value Distribution in ZIP Code 80138 (Parker, CO)](home-value-distribution-80138.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80138>
+- [Home Value Distribution in ZIP Code 80202 (Denver, CO)](home-value-distribution-80202.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80202>
+- [Home Value Distribution in ZIP Code 80203 (Denver, CO)](home-value-distribution-80203.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80203>
+- [Home Value Distribution in ZIP Code 80204 (Denver, CO)](home-value-distribution-80204.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80204>
+- [Home Value Distribution in ZIP Code 80205 (Denver, CO)](home-value-distribution-80205.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80205>
+- [Home Value Distribution in ZIP Code 80206 (Denver, CO)](home-value-distribution-80206.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80206>
+- [Home Value Distribution in ZIP Code 80207 (Denver, CO)](home-value-distribution-80207.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80207>
+- [Home Value Distribution in ZIP Code 80209 (Denver, CO)](home-value-distribution-80209.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80209>
+- [Home Value Distribution in ZIP Code 80210 (Denver, CO)](home-value-distribution-80210.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80210>
+- [Home Value Distribution in ZIP Code 80211 (Denver, CO)](home-value-distribution-80211.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80211>
+- [Home Value Distribution in ZIP Code 80212 (Denver, CO)](home-value-distribution-80212.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80212>
+- [Home Value Distribution in ZIP Code 80214 (Denver, CO)](home-value-distribution-80214.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80214>
+- [Home Value Distribution in ZIP Code 80215 (Denver, CO)](home-value-distribution-80215.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80215>
+- [Home Value Distribution in ZIP Code 80216 (Denver, CO)](home-value-distribution-80216.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80216>
+- [Home Value Distribution in ZIP Code 80218 (Denver, CO)](home-value-distribution-80218.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80218>
+- [Home Value Distribution in ZIP Code 80219 (Denver, CO)](home-value-distribution-80219.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80219>
+- [Home Value Distribution in ZIP Code 80222 (Denver, CO)](home-value-distribution-80222.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80222>
+- [Home Value Distribution in ZIP Code 80223 (Denver, CO)](home-value-distribution-80223.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80223>
+- [Home Value Distribution in ZIP Code 80224 (Denver, CO)](home-value-distribution-80224.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80224>
+- [Home Value Distribution in ZIP Code 80226 (Denver, CO)](home-value-distribution-80226.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80226>
+- [Home Value Distribution in ZIP Code 80227 (Denver, CO)](home-value-distribution-80227.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80227>
+- [Home Value Distribution in ZIP Code 80230 (Denver, CO)](home-value-distribution-80230.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80230>
+- [Home Value Distribution in ZIP Code 80231 (Denver, CO)](home-value-distribution-80231.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80231>
+- [Home Value Distribution in ZIP Code 80232 (Denver, CO)](home-value-distribution-80232.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80232>
+- [Home Value Distribution in ZIP Code 80233 (Denver, CO)](home-value-distribution-80233.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80233>
+- [Home Value Distribution in ZIP Code 80234 (Denver, CO)](home-value-distribution-80234.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80234>
+- [Home Value Distribution in ZIP Code 80235 (Denver, CO)](home-value-distribution-80235.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80235>
+- [Home Value Distribution in ZIP Code 80236 (Denver, CO)](home-value-distribution-80236.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80236>
+- [Home Value Distribution in ZIP Code 80237 (Denver, CO)](home-value-distribution-80237.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80237>
+- [Home Value Distribution in ZIP Code 80238 (Denver, CO)](home-value-distribution-80238.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80238>
+- [Home Value Distribution in ZIP Code 80239 (Denver, CO)](home-value-distribution-80239.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80239>
+- [Home Value Distribution in ZIP Code 80241 (Thornton, CO)](home-value-distribution-80241.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80241>
+- [Home Value Distribution in ZIP Code 80246 (Denver, CO)](home-value-distribution-80246.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80246>
+- [Home Value Distribution in ZIP Code 80247 (Denver, CO)](home-value-distribution-80247.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80247>
+- [Home Value Distribution in ZIP Code 80249 (Denver, CO)](home-value-distribution-80249.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80249>
+- [Home Value Distribution in ZIP Code 80260 (Denver, CO)](home-value-distribution-80260.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80260>
+- [Home Value Distribution in ZIP Code 80301 (Boulder, CO)](home-value-distribution-80301.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80301>
+- [Home Value Distribution in ZIP Code 80302 (Boulder, CO)](home-value-distribution-80302.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80302>
+- [Home Value Distribution in ZIP Code 80303 (Boulder, CO)](home-value-distribution-80303.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80303>
+- [Home Value Distribution in ZIP Code 80304 (Boulder, CO)](home-value-distribution-80304.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80304>
+- [Home Value Distribution in ZIP Code 80305 (Boulder, CO)](home-value-distribution-80305.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80305>
+- [Home Value Distribution in ZIP Code 80403 (Golden, CO)](home-value-distribution-80403.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80403>
+- [Home Value Distribution in ZIP Code 80421 (Bailey, CO)](home-value-distribution-80421.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80421>
+- [Home Value Distribution in ZIP Code 80422 (Black Hawk, CO)](home-value-distribution-80422.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80422>
+- [Home Value Distribution in ZIP Code 80424 (Breckenridge, CO)](home-value-distribution-80424.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80424>
+- [Home Value Distribution in ZIP Code 80433 (Conifer, CO)](home-value-distribution-80433.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80433>
+- [Home Value Distribution in ZIP Code 80435 (Dillon, CO)](home-value-distribution-80435.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80435>
+- [Home Value Distribution in ZIP Code 80439 (Evergreen, CO)](home-value-distribution-80439.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80439>
+- [Home Value Distribution in ZIP Code 80440 (Fairplay, CO)](home-value-distribution-80440.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80440>
+- [Home Value Distribution in ZIP Code 80442 (Fraser, CO)](home-value-distribution-80442.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80442>
+- [Home Value Distribution in ZIP Code 80443 (Frisco, CO)](home-value-distribution-80443.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80443>
+- [Home Value Distribution in ZIP Code 80446 (Granby, CO)](home-value-distribution-80446.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80446>
+- [Home Value Distribution in ZIP Code 80447 (Grand Lake, CO)](home-value-distribution-80447.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80447>
+- [Home Value Distribution in ZIP Code 80449 (Hartsel, CO)](home-value-distribution-80449.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80449>
+- [Home Value Distribution in ZIP Code 80452 (Idaho Springs, CO)](home-value-distribution-80452.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80452>
+- [Home Value Distribution in ZIP Code 80459 (Kremmling, CO)](home-value-distribution-80459.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80459>
+- [Home Value Distribution in ZIP Code 80461 (Leadville, CO)](home-value-distribution-80461.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80461>
+- [Home Value Distribution in ZIP Code 80465 (Morrison, CO)](home-value-distribution-80465.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80465>
+- [Home Value Distribution in ZIP Code 80466 (Nederland, CO)](home-value-distribution-80466.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80466>
+- [Home Value Distribution in ZIP Code 80467 (Oak Creek, CO)](home-value-distribution-80467.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80467>
+- [Home Value Distribution in ZIP Code 80470 (Pine, CO)](home-value-distribution-80470.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80470>
+- [Home Value Distribution in ZIP Code 80478 (Tabernash, CO)](home-value-distribution-80478.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80478>
+- [Home Value Distribution in ZIP Code 80482 (Winter Park, CO)](home-value-distribution-80482.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80482>
+- [Home Value Distribution in ZIP Code 80487 (Steamboat Springs, CO)](home-value-distribution-80487.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80487>
+- [Home Value Distribution in ZIP Code 80498 (Silverthorne, CO)](home-value-distribution-80498.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80498>
+- [Home Value Distribution in ZIP Code 80501 (Longmont, CO)](home-value-distribution-80501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80501>
+- [Home Value Distribution in ZIP Code 80503 (Longmont, CO)](home-value-distribution-80503.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80503>
+- [Home Value Distribution in ZIP Code 80512 (Bellvue, CO)](home-value-distribution-80512.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80512>
+- [Home Value Distribution in ZIP Code 80513 (Berthoud, CO)](home-value-distribution-80513.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80513>
+- [Home Value Distribution in ZIP Code 80514 (Dacono, CO)](home-value-distribution-80514.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80514>
+- [Home Value Distribution in ZIP Code 80517 (Estes Park, CO)](home-value-distribution-80517.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80517>
+- [Home Value Distribution in ZIP Code 80520 (Firestone, CO)](home-value-distribution-80520.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80520>
+- [Home Value Distribution in ZIP Code 80524 (Fort Collins, CO)](home-value-distribution-80524.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80524>
+- [Home Value Distribution in ZIP Code 80525 (Fort Collins, CO)](home-value-distribution-80525.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80525>
+- [Home Value Distribution in ZIP Code 80526 (Fort Collins, CO)](home-value-distribution-80526.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80526>
+- [Home Value Distribution in ZIP Code 80528 (Fort Collins, CO)](home-value-distribution-80528.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80528>
+- [Home Value Distribution in ZIP Code 80530 (Frederick, CO)](home-value-distribution-80530.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80530>
+- [Home Value Distribution in ZIP Code 80534 (Johnstown, CO)](home-value-distribution-80534.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80534>
+- [Home Value Distribution in ZIP Code 80535 (Laporte, CO)](home-value-distribution-80535.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80535>
+- [Home Value Distribution in ZIP Code 80536 (Livermore, CO)](home-value-distribution-80536.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80536>
+- [Home Value Distribution in ZIP Code 80537 (Loveland, CO)](home-value-distribution-80537.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80537>
+- [Home Value Distribution in ZIP Code 80538 (Loveland, CO)](home-value-distribution-80538.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80538>
+- [Home Value Distribution in ZIP Code 80540 (Lyons, CO)](home-value-distribution-80540.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80540>
+- [Home Value Distribution in ZIP Code 80542 (Mead, CO)](home-value-distribution-80542.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80542>
+- [Home Value Distribution in ZIP Code 80543 (Milliken, CO)](home-value-distribution-80543.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80543>
+- [Home Value Distribution in ZIP Code 80547 (Timnath, CO)](home-value-distribution-80547.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80547>
+- [Home Value Distribution in ZIP Code 80549 (Wellington, CO)](home-value-distribution-80549.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80549>
+- [Home Value Distribution in ZIP Code 80550 (Windsor, CO)](home-value-distribution-80550.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80550>
+- [Home Value Distribution in ZIP Code 80602 (Brighton, CO)](home-value-distribution-80602.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80602>
+- [Home Value Distribution in ZIP Code 80603 (Brighton, CO)](home-value-distribution-80603.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80603>
+- [Home Value Distribution in ZIP Code 80610 (Ault, CO)](home-value-distribution-80610.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80610>
+- [Home Value Distribution in ZIP Code 80615 (Eaton, CO)](home-value-distribution-80615.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80615>
+- [Home Value Distribution in ZIP Code 80620 (Evans, CO)](home-value-distribution-80620.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80620>
+- [Home Value Distribution in ZIP Code 80621 (Fort Lupton, CO)](home-value-distribution-80621.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80621>
+- [Home Value Distribution in ZIP Code 80631 (Greeley, CO)](home-value-distribution-80631.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80631>
+- [Home Value Distribution in ZIP Code 80640 (Henderson, CO)](home-value-distribution-80640.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80640>
+- [Home Value Distribution in ZIP Code 80642 (Hudson, CO)](home-value-distribution-80642.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80642>
+- [Home Value Distribution in ZIP Code 80643 (Keenesburg, CO)](home-value-distribution-80643.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80643>
+- [Home Value Distribution in ZIP Code 80644 (Kersey, CO)](home-value-distribution-80644.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80644>
+- [Home Value Distribution in ZIP Code 80645 (La Salle, CO)](home-value-distribution-80645.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80645>
+- [Home Value Distribution in ZIP Code 80650 (Pierce, CO)](home-value-distribution-80650.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80650>
+- [Home Value Distribution in ZIP Code 80651 (Platteville, CO)](home-value-distribution-80651.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80651>
+- [Home Value Distribution in ZIP Code 80654 (Wiggins, CO)](home-value-distribution-80654.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80654>
+- [Home Value Distribution in ZIP Code 80701 (Fort Morgan, CO)](home-value-distribution-80701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80701>
+- [Home Value Distribution in ZIP Code 80720 (Akron, CO)](home-value-distribution-80720.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80720>
+- [Home Value Distribution in ZIP Code 80723 (Brush, CO)](home-value-distribution-80723.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80723>
+- [Home Value Distribution in ZIP Code 80731 (Haxtun, CO)](home-value-distribution-80731.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80731>
+- [Home Value Distribution in ZIP Code 80734 (Holyoke, CO)](home-value-distribution-80734.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80734>
+- [Home Value Distribution in ZIP Code 80751 (Sterling, CO)](home-value-distribution-80751.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80751>
+- [Home Value Distribution in ZIP Code 80758 (Wray, CO)](home-value-distribution-80758.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80758>
+- [Home Value Distribution in ZIP Code 80759 (Yuma, CO)](home-value-distribution-80759.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80759>
+- [Home Value Distribution in ZIP Code 80807 (Burlington, CO)](home-value-distribution-80807.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80807>
+- [Home Value Distribution in ZIP Code 80808 (Calhan, CO)](home-value-distribution-80808.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80808>
+- [Home Value Distribution in ZIP Code 80813 (Cripple Creek, CO)](home-value-distribution-80813.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80813>
+- [Home Value Distribution in ZIP Code 80814 (Divide, CO)](home-value-distribution-80814.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80814>
+- [Home Value Distribution in ZIP Code 80816 (Florissant, CO)](home-value-distribution-80816.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80816>
+- [Home Value Distribution in ZIP Code 80828 (Limon, CO)](home-value-distribution-80828.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80828>
+- [Home Value Distribution in ZIP Code 80829 (Manitou Springs, CO)](home-value-distribution-80829.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80829>
+- [Home Value Distribution in ZIP Code 80831 (Peyton, CO)](home-value-distribution-80831.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80831>
+- [Home Value Distribution in ZIP Code 80863 (Woodland Park, CO)](home-value-distribution-80863.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80863>
+- [Home Value Distribution in ZIP Code 80864 (Yoder, CO)](home-value-distribution-80864.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80864>
+- [Home Value Distribution in ZIP Code 80903 (Colorado Springs, CO)](home-value-distribution-80903.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80903>
+- [Home Value Distribution in ZIP Code 80904 (Colorado Springs, CO)](home-value-distribution-80904.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80904>
+- [Home Value Distribution in ZIP Code 80905 (Colorado Springs, CO)](home-value-distribution-80905.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80905>
+- [Home Value Distribution in ZIP Code 80906 (Colorado Springs, CO)](home-value-distribution-80906.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80906>
+- [Home Value Distribution in ZIP Code 80907 (Colorado Springs, CO)](home-value-distribution-80907.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80907>
+- [Home Value Distribution in ZIP Code 80908 (Colorado Springs, CO)](home-value-distribution-80908.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80908>
+- [Home Value Distribution in ZIP Code 80909 (Colorado Springs, CO)](home-value-distribution-80909.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80909>
+- [Home Value Distribution in ZIP Code 80910 (Colorado Springs, CO)](home-value-distribution-80910.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80910>
+- [Home Value Distribution in ZIP Code 80911 (Colorado Springs, CO)](home-value-distribution-80911.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80911>
+- [Home Value Distribution in ZIP Code 80915 (Colorado Springs, CO)](home-value-distribution-80915.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80915>
+- [Home Value Distribution in ZIP Code 80916 (Colorado Springs, CO)](home-value-distribution-80916.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80916>
+- [Home Value Distribution in ZIP Code 80919 (Colorado Springs, CO)](home-value-distribution-80919.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80919>
+- [Home Value Distribution in ZIP Code 80920 (Colorado Springs, CO)](home-value-distribution-80920.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80920>
+- [Home Value Distribution in ZIP Code 80921 (Colorado Springs, CO)](home-value-distribution-80921.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80921>
+- [Home Value Distribution in ZIP Code 80922 (Colorado Springs, CO)](home-value-distribution-80922.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80922>
+- [Home Value Distribution in ZIP Code 80924 (Colorado Springs, CO)](home-value-distribution-80924.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80924>
+- [Home Value Distribution in ZIP Code 80925 (Colorado Springs, CO)](home-value-distribution-80925.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80925>
+- [Home Value Distribution in ZIP Code 80926 (Colorado Springs, CO)](home-value-distribution-80926.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80926>
+- [Home Value Distribution in ZIP Code 80927 (Colorado Springs, CO)](home-value-distribution-80927.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80927>
+- [Home Value Distribution in ZIP Code 80951 (Colorado Springs, CO)](home-value-distribution-80951.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80951>
+- [Home Value Distribution in ZIP Code 81003 (Pueblo, CO)](home-value-distribution-81003.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81003>
+- [Home Value Distribution in ZIP Code 81004 (Pueblo, CO)](home-value-distribution-81004.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81004>
+- [Home Value Distribution in ZIP Code 81005 (Pueblo, CO)](home-value-distribution-81005.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81005>
+- [Home Value Distribution in ZIP Code 81006 (Pueblo, CO)](home-value-distribution-81006.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81006>
+- [Home Value Distribution in ZIP Code 81007 (Pueblo, CO)](home-value-distribution-81007.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81007>
+- [Home Value Distribution in ZIP Code 81008 (Pueblo, CO)](home-value-distribution-81008.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81008>
+- [Home Value Distribution in ZIP Code 81023 (Beulah, CO)](home-value-distribution-81023.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81023>
+- [Home Value Distribution in ZIP Code 81039 (Fowler, CO)](home-value-distribution-81039.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81039>
+- [Home Value Distribution in ZIP Code 81050 (La Junta, CO)](home-value-distribution-81050.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81050>
+- [Home Value Distribution in ZIP Code 81052 (Lamar, CO)](home-value-distribution-81052.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81052>
+- [Home Value Distribution in ZIP Code 81054 (Las Animas, CO)](home-value-distribution-81054.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81054>
+- [Home Value Distribution in ZIP Code 81055 (La Veta, CO)](home-value-distribution-81055.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81055>
+- [Home Value Distribution in ZIP Code 81067 (Rocky Ford, CO)](home-value-distribution-81067.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81067>
+- [Home Value Distribution in ZIP Code 81069 (Rye, CO)](home-value-distribution-81069.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81069>
+- [Home Value Distribution in ZIP Code 81073 (Springfield, CO)](home-value-distribution-81073.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81073>
+- [Home Value Distribution in ZIP Code 81082 (Trinidad, CO)](home-value-distribution-81082.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81082>
+- [Home Value Distribution in ZIP Code 81089 (Walsenburg, CO)](home-value-distribution-81089.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81089>
+- [Home Value Distribution in ZIP Code 81101 (Alamosa, CO)](home-value-distribution-81101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81101>
+- [Home Value Distribution in ZIP Code 81120 (Antonito, CO)](home-value-distribution-81120.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81120>
+- [Home Value Distribution in ZIP Code 81122 (Bayfield, CO)](home-value-distribution-81122.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81122>
+- [Home Value Distribution in ZIP Code 81125 (Center, CO)](home-value-distribution-81125.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81125>
+- [Home Value Distribution in ZIP Code 81131 (Crestone, CO)](home-value-distribution-81131.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81131>
+- [Home Value Distribution in ZIP Code 81132 (Del Norte, CO)](home-value-distribution-81132.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81132>
+- [Home Value Distribution in ZIP Code 81137 (Ignacio, CO)](home-value-distribution-81137.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81137>
+- [Home Value Distribution in ZIP Code 81140 (La Jara, CO)](home-value-distribution-81140.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81140>
+- [Home Value Distribution in ZIP Code 81144 (Monte Vista, CO)](home-value-distribution-81144.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81144>
+- [Home Value Distribution in ZIP Code 81147 (Pagosa Springs, CO)](home-value-distribution-81147.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81147>
+- [Home Value Distribution in ZIP Code 81151 (Sanford, CO)](home-value-distribution-81151.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81151>
+- [Home Value Distribution in ZIP Code 81154 (South Fork, CO)](home-value-distribution-81154.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81154>
+- [Home Value Distribution in ZIP Code 81201 (Salida, CO)](home-value-distribution-81201.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81201>
+- [Home Value Distribution in ZIP Code 81211 (Buena Vista, CO)](home-value-distribution-81211.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81211>
+- [Home Value Distribution in ZIP Code 81212 (Canon City, CO)](home-value-distribution-81212.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81212>
+- [Home Value Distribution in ZIP Code 81223 (Cotopaxi, CO)](home-value-distribution-81223.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81223>
+- [Home Value Distribution in ZIP Code 81224 (Crested Butte, CO)](home-value-distribution-81224.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81224>
+- [Home Value Distribution in ZIP Code 81226 (Florence, CO)](home-value-distribution-81226.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81226>
+- [Home Value Distribution in ZIP Code 81230 (Gunnison, CO)](home-value-distribution-81230.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81230>
+- [Home Value Distribution in ZIP Code 81236 (Nathrop, CO)](home-value-distribution-81236.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81236>
+- [Home Value Distribution in ZIP Code 81240 (Penrose, CO)](home-value-distribution-81240.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81240>
+- [Home Value Distribution in ZIP Code 81252 (Westcliffe, CO)](home-value-distribution-81252.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81252>
+- [Home Value Distribution in ZIP Code 81301 (Durango, CO)](home-value-distribution-81301.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81301>
+- [Home Value Distribution in ZIP Code 81303 (Durango, CO)](home-value-distribution-81303.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81303>
+- [Home Value Distribution in ZIP Code 81321 (Cortez, CO)](home-value-distribution-81321.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81321>
+- [Home Value Distribution in ZIP Code 81323 (Dolores, CO)](home-value-distribution-81323.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81323>
+- [Home Value Distribution in ZIP Code 81324 (Dove Creek, CO)](home-value-distribution-81324.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81324>
+- [Home Value Distribution in ZIP Code 81326 (Hesperus, CO)](home-value-distribution-81326.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81326>
+- [Home Value Distribution in ZIP Code 81328 (Mancos, CO)](home-value-distribution-81328.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81328>
+- [Home Value Distribution in ZIP Code 81401 (Montrose, CO)](home-value-distribution-81401.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81401>
+- [Home Value Distribution in ZIP Code 81403 (Montrose, CO)](home-value-distribution-81403.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81403>
+- [Home Value Distribution in ZIP Code 81410 (Austin, CO)](home-value-distribution-81410.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81410>
+- [Home Value Distribution in ZIP Code 81413 (Cedaredge, CO)](home-value-distribution-81413.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81413>
+- [Home Value Distribution in ZIP Code 81415 (Crawford, CO)](home-value-distribution-81415.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81415>
+- [Home Value Distribution in ZIP Code 81416 (Delta, CO)](home-value-distribution-81416.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81416>
+- [Home Value Distribution in ZIP Code 81418 (Eckert, CO)](home-value-distribution-81418.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81418>
+- [Home Value Distribution in ZIP Code 81419 (Hotchkiss, CO)](home-value-distribution-81419.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81419>
+- [Home Value Distribution in ZIP Code 81423 (Norwood, CO)](home-value-distribution-81423.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81423>
+- [Home Value Distribution in ZIP Code 81425 (Olathe, CO)](home-value-distribution-81425.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81425>
+- [Home Value Distribution in ZIP Code 81428 (Paonia, CO)](home-value-distribution-81428.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81428>
+- [Home Value Distribution in ZIP Code 81432 (Ridgway, CO)](home-value-distribution-81432.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81432>
+- [Home Value Distribution in ZIP Code 81435 (Telluride, CO)](home-value-distribution-81435.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81435>
+- [Home Value Distribution in ZIP Code 81501 (Grand Junction, CO)](home-value-distribution-81501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81501>
+- [Home Value Distribution in ZIP Code 81503 (Grand Junction, CO)](home-value-distribution-81503.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81503>
+- [Home Value Distribution in ZIP Code 81504 (Grand Junction, CO)](home-value-distribution-81504.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81504>
+- [Home Value Distribution in ZIP Code 81505 (Grand Junction, CO)](home-value-distribution-81505.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81505>
+- [Home Value Distribution in ZIP Code 81506 (Grand Junction, CO)](home-value-distribution-81506.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81506>
+- [Home Value Distribution in ZIP Code 81507 (Grand Junction, CO)](home-value-distribution-81507.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81507>
+- [Home Value Distribution in ZIP Code 81520 (Clifton, CO)](home-value-distribution-81520.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81520>
+- [Home Value Distribution in ZIP Code 81521 (Fruita, CO)](home-value-distribution-81521.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81521>
+- [Home Value Distribution in ZIP Code 81524 (Loma, CO)](home-value-distribution-81524.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81524>
+- [Home Value Distribution in ZIP Code 81526 (Palisade, CO)](home-value-distribution-81526.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81526>
+- [Home Value Distribution in ZIP Code 81601 (Glenwood Springs, CO)](home-value-distribution-81601.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81601>
+- [Home Value Distribution in ZIP Code 81611 (Aspen, CO)](home-value-distribution-81611.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81611>
+- [Home Value Distribution in ZIP Code 81615 (Snowmass Village, CO)](home-value-distribution-81615.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81615>
+- [Home Value Distribution in ZIP Code 81620 (Avon, CO)](home-value-distribution-81620.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81620>
+- [Home Value Distribution in ZIP Code 81621 (Basalt, CO)](home-value-distribution-81621.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81621>
+- [Home Value Distribution in ZIP Code 81623 (Carbondale, CO)](home-value-distribution-81623.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81623>
+- [Home Value Distribution in ZIP Code 81625 (Craig, CO)](home-value-distribution-81625.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81625>
+- [Home Value Distribution in ZIP Code 81631 (Eagle, CO)](home-value-distribution-81631.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81631>
+- [Home Value Distribution in ZIP Code 81632 (Edwards, CO)](home-value-distribution-81632.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81632>
+- [Home Value Distribution in ZIP Code 81635 (Parachute, CO)](home-value-distribution-81635.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81635>
+- [Home Value Distribution in ZIP Code 81637 (Gypsum, CO)](home-value-distribution-81637.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81637>
+- [Home Value Distribution in ZIP Code 81639 (Hayden, CO)](home-value-distribution-81639.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81639>
+- [Home Value Distribution in ZIP Code 81641 (Meeker, CO)](home-value-distribution-81641.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81641>
+- [Home Value Distribution in ZIP Code 81647 (New Castle, CO)](home-value-distribution-81647.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81647>
+- [Home Value Distribution in ZIP Code 81648 (Rangely, CO)](home-value-distribution-81648.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81648>
+- [Home Value Distribution in ZIP Code 81650 (Rifle, CO)](home-value-distribution-81650.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81650>
+- [Home Value Distribution in ZIP Code 81652 (Silt, CO)](home-value-distribution-81652.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81652>
+- [Home Value Distribution in ZIP Code 81654 (Snowmass, CO)](home-value-distribution-81654.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81654>
+- [Home Value Distribution in ZIP Code 81657 (Vail, CO)](home-value-distribution-81657.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/81657>
+- [Home Value Distribution in ZIP Code 82001 (Cheyenne, WY)](home-value-distribution-82001.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82001>
+- [Home Value Distribution in ZIP Code 82007 (Cheyenne, WY)](home-value-distribution-82007.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82007>
+- [Home Value Distribution in ZIP Code 82009 (Cheyenne, WY)](home-value-distribution-82009.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82009>
+- [Home Value Distribution in ZIP Code 82070 (Laramie, WY)](home-value-distribution-82070.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82070>
+- [Home Value Distribution in ZIP Code 82072 (Laramie, WY)](home-value-distribution-82072.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82072>
+- [Home Value Distribution in ZIP Code 82301 (Rawlins, WY)](home-value-distribution-82301.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82301>
+- [Home Value Distribution in ZIP Code 82331 (Saratoga, WY)](home-value-distribution-82331.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82331>
+- [Home Value Distribution in ZIP Code 82401 (Worland, WY)](home-value-distribution-82401.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82401>
+- [Home Value Distribution in ZIP Code 82410 (Basin, WY)](home-value-distribution-82410.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82410>
+- [Home Value Distribution in ZIP Code 82414 (Cody, WY)](home-value-distribution-82414.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82414>
+- [Home Value Distribution in ZIP Code 82426 (Greybull, WY)](home-value-distribution-82426.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82426>
+- [Home Value Distribution in ZIP Code 82435 (Powell, WY)](home-value-distribution-82435.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82435>
+- [Home Value Distribution in ZIP Code 82443 (Thermopolis, WY)](home-value-distribution-82443.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82443>
+- [Home Value Distribution in ZIP Code 82520 (Lander, WY)](home-value-distribution-82520.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82520>
+- [Home Value Distribution in ZIP Code 82601 (Casper, WY)](home-value-distribution-82601.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82601>
+- [Home Value Distribution in ZIP Code 82604 (Casper, WY)](home-value-distribution-82604.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82604>
+- [Home Value Distribution in ZIP Code 82609 (Casper, WY)](home-value-distribution-82609.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82609>
+- [Home Value Distribution in ZIP Code 82633 (Douglas, WY)](home-value-distribution-82633.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82633>
+- [Home Value Distribution in ZIP Code 82636 (Evansville, WY)](home-value-distribution-82636.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82636>
+- [Home Value Distribution in ZIP Code 82701 (Newcastle, WY)](home-value-distribution-82701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82701>
+- [Home Value Distribution in ZIP Code 82716 (Gillette, WY)](home-value-distribution-82716.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82716>
+- [Home Value Distribution in ZIP Code 82727 (Rozet, WY)](home-value-distribution-82727.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82727>
+- [Home Value Distribution in ZIP Code 82729 (Sundance, WY)](home-value-distribution-82729.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82729>
+- [Home Value Distribution in ZIP Code 82730 (Upton, WY)](home-value-distribution-82730.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82730>
+- [Home Value Distribution in ZIP Code 82732 (Wright, WY)](home-value-distribution-82732.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82732>
+- [Home Value Distribution in ZIP Code 82801 (Sheridan, WY)](home-value-distribution-82801.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82801>
+- [Home Value Distribution in ZIP Code 82834 (Buffalo, WY)](home-value-distribution-82834.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82834>
+- [Home Value Distribution in ZIP Code 82839 (Ranchester, WY)](home-value-distribution-82839.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82839>
+- [Home Value Distribution in ZIP Code 82930 (Evanston, UT)](home-value-distribution-82930.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82930>
+- [Home Value Distribution in ZIP Code 82935 (Green River, WY)](home-value-distribution-82935.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82935>
+- [Home Value Distribution in ZIP Code 82937 (Lyman, WY)](home-value-distribution-82937.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82937>
+- [Home Value Distribution in ZIP Code 83101 (Kemmerer, WY)](home-value-distribution-83101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83101>
+- [Home Value Distribution in ZIP Code 83110 (Afton, WY)](home-value-distribution-83110.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83110>
+- [Home Value Distribution in ZIP Code 83113 (Big Piney, WY)](home-value-distribution-83113.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83113>
+- [Home Value Distribution in ZIP Code 83127 (Thayne, WY)](home-value-distribution-83127.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83127>
+- [Home Value Distribution in ZIP Code 83128 (Alpine, WY)](home-value-distribution-83128.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83128>
+- [Home Value Distribution in ZIP Code 83201 (Pocatello, ID)](home-value-distribution-83201.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83201>
+- [Home Value Distribution in ZIP Code 83204 (Pocatello, ID)](home-value-distribution-83204.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83204>
+- [Home Value Distribution in ZIP Code 83210 (Aberdeen, ID)](home-value-distribution-83210.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83210>
+- [Home Value Distribution in ZIP Code 83211 (American Falls, ID)](home-value-distribution-83211.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83211>
+- [Home Value Distribution in ZIP Code 83226 (Challis, ID)](home-value-distribution-83226.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83226>
+- [Home Value Distribution in ZIP Code 83236 (Firth, ID)](home-value-distribution-83236.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83236>
+- [Home Value Distribution in ZIP Code 83241 (Grace, ID)](home-value-distribution-83241.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83241>
+- [Home Value Distribution in ZIP Code 83245 (Inkom, ID)](home-value-distribution-83245.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83245>
+- [Home Value Distribution in ZIP Code 83250 (McCammon, ID)](home-value-distribution-83250.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83250>
+- [Home Value Distribution in ZIP Code 83254 (Montpelier, ID)](home-value-distribution-83254.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83254>
+- [Home Value Distribution in ZIP Code 83263 (Preston, ID)](home-value-distribution-83263.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83263>
+- [Home Value Distribution in ZIP Code 83274 (Shelley, ID)](home-value-distribution-83274.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83274>
+- [Home Value Distribution in ZIP Code 83276 (Soda Springs, ID)](home-value-distribution-83276.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83276>
+- [Home Value Distribution in ZIP Code 83301 (Twin Falls, ID)](home-value-distribution-83301.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83301>
+- [Home Value Distribution in ZIP Code 83313 (Bellevue, ID)](home-value-distribution-83313.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83313>
+- [Home Value Distribution in ZIP Code 83316 (Buhl, ID)](home-value-distribution-83316.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83316>
+- [Home Value Distribution in ZIP Code 83318 (Burley, ID)](home-value-distribution-83318.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83318>
+- [Home Value Distribution in ZIP Code 83332 (Hagerman, ID)](home-value-distribution-83332.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83332>
+- [Home Value Distribution in ZIP Code 83333 (Hailey, ID)](home-value-distribution-83333.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83333>
+- [Home Value Distribution in ZIP Code 83336 (Heyburn, ID)](home-value-distribution-83336.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83336>
+- [Home Value Distribution in ZIP Code 83341 (Kimberly, ID)](home-value-distribution-83341.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83341>
+- [Home Value Distribution in ZIP Code 83347 (Paul, ID)](home-value-distribution-83347.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83347>
+- [Home Value Distribution in ZIP Code 83350 (Rupert, ID)](home-value-distribution-83350.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83350>
+- [Home Value Distribution in ZIP Code 83352 (Shoshone, ID)](home-value-distribution-83352.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83352>
+- [Home Value Distribution in ZIP Code 83353 (Sun Valley, ID)](home-value-distribution-83353.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83353>
+- [Home Value Distribution in ZIP Code 83355 (Wendell, ID)](home-value-distribution-83355.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83355>
+- [Home Value Distribution in ZIP Code 83401 (Idaho Falls, ID)](home-value-distribution-83401.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83401>
+- [Home Value Distribution in ZIP Code 83402 (Idaho Falls, ID)](home-value-distribution-83402.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83402>
+- [Home Value Distribution in ZIP Code 83404 (Idaho Falls, ID)](home-value-distribution-83404.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83404>
+- [Home Value Distribution in ZIP Code 83406 (Idaho Falls, ID)](home-value-distribution-83406.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83406>
+- [Home Value Distribution in ZIP Code 83420 (Ashton, ID)](home-value-distribution-83420.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83420>
+- [Home Value Distribution in ZIP Code 83427 (Iona, ID)](home-value-distribution-83427.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83427>
+- [Home Value Distribution in ZIP Code 83440 (Rexburg, ID)](home-value-distribution-83440.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83440>
+- [Home Value Distribution in ZIP Code 83442 (Rigby, ID)](home-value-distribution-83442.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83442>
+- [Home Value Distribution in ZIP Code 83448 (Sugar City, ID)](home-value-distribution-83448.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83448>
+- [Home Value Distribution in ZIP Code 83452 (Tetonia, ID)](home-value-distribution-83452.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83452>
+- [Home Value Distribution in ZIP Code 83501 (Lewiston, ID)](home-value-distribution-83501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83501>
+- [Home Value Distribution in ZIP Code 83522 (Cottonwood, ID)](home-value-distribution-83522.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83522>
+- [Home Value Distribution in ZIP Code 83530 (Grangeville, ID)](home-value-distribution-83530.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83530>
+- [Home Value Distribution in ZIP Code 83536 (Kamiah, ID)](home-value-distribution-83536.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83536>
+- [Home Value Distribution in ZIP Code 83539 (Kooskia, ID)](home-value-distribution-83539.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83539>
+- [Home Value Distribution in ZIP Code 83540 (Lapwai, ID)](home-value-distribution-83540.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83540>
+- [Home Value Distribution in ZIP Code 83544 (Orofino, ID)](home-value-distribution-83544.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83544>
+- [Home Value Distribution in ZIP Code 83605 (Caldwell, ID)](home-value-distribution-83605.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83605>
+- [Home Value Distribution in ZIP Code 83607 (Caldwell, ID)](home-value-distribution-83607.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83607>
+- [Home Value Distribution in ZIP Code 83611 (Cascade, ID)](home-value-distribution-83611.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83611>
+- [Home Value Distribution in ZIP Code 83612 (Council, ID)](home-value-distribution-83612.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83612>
+- [Home Value Distribution in ZIP Code 83617 (Emmett, ID)](home-value-distribution-83617.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83617>
+- [Home Value Distribution in ZIP Code 83619 (Fruitland, ID)](home-value-distribution-83619.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83619>
+- [Home Value Distribution in ZIP Code 83622 (Garden Valley, ID)](home-value-distribution-83622.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83622>
+- [Home Value Distribution in ZIP Code 83629 (Horseshoe Bend, ID)](home-value-distribution-83629.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83629>
+- [Home Value Distribution in ZIP Code 83631 (Idaho City, ID)](home-value-distribution-83631.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83631>
+- [Home Value Distribution in ZIP Code 83638 (McCall, ID)](home-value-distribution-83638.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83638>
+- [Home Value Distribution in ZIP Code 83639 (Marsing, ID)](home-value-distribution-83639.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83639>
+- [Home Value Distribution in ZIP Code 83641 (Melba, ID)](home-value-distribution-83641.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83641>
+- [Home Value Distribution in ZIP Code 83642 (Meridian, ID)](home-value-distribution-83642.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83642>
+- [Home Value Distribution in ZIP Code 83644 (Middleton, ID)](home-value-distribution-83644.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83644>
+- [Home Value Distribution in ZIP Code 83646 (Meridian, ID)](home-value-distribution-83646.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83646>
+- [Home Value Distribution in ZIP Code 83647 (Mountain Home, ID)](home-value-distribution-83647.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83647>
+- [Home Value Distribution in ZIP Code 83654 (New Meadows, ID)](home-value-distribution-83654.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83654>
+- [Home Value Distribution in ZIP Code 83660 (Parma, ID)](home-value-distribution-83660.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83660>
+- [Home Value Distribution in ZIP Code 83661 (Payette, ID)](home-value-distribution-83661.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83661>
+- [Home Value Distribution in ZIP Code 83676 (Wilder, ID)](home-value-distribution-83676.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83676>
+- [Home Value Distribution in ZIP Code 83686 (Nampa, ID)](home-value-distribution-83686.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83686>
+- [Home Value Distribution in ZIP Code 83687 (Nampa, ID)](home-value-distribution-83687.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83687>
+- [Home Value Distribution in ZIP Code 83702 (Boise, ID)](home-value-distribution-83702.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83702>
+- [Home Value Distribution in ZIP Code 83703 (Boise, ID)](home-value-distribution-83703.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83703>
+- [Home Value Distribution in ZIP Code 83704 (Boise, ID)](home-value-distribution-83704.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83704>
+- [Home Value Distribution in ZIP Code 83705 (Boise, ID)](home-value-distribution-83705.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83705>
+- [Home Value Distribution in ZIP Code 83709 (Boise, ID)](home-value-distribution-83709.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83709>
+- [Home Value Distribution in ZIP Code 83712 (Boise, ID)](home-value-distribution-83712.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83712>
+- [Home Value Distribution in ZIP Code 83801 (Athol, ID)](home-value-distribution-83801.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83801>
+- [Home Value Distribution in ZIP Code 83804 (Blanchard, ID)](home-value-distribution-83804.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83804>
+- [Home Value Distribution in ZIP Code 83805 (Bonners Ferry, ID)](home-value-distribution-83805.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83805>
+- [Home Value Distribution in ZIP Code 83810 (Cataldo, ID)](home-value-distribution-83810.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83810>
+- [Home Value Distribution in ZIP Code 83814 (Coeur d'Alene, ID)](home-value-distribution-83814.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83814>
+- [Home Value Distribution in ZIP Code 83815 (Coeur d'Alene, ID)](home-value-distribution-83815.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83815>
+- [Home Value Distribution in ZIP Code 83822 (Oldtown, ID)](home-value-distribution-83822.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83822>
+- [Home Value Distribution in ZIP Code 83823 (Deary, ID)](home-value-distribution-83823.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83823>
+- [Home Value Distribution in ZIP Code 83832 (Genesee, ID)](home-value-distribution-83832.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83832>
+- [Home Value Distribution in ZIP Code 83833 (Harrison, ID)](home-value-distribution-83833.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83833>
+- [Home Value Distribution in ZIP Code 83835 (Hayden, ID)](home-value-distribution-83835.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83835>
+- [Home Value Distribution in ZIP Code 83837 (Kellogg, ID)](home-value-distribution-83837.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83837>
+- [Home Value Distribution in ZIP Code 83839 (Kingston, ID)](home-value-distribution-83839.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83839>
+- [Home Value Distribution in ZIP Code 83843 (Moscow, ID)](home-value-distribution-83843.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83843>
+- [Home Value Distribution in ZIP Code 83845 (Moyie Springs, ID)](home-value-distribution-83845.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83845>
+- [Home Value Distribution in ZIP Code 83847 (Naples, ID)](home-value-distribution-83847.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83847>
+- [Home Value Distribution in ZIP Code 83849 (Osburn, ID)](home-value-distribution-83849.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83849>
+- [Home Value Distribution in ZIP Code 83850 (Pinehurst, ID)](home-value-distribution-83850.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83850>
+- [Home Value Distribution in ZIP Code 83855 (Potlatch, ID)](home-value-distribution-83855.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83855>
+- [Home Value Distribution in ZIP Code 83856 (Priest River, ID)](home-value-distribution-83856.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83856>
+- [Home Value Distribution in ZIP Code 83858 (Rathdrum, ID)](home-value-distribution-83858.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83858>
+- [Home Value Distribution in ZIP Code 83864 (Sandpoint, ID)](home-value-distribution-83864.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83864>
+- [Home Value Distribution in ZIP Code 83869 (Spirit Lake, ID)](home-value-distribution-83869.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83869>
+- [Home Value Distribution in ZIP Code 83871 (Troy, ID)](home-value-distribution-83871.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83871>
+- [Home Value Distribution in ZIP Code 83876 (Worley, ID)](home-value-distribution-83876.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83876>
+- [Home Value Distribution in ZIP Code 84003 (American Fork, UT)](home-value-distribution-84003.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84003>
+- [Home Value Distribution in ZIP Code 84004 (Alpine, UT)](home-value-distribution-84004.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84004>
+- [Home Value Distribution in ZIP Code 84005 (Eagle Mountain, UT)](home-value-distribution-84005.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84005>
+- [Home Value Distribution in ZIP Code 84009 (South Jordan, UT)](home-value-distribution-84009.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84009>
+- [Home Value Distribution in ZIP Code 84010 (Bountiful, UT)](home-value-distribution-84010.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84010>
+- [Home Value Distribution in ZIP Code 84017 (Coalville, UT)](home-value-distribution-84017.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84017>
+- [Home Value Distribution in ZIP Code 84020 (Draper, UT)](home-value-distribution-84020.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84020>
+- [Home Value Distribution in ZIP Code 84021 (Duchesne, UT)](home-value-distribution-84021.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84021>
+- [Home Value Distribution in ZIP Code 84025 (Farmington, UT)](home-value-distribution-84025.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84025>
+- [Home Value Distribution in ZIP Code 84029 (Grantsville, UT)](home-value-distribution-84029.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84029>
+- [Home Value Distribution in ZIP Code 84036 (Kamas, UT)](home-value-distribution-84036.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84036>
+- [Home Value Distribution in ZIP Code 84040 (Layton, UT)](home-value-distribution-84040.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84040>
+- [Home Value Distribution in ZIP Code 84041 (Layton, UT)](home-value-distribution-84041.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84041>
+- [Home Value Distribution in ZIP Code 84042 (Lindon, UT)](home-value-distribution-84042.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84042>
+- [Home Value Distribution in ZIP Code 84043 (Lehi, UT)](home-value-distribution-84043.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84043>
+- [Home Value Distribution in ZIP Code 84044 (Magna, UT)](home-value-distribution-84044.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84044>
+- [Home Value Distribution in ZIP Code 84045 (Saratoga Springs, UT)](home-value-distribution-84045.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84045>
+- [Home Value Distribution in ZIP Code 84047 (Midvale, UT)](home-value-distribution-84047.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84047>
+- [Home Value Distribution in ZIP Code 84049 (Midway, UT)](home-value-distribution-84049.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84049>
+- [Home Value Distribution in ZIP Code 84050 (Morgan, UT)](home-value-distribution-84050.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84050>
+- [Home Value Distribution in ZIP Code 84054 (North Salt Lake, UT)](home-value-distribution-84054.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84054>
+- [Home Value Distribution in ZIP Code 84058 (Orem, UT)](home-value-distribution-84058.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84058>
+- [Home Value Distribution in ZIP Code 84059 (Orem, UT)](home-value-distribution-84059.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84059>
+- [Home Value Distribution in ZIP Code 84060 (Park City, UT)](home-value-distribution-84060.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84060>
+- [Home Value Distribution in ZIP Code 84066 (Roosevelt, UT)](home-value-distribution-84066.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84066>
+- [Home Value Distribution in ZIP Code 84070 (Sandy, UT)](home-value-distribution-84070.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84070>
+- [Home Value Distribution in ZIP Code 84071 (Stockton, UT)](home-value-distribution-84071.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84071>
+- [Home Value Distribution in ZIP Code 84074 (Tooele, UT)](home-value-distribution-84074.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84074>
+- [Home Value Distribution in ZIP Code 84075 (Syracuse, UT)](home-value-distribution-84075.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84075>
+- [Home Value Distribution in ZIP Code 84078 (Vernal, UT)](home-value-distribution-84078.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84078>
+- [Home Value Distribution in ZIP Code 84081 (West Jordan, UT)](home-value-distribution-84081.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84081>
+- [Home Value Distribution in ZIP Code 84084 (West Jordan, UT)](home-value-distribution-84084.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84084>
+- [Home Value Distribution in ZIP Code 84088 (West Jordan, UT)](home-value-distribution-84088.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84088>
+- [Home Value Distribution in ZIP Code 84092 (Sandy, UT)](home-value-distribution-84092.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84092>
+- [Home Value Distribution in ZIP Code 84095 (South Jordan, UT)](home-value-distribution-84095.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84095>
+- [Home Value Distribution in ZIP Code 84096 (Herriman, UT)](home-value-distribution-84096.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84096>
+- [Home Value Distribution in ZIP Code 84097 (Orem, UT)](home-value-distribution-84097.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84097>
+- [Home Value Distribution in ZIP Code 84098 (Park City, UT)](home-value-distribution-84098.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84098>
+- [Home Value Distribution in ZIP Code 84101 (Salt Lake City, UT)](home-value-distribution-84101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84101>
+- [Home Value Distribution in ZIP Code 84102 (Salt Lake City, UT)](home-value-distribution-84102.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84102>
+- [Home Value Distribution in ZIP Code 84103 (Salt Lake City, UT)](home-value-distribution-84103.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84103>
+- [Home Value Distribution in ZIP Code 84106 (Salt Lake City, UT)](home-value-distribution-84106.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84106>
+- [Home Value Distribution in ZIP Code 84107 (Salt Lake City, UT)](home-value-distribution-84107.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84107>
+- [Home Value Distribution in ZIP Code 84111 (Salt Lake City, UT)](home-value-distribution-84111.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84111>
+- [Home Value Distribution in ZIP Code 84115 (Salt Lake City, UT)](home-value-distribution-84115.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84115>
+- [Home Value Distribution in ZIP Code 84116 (Salt Lake City, UT)](home-value-distribution-84116.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84116>
+- [Home Value Distribution in ZIP Code 84117 (Salt Lake City, UT)](home-value-distribution-84117.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84117>
+- [Home Value Distribution in ZIP Code 84118 (Salt Lake City, UT)](home-value-distribution-84118.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84118>
+- [Home Value Distribution in ZIP Code 84119 (West Valley City, UT)](home-value-distribution-84119.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84119>
+- [Home Value Distribution in ZIP Code 84120 (West Valley City, UT)](home-value-distribution-84120.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84120>
+- [Home Value Distribution in ZIP Code 84121 (Salt Lake City, UT)](home-value-distribution-84121.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84121>
+- [Home Value Distribution in ZIP Code 84124 (Salt Lake City, UT)](home-value-distribution-84124.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84124>
+- [Home Value Distribution in ZIP Code 84128 (West Valley City, UT)](home-value-distribution-84128.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84128>
+- [Home Value Distribution in ZIP Code 84310 (Eden, UT)](home-value-distribution-84310.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84310>
+- [Home Value Distribution in ZIP Code 84312 (Garland, UT)](home-value-distribution-84312.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84312>
+- [Home Value Distribution in ZIP Code 84315 (Hooper, UT)](home-value-distribution-84315.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84315>
+- [Home Value Distribution in ZIP Code 84317 (Huntsville, UT)](home-value-distribution-84317.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84317>
+- [Home Value Distribution in ZIP Code 84318 (Hyde Park, UT)](home-value-distribution-84318.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84318>
+- [Home Value Distribution in ZIP Code 84319 (Hyrum, UT)](home-value-distribution-84319.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84319>
+- [Home Value Distribution in ZIP Code 84320 (Lewiston, UT)](home-value-distribution-84320.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84320>
+- [Home Value Distribution in ZIP Code 84325 (Mendon, UT)](home-value-distribution-84325.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84325>
+- [Home Value Distribution in ZIP Code 84326 (Millville, UT)](home-value-distribution-84326.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84326>
+- [Home Value Distribution in ZIP Code 84332 (Providence, UT)](home-value-distribution-84332.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84332>
+- [Home Value Distribution in ZIP Code 84333 (Richmond, UT)](home-value-distribution-84333.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84333>
+- [Home Value Distribution in ZIP Code 84335 (Smithfield, UT)](home-value-distribution-84335.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84335>
+- [Home Value Distribution in ZIP Code 84337 (Tremonton, UT)](home-value-distribution-84337.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84337>
+- [Home Value Distribution in ZIP Code 84339 (Wellsville, UT)](home-value-distribution-84339.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84339>
+- [Home Value Distribution in ZIP Code 84340 (Willard, UT)](home-value-distribution-84340.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84340>
+- [Home Value Distribution in ZIP Code 84341 (Logan, UT)](home-value-distribution-84341.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84341>
+- [Home Value Distribution in ZIP Code 84401 (Ogden, UT)](home-value-distribution-84401.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84401>
+- [Home Value Distribution in ZIP Code 84403 (Ogden, UT)](home-value-distribution-84403.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84403>
+- [Home Value Distribution in ZIP Code 84404 (Ogden, UT)](home-value-distribution-84404.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84404>
+- [Home Value Distribution in ZIP Code 84414 (Ogden, UT)](home-value-distribution-84414.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84414>
+- [Home Value Distribution in ZIP Code 84501 (Price, UT)](home-value-distribution-84501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84501>
+- [Home Value Distribution in ZIP Code 84511 (Blanding, UT)](home-value-distribution-84511.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84511>
+- [Home Value Distribution in ZIP Code 84526 (Helper, UT)](home-value-distribution-84526.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84526>
+- [Home Value Distribution in ZIP Code 84528 (Huntington, UT)](home-value-distribution-84528.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84528>
+- [Home Value Distribution in ZIP Code 84532 (Moab, UT)](home-value-distribution-84532.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84532>
+- [Home Value Distribution in ZIP Code 84534 (Montezuma Creek, UT)](home-value-distribution-84534.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84534>
+- [Home Value Distribution in ZIP Code 84535 (Monticello, UT)](home-value-distribution-84535.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84535>
+- [Home Value Distribution in ZIP Code 84601 (Provo, UT)](home-value-distribution-84601.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84601>
+- [Home Value Distribution in ZIP Code 84624 (Delta, UT)](home-value-distribution-84624.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84624>
+- [Home Value Distribution in ZIP Code 84627 (Ephraim, UT)](home-value-distribution-84627.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84627>
+- [Home Value Distribution in ZIP Code 84629 (Fairview, UT)](home-value-distribution-84629.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84629>
+- [Home Value Distribution in ZIP Code 84631 (Fillmore, UT)](home-value-distribution-84631.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84631>
+- [Home Value Distribution in ZIP Code 84642 (Manti, UT)](home-value-distribution-84642.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84642>
+- [Home Value Distribution in ZIP Code 84645 (Mona, UT)](home-value-distribution-84645.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84645>
+- [Home Value Distribution in ZIP Code 84647 (Mount Pleasant, UT)](home-value-distribution-84647.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84647>
+- [Home Value Distribution in ZIP Code 84648 (Nephi, UT)](home-value-distribution-84648.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84648>
+- [Home Value Distribution in ZIP Code 84651 (Payson, UT)](home-value-distribution-84651.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84651>
+- [Home Value Distribution in ZIP Code 84653 (Salem, UT)](home-value-distribution-84653.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84653>
+- [Home Value Distribution in ZIP Code 84654 (Salina, UT)](home-value-distribution-84654.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84654>
+- [Home Value Distribution in ZIP Code 84655 (Santaquin, UT)](home-value-distribution-84655.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84655>
+- [Home Value Distribution in ZIP Code 84660 (Spanish Fork, UT)](home-value-distribution-84660.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84660>
+- [Home Value Distribution in ZIP Code 84663 (Springville, UT)](home-value-distribution-84663.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84663>
+- [Home Value Distribution in ZIP Code 84664 (Mapleton, UT)](home-value-distribution-84664.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84664>
+- [Home Value Distribution in ZIP Code 84701 (Richfield, UT)](home-value-distribution-84701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84701>
+- [Home Value Distribution in ZIP Code 84713 (Beaver, UT)](home-value-distribution-84713.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84713>
+- [Home Value Distribution in ZIP Code 84720 (Cedar City, UT)](home-value-distribution-84720.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84720>
+- [Home Value Distribution in ZIP Code 84721 (Cedar City, UT)](home-value-distribution-84721.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84721>
+- [Home Value Distribution in ZIP Code 84725 (Enterprise, UT)](home-value-distribution-84725.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84725>
+- [Home Value Distribution in ZIP Code 84738 (Ivins, UT)](home-value-distribution-84738.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84738>
+- [Home Value Distribution in ZIP Code 84741 (Kanab, UT)](home-value-distribution-84741.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84741>
+- [Home Value Distribution in ZIP Code 84745 (La Verkin, UT)](home-value-distribution-84745.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84745>
+- [Home Value Distribution in ZIP Code 84751 (Milford, UT)](home-value-distribution-84751.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84751>
+- [Home Value Distribution in ZIP Code 84754 (Monroe, UT)](home-value-distribution-84754.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84754>
+- [Home Value Distribution in ZIP Code 84757 (New Harmony, UT)](home-value-distribution-84757.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84757>
+- [Home Value Distribution in ZIP Code 84759 (Panguitch, UT)](home-value-distribution-84759.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84759>
+- [Home Value Distribution in ZIP Code 84761 (Parowan, UT)](home-value-distribution-84761.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84761>
+- [Home Value Distribution in ZIP Code 84765 (Santa Clara, UT)](home-value-distribution-84765.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84765>
+- [Home Value Distribution in ZIP Code 84774 (Toquerville, UT)](home-value-distribution-84774.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84774>
+- [Home Value Distribution in ZIP Code 84780 (Washington, UT)](home-value-distribution-84780.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84780>
+- [Home Value Distribution in ZIP Code 84790 (Saint George, UT)](home-value-distribution-84790.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84790>
+- [Home Value Distribution in ZIP Code 85003 (Phoenix, AZ)](home-value-distribution-85003.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85003>
+- [Home Value Distribution in ZIP Code 85004 (Phoenix, AZ)](home-value-distribution-85004.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85004>
+- [Home Value Distribution in ZIP Code 85006 (Phoenix, AZ)](home-value-distribution-85006.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85006>
+- [Home Value Distribution in ZIP Code 85007 (Phoenix, AZ)](home-value-distribution-85007.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85007>
+- [Home Value Distribution in ZIP Code 85012 (Phoenix, AZ)](home-value-distribution-85012.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85012>
+- [Home Value Distribution in ZIP Code 85013 (Phoenix, AZ)](home-value-distribution-85013.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85013>
+- [Home Value Distribution in ZIP Code 85014 (Phoenix, AZ)](home-value-distribution-85014.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85014>
+- [Home Value Distribution in ZIP Code 85015 (Phoenix, AZ)](home-value-distribution-85015.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85015>
+- [Home Value Distribution in ZIP Code 85016 (Phoenix, AZ)](home-value-distribution-85016.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85016>
+- [Home Value Distribution in ZIP Code 85017 (Phoenix, AZ)](home-value-distribution-85017.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85017>
+- [Home Value Distribution in ZIP Code 85018 (Phoenix, AZ)](home-value-distribution-85018.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85018>
+- [Home Value Distribution in ZIP Code 85019 (Phoenix, AZ)](home-value-distribution-85019.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85019>
+- [Home Value Distribution in ZIP Code 85020 (Phoenix, AZ)](home-value-distribution-85020.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85020>
+- [Home Value Distribution in ZIP Code 85021 (Phoenix, AZ)](home-value-distribution-85021.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85021>
+- [Home Value Distribution in ZIP Code 85022 (Phoenix, AZ)](home-value-distribution-85022.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85022>
+- [Home Value Distribution in ZIP Code 85023 (Phoenix, AZ)](home-value-distribution-85023.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85023>
+- [Home Value Distribution in ZIP Code 85024 (Phoenix, AZ)](home-value-distribution-85024.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85024>
+- [Home Value Distribution in ZIP Code 85027 (Phoenix, AZ)](home-value-distribution-85027.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85027>
+- [Home Value Distribution in ZIP Code 85028 (Phoenix, AZ)](home-value-distribution-85028.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85028>
+- [Home Value Distribution in ZIP Code 85029 (Phoenix, AZ)](home-value-distribution-85029.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85029>
+- [Home Value Distribution in ZIP Code 85031 (Phoenix, AZ)](home-value-distribution-85031.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85031>
+- [Home Value Distribution in ZIP Code 85032 (Phoenix, AZ)](home-value-distribution-85032.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85032>
+- [Home Value Distribution in ZIP Code 85034 (Phoenix, AZ)](home-value-distribution-85034.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85034>
+- [Home Value Distribution in ZIP Code 85035 (Phoenix, AZ)](home-value-distribution-85035.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85035>
+- [Home Value Distribution in ZIP Code 85037 (Phoenix, AZ)](home-value-distribution-85037.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85037>
+- [Home Value Distribution in ZIP Code 85040 (Phoenix, AZ)](home-value-distribution-85040.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85040>
+- [Home Value Distribution in ZIP Code 85044 (Phoenix, AZ)](home-value-distribution-85044.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85044>
+- [Home Value Distribution in ZIP Code 85045 (Phoenix, AZ)](home-value-distribution-85045.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85045>
+- [Home Value Distribution in ZIP Code 85048 (Phoenix, AZ)](home-value-distribution-85048.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85048>
+- [Home Value Distribution in ZIP Code 85050 (Phoenix, AZ)](home-value-distribution-85050.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85050>
+- [Home Value Distribution in ZIP Code 85051 (Phoenix, AZ)](home-value-distribution-85051.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85051>
+- [Home Value Distribution in ZIP Code 85053 (Phoenix, AZ)](home-value-distribution-85053.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85053>
+- [Home Value Distribution in ZIP Code 85054 (Phoenix, AZ)](home-value-distribution-85054.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85054>
+- [Home Value Distribution in ZIP Code 85083 (Phoenix, AZ)](home-value-distribution-85083.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85083>
+- [Home Value Distribution in ZIP Code 85085 (Phoenix, AZ)](home-value-distribution-85085.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85085>
+- [Home Value Distribution in ZIP Code 85086 (Phoenix, AZ)](home-value-distribution-85086.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85086>
+- [Home Value Distribution in ZIP Code 85087 (New River, AZ)](home-value-distribution-85087.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85087>
+- [Home Value Distribution in ZIP Code 85118 (Gold Canyon, AZ)](home-value-distribution-85118.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85118>
+- [Home Value Distribution in ZIP Code 85119 (Apache Junction, AZ)](home-value-distribution-85119.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85119>
+- [Home Value Distribution in ZIP Code 85120 (Apache Junction, AZ)](home-value-distribution-85120.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85120>
+- [Home Value Distribution in ZIP Code 85122 (Casa Grande, AZ)](home-value-distribution-85122.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85122>
+- [Home Value Distribution in ZIP Code 85123 (Arizona City, AZ)](home-value-distribution-85123.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85123>
+- [Home Value Distribution in ZIP Code 85128 (Coolidge, AZ)](home-value-distribution-85128.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85128>
+- [Home Value Distribution in ZIP Code 85131 (Eloy, AZ)](home-value-distribution-85131.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85131>
+- [Home Value Distribution in ZIP Code 85132 (Florence, AZ)](home-value-distribution-85132.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85132>
+- [Home Value Distribution in ZIP Code 85137 (Kearny, AZ)](home-value-distribution-85137.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85137>
+- [Home Value Distribution in ZIP Code 85138 (Maricopa, AZ)](home-value-distribution-85138.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85138>
+- [Home Value Distribution in ZIP Code 85139 (Maricopa, AZ)](home-value-distribution-85139.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85139>
+- [Home Value Distribution in ZIP Code 85142 (Queen Creek, AZ)](home-value-distribution-85142.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85142>
+- [Home Value Distribution in ZIP Code 85143 (San Tan Valley, AZ)](home-value-distribution-85143.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85143>
+- [Home Value Distribution in ZIP Code 85145 (Red Rock, AZ)](home-value-distribution-85145.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85145>
+- [Home Value Distribution in ZIP Code 85147 (Sacaton, AZ)](home-value-distribution-85147.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85147>
+- [Home Value Distribution in ZIP Code 85173 (Superior, AZ)](home-value-distribution-85173.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85173>
+- [Home Value Distribution in ZIP Code 85192 (Winkelman, AZ)](home-value-distribution-85192.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85192>
+- [Home Value Distribution in ZIP Code 85193 (Casa Grande, AZ)](home-value-distribution-85193.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85193>
+- [Home Value Distribution in ZIP Code 85194 (Casa Grande, AZ)](home-value-distribution-85194.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85194>
+- [Home Value Distribution in ZIP Code 85203 (Mesa, AZ)](home-value-distribution-85203.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85203>
+- [Home Value Distribution in ZIP Code 85204 (Mesa, AZ)](home-value-distribution-85204.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85204>
+- [Home Value Distribution in ZIP Code 85205 (Mesa, AZ)](home-value-distribution-85205.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85205>
+- [Home Value Distribution in ZIP Code 85206 (Mesa, AZ)](home-value-distribution-85206.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85206>
+- [Home Value Distribution in ZIP Code 85207 (Mesa, AZ)](home-value-distribution-85207.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85207>
+- [Home Value Distribution in ZIP Code 85208 (Mesa, AZ)](home-value-distribution-85208.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85208>
+- [Home Value Distribution in ZIP Code 85209 (Mesa, AZ)](home-value-distribution-85209.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85209>
+- [Home Value Distribution in ZIP Code 85210 (Mesa, AZ)](home-value-distribution-85210.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85210>
+- [Home Value Distribution in ZIP Code 85213 (Mesa, AZ)](home-value-distribution-85213.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85213>
+- [Home Value Distribution in ZIP Code 85215 (Mesa, AZ)](home-value-distribution-85215.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85215>
+- [Home Value Distribution in ZIP Code 85225 (Chandler, AZ)](home-value-distribution-85225.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85225>
+- [Home Value Distribution in ZIP Code 85226 (Chandler, AZ)](home-value-distribution-85226.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85226>
+- [Home Value Distribution in ZIP Code 85248 (Chandler, AZ)](home-value-distribution-85248.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85248>
+- [Home Value Distribution in ZIP Code 85249 (Chandler, AZ)](home-value-distribution-85249.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85249>
+- [Home Value Distribution in ZIP Code 85250 (Scottsdale, AZ)](home-value-distribution-85250.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85250>
+- [Home Value Distribution in ZIP Code 85251 (Scottsdale, AZ)](home-value-distribution-85251.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85251>
+- [Home Value Distribution in ZIP Code 85253 (Paradise Valley, AZ)](home-value-distribution-85253.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85253>
+- [Home Value Distribution in ZIP Code 85254 (Scottsdale, AZ)](home-value-distribution-85254.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85254>
+- [Home Value Distribution in ZIP Code 85255 (Scottsdale, AZ)](home-value-distribution-85255.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85255>
+- [Home Value Distribution in ZIP Code 85256 (Scottsdale, AZ)](home-value-distribution-85256.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85256>
+- [Home Value Distribution in ZIP Code 85257 (Scottsdale, AZ)](home-value-distribution-85257.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85257>
+- [Home Value Distribution in ZIP Code 85258 (Scottsdale, AZ)](home-value-distribution-85258.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85258>
+- [Home Value Distribution in ZIP Code 85259 (Scottsdale, AZ)](home-value-distribution-85259.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85259>
+- [Home Value Distribution in ZIP Code 85260 (Scottsdale, AZ)](home-value-distribution-85260.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85260>
+- [Home Value Distribution in ZIP Code 85262 (Scottsdale, AZ)](home-value-distribution-85262.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85262>
+- [Home Value Distribution in ZIP Code 85263 (Rio Verde, AZ)](home-value-distribution-85263.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85263>
+- [Home Value Distribution in ZIP Code 85266 (Scottsdale, AZ)](home-value-distribution-85266.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85266>
+- [Home Value Distribution in ZIP Code 85268 (Fountain Hills, AZ)](home-value-distribution-85268.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85268>
+- [Home Value Distribution in ZIP Code 85281 (Tempe, AZ)](home-value-distribution-85281.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85281>
+- [Home Value Distribution in ZIP Code 85282 (Tempe, AZ)](home-value-distribution-85282.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85282>
+- [Home Value Distribution in ZIP Code 85284 (Tempe, AZ)](home-value-distribution-85284.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85284>
+- [Home Value Distribution in ZIP Code 85286 (Chandler, AZ)](home-value-distribution-85286.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85286>
+- [Home Value Distribution in ZIP Code 85295 (Gilbert, AZ)](home-value-distribution-85295.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85295>
+- [Home Value Distribution in ZIP Code 85301 (Glendale, AZ)](home-value-distribution-85301.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85301>
+- [Home Value Distribution in ZIP Code 85302 (Glendale, AZ)](home-value-distribution-85302.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85302>
+- [Home Value Distribution in ZIP Code 85303 (Glendale, AZ)](home-value-distribution-85303.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85303>
+- [Home Value Distribution in ZIP Code 85304 (Glendale, AZ)](home-value-distribution-85304.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85304>
+- [Home Value Distribution in ZIP Code 85305 (Glendale, AZ)](home-value-distribution-85305.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85305>
+- [Home Value Distribution in ZIP Code 85306 (Glendale, AZ)](home-value-distribution-85306.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85306>
+- [Home Value Distribution in ZIP Code 85307 (Glendale, AZ)](home-value-distribution-85307.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85307>
+- [Home Value Distribution in ZIP Code 85308 (Glendale, AZ)](home-value-distribution-85308.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85308>
+- [Home Value Distribution in ZIP Code 85310 (Glendale, AZ)](home-value-distribution-85310.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85310>
+- [Home Value Distribution in ZIP Code 85321 (Ajo, AZ)](home-value-distribution-85321.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85321>
+- [Home Value Distribution in ZIP Code 85323 (Avondale, AZ)](home-value-distribution-85323.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85323>
+- [Home Value Distribution in ZIP Code 85324 (Black Canyon City, AZ)](home-value-distribution-85324.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85324>
+- [Home Value Distribution in ZIP Code 85325 (Bouse, AZ)](home-value-distribution-85325.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85325>
+- [Home Value Distribution in ZIP Code 85326 (Buckeye, AZ)](home-value-distribution-85326.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85326>
+- [Home Value Distribution in ZIP Code 85331 (Cave Creek, AZ)](home-value-distribution-85331.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85331>
+- [Home Value Distribution in ZIP Code 85332 (Congress, AZ)](home-value-distribution-85332.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85332>
+- [Home Value Distribution in ZIP Code 85335 (El Mirage, AZ)](home-value-distribution-85335.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85335>
+- [Home Value Distribution in ZIP Code 85336 (Gadsden, AZ)](home-value-distribution-85336.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85336>
+- [Home Value Distribution in ZIP Code 85337 (Gila Bend, AZ)](home-value-distribution-85337.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85337>
+- [Home Value Distribution in ZIP Code 85338 (Goodyear, AZ)](home-value-distribution-85338.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85338>
+- [Home Value Distribution in ZIP Code 85340 (Litchfield Park, AZ)](home-value-distribution-85340.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85340>
+- [Home Value Distribution in ZIP Code 85342 (Morristown, AZ)](home-value-distribution-85342.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85342>
+- [Home Value Distribution in ZIP Code 85344 (Parker, AZ)](home-value-distribution-85344.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85344>
+- [Home Value Distribution in ZIP Code 85345 (Peoria, AZ)](home-value-distribution-85345.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85345>
+- [Home Value Distribution in ZIP Code 85346 (Quartzsite, AZ)](home-value-distribution-85346.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85346>
+- [Home Value Distribution in ZIP Code 85348 (Salome, AZ)](home-value-distribution-85348.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85348>
+- [Home Value Distribution in ZIP Code 85349 (San Luis, AZ)](home-value-distribution-85349.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85349>
+- [Home Value Distribution in ZIP Code 85350 (Somerton, AZ)](home-value-distribution-85350.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85350>
+- [Home Value Distribution in ZIP Code 85351 (Sun City, AZ)](home-value-distribution-85351.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85351>
+- [Home Value Distribution in ZIP Code 85354 (Tonopah, AZ)](home-value-distribution-85354.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85354>
+- [Home Value Distribution in ZIP Code 85355 (Waddell, AZ)](home-value-distribution-85355.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85355>
+- [Home Value Distribution in ZIP Code 85356 (Wellton, AZ)](home-value-distribution-85356.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85356>
+- [Home Value Distribution in ZIP Code 85361 (Wittmann, AZ)](home-value-distribution-85361.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85361>
+- [Home Value Distribution in ZIP Code 85363 (Youngtown, AZ)](home-value-distribution-85363.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85363>
+- [Home Value Distribution in ZIP Code 85365 (Yuma, AZ)](home-value-distribution-85365.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85365>
+- [Home Value Distribution in ZIP Code 85367 (Yuma, AZ)](home-value-distribution-85367.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85367>
+- [Home Value Distribution in ZIP Code 85373 (Sun City, AZ)](home-value-distribution-85373.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85373>
