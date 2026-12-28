@@ -1,0 +1,100 @@
+---
+title: "Household Income Distribution in ZIP Code 49067 (Marcellus, MI)"
+description: "In ZIP Code 49067 (Marcellus, MI), 3.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…"
+---
+
+# Household Income Distribution in ZIP Code 49067 (Marcellus, MI)
+
+In ZIP Code 49067 (Marcellus, MI), 3.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on…
+
+In ZIP Code 49067 (Marcellus, MI), 3.9% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “$75,000–$99,999”: 19.4%, against 12.6% nationwide.
+
+ZIP 49067 has the 239th lowest share of 788 Michigan ZIP codes.
+
+## How it compares
+
+ZIP 49067 3.9% Cass County 8.6% Michigan 9.5% United States 13.4%
+
+## The full picture in ZIP 49067
+
+The dark line marks the U.S. share.
+
+Under $25,000 12.8% $25,000–$49,999 17.6% $50,000–$74,999 20.0% $75,000–$99,999 19.4% $100,000–$149,999 18.1% $150,000–$199,999 8.3% $200,000 or more 3.9% Group Households Share Michigan U.S.
+
+Under $25,000 207 12.8% 15.8% 14.6%
+
+$25,000–$49,999 285 17.6% 18.7% 16.7%
+
+$50,000–$74,999 325 20.0% 16.8% 15.5%
+
+$75,000–$99,999 315 19.4% 13.2% 12.6%
+
+$100,000–$149,999 294 18.1% 17.3% 17.5%
+
+$150,000–$199,999 134 8.3% 8.6% 9.6%
+
+$200,000 or more 63 3.9% 9.5% 13.4%
+
+## Where ZIP 49067 falls among Michigan ZIP codes
+
+Each bar counts Michigan ZIP codes. The purple bar is where ZIP 49067 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 810 Michigan ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.86). ZIP 49067's median home value is $210,800. Going by that alone, you would expect its share of households earning $200,000 or more to be about 7.2%. It is 3.9%.
+
+↑ Share of households earning $200,000 or more (0.6% to 39.9%) Median home value ($65,200 to $559,200) → Each dot is one of the Michigan ZIP codes; 203 of 810 are drawn. The purple dot is ZIP 49067. Two things moving together does not mean one causes the other.
+
+## ZIP 49067's statistical twins
+
+We compared ZIP 49067 with 816 other Michigan ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 49093.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 49067 3,974 3.9%
+
+ZIP 49093 18,433 4.1%
+
+ZIP 49327 8,887 2.9%
+
+ZIP 48475 2,235 4.6%
+
+ZIP 49730 2,170 5.0%
+
+ZIP 48890 2,055 3.8%
+
+## What else is unusual about ZIP 49067
+
+Measure ZIP 49067 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 17.5% lower than about 99%
+
+Income gap between owners and renters 1.18 times lower than about 94%
+
+## Highest and lowest in Cass County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 49095 16.2%
+
+ZIP 49031 8.6%
+
+ZIP 49112 8.6%
+
+ZIP 49047 7.8%
+
+ZIP 49130 5.4%
+
+ZIP 49067 3.9%
+
+ZIP 49061 1.1%
+
+7 ZIP codes in Cass County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/49067](https://www.aptologia.com/us/studies/household-income-distribution/49067)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

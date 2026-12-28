@@ -1,0 +1,96 @@
+---
+title: "Household Income Distribution in ZIP Code 49068 (Marshall, MI)"
+description: "In ZIP Code 49068 (Marshall, MI), 9.3% of households earn $200,000 or more. That is 4.1 percentage points below the U.S. share (13.4%). ZIP 49068 has "
+---
+
+# Household Income Distribution in ZIP Code 49068 (Marshall, MI)
+
+In ZIP Code 49068 (Marshall, MI), 9.3% of households earn $200,000 or more. That is 4.1 percentage points below the U.S. share (13.4%). ZIP 49068 has the…
+
+In ZIP Code 49068 (Marshall, MI), 9.3% of households earn $200,000 or more. That is 4.1 percentage points below the U.S. share (13.4%).
+
+ZIP 49068 has the 232nd highest share of 788 Michigan ZIP codes.
+
+## How it compares
+
+ZIP 49068 9.3% Calhoun County 5.9% Michigan 9.5% United States 13.4%
+
+## The full picture in ZIP 49068
+
+The dark line marks the U.S. share.
+
+Under $25,000 11.0% $25,000–$49,999 19.4% $50,000–$74,999 14.4% $75,000–$99,999 16.1% $100,000–$149,999 17.4% $150,000–$199,999 12.4% $200,000 or more 9.3% Group Households Share Michigan U.S.
+
+Under $25,000 697 11.0% 15.8% 14.6%
+
+$25,000–$49,999 1,223 19.4% 18.7% 16.7%
+
+$50,000–$74,999 911 14.4% 16.8% 15.5%
+
+$75,000–$99,999 1,014 16.1% 13.2% 12.6%
+
+$100,000–$149,999 1,101 17.4% 17.3% 17.5%
+
+$150,000–$199,999 784 12.4% 8.6% 9.6%
+
+$200,000 or more 587 9.3% 9.5% 13.4%
+
+## Where ZIP 49068 falls among Michigan ZIP codes
+
+Each bar counts Michigan ZIP codes. The purple bar is where ZIP 49068 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 810 Michigan ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.86). ZIP 49068's median home value is $214,800. Going by that alone, you would expect its share of households earning $200,000 or more to be about 7.5%. It is 9.3%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.6% to 39.9%) Median home value ($65,200 to $559,200) → Each dot is one of the Michigan ZIP codes; 203 of 810 are drawn. The purple dot is ZIP 49068. Two things moving together does not mean one causes the other.
+
+## ZIP 49068's statistical twins
+
+We compared ZIP 49068 with 816 other Michigan ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 48183.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 49068 14,729 9.3%
+
+ZIP 48183 41,765 7.2%
+
+ZIP 49441 36,779 4.0%
+
+ZIP 48336 26,432 11.8%
+
+ZIP 48706 38,974 6.0%
+
+ZIP 49015 27,765 7.4%
+
+## Highest and lowest in Calhoun County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 49033 25.6%
+
+ZIP 49051 16.3%
+
+ZIP 49068 9.3%
+
+ZIP 49015 7.4%
+
+ZIP 49014 6.9%
+
+ZIP 49092 4.4%
+
+ZIP 49017 3.9%
+
+ZIP 49224 3.8%
+
+ZIP 49245 2.9%
+
+ZIP 49037 1.5%
+
+12 ZIP codes in Calhoun County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/49068](https://www.aptologia.com/us/studies/household-income-distribution/49068)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
