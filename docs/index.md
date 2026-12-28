@@ -32021,3 +32021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Homeowner Cost Burden in ZIP Code 90292 (Marina Del Rey, CA)](homeowner-cost-burden-90292.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90292>
 - [Homeowner Cost Burden in ZIP Code 90293 (Playa Del Rey, CA)](homeowner-cost-burden-90293.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90293>
 - [Homeowner Cost Burden in ZIP Code 90301 (Inglewood, CA)](homeowner-cost-burden-90301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90301>
+- [Homeowner Cost Burden in ZIP Code 90303 (Inglewood, CA)](homeowner-cost-burden-90303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90303>
+- [Homeowner Cost Burden in ZIP Code 90304 (Inglewood, CA)](homeowner-cost-burden-90304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90304>
+- [Homeowner Cost Burden in ZIP Code 90402 (Santa Monica, CA)](homeowner-cost-burden-90402.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90402>
+- [Homeowner Cost Burden in ZIP Code 90404 (Santa Monica, CA)](homeowner-cost-burden-90404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90404>
+- [Homeowner Cost Burden in ZIP Code 90502 (Torrance, CA)](homeowner-cost-burden-90502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90502>
+- [Homeowner Cost Burden in ZIP Code 90503 (Torrance, CA)](homeowner-cost-burden-90503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90503>
+- [Homeowner Cost Burden in ZIP Code 90504 (Torrance, CA)](homeowner-cost-burden-90504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90504>
+- [Homeowner Cost Burden in ZIP Code 90601 (Whittier, CA)](homeowner-cost-burden-90601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90601>
+- [Homeowner Cost Burden in ZIP Code 90602 (Whittier, CA)](homeowner-cost-burden-90602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90602>
+- [Homeowner Cost Burden in ZIP Code 90604 (Whittier, CA)](homeowner-cost-burden-90604.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90604>
+- [Homeowner Cost Burden in ZIP Code 90606 (Whittier, CA)](homeowner-cost-burden-90606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90606>
+- [Homeowner Cost Burden in ZIP Code 90623 (La Palma, CA)](homeowner-cost-burden-90623.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90623>
+- [Homeowner Cost Burden in ZIP Code 90630 (Cypress, CA): 27.7% Spend 30% or More](homeowner-cost-burden-90630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90630>
+- [Homeowner Cost Burden in ZIP Code 90638 (La Mirada, CA)](homeowner-cost-burden-90638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90638>
+- [Homeowner Cost Burden in ZIP Code 90660 (Pico Rivera, CA)](homeowner-cost-burden-90660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90660>
+- [Homeowner Cost Burden in ZIP Code 90670 (Santa Fe Springs, CA)](homeowner-cost-burden-90670.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90670>
+- [Homeowner Cost Burden in ZIP Code 90701 (Artesia, CA): 35.9% Spend 30% or More](homeowner-cost-burden-90701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90701>
+- [Homeowner Cost Burden in ZIP Code 90704 (Avalon, CA): 52.4% Spend 30% or More](homeowner-cost-burden-90704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90704>
+- [Homeowner Cost Burden in ZIP Code 90706 (Bellflower, CA)](homeowner-cost-burden-90706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90706>
+- [Homeowner Cost Burden in ZIP Code 90713 (Lakewood, CA)](homeowner-cost-burden-90713.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90713>
+- [Homeowner Cost Burden in ZIP Code 90715 (Lakewood, CA)](homeowner-cost-burden-90715.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90715>
+- [Homeowner Cost Burden in ZIP Code 90716 (Hawaiian Gardens, CA)](homeowner-cost-burden-90716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90716>
+- [Homeowner Cost Burden in ZIP Code 90720 (Los Alamitos, CA)](homeowner-cost-burden-90720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90720>
+- [Homeowner Cost Burden in ZIP Code 90723 (Paramount, CA)](homeowner-cost-burden-90723.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90723>
+- [Homeowner Cost Burden in ZIP Code 90732 (San Pedro, CA)](homeowner-cost-burden-90732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90732>
+- [Homeowner Cost Burden in ZIP Code 90744 (Wilmington, CA)](homeowner-cost-burden-90744.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90744>
+- [Homeowner Cost Burden in ZIP Code 90755 (Signal Hill, CA)](homeowner-cost-burden-90755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90755>
+- [Homeowner Cost Burden in ZIP Code 90802 (Long Beach, CA)](homeowner-cost-burden-90802.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90802>
+- [Homeowner Cost Burden in ZIP Code 90803 (Long Beach, CA)](homeowner-cost-burden-90803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90803>
+- [Homeowner Cost Burden in ZIP Code 90805 (Long Beach, CA)](homeowner-cost-burden-90805.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90805>
+- [Homeowner Cost Burden in ZIP Code 90806 (Long Beach, CA)](homeowner-cost-burden-90806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90806>
+- [Homeowner Cost Burden in ZIP Code 90807 (Long Beach, CA)](homeowner-cost-burden-90807.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90807>
+- [Homeowner Cost Burden in ZIP Code 90810 (Long Beach, CA)](homeowner-cost-burden-90810.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90810>
+- [Homeowner Cost Burden in ZIP Code 90814 (Long Beach, CA)](homeowner-cost-burden-90814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/90814>
+- [Homeowner Cost Burden in ZIP Code 91006 (Arcadia, CA): 32.9% Spend 30% or More](homeowner-cost-burden-91006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91006>
+- [Homeowner Cost Burden in ZIP Code 91007 (Arcadia, CA): 40.0% Spend 30% or More](homeowner-cost-burden-91007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91007>
+- [Homeowner Cost Burden in ZIP Code 91010 (Duarte, CA): 31.7% Spend 30% or More](homeowner-cost-burden-91010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91010>
+- [Homeowner Cost Burden in ZIP Code 91016 (Monrovia, CA)](homeowner-cost-burden-91016.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91016>
+- [Homeowner Cost Burden in ZIP Code 91020 (Montrose, CA)](homeowner-cost-burden-91020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91020>
+- [Homeowner Cost Burden in ZIP Code 91030 (South Pasadena, CA)](homeowner-cost-burden-91030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91030>
+- [Homeowner Cost Burden in ZIP Code 91042 (Tujunga, CA): 40.5% Spend 30% or More](homeowner-cost-burden-91042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91042>
+- [Homeowner Cost Burden in ZIP Code 91104 (Pasadena, CA)](homeowner-cost-burden-91104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91104>
+- [Homeowner Cost Burden in ZIP Code 91105 (Pasadena, CA)](homeowner-cost-burden-91105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91105>
+- [Homeowner Cost Burden in ZIP Code 91106 (Pasadena, CA)](homeowner-cost-burden-91106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91106>
+- [Homeowner Cost Burden in ZIP Code 91108 (San Marino, CA)](homeowner-cost-burden-91108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91108>
+- [Homeowner Cost Burden in ZIP Code 91201 (Glendale, CA)](homeowner-cost-burden-91201.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91201>
+- [Homeowner Cost Burden in ZIP Code 91203 (Glendale, CA)](homeowner-cost-burden-91203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91203>
+- [Homeowner Cost Burden in ZIP Code 91206 (Glendale, CA)](homeowner-cost-burden-91206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91206>
+- [Homeowner Cost Burden in ZIP Code 91214 (La Crescenta, CA)](homeowner-cost-burden-91214.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91214>
+- [Homeowner Cost Burden in ZIP Code 91301 (Agoura Hills, CA)](homeowner-cost-burden-91301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91301>
+- [Homeowner Cost Burden in ZIP Code 91302 (Calabasas, CA)](homeowner-cost-burden-91302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91302>
+- [Homeowner Cost Burden in ZIP Code 91304 (Canoga Park, CA)](homeowner-cost-burden-91304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91304>
+- [Homeowner Cost Burden in ZIP Code 91306 (Winnetka, CA)](homeowner-cost-burden-91306.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91306>
+- [Homeowner Cost Burden in ZIP Code 91311 (Chatsworth, CA)](homeowner-cost-burden-91311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91311>
+- [Homeowner Cost Burden in ZIP Code 91320 (Newbury Park, CA)](homeowner-cost-burden-91320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91320>
+- [Homeowner Cost Burden in ZIP Code 91325 (Northridge, CA)](homeowner-cost-burden-91325.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91325>
+- [Homeowner Cost Burden in ZIP Code 91326 (Porter Ranch, CA)](homeowner-cost-burden-91326.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91326>
+- [Homeowner Cost Burden in ZIP Code 91331 (Pacoima, CA): 39.4% Spend 30% or More](homeowner-cost-burden-91331.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91331>
+- [Homeowner Cost Burden in ZIP Code 91335 (Reseda, CA): 43.8% Spend 30% or More](homeowner-cost-burden-91335.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91335>
+- [Homeowner Cost Burden in ZIP Code 91340 (San Fernando, CA)](homeowner-cost-burden-91340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91340>
+- [Homeowner Cost Burden in ZIP Code 91342 (Sylmar, CA): 41.1% Spend 30% or More](homeowner-cost-burden-91342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91342>
+- [Homeowner Cost Burden in ZIP Code 91344 (Granada Hills, CA)](homeowner-cost-burden-91344.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91344>
+- [Homeowner Cost Burden in ZIP Code 91345 (Mission Hills, CA)](homeowner-cost-burden-91345.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91345>
+- [Homeowner Cost Burden in ZIP Code 91351 (Canyon Country, CA)](homeowner-cost-burden-91351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91351>
+- [Homeowner Cost Burden in ZIP Code 91354 (Valencia, CA)](homeowner-cost-burden-91354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91354>
+- [Homeowner Cost Burden in ZIP Code 91360 (Thousand Oaks, CA)](homeowner-cost-burden-91360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91360>
+- [Homeowner Cost Burden in ZIP Code 91361 (Westlake Village, CA)](homeowner-cost-burden-91361.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91361>
+- [Homeowner Cost Burden in ZIP Code 91362 (Thousand Oaks, CA)](homeowner-cost-burden-91362.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91362>
+- [Homeowner Cost Burden in ZIP Code 91367 (Woodland Hills, CA)](homeowner-cost-burden-91367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91367>
+- [Homeowner Cost Burden in ZIP Code 91377 (Oak Park, CA)](homeowner-cost-burden-91377.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91377>
+- [Homeowner Cost Burden in ZIP Code 91384 (Castaic, CA): 32.8% Spend 30% or More](homeowner-cost-burden-91384.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91384>
+- [Homeowner Cost Burden in ZIP Code 91390 (Santa Clarita, CA)](homeowner-cost-burden-91390.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91390>
+- [Homeowner Cost Burden in ZIP Code 91403 (Sherman Oaks, CA)](homeowner-cost-burden-91403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91403>
+- [Homeowner Cost Burden in ZIP Code 91405 (Van Nuys, CA)](homeowner-cost-burden-91405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91405>
+- [Homeowner Cost Burden in ZIP Code 91406 (Van Nuys, CA)](homeowner-cost-burden-91406.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91406>
+- [Homeowner Cost Burden in ZIP Code 91423 (Sherman Oaks, CA)](homeowner-cost-burden-91423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91423>
+- [Homeowner Cost Burden in ZIP Code 91436 (Encino, CA): 39.9% Spend 30% or More](homeowner-cost-burden-91436.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91436>
+- [Homeowner Cost Burden in ZIP Code 91502 (Burbank, CA): 14.9% Spend 30% or More](homeowner-cost-burden-91502.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91502>
+- [Homeowner Cost Burden in ZIP Code 91505 (Burbank, CA): 35.5% Spend 30% or More](homeowner-cost-burden-91505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91505>
+- [Homeowner Cost Burden in ZIP Code 91602 (North Hollywood, CA)](homeowner-cost-burden-91602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91602>
+- [Homeowner Cost Burden in ZIP Code 91604 (Studio City, CA)](homeowner-cost-burden-91604.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91604>
+- [Homeowner Cost Burden in ZIP Code 91605 (North Hollywood, CA)](homeowner-cost-burden-91605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91605>
+- [Homeowner Cost Burden in ZIP Code 91607 (Valley Village, CA)](homeowner-cost-burden-91607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91607>
+- [Homeowner Cost Burden in ZIP Code 91701 (Rancho Cucamonga, CA)](homeowner-cost-burden-91701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91701>
+- [Homeowner Cost Burden in ZIP Code 91706 (Baldwin Park, CA)](homeowner-cost-burden-91706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91706>
+- [Homeowner Cost Burden in ZIP Code 91708 (Chino, CA): 36.6% Spend 30% or More](homeowner-cost-burden-91708.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91708>
+- [Homeowner Cost Burden in ZIP Code 91710 (Chino, CA): 30.3% Spend 30% or More](homeowner-cost-burden-91710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91710>
+- [Homeowner Cost Burden in ZIP Code 91722 (Covina, CA): 31.4% Spend 30% or More](homeowner-cost-burden-91722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91722>
+- [Homeowner Cost Burden in ZIP Code 91730 (Rancho Cucamonga, CA)](homeowner-cost-burden-91730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91730>
+- [Homeowner Cost Burden in ZIP Code 91731 (El Monte, CA)](homeowner-cost-burden-91731.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91731>
+- [Homeowner Cost Burden in ZIP Code 91732 (El Monte, CA)](homeowner-cost-burden-91732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91732>
+- [Homeowner Cost Burden in ZIP Code 91733 (South El Monte, CA)](homeowner-cost-burden-91733.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91733>
+- [Homeowner Cost Burden in ZIP Code 91739 (Rancho Cucamonga, CA)](homeowner-cost-burden-91739.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91739>
+- [Homeowner Cost Burden in ZIP Code 91740 (Glendora, CA)](homeowner-cost-burden-91740.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91740>
+- [Homeowner Cost Burden in ZIP Code 91745 (Hacienda Heights, CA)](homeowner-cost-burden-91745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91745>
+- [Homeowner Cost Burden in ZIP Code 91748 (Rowland Heights, CA)](homeowner-cost-burden-91748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91748>
+- [Homeowner Cost Burden in ZIP Code 91754 (Monterey Park, CA)](homeowner-cost-burden-91754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91754>
+- [Homeowner Cost Burden in ZIP Code 91755 (Monterey Park, CA)](homeowner-cost-burden-91755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91755>
+- [Homeowner Cost Burden in ZIP Code 91761 (Ontario, CA): 34.6% Spend 30% or More](homeowner-cost-burden-91761.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91761>
+- [Homeowner Cost Burden in ZIP Code 91763 (Montclair, CA)](homeowner-cost-burden-91763.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91763>
+- [Homeowner Cost Burden in ZIP Code 91764 (Ontario, CA): 36.4% Spend 30% or More](homeowner-cost-burden-91764.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91764>
+- [Homeowner Cost Burden in ZIP Code 91767 (Pomona, CA): 32.5% Spend 30% or More](homeowner-cost-burden-91767.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91767>
+- [Homeowner Cost Burden in ZIP Code 91770 (Rosemead, CA)](homeowner-cost-burden-91770.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91770>
+- [Homeowner Cost Burden in ZIP Code 91776 (San Gabriel, CA)](homeowner-cost-burden-91776.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91776>
+- [Homeowner Cost Burden in ZIP Code 91780 (Temple City, CA)](homeowner-cost-burden-91780.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91780>
+- [Homeowner Cost Burden in ZIP Code 91784 (Upland, CA): 25.2% Spend 30% or More](homeowner-cost-burden-91784.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91784>
+- [Homeowner Cost Burden in ZIP Code 91789 (Walnut, CA): 37.9% Spend 30% or More](homeowner-cost-burden-91789.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91789>
+- [Homeowner Cost Burden in ZIP Code 91790 (West Covina, CA)](homeowner-cost-burden-91790.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91790>
+- [Homeowner Cost Burden in ZIP Code 91792 (West Covina, CA)](homeowner-cost-burden-91792.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91792>
+- [Homeowner Cost Burden in ZIP Code 91803 (Alhambra, CA)](homeowner-cost-burden-91803.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91803>
+- [Homeowner Cost Burden in ZIP Code 91905 (Boulevard, CA)](homeowner-cost-burden-91905.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91905>
+- [Homeowner Cost Burden in ZIP Code 91906 (Campo, CA): 39.7% Spend 30% or More](homeowner-cost-burden-91906.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91906>
+- [Homeowner Cost Burden in ZIP Code 91910 (Chula Vista, CA)](homeowner-cost-burden-91910.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91910>
+- [Homeowner Cost Burden in ZIP Code 91911 (Chula Vista, CA)](homeowner-cost-burden-91911.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91911>
+- [Homeowner Cost Burden in ZIP Code 91913 (Chula Vista, CA)](homeowner-cost-burden-91913.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91913>
+- [Homeowner Cost Burden in ZIP Code 91915 (Chula Vista, CA)](homeowner-cost-burden-91915.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91915>
+- [Homeowner Cost Burden in ZIP Code 91932 (Imperial Beach, CA)](homeowner-cost-burden-91932.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91932>
+- [Homeowner Cost Burden in ZIP Code 91941 (La Mesa, CA): 30.4% Spend 30% or More](homeowner-cost-burden-91941.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91941>
+- [Homeowner Cost Burden in ZIP Code 91945 (Lemon Grove, CA)](homeowner-cost-burden-91945.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91945>
+- [Homeowner Cost Burden in ZIP Code 91977 (Spring Valley, CA)](homeowner-cost-burden-91977.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91977>
+- [Homeowner Cost Burden in ZIP Code 91978 (Spring Valley, CA)](homeowner-cost-burden-91978.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/91978>
+- [Homeowner Cost Burden in ZIP Code 92003 (Bonsall, CA): 34.5% Spend 30% or More](homeowner-cost-burden-92003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92003>
+- [Homeowner Cost Burden in ZIP Code 92007 (Cardiff By The Sea, CA)](homeowner-cost-burden-92007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92007>
+- [Homeowner Cost Burden in ZIP Code 92008 (Carlsbad, CA)](homeowner-cost-burden-92008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92008>
+- [Homeowner Cost Burden in ZIP Code 92010 (Carlsbad, CA)](homeowner-cost-burden-92010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92010>
+- [Homeowner Cost Burden in ZIP Code 92014 (Del Mar, CA): 28.2% Spend 30% or More](homeowner-cost-burden-92014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92014>
+- [Homeowner Cost Burden in ZIP Code 92021 (El Cajon, CA)](homeowner-cost-burden-92021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92021>
+- [Homeowner Cost Burden in ZIP Code 92024 (Encinitas, CA)](homeowner-cost-burden-92024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92024>
+- [Homeowner Cost Burden in ZIP Code 92025 (Escondido, CA)](homeowner-cost-burden-92025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92025>
+- [Homeowner Cost Burden in ZIP Code 92026 (Escondido, CA)](homeowner-cost-burden-92026.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92026>
+- [Homeowner Cost Burden in ZIP Code 92028 (Fallbrook, CA)](homeowner-cost-burden-92028.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92028>
+- [Homeowner Cost Burden in ZIP Code 92029 (Escondido, CA)](homeowner-cost-burden-92029.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92029>
+- [Homeowner Cost Burden in ZIP Code 92037 (La Jolla, CA)](homeowner-cost-burden-92037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92037>
+- [Homeowner Cost Burden in ZIP Code 92054 (Oceanside, CA)](homeowner-cost-burden-92054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92054>
+- [Homeowner Cost Burden in ZIP Code 92058 (Oceanside, CA)](homeowner-cost-burden-92058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92058>
+- [Homeowner Cost Burden in ZIP Code 92061 (Pauma Valley, CA)](homeowner-cost-burden-92061.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92061>
+- [Homeowner Cost Burden in ZIP Code 92064 (Poway, CA): 26.4% Spend 30% or More](homeowner-cost-burden-92064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92064>
+- [Homeowner Cost Burden in ZIP Code 92067 (Rancho Santa Fe, CA)](homeowner-cost-burden-92067.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92067>
+- [Homeowner Cost Burden in ZIP Code 92069 (San Marcos, CA)](homeowner-cost-burden-92069.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92069>
+- [Homeowner Cost Burden in ZIP Code 92075 (Solana Beach, CA)](homeowner-cost-burden-92075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92075>
+- [Homeowner Cost Burden in ZIP Code 92081 (Vista, CA): 35.1% Spend 30% or More](homeowner-cost-burden-92081.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92081>
+- [Homeowner Cost Burden in ZIP Code 92084 (Vista, CA): 35.2% Spend 30% or More](homeowner-cost-burden-92084.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92084>
+- [Homeowner Cost Burden in ZIP Code 92086 (Warner Springs, CA)](homeowner-cost-burden-92086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92086>
+- [Homeowner Cost Burden in ZIP Code 92101 (San Diego, CA)](homeowner-cost-burden-92101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92101>
+- [Homeowner Cost Burden in ZIP Code 92103 (San Diego, CA)](homeowner-cost-burden-92103.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92103>
+- [Homeowner Cost Burden in ZIP Code 92104 (San Diego, CA)](homeowner-cost-burden-92104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92104>
+- [Homeowner Cost Burden in ZIP Code 92105 (San Diego, CA)](homeowner-cost-burden-92105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92105>
+- [Homeowner Cost Burden in ZIP Code 92107 (San Diego, CA)](homeowner-cost-burden-92107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92107>
+- [Homeowner Cost Burden in ZIP Code 92109 (San Diego, CA)](homeowner-cost-burden-92109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92109>
+- [Homeowner Cost Burden in ZIP Code 92113 (San Diego, CA)](homeowner-cost-burden-92113.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92113>
+- [Homeowner Cost Burden in ZIP Code 92114 (San Diego, CA)](homeowner-cost-burden-92114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92114>
+- [Homeowner Cost Burden in ZIP Code 92115 (San Diego, CA)](homeowner-cost-burden-92115.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92115>
+- [Homeowner Cost Burden in ZIP Code 92116 (San Diego, CA)](homeowner-cost-burden-92116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92116>
+- [Homeowner Cost Burden in ZIP Code 92118 (Coronado, CA)](homeowner-cost-burden-92118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92118>
+- [Homeowner Cost Burden in ZIP Code 92119 (San Diego, CA)](homeowner-cost-burden-92119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92119>
+- [Homeowner Cost Burden in ZIP Code 92121 (San Diego, CA)](homeowner-cost-burden-92121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92121>
+- [Homeowner Cost Burden in ZIP Code 92123 (San Diego, CA)](homeowner-cost-burden-92123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92123>
+- [Homeowner Cost Burden in ZIP Code 92126 (San Diego, CA)](homeowner-cost-burden-92126.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92126>
+- [Homeowner Cost Burden in ZIP Code 92128 (San Diego, CA)](homeowner-cost-burden-92128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92128>
+- [Homeowner Cost Burden in ZIP Code 92129 (San Diego, CA)](homeowner-cost-burden-92129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92129>
+- [Homeowner Cost Burden in ZIP Code 92130 (San Diego, CA)](homeowner-cost-burden-92130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92130>
+- [Homeowner Cost Burden in ZIP Code 92139 (San Diego, CA)](homeowner-cost-burden-92139.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92139>
+- [Homeowner Cost Burden in ZIP Code 92173 (San Ysidro, CA)](homeowner-cost-burden-92173.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92173>
+- [Homeowner Cost Burden in ZIP Code 92210 (Indian Wells, CA)](homeowner-cost-burden-92210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92210>
+- [Homeowner Cost Burden in ZIP Code 92220 (Banning, CA): 35.2% Spend 30% or More](homeowner-cost-burden-92220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92220>
+- [Homeowner Cost Burden in ZIP Code 92227 (Brawley, CA): 26.7% Spend 30% or More](homeowner-cost-burden-92227.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92227>
+- [Homeowner Cost Burden in ZIP Code 92231 (Calexico, CA)](homeowner-cost-burden-92231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92231>
+- [Homeowner Cost Burden in ZIP Code 92233 (Calipatria, CA)](homeowner-cost-burden-92233.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92233>
+- [Homeowner Cost Burden in ZIP Code 92236 (Coachella, CA)](homeowner-cost-burden-92236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92236>
+- [Homeowner Cost Burden in ZIP Code 92240 (Desert Hot Springs, CA)](homeowner-cost-burden-92240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92240>
+- [Homeowner Cost Burden in ZIP Code 92242 (Earp, CA): 14.4% Spend 30% or More](homeowner-cost-burden-92242.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92242>
+- [Homeowner Cost Burden in ZIP Code 92249 (Heber, CA): 27.4% Spend 30% or More](homeowner-cost-burden-92249.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92249>
+- [Homeowner Cost Burden in ZIP Code 92252 (Joshua Tree, CA)](homeowner-cost-burden-92252.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92252>
+- [Homeowner Cost Burden in ZIP Code 92253 (La Quinta, CA)](homeowner-cost-burden-92253.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92253>
+- [Homeowner Cost Burden in ZIP Code 92254 (Mecca, CA): 25.0% Spend 30% or More](homeowner-cost-burden-92254.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92254>
+- [Homeowner Cost Burden in ZIP Code 92260 (Palm Desert, CA)](homeowner-cost-burden-92260.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92260>
+- [Homeowner Cost Burden in ZIP Code 92262 (Palm Springs, CA)](homeowner-cost-burden-92262.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92262>
+- [Homeowner Cost Burden in ZIP Code 92270 (Rancho Mirage, CA)](homeowner-cost-burden-92270.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92270>
+- [Homeowner Cost Burden in ZIP Code 92276 (Thousand Palms, CA)](homeowner-cost-burden-92276.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92276>
+- [Homeowner Cost Burden in ZIP Code 92285 (Landers, CA): 43.1% Spend 30% or More](homeowner-cost-burden-92285.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92285>
+- [Homeowner Cost Burden in ZIP Code 92301 (Adelanto, CA)](homeowner-cost-burden-92301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92301>
+- [Homeowner Cost Burden in ZIP Code 92307 (Apple Valley, CA)](homeowner-cost-burden-92307.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92307>
+- [Homeowner Cost Burden in ZIP Code 92311 (Barstow, CA): 26.4% Spend 30% or More](homeowner-cost-burden-92311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92311>
+- [Homeowner Cost Burden in ZIP Code 92313 (Grand Terrace, CA)](homeowner-cost-burden-92313.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92313>
+- [Homeowner Cost Burden in ZIP Code 92315 (Big Bear Lake, CA)](homeowner-cost-burden-92315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92315>
+- [Homeowner Cost Burden in ZIP Code 92320 (Calimesa, CA)](homeowner-cost-burden-92320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92320>
+- [Homeowner Cost Burden in ZIP Code 92335 (Fontana, CA): 28.4% Spend 30% or More](homeowner-cost-burden-92335.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92335>
+- [Homeowner Cost Burden in ZIP Code 92336 (Fontana, CA): 32.4% Spend 30% or More](homeowner-cost-burden-92336.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92336>
+- [Homeowner Cost Burden in ZIP Code 92337 (Fontana, CA): 31.9% Spend 30% or More](homeowner-cost-burden-92337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92337>
+- [Homeowner Cost Burden in ZIP Code 92342 (Helendale, CA)](homeowner-cost-burden-92342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92342>
+- [Homeowner Cost Burden in ZIP Code 92344 (Hesperia, CA)](homeowner-cost-burden-92344.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92344>
+- [Homeowner Cost Burden in ZIP Code 92352 (Lake Arrowhead, CA)](homeowner-cost-burden-92352.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92352>
+- [Homeowner Cost Burden in ZIP Code 92354 (Loma Linda, CA)](homeowner-cost-burden-92354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92354>
+- [Homeowner Cost Burden in ZIP Code 92359 (Mentone, CA): 25.0% Spend 30% or More](homeowner-cost-burden-92359.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92359>
+- [Homeowner Cost Burden in ZIP Code 92365 (Newberry Springs, CA)](homeowner-cost-burden-92365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92365>
+- [Homeowner Cost Burden in ZIP Code 92373 (Redlands, CA)](homeowner-cost-burden-92373.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92373>
+- [Homeowner Cost Burden in ZIP Code 92374 (Redlands, CA)](homeowner-cost-burden-92374.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92374>
+- [Homeowner Cost Burden in ZIP Code 92377 (Rialto, CA): 31.6% Spend 30% or More](homeowner-cost-burden-92377.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92377>
+- [Homeowner Cost Burden in ZIP Code 92386 (Sugarloaf, CA)](homeowner-cost-burden-92386.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92386>
+- [Homeowner Cost Burden in ZIP Code 92391 (Twin Peaks, CA)](homeowner-cost-burden-92391.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92391>
+- [Homeowner Cost Burden in ZIP Code 92394 (Victorville, CA)](homeowner-cost-burden-92394.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92394>
+- [Homeowner Cost Burden in ZIP Code 92397 (Wrightwood, CA)](homeowner-cost-burden-92397.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92397>
+- [Homeowner Cost Burden in ZIP Code 92405 (San Bernardino, CA)](homeowner-cost-burden-92405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92405>
+- [Homeowner Cost Burden in ZIP Code 92407 (San Bernardino, CA)](homeowner-cost-burden-92407.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92407>
+- [Homeowner Cost Burden in ZIP Code 92408 (San Bernardino, CA)](homeowner-cost-burden-92408.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92408>
+- [Homeowner Cost Burden in ZIP Code 92410 (San Bernardino, CA)](homeowner-cost-burden-92410.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92410>
+- [Homeowner Cost Burden in ZIP Code 92501 (Riverside, CA)](homeowner-cost-burden-92501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92501>
+- [Homeowner Cost Burden in ZIP Code 92503 (Riverside, CA)](homeowner-cost-burden-92503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92503>
+- [Homeowner Cost Burden in ZIP Code 92504 (Riverside, CA)](homeowner-cost-burden-92504.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92504>
+- [Homeowner Cost Burden in ZIP Code 92506 (Riverside, CA)](homeowner-cost-burden-92506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92506>
+- [Homeowner Cost Burden in ZIP Code 92508 (Riverside, CA)](homeowner-cost-burden-92508.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92508>
+- [Homeowner Cost Burden in ZIP Code 92509 (Riverside, CA)](homeowner-cost-burden-92509.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92509>
+- [Homeowner Cost Burden in ZIP Code 92536 (Aguanga, CA): 40.1% Spend 30% or More](homeowner-cost-burden-92536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92536>
+- [Homeowner Cost Burden in ZIP Code 92539 (Anza, CA): 31.6% Spend 30% or More](homeowner-cost-burden-92539.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92539>
+- [Homeowner Cost Burden in ZIP Code 92543 (Hemet, CA): 38.0% Spend 30% or More](homeowner-cost-burden-92543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92543>
+- [Homeowner Cost Burden in ZIP Code 92545 (Hemet, CA): 36.7% Spend 30% or More](homeowner-cost-burden-92545.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92545>
+- [Homeowner Cost Burden in ZIP Code 92548 (Homeland, CA)](homeowner-cost-burden-92548.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92548>
+- [Homeowner Cost Burden in ZIP Code 92551 (Moreno Valley, CA)](homeowner-cost-burden-92551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92551>
+- [Homeowner Cost Burden in ZIP Code 92553 (Moreno Valley, CA)](homeowner-cost-burden-92553.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92553>
+- [Homeowner Cost Burden in ZIP Code 92557 (Moreno Valley, CA)](homeowner-cost-burden-92557.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92557>
+- [Homeowner Cost Burden in ZIP Code 92563 (Murrieta, CA)](homeowner-cost-burden-92563.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92563>
+- [Homeowner Cost Burden in ZIP Code 92567 (Nuevo, CA): 34.5% Spend 30% or More](homeowner-cost-burden-92567.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92567>
+- [Homeowner Cost Burden in ZIP Code 92570 (Perris, CA): 30.0% Spend 30% or More](homeowner-cost-burden-92570.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92570>
+- [Homeowner Cost Burden in ZIP Code 92571 (Perris, CA): 29.5% Spend 30% or More](homeowner-cost-burden-92571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92571>
+- [Homeowner Cost Burden in ZIP Code 92583 (San Jacinto, CA)](homeowner-cost-burden-92583.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92583>
+- [Homeowner Cost Burden in ZIP Code 92584 (Menifee, CA): 35.0% Spend 30% or More](homeowner-cost-burden-92584.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92584>
+- [Homeowner Cost Burden in ZIP Code 92586 (Sun City, CA)](homeowner-cost-burden-92586.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92586>
+- [Homeowner Cost Burden in ZIP Code 92590 (Temecula, CA)](homeowner-cost-burden-92590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92590>
+- [Homeowner Cost Burden in ZIP Code 92592 (Temecula, CA)](homeowner-cost-burden-92592.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92592>
+- [Homeowner Cost Burden in ZIP Code 92596 (Winchester, CA)](homeowner-cost-burden-92596.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92596>
+- [Homeowner Cost Burden in ZIP Code 92602 (Irvine, CA): 32.1% Spend 30% or More](homeowner-cost-burden-92602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92602>
+- [Homeowner Cost Burden in ZIP Code 92603 (Irvine, CA): 35.7% Spend 30% or More](homeowner-cost-burden-92603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92603>
+- [Homeowner Cost Burden in ZIP Code 92606 (Irvine, CA): 15.9% Spend 30% or More](homeowner-cost-burden-92606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92606>
+- [Homeowner Cost Burden in ZIP Code 92610 (Foothill Ranch, CA)](homeowner-cost-burden-92610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92610>
+- [Homeowner Cost Burden in ZIP Code 92614 (Irvine, CA): 32.4% Spend 30% or More](homeowner-cost-burden-92614.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92614>
+- [Homeowner Cost Burden in ZIP Code 92618 (Irvine, CA): 37.3% Spend 30% or More](homeowner-cost-burden-92618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92618>
+- [Homeowner Cost Burden in ZIP Code 92620 (Irvine, CA): 28.3% Spend 30% or More](homeowner-cost-burden-92620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92620>
+- [Homeowner Cost Burden in ZIP Code 92626 (Costa Mesa, CA)](homeowner-cost-burden-92626.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92626>
+- [Homeowner Cost Burden in ZIP Code 92627 (Costa Mesa, CA)](homeowner-cost-burden-92627.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92627>
+- [Homeowner Cost Burden in ZIP Code 92629 (Dana Point, CA)](homeowner-cost-burden-92629.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92629>
+- [Homeowner Cost Burden in ZIP Code 92646 (Huntington Beach, CA)](homeowner-cost-burden-92646.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92646>
+- [Homeowner Cost Burden in ZIP Code 92647 (Huntington Beach, CA)](homeowner-cost-burden-92647.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92647>
+- [Homeowner Cost Burden in ZIP Code 92649 (Huntington Beach, CA)](homeowner-cost-burden-92649.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92649>
+- [Homeowner Cost Burden in ZIP Code 92653 (Laguna Hills, CA)](homeowner-cost-burden-92653.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92653>
+- [Homeowner Cost Burden in ZIP Code 92657 (Newport Coast, CA)](homeowner-cost-burden-92657.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92657>
+- [Homeowner Cost Burden in ZIP Code 92660 (Newport Beach, CA)](homeowner-cost-burden-92660.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92660>
+- [Homeowner Cost Burden in ZIP Code 92661 (Newport Beach, CA)](homeowner-cost-burden-92661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92661>
+- [Homeowner Cost Burden in ZIP Code 92663 (Newport Beach, CA)](homeowner-cost-burden-92663.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92663>
+- [Homeowner Cost Burden in ZIP Code 92672 (San Clemente, CA)](homeowner-cost-burden-92672.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92672>
+- [Homeowner Cost Burden in ZIP Code 92675 (San Juan Capistrano, CA)](homeowner-cost-burden-92675.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92675>
+- [Homeowner Cost Burden in ZIP Code 92677 (Laguna Niguel, CA)](homeowner-cost-burden-92677.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92677>
+- [Homeowner Cost Burden in ZIP Code 92683 (Westminster, CA)](homeowner-cost-burden-92683.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92683>
+- [Homeowner Cost Burden in ZIP Code 92691 (Mission Viejo, CA)](homeowner-cost-burden-92691.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92691>
+- [Homeowner Cost Burden in ZIP Code 92692 (Mission Viejo, CA)](homeowner-cost-burden-92692.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92692>
+- [Homeowner Cost Burden in ZIP Code 92694 (Ladera Ranch, CA)](homeowner-cost-burden-92694.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92694>
+- [Homeowner Cost Burden in ZIP Code 92703 (Santa Ana, CA)](homeowner-cost-burden-92703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92703>
+- [Homeowner Cost Burden in ZIP Code 92704 (Santa Ana, CA)](homeowner-cost-burden-92704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92704>
+- [Homeowner Cost Burden in ZIP Code 92705 (Santa Ana, CA)](homeowner-cost-burden-92705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92705>
+- [Homeowner Cost Burden in ZIP Code 92707 (Santa Ana, CA)](homeowner-cost-burden-92707.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92707>
+- [Homeowner Cost Burden in ZIP Code 92780 (Tustin, CA): 25.6% Spend 30% or More](homeowner-cost-burden-92780.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92780>
+- [Homeowner Cost Burden in ZIP Code 92802 (Anaheim, CA): 33.3% Spend 30% or More](homeowner-cost-burden-92802.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92802>
+- [Homeowner Cost Burden in ZIP Code 92806 (Anaheim, CA): 30.3% Spend 30% or More](homeowner-cost-burden-92806.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92806>
+- [Homeowner Cost Burden in ZIP Code 92807 (Anaheim, CA): 31.1% Spend 30% or More](homeowner-cost-burden-92807.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92807>
+- [Homeowner Cost Burden in ZIP Code 92821 (Brea, CA): 26.5% Spend 30% or More](homeowner-cost-burden-92821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92821>
+- [Homeowner Cost Burden in ZIP Code 92823 (Brea, CA): 37.9% Spend 30% or More](homeowner-cost-burden-92823.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92823>
+- [Homeowner Cost Burden in ZIP Code 92832 (Fullerton, CA)](homeowner-cost-burden-92832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92832>
+- [Homeowner Cost Burden in ZIP Code 92835 (Fullerton, CA)](homeowner-cost-burden-92835.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92835>
+- [Homeowner Cost Burden in ZIP Code 92843 (Garden Grove, CA)](homeowner-cost-burden-92843.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92843>
+- [Homeowner Cost Burden in ZIP Code 92844 (Garden Grove, CA)](homeowner-cost-burden-92844.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92844>
+- [Homeowner Cost Burden in ZIP Code 92845 (Garden Grove, CA)](homeowner-cost-burden-92845.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92845>
+- [Homeowner Cost Burden in ZIP Code 92861 (Villa Park, CA)](homeowner-cost-burden-92861.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92861>
+- [Homeowner Cost Burden in ZIP Code 92865 (Orange, CA): 33.3% Spend 30% or More](homeowner-cost-burden-92865.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92865>
+- [Homeowner Cost Burden in ZIP Code 92867 (Orange, CA): 30.7% Spend 30% or More](homeowner-cost-burden-92867.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92867>
+- [Homeowner Cost Burden in ZIP Code 92869 (Orange, CA): 28.9% Spend 30% or More](homeowner-cost-burden-92869.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92869>
+- [Homeowner Cost Burden in ZIP Code 92881 (Corona, CA): 36.7% Spend 30% or More](homeowner-cost-burden-92881.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92881>
+- [Homeowner Cost Burden in ZIP Code 92882 (Corona, CA): 29.8% Spend 30% or More](homeowner-cost-burden-92882.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92882>
+- [Homeowner Cost Burden in ZIP Code 92883 (Corona, CA): 37.8% Spend 30% or More](homeowner-cost-burden-92883.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92883>
+- [Homeowner Cost Burden in ZIP Code 92886 (Yorba Linda, CA)](homeowner-cost-burden-92886.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/92886>
+- [Homeowner Cost Burden in ZIP Code 93001 (Ventura, CA): 27.4% Spend 30% or More](homeowner-cost-burden-93001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93001>
+- [Homeowner Cost Burden in ZIP Code 93003 (Ventura, CA): 27.1% Spend 30% or More](homeowner-cost-burden-93003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93003>
+- [Homeowner Cost Burden in ZIP Code 93010 (Camarillo, CA)](homeowner-cost-burden-93010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93010>
+- [Homeowner Cost Burden in ZIP Code 93013 (Carpinteria, CA)](homeowner-cost-burden-93013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93013>
+- [Homeowner Cost Burden in ZIP Code 93022 (Oak View, CA)](homeowner-cost-burden-93022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93022>
+- [Homeowner Cost Burden in ZIP Code 93023 (Ojai, CA): 35.9% Spend 30% or More](homeowner-cost-burden-93023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93023>
+- [Homeowner Cost Burden in ZIP Code 93030 (Oxnard, CA): 26.0% Spend 30% or More](homeowner-cost-burden-93030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93030>
+- [Homeowner Cost Burden in ZIP Code 93033 (Oxnard, CA): 29.2% Spend 30% or More](homeowner-cost-burden-93033.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93033>
+- [Homeowner Cost Burden in ZIP Code 93036 (Oxnard, CA): 33.6% Spend 30% or More](homeowner-cost-burden-93036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93036>
+- [Homeowner Cost Burden in ZIP Code 93041 (Port Hueneme, CA)](homeowner-cost-burden-93041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93041>
+- [Homeowner Cost Burden in ZIP Code 93063 (Simi Valley, CA)](homeowner-cost-burden-93063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93063>
+- [Homeowner Cost Burden in ZIP Code 93065 (Simi Valley, CA)](homeowner-cost-burden-93065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93065>
+- [Homeowner Cost Burden in ZIP Code 93101 (Santa Barbara, CA)](homeowner-cost-burden-93101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93101>
+- [Homeowner Cost Burden in ZIP Code 93108 (Santa Barbara, CA)](homeowner-cost-burden-93108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93108>
+- [Homeowner Cost Burden in ZIP Code 93109 (Santa Barbara, CA)](homeowner-cost-burden-93109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93109>
+- [Homeowner Cost Burden in ZIP Code 93110 (Santa Barbara, CA)](homeowner-cost-burden-93110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93110>
+- [Homeowner Cost Burden in ZIP Code 93117 (Goleta, CA): 29.2% Spend 30% or More](homeowner-cost-burden-93117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93117>
+- [Homeowner Cost Burden in ZIP Code 93202 (Armona, CA): 45.5% Spend 30% or More](homeowner-cost-burden-93202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93202>
+- [Homeowner Cost Burden in ZIP Code 93204 (Avenal, CA): 38.5% Spend 30% or More](homeowner-cost-burden-93204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93204>
+- [Homeowner Cost Burden in ZIP Code 93210 (Coalinga, CA)](homeowner-cost-burden-93210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93210>
+- [Homeowner Cost Burden in ZIP Code 93219 (Earlimart, CA)](homeowner-cost-burden-93219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93219>
+- [Homeowner Cost Burden in ZIP Code 93221 (Exeter, CA): 25.9% Spend 30% or More](homeowner-cost-burden-93221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93221>
+- [Homeowner Cost Burden in ZIP Code 93222 (Pine Mountain Club, CA)](homeowner-cost-burden-93222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93222>
+- [Homeowner Cost Burden in ZIP Code 93225 (Frazier Park, CA)](homeowner-cost-burden-93225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93225>
+- [Homeowner Cost Burden in ZIP Code 93230 (Hanford, CA): 27.7% Spend 30% or More](homeowner-cost-burden-93230.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93230>
+- [Homeowner Cost Burden in ZIP Code 93235 (Ivanhoe, CA): 14.3% Spend 30% or More](homeowner-cost-burden-93235.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93235>
+- [Homeowner Cost Burden in ZIP Code 93241 (Lamont, CA): 37.7% Spend 30% or More](homeowner-cost-burden-93241.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93241>
+- [Homeowner Cost Burden in ZIP Code 93245 (Lemoore, CA): 22.5% Spend 30% or More](homeowner-cost-burden-93245.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93245>
+- [Homeowner Cost Burden in ZIP Code 93256 (Pixley, CA): 33.5% Spend 30% or More](homeowner-cost-burden-93256.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93256>
+- [Homeowner Cost Burden in ZIP Code 93257 (Porterville, CA)](homeowner-cost-burden-93257.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93257>
+- [Homeowner Cost Burden in ZIP Code 93263 (Shafter, CA): 28.9% Spend 30% or More](homeowner-cost-burden-93263.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93263>
+- [Homeowner Cost Burden in ZIP Code 93265 (Springville, CA)](homeowner-cost-burden-93265.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93265>
+- [Homeowner Cost Burden in ZIP Code 93268 (Taft, CA): 22.4% Spend 30% or More](homeowner-cost-burden-93268.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93268>
+- [Homeowner Cost Burden in ZIP Code 93270 (Terra Bella, CA)](homeowner-cost-burden-93270.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93270>
+- [Homeowner Cost Burden in ZIP Code 93274 (Tulare, CA): 29.6% Spend 30% or More](homeowner-cost-burden-93274.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93274>
+- [Homeowner Cost Burden in ZIP Code 93277 (Visalia, CA): 27.2% Spend 30% or More](homeowner-cost-burden-93277.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93277>
+- [Homeowner Cost Burden in ZIP Code 93283 (Weldon, CA): 32.2% Spend 30% or More](homeowner-cost-burden-93283.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93283>
+- [Homeowner Cost Burden in ZIP Code 93291 (Visalia, CA): 26.2% Spend 30% or More](homeowner-cost-burden-93291.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93291>
+- [Homeowner Cost Burden in ZIP Code 93292 (Visalia, CA): 28.6% Spend 30% or More](homeowner-cost-burden-93292.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93292>
+- [Homeowner Cost Burden in ZIP Code 93301 (Bakersfield, CA)](homeowner-cost-burden-93301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93301>
+- [Homeowner Cost Burden in ZIP Code 93305 (Bakersfield, CA)](homeowner-cost-burden-93305.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93305>
+- [Homeowner Cost Burden in ZIP Code 93307 (Bakersfield, CA)](homeowner-cost-burden-93307.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93307>
+- [Homeowner Cost Burden in ZIP Code 93308 (Bakersfield, CA)](homeowner-cost-burden-93308.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93308>
+- [Homeowner Cost Burden in ZIP Code 93311 (Bakersfield, CA)](homeowner-cost-burden-93311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93311>
+- [Homeowner Cost Burden in ZIP Code 93313 (Bakersfield, CA)](homeowner-cost-burden-93313.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93313>
+- [Homeowner Cost Burden in ZIP Code 93402 (Los Osos, CA)](homeowner-cost-burden-93402.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93402>
+- [Homeowner Cost Burden in ZIP Code 93405 (San Luis Obispo, CA)](homeowner-cost-burden-93405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93405>
+- [Homeowner Cost Burden in ZIP Code 93420 (Arroyo Grande, CA)](homeowner-cost-burden-93420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93420>
+- [Homeowner Cost Burden in ZIP Code 93427 (Buellton, CA)](homeowner-cost-burden-93427.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93427>
+- [Homeowner Cost Burden in ZIP Code 93428 (Cambria, CA): 37.9% Spend 30% or More](homeowner-cost-burden-93428.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93428>
+- [Homeowner Cost Burden in ZIP Code 93433 (Grover Beach, CA)](homeowner-cost-burden-93433.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93433>
+- [Homeowner Cost Burden in ZIP Code 93436 (Lompoc, CA): 31.7% Spend 30% or More](homeowner-cost-burden-93436.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93436>
+- [Homeowner Cost Burden in ZIP Code 93445 (Oceano, CA): 37.7% Spend 30% or More](homeowner-cost-burden-93445.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93445>
+- [Homeowner Cost Burden in ZIP Code 93446 (Paso Robles, CA)](homeowner-cost-burden-93446.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93446>
+- [Homeowner Cost Burden in ZIP Code 93449 (Pismo Beach, CA)](homeowner-cost-burden-93449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93449>
+- [Homeowner Cost Burden in ZIP Code 93453 (Santa Margarita, CA)](homeowner-cost-burden-93453.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93453>
+- [Homeowner Cost Burden in ZIP Code 93454 (Santa Maria, CA)](homeowner-cost-burden-93454.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93454>
+- [Homeowner Cost Burden in ZIP Code 93458 (Santa Maria, CA)](homeowner-cost-burden-93458.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93458>
+- [Homeowner Cost Burden in ZIP Code 93463 (Solvang, CA): 34.8% Spend 30% or More](homeowner-cost-burden-93463.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93463>
+- [Homeowner Cost Burden in ZIP Code 93505 (California City, CA)](homeowner-cost-burden-93505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93505>
+- [Homeowner Cost Burden in ZIP Code 93510 (Acton, CA): 41.5% Spend 30% or More](homeowner-cost-burden-93510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93510>
+- [Homeowner Cost Burden in ZIP Code 93513 (Big Pine, CA)](homeowner-cost-burden-93513.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93513>
+- [Homeowner Cost Burden in ZIP Code 93516 (Boron, CA): 20.7% Spend 30% or More](homeowner-cost-burden-93516.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93516>
+- [Homeowner Cost Burden in ZIP Code 93527 (Inyokern, CA)](homeowner-cost-burden-93527.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93527>
+- [Homeowner Cost Burden in ZIP Code 93534 (Lancaster, CA)](homeowner-cost-burden-93534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93534>
+- [Homeowner Cost Burden in ZIP Code 93535 (Lancaster, CA)](homeowner-cost-burden-93535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93535>
+- [Homeowner Cost Burden in ZIP Code 93546 (Mammoth Lakes, CA)](homeowner-cost-burden-93546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93546>
+- [Homeowner Cost Burden in ZIP Code 93555 (Ridgecrest, CA)](homeowner-cost-burden-93555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93555>
+- [Homeowner Cost Burden in ZIP Code 93560 (Rosamond, CA)](homeowner-cost-burden-93560.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93560>
+- [Homeowner Cost Burden in ZIP Code 93561 (Tehachapi, CA)](homeowner-cost-burden-93561.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93561>
+- [Homeowner Cost Burden in ZIP Code 93601 (Ahwahnee, CA)](homeowner-cost-burden-93601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93601>
+- [Homeowner Cost Burden in ZIP Code 93602 (Auberry, CA): 32.1% Spend 30% or More](homeowner-cost-burden-93602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93602>
+- [Homeowner Cost Burden in ZIP Code 93610 (Chowchilla, CA)](homeowner-cost-burden-93610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93610>
+- [Homeowner Cost Burden in ZIP Code 93612 (Clovis, CA): 25.7% Spend 30% or More](homeowner-cost-burden-93612.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93612>
+- [Homeowner Cost Burden in ZIP Code 93618 (Dinuba, CA): 29.9% Spend 30% or More](homeowner-cost-burden-93618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93618>
+- [Homeowner Cost Burden in ZIP Code 93619 (Clovis, CA): 24.4% Spend 30% or More](homeowner-cost-burden-93619.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93619>
+- [Homeowner Cost Burden in ZIP Code 93620 (Dos Palos, CA)](homeowner-cost-burden-93620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93620>
+- [Homeowner Cost Burden in ZIP Code 93625 (Fowler, CA): 35.4% Spend 30% or More](homeowner-cost-burden-93625.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93625>
+- [Homeowner Cost Burden in ZIP Code 93626 (Friant, CA): 29.6% Spend 30% or More](homeowner-cost-burden-93626.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93626>
+- [Homeowner Cost Burden in ZIP Code 93631 (Kingsburg, CA)](homeowner-cost-burden-93631.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93631>
+- [Homeowner Cost Burden in ZIP Code 93636 (Madera, CA): 26.4% Spend 30% or More](homeowner-cost-burden-93636.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93636>
+- [Homeowner Cost Burden in ZIP Code 93640 (Mendota, CA): 30.0% Spend 30% or More](homeowner-cost-burden-93640.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93640>
+- [Homeowner Cost Burden in ZIP Code 93643 (North Fork, CA)](homeowner-cost-burden-93643.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93643>
+- [Homeowner Cost Burden in ZIP Code 93644 (Oakhurst, CA)](homeowner-cost-burden-93644.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93644>
+- [Homeowner Cost Burden in ZIP Code 93647 (Orosi, CA): 21.5% Spend 30% or More](homeowner-cost-burden-93647.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93647>
+- [Homeowner Cost Burden in ZIP Code 93648 (Parlier, CA): 34.2% Spend 30% or More](homeowner-cost-burden-93648.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93648>
+- [Homeowner Cost Burden in ZIP Code 93656 (Riverdale, CA)](homeowner-cost-burden-93656.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93656>
+- [Homeowner Cost Burden in ZIP Code 93662 (Selma, CA): 33.5% Spend 30% or More](homeowner-cost-burden-93662.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93662>
+- [Homeowner Cost Burden in ZIP Code 93702 (Fresno, CA): 30.2% Spend 30% or More](homeowner-cost-burden-93702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93702>
+- [Homeowner Cost Burden in ZIP Code 93703 (Fresno, CA): 28.5% Spend 30% or More](homeowner-cost-burden-93703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93703>
+- [Homeowner Cost Burden in ZIP Code 93704 (Fresno, CA): 31.3% Spend 30% or More](homeowner-cost-burden-93704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93704>
+- [Homeowner Cost Burden in ZIP Code 93706 (Fresno, CA): 30.2% Spend 30% or More](homeowner-cost-burden-93706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93706>
+- [Homeowner Cost Burden in ZIP Code 93710 (Fresno, CA): 28.0% Spend 30% or More](homeowner-cost-burden-93710.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93710>
+- [Homeowner Cost Burden in ZIP Code 93720 (Fresno, CA): 25.6% Spend 30% or More](homeowner-cost-burden-93720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93720>
+- [Homeowner Cost Burden in ZIP Code 93722 (Fresno, CA): 29.5% Spend 30% or More](homeowner-cost-burden-93722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93722>
+- [Homeowner Cost Burden in ZIP Code 93725 (Fresno, CA): 23.1% Spend 30% or More](homeowner-cost-burden-93725.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93725>
+- [Homeowner Cost Burden in ZIP Code 93727 (Fresno, CA): 26.8% Spend 30% or More](homeowner-cost-burden-93727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93727>
+- [Homeowner Cost Burden in ZIP Code 93730 (Fresno, CA): 22.0% Spend 30% or More](homeowner-cost-burden-93730.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93730>
+- [Homeowner Cost Burden in ZIP Code 93737 (Fresno, CA): 24.4% Spend 30% or More](homeowner-cost-burden-93737.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93737>
+- [Homeowner Cost Burden in ZIP Code 93901 (Salinas, CA): 26.9% Spend 30% or More](homeowner-cost-burden-93901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93901>
+- [Homeowner Cost Burden in ZIP Code 93906 (Salinas, CA): 26.1% Spend 30% or More](homeowner-cost-burden-93906.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93906>
+- [Homeowner Cost Burden in ZIP Code 93907 (Salinas, CA): 34.3% Spend 30% or More](homeowner-cost-burden-93907.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93907>
+- [Homeowner Cost Burden in ZIP Code 93921 (Carmel By The Sea, CA)](homeowner-cost-burden-93921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93921>
+- [Homeowner Cost Burden in ZIP Code 93924 (Carmel Valley, CA)](homeowner-cost-burden-93924.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93924>
+- [Homeowner Cost Burden in ZIP Code 93930 (King City, CA)](homeowner-cost-burden-93930.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93930>
+- [Homeowner Cost Burden in ZIP Code 93933 (Marina, CA): 35.0% Spend 30% or More](homeowner-cost-burden-93933.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93933>
+- [Homeowner Cost Burden in ZIP Code 93940 (Monterey, CA)](homeowner-cost-burden-93940.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93940>
+- [Homeowner Cost Burden in ZIP Code 93953 (Pebble Beach, CA)](homeowner-cost-burden-93953.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93953>
+- [Homeowner Cost Burden in ZIP Code 93955 (Seaside, CA): 31.1% Spend 30% or More](homeowner-cost-burden-93955.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/93955>
+- [Homeowner Cost Burden in ZIP Code 94002 (Belmont, CA): 25.3% Spend 30% or More](homeowner-cost-burden-94002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94002>
+- [Homeowner Cost Burden in ZIP Code 94010 (Burlingame, CA)](homeowner-cost-burden-94010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94010>
+- [Homeowner Cost Burden in ZIP Code 94018 (El Granada, CA)](homeowner-cost-burden-94018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94018>
+- [Homeowner Cost Burden in ZIP Code 94019 (Half Moon Bay, CA)](homeowner-cost-burden-94019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94019>
+- [Homeowner Cost Burden in ZIP Code 94020 (La Honda, CA)](homeowner-cost-burden-94020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94020>
+- [Homeowner Cost Burden in ZIP Code 94024 (Los Altos, CA)](homeowner-cost-burden-94024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94024>
+- [Homeowner Cost Burden in ZIP Code 94025 (Menlo Park, CA)](homeowner-cost-burden-94025.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94025>
+- [Homeowner Cost Burden in ZIP Code 94028 (Portola Valley, CA)](homeowner-cost-burden-94028.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94028>
+- [Homeowner Cost Burden in ZIP Code 94037 (Montara, CA): 24.2% Spend 30% or More](homeowner-cost-burden-94037.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94037>
+- [Homeowner Cost Burden in ZIP Code 94041 (Mountain View, CA)](homeowner-cost-burden-94041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94041>
+- [Homeowner Cost Burden in ZIP Code 94043 (Mountain View, CA)](homeowner-cost-burden-94043.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94043>
+- [Homeowner Cost Burden in ZIP Code 94044 (Pacifica, CA)](homeowner-cost-burden-94044.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94044>
+- [Homeowner Cost Burden in ZIP Code 94062 (Redwood City, CA)](homeowner-cost-burden-94062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94062>
+- [Homeowner Cost Burden in ZIP Code 94063 (Redwood City, CA)](homeowner-cost-burden-94063.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94063>
+- [Homeowner Cost Burden in ZIP Code 94066 (San Bruno, CA)](homeowner-cost-burden-94066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94066>
+- [Homeowner Cost Burden in ZIP Code 94080 (South San Francisco, CA)](homeowner-cost-burden-94080.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94080>
+- [Homeowner Cost Burden in ZIP Code 94087 (Sunnyvale, CA)](homeowner-cost-burden-94087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94087>
+- [Homeowner Cost Burden in ZIP Code 94089 (Sunnyvale, CA)](homeowner-cost-burden-94089.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94089>
+- [Homeowner Cost Burden in ZIP Code 94102 (San Francisco, CA)](homeowner-cost-burden-94102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94102>
+- [Homeowner Cost Burden in ZIP Code 94105 (San Francisco, CA)](homeowner-cost-burden-94105.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94105>
+- [Homeowner Cost Burden in ZIP Code 94107 (San Francisco, CA)](homeowner-cost-burden-94107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94107>
+- [Homeowner Cost Burden in ZIP Code 94109 (San Francisco, CA)](homeowner-cost-burden-94109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94109>
+- [Homeowner Cost Burden in ZIP Code 94110 (San Francisco, CA)](homeowner-cost-burden-94110.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94110>
+- [Homeowner Cost Burden in ZIP Code 94112 (San Francisco, CA)](homeowner-cost-burden-94112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94112>
+- [Homeowner Cost Burden in ZIP Code 94114 (San Francisco, CA)](homeowner-cost-burden-94114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94114>
+- [Homeowner Cost Burden in ZIP Code 94117 (San Francisco, CA)](homeowner-cost-burden-94117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94117>
+- [Homeowner Cost Burden in ZIP Code 94118 (San Francisco, CA)](homeowner-cost-burden-94118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94118>
+- [Homeowner Cost Burden in ZIP Code 94121 (San Francisco, CA)](homeowner-cost-burden-94121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94121>
+- [Homeowner Cost Burden in ZIP Code 94123 (San Francisco, CA)](homeowner-cost-burden-94123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94123>
+- [Homeowner Cost Burden in ZIP Code 94124 (San Francisco, CA)](homeowner-cost-burden-94124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94124>
+- [Homeowner Cost Burden in ZIP Code 94131 (San Francisco, CA)](homeowner-cost-burden-94131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94131>
+- [Homeowner Cost Burden in ZIP Code 94133 (San Francisco, CA)](homeowner-cost-burden-94133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94133>
+- [Homeowner Cost Burden in ZIP Code 94301 (Palo Alto, CA)](homeowner-cost-burden-94301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94301>
+- [Homeowner Cost Burden in ZIP Code 94303 (Palo Alto, CA)](homeowner-cost-burden-94303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94303>
+- [Homeowner Cost Burden in ZIP Code 94304 (Palo Alto, CA)](homeowner-cost-burden-94304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94304>
+- [Homeowner Cost Burden in ZIP Code 94306 (Palo Alto, CA)](homeowner-cost-burden-94306.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94306>
+- [Homeowner Cost Burden in ZIP Code 94401 (San Mateo, CA)](homeowner-cost-burden-94401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94401>
+- [Homeowner Cost Burden in ZIP Code 94403 (San Mateo, CA)](homeowner-cost-burden-94403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94403>
+- [Homeowner Cost Burden in ZIP Code 94501 (Alameda, CA): 30.1% Spend 30% or More](homeowner-cost-burden-94501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94501>
+- [Homeowner Cost Burden in ZIP Code 94505 (Discovery Bay, CA)](homeowner-cost-burden-94505.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94505>
+- [Homeowner Cost Burden in ZIP Code 94506 (Danville, CA)](homeowner-cost-burden-94506.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94506>
+- [Homeowner Cost Burden in ZIP Code 94507 (Alamo, CA): 30.6% Spend 30% or More](homeowner-cost-burden-94507.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94507>
+- [Homeowner Cost Burden in ZIP Code 94509 (Antioch, CA): 33.4% Spend 30% or More](homeowner-cost-burden-94509.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94509>
+- [Homeowner Cost Burden in ZIP Code 94510 (Benicia, CA): 25.8% Spend 30% or More](homeowner-cost-burden-94510.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94510>
+- [Homeowner Cost Burden in ZIP Code 94511 (Bethel Island, CA)](homeowner-cost-burden-94511.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94511>
+- [Homeowner Cost Burden in ZIP Code 94513 (Brentwood, CA)](homeowner-cost-burden-94513.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94513>
+- [Homeowner Cost Burden in ZIP Code 94517 (Clayton, CA): 33.2% Spend 30% or More](homeowner-cost-burden-94517.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94517>
+- [Homeowner Cost Burden in ZIP Code 94519 (Concord, CA): 28.2% Spend 30% or More](homeowner-cost-burden-94519.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94519>
+- [Homeowner Cost Burden in ZIP Code 94523 (Pleasant Hill, CA)](homeowner-cost-burden-94523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94523>
+- [Homeowner Cost Burden in ZIP Code 94525 (Crockett, CA)](homeowner-cost-burden-94525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94525>
+- [Homeowner Cost Burden in ZIP Code 94526 (Danville, CA)](homeowner-cost-burden-94526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94526>
+- [Homeowner Cost Burden in ZIP Code 94531 (Antioch, CA): 37.2% Spend 30% or More](homeowner-cost-burden-94531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94531>
+- [Homeowner Cost Burden in ZIP Code 94534 (Fairfield, CA)](homeowner-cost-burden-94534.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94534>
+- [Homeowner Cost Burden in ZIP Code 94538 (Fremont, CA): 28.5% Spend 30% or More](homeowner-cost-burden-94538.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94538>
+- [Homeowner Cost Burden in ZIP Code 94541 (Hayward, CA): 30.5% Spend 30% or More](homeowner-cost-burden-94541.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94541>
+- [Homeowner Cost Burden in ZIP Code 94542 (Hayward, CA): 35.0% Spend 30% or More](homeowner-cost-burden-94542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94542>
+- [Homeowner Cost Burden in ZIP Code 94546 (Castro Valley, CA)](homeowner-cost-burden-94546.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94546>
+- [Homeowner Cost Burden in ZIP Code 94550 (Livermore, CA)](homeowner-cost-burden-94550.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94550>
+- [Homeowner Cost Burden in ZIP Code 94551 (Livermore, CA)](homeowner-cost-burden-94551.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94551>
+- [Homeowner Cost Burden in ZIP Code 94552 (Castro Valley, CA)](homeowner-cost-burden-94552.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94552>
+- [Homeowner Cost Burden in ZIP Code 94555 (Fremont, CA): 16.5% Spend 30% or More](homeowner-cost-burden-94555.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94555>
+- [Homeowner Cost Burden in ZIP Code 94556 (Moraga, CA): 24.8% Spend 30% or More](homeowner-cost-burden-94556.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94556>
+- [Homeowner Cost Burden in ZIP Code 94559 (Napa, CA): 28.8% Spend 30% or More](homeowner-cost-burden-94559.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94559>
+- [Homeowner Cost Burden in ZIP Code 94561 (Oakley, CA): 33.4% Spend 30% or More](homeowner-cost-burden-94561.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94561>
+- [Homeowner Cost Burden in ZIP Code 94566 (Pleasanton, CA)](homeowner-cost-burden-94566.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94566>
+- [Homeowner Cost Burden in ZIP Code 94568 (Dublin, CA): 27.6% Spend 30% or More](homeowner-cost-burden-94568.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94568>
+- [Homeowner Cost Burden in ZIP Code 94571 (Rio Vista, CA)](homeowner-cost-burden-94571.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94571>
+- [Homeowner Cost Burden in ZIP Code 94572 (Rodeo, CA): 34.4% Spend 30% or More](homeowner-cost-burden-94572.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94572>
+- [Homeowner Cost Burden in ZIP Code 94577 (San Leandro, CA)](homeowner-cost-burden-94577.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94577>
+- [Homeowner Cost Burden in ZIP Code 94578 (San Leandro, CA)](homeowner-cost-burden-94578.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94578>
+- [Homeowner Cost Burden in ZIP Code 94580 (San Lorenzo, CA)](homeowner-cost-burden-94580.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94580>
+- [Homeowner Cost Burden in ZIP Code 94583 (San Ramon, CA)](homeowner-cost-burden-94583.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94583>
+- [Homeowner Cost Burden in ZIP Code 94587 (Union City, CA)](homeowner-cost-burden-94587.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94587>
+- [Homeowner Cost Burden in ZIP Code 94589 (Vallejo, CA): 32.4% Spend 30% or More](homeowner-cost-burden-94589.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94589>
+- [Homeowner Cost Burden in ZIP Code 94590 (Vallejo, CA): 36.5% Spend 30% or More](homeowner-cost-burden-94590.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94590>
+- [Homeowner Cost Burden in ZIP Code 94591 (Vallejo, CA): 33.9% Spend 30% or More](homeowner-cost-burden-94591.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94591>
+- [Homeowner Cost Burden in ZIP Code 94596 (Walnut Creek, CA)](homeowner-cost-burden-94596.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94596>
+- [Homeowner Cost Burden in ZIP Code 94597 (Walnut Creek, CA)](homeowner-cost-burden-94597.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94597>
+- [Homeowner Cost Burden in ZIP Code 94599 (Yountville, CA)](homeowner-cost-burden-94599.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94599>
+- [Homeowner Cost Burden in ZIP Code 94602 (Oakland, CA): 25.8% Spend 30% or More](homeowner-cost-burden-94602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94602>
+- [Homeowner Cost Burden in ZIP Code 94606 (Oakland, CA): 32.2% Spend 30% or More](homeowner-cost-burden-94606.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94606>
+- [Homeowner Cost Burden in ZIP Code 94607 (Oakland, CA): 36.7% Spend 30% or More](homeowner-cost-burden-94607.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94607>
+- [Homeowner Cost Burden in ZIP Code 94608 (Emeryville, CA)](homeowner-cost-burden-94608.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94608>
+- [Homeowner Cost Burden in ZIP Code 94610 (Oakland, CA): 30.4% Spend 30% or More](homeowner-cost-burden-94610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94610>
+- [Homeowner Cost Burden in ZIP Code 94611 (Oakland, CA): 24.0% Spend 30% or More](homeowner-cost-burden-94611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94611>
+- [Homeowner Cost Burden in ZIP Code 94618 (Oakland, CA): 25.7% Spend 30% or More](homeowner-cost-burden-94618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94618>
+- [Homeowner Cost Burden in ZIP Code 94621 (Oakland, CA): 43.6% Spend 30% or More](homeowner-cost-burden-94621.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94621>
+- [Homeowner Cost Burden in ZIP Code 94704 (Berkeley, CA)](homeowner-cost-burden-94704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94704>
+- [Homeowner Cost Burden in ZIP Code 94705 (Berkeley, CA)](homeowner-cost-burden-94705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94705>
+- [Homeowner Cost Burden in ZIP Code 94706 (Albany, CA): 25.9% Spend 30% or More](homeowner-cost-burden-94706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94706>
+- [Homeowner Cost Burden in ZIP Code 94708 (Berkeley, CA)](homeowner-cost-burden-94708.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94708>
+- [Homeowner Cost Burden in ZIP Code 94709 (Berkeley, CA)](homeowner-cost-burden-94709.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94709>
+- [Homeowner Cost Burden in ZIP Code 94801 (Richmond, CA)](homeowner-cost-burden-94801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94801>
+- [Homeowner Cost Burden in ZIP Code 94804 (Richmond, CA)](homeowner-cost-burden-94804.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94804>
+- [Homeowner Cost Burden in ZIP Code 94901 (San Rafael, CA)](homeowner-cost-burden-94901.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94901>
+- [Homeowner Cost Burden in ZIP Code 94903 (San Rafael, CA)](homeowner-cost-burden-94903.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94903>
+- [Homeowner Cost Burden in ZIP Code 94904 (Greenbrae, CA)](homeowner-cost-burden-94904.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94904>
+- [Homeowner Cost Burden in ZIP Code 94923 (Bodega Bay, CA)](homeowner-cost-burden-94923.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94923>
+- [Homeowner Cost Burden in ZIP Code 94925 (Corte Madera, CA)](homeowner-cost-burden-94925.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94925>
+- [Homeowner Cost Burden in ZIP Code 94930 (Fairfax, CA): 29.8% Spend 30% or More](homeowner-cost-burden-94930.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94930>
+- [Homeowner Cost Burden in ZIP Code 94939 (Larkspur, CA)](homeowner-cost-burden-94939.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94939>
+- [Homeowner Cost Burden in ZIP Code 94947 (Novato, CA): 31.0% Spend 30% or More](homeowner-cost-burden-94947.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94947>
+- [Homeowner Cost Burden in ZIP Code 94949 (Novato, CA): 40.0% Spend 30% or More](homeowner-cost-burden-94949.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94949>
+- [Homeowner Cost Burden in ZIP Code 94951 (Penngrove, CA)](homeowner-cost-burden-94951.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94951>
+- [Homeowner Cost Burden in ZIP Code 94954 (Petaluma, CA)](homeowner-cost-burden-94954.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94954>
+- [Homeowner Cost Burden in ZIP Code 94957 (Ross, CA): 38.7% Spend 30% or More](homeowner-cost-burden-94957.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94957>
+- [Homeowner Cost Burden in ZIP Code 94965 (Sausalito, CA)](homeowner-cost-burden-94965.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/94965>
+- [Homeowner Cost Burden in ZIP Code 95003 (Aptos, CA): 31.2% Spend 30% or More](homeowner-cost-burden-95003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95003>
+- [Homeowner Cost Burden in ZIP Code 95006 (Boulder Creek, CA)](homeowner-cost-burden-95006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95006>
+- [Homeowner Cost Burden in ZIP Code 95008 (Campbell, CA)](homeowner-cost-burden-95008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95008>
+- [Homeowner Cost Burden in ZIP Code 95010 (Capitola, CA)](homeowner-cost-burden-95010.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95010>
+- [Homeowner Cost Burden in ZIP Code 95014 (Cupertino, CA)](homeowner-cost-burden-95014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95014>
+- [Homeowner Cost Burden in ZIP Code 95018 (Felton, CA): 29.0% Spend 30% or More](homeowner-cost-burden-95018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95018>
+- [Homeowner Cost Burden in ZIP Code 95020 (Gilroy, CA): 34.7% Spend 30% or More](homeowner-cost-burden-95020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95020>
+- [Homeowner Cost Burden in ZIP Code 95023 (Hollister, CA)](homeowner-cost-burden-95023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95023>
+- [Homeowner Cost Burden in ZIP Code 95032 (Los Gatos, CA)](homeowner-cost-burden-95032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95032>
+- [Homeowner Cost Burden in ZIP Code 95035 (Milpitas, CA)](homeowner-cost-burden-95035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95035>
+- [Homeowner Cost Burden in ZIP Code 95045 (San Juan Bautista, CA)](homeowner-cost-burden-95045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95045>
+- [Homeowner Cost Burden in ZIP Code 95046 (San Martin, CA)](homeowner-cost-burden-95046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95046>
+- [Homeowner Cost Burden in ZIP Code 95050 (Santa Clara, CA)](homeowner-cost-burden-95050.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95050>
+- [Homeowner Cost Burden in ZIP Code 95054 (Santa Clara, CA)](homeowner-cost-burden-95054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95054>
+- [Homeowner Cost Burden in ZIP Code 95060 (Santa Cruz, CA)](homeowner-cost-burden-95060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95060>
+- [Homeowner Cost Burden in ZIP Code 95065 (Santa Cruz, CA)](homeowner-cost-burden-95065.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95065>
+- [Homeowner Cost Burden in ZIP Code 95070 (Saratoga, CA)](homeowner-cost-burden-95070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95070>
+- [Homeowner Cost Burden in ZIP Code 95076 (Watsonville, CA)](homeowner-cost-burden-95076.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95076>
+- [Homeowner Cost Burden in ZIP Code 95111 (San Jose, CA)](homeowner-cost-burden-95111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95111>
+- [Homeowner Cost Burden in ZIP Code 95112 (San Jose, CA)](homeowner-cost-burden-95112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95112>
+- [Homeowner Cost Burden in ZIP Code 95116 (San Jose, CA)](homeowner-cost-burden-95116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95116>
+- [Homeowner Cost Burden in ZIP Code 95118 (San Jose, CA)](homeowner-cost-burden-95118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95118>
+- [Homeowner Cost Burden in ZIP Code 95119 (San Jose, CA)](homeowner-cost-burden-95119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95119>
+- [Homeowner Cost Burden in ZIP Code 95121 (San Jose, CA)](homeowner-cost-burden-95121.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95121>
+- [Homeowner Cost Burden in ZIP Code 95123 (San Jose, CA)](homeowner-cost-burden-95123.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95123>
+- [Homeowner Cost Burden in ZIP Code 95124 (San Jose, CA)](homeowner-cost-burden-95124.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95124>
+- [Homeowner Cost Burden in ZIP Code 95127 (San Jose, CA)](homeowner-cost-burden-95127.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95127>
+- [Homeowner Cost Burden in ZIP Code 95128 (San Jose, CA)](homeowner-cost-burden-95128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95128>
+- [Homeowner Cost Burden in ZIP Code 95129 (San Jose, CA)](homeowner-cost-burden-95129.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95129>
+- [Homeowner Cost Burden in ZIP Code 95131 (San Jose, CA)](homeowner-cost-burden-95131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95131>
+- [Homeowner Cost Burden in ZIP Code 95132 (San Jose, CA)](homeowner-cost-burden-95132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95132>
+- [Homeowner Cost Burden in ZIP Code 95134 (San Jose, CA)](homeowner-cost-burden-95134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95134>
+- [Homeowner Cost Burden in ZIP Code 95136 (San Jose, CA)](homeowner-cost-burden-95136.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95136>
+- [Homeowner Cost Burden in ZIP Code 95148 (San Jose, CA)](homeowner-cost-burden-95148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95148>
+- [Homeowner Cost Burden in ZIP Code 95203 (Stockton, CA)](homeowner-cost-burden-95203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95203>
+- [Homeowner Cost Burden in ZIP Code 95204 (Stockton, CA)](homeowner-cost-burden-95204.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95204>
+- [Homeowner Cost Burden in ZIP Code 95206 (Stockton, CA)](homeowner-cost-burden-95206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95206>
+- [Homeowner Cost Burden in ZIP Code 95207 (Stockton, CA)](homeowner-cost-burden-95207.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95207>
+- [Homeowner Cost Burden in ZIP Code 95209 (Stockton, CA)](homeowner-cost-burden-95209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95209>
+- [Homeowner Cost Burden in ZIP Code 95212 (Stockton, CA)](homeowner-cost-burden-95212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95212>
+- [Homeowner Cost Burden in ZIP Code 95219 (Stockton, CA)](homeowner-cost-burden-95219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95219>
+- [Homeowner Cost Burden in ZIP Code 95223 (Arnold, CA): 19.7% Spend 30% or More](homeowner-cost-burden-95223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95223>
+- [Homeowner Cost Burden in ZIP Code 95228 (Copperopolis, CA)](homeowner-cost-burden-95228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95228>
+- [Homeowner Cost Burden in ZIP Code 95236 (Linden, CA): 28.0% Spend 30% or More](homeowner-cost-burden-95236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95236>
+- [Homeowner Cost Burden in ZIP Code 95240 (Lodi, CA): 31.0% Spend 30% or More](homeowner-cost-burden-95240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95240>
+- [Homeowner Cost Burden in ZIP Code 95242 (Lodi, CA): 24.7% Spend 30% or More](homeowner-cost-burden-95242.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95242>
+- [Homeowner Cost Burden in ZIP Code 95246 (Mountain Ranch, CA)](homeowner-cost-burden-95246.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95246>
+- [Homeowner Cost Burden in ZIP Code 95249 (San Andreas, CA)](homeowner-cost-burden-95249.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95249>
+- [Homeowner Cost Burden in ZIP Code 95258 (Woodbridge, CA)](homeowner-cost-burden-95258.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95258>
+- [Homeowner Cost Burden in ZIP Code 95301 (Atwater, CA): 30.3% Spend 30% or More](homeowner-cost-burden-95301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95301>
+- [Homeowner Cost Burden in ZIP Code 95304 (Tracy, CA): 24.3% Spend 30% or More](homeowner-cost-burden-95304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95304>
+- [Homeowner Cost Burden in ZIP Code 95311 (Coulterville, CA)](homeowner-cost-burden-95311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95311>
+- [Homeowner Cost Burden in ZIP Code 95315 (Delhi, CA): 30.1% Spend 30% or More](homeowner-cost-burden-95315.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95315>
+- [Homeowner Cost Burden in ZIP Code 95320 (Escalon, CA): 25.3% Spend 30% or More](homeowner-cost-burden-95320.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95320>
+- [Homeowner Cost Burden in ZIP Code 95322 (Gustine, CA): 37.4% Spend 30% or More](homeowner-cost-burden-95322.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95322>
+- [Homeowner Cost Burden in ZIP Code 95327 (Jamestown, CA)](homeowner-cost-burden-95327.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95327>
+- [Homeowner Cost Burden in ZIP Code 95328 (Keyes, CA): 31.3% Spend 30% or More](homeowner-cost-burden-95328.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95328>
+- [Homeowner Cost Burden in ZIP Code 95329 (La Grange, CA)](homeowner-cost-burden-95329.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95329>
+- [Homeowner Cost Burden in ZIP Code 95333 (Le Grand, CA)](homeowner-cost-burden-95333.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95333>
+- [Homeowner Cost Burden in ZIP Code 95334 (Livingston, CA)](homeowner-cost-burden-95334.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95334>
+- [Homeowner Cost Burden in ZIP Code 95337 (Manteca, CA): 33.6% Spend 30% or More](homeowner-cost-burden-95337.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95337>
+- [Homeowner Cost Burden in ZIP Code 95340 (Merced, CA): 24.3% Spend 30% or More](homeowner-cost-burden-95340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95340>
+- [Homeowner Cost Burden in ZIP Code 95350 (Modesto, CA): 27.5% Spend 30% or More](homeowner-cost-burden-95350.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95350>
+- [Homeowner Cost Burden in ZIP Code 95351 (Modesto, CA): 34.8% Spend 30% or More](homeowner-cost-burden-95351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95351>
+- [Homeowner Cost Burden in ZIP Code 95354 (Modesto, CA): 25.6% Spend 30% or More](homeowner-cost-burden-95354.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95354>
+- [Homeowner Cost Burden in ZIP Code 95356 (Modesto, CA): 24.8% Spend 30% or More](homeowner-cost-burden-95356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95356>
+- [Homeowner Cost Burden in ZIP Code 95357 (Modesto, CA): 25.9% Spend 30% or More](homeowner-cost-burden-95357.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95357>
+- [Homeowner Cost Burden in ZIP Code 95360 (Newman, CA): 25.7% Spend 30% or More](homeowner-cost-burden-95360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95360>
+- [Homeowner Cost Burden in ZIP Code 95363 (Patterson, CA)](homeowner-cost-burden-95363.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95363>
+- [Homeowner Cost Burden in ZIP Code 95367 (Riverbank, CA)](homeowner-cost-burden-95367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95367>
+- [Homeowner Cost Burden in ZIP Code 95368 (Salida, CA): 42.1% Spend 30% or More](homeowner-cost-burden-95368.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95368>
+- [Homeowner Cost Burden in ZIP Code 95370 (Sonora, CA): 37.5% Spend 30% or More](homeowner-cost-burden-95370.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95370>
+- [Homeowner Cost Burden in ZIP Code 95376 (Tracy, CA): 29.2% Spend 30% or More](homeowner-cost-burden-95376.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95376>
+- [Homeowner Cost Burden in ZIP Code 95377 (Tracy, CA): 23.1% Spend 30% or More](homeowner-cost-burden-95377.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95377>
+- [Homeowner Cost Burden in ZIP Code 95380 (Turlock, CA): 28.8% Spend 30% or More](homeowner-cost-burden-95380.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95380>
+- [Homeowner Cost Burden in ZIP Code 95383 (Twain Harte, CA)](homeowner-cost-burden-95383.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95383>
+- [Homeowner Cost Burden in ZIP Code 95391 (Tracy, CA): 28.4% Spend 30% or More](homeowner-cost-burden-95391.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95391>
+- [Homeowner Cost Burden in ZIP Code 95401 (Santa Rosa, CA)](homeowner-cost-burden-95401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95401>
+- [Homeowner Cost Burden in ZIP Code 95403 (Santa Rosa, CA)](homeowner-cost-burden-95403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95403>
+- [Homeowner Cost Burden in ZIP Code 95405 (Santa Rosa, CA)](homeowner-cost-burden-95405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95405>
+- [Homeowner Cost Burden in ZIP Code 95407 (Santa Rosa, CA)](homeowner-cost-burden-95407.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95407>
+- [Homeowner Cost Burden in ZIP Code 95421 (Cazadero, CA)](homeowner-cost-burden-95421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95421>
+- [Homeowner Cost Burden in ZIP Code 95423 (Clearlake Oaks, CA)](homeowner-cost-burden-95423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95423>
+- [Homeowner Cost Burden in ZIP Code 95436 (Forestville, CA)](homeowner-cost-burden-95436.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95436>
+- [Homeowner Cost Burden in ZIP Code 95437 (Fort Bragg, CA)](homeowner-cost-burden-95437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95437>
+- [Homeowner Cost Burden in ZIP Code 95442 (Glen Ellen, CA)](homeowner-cost-burden-95442.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95442>
+- [Homeowner Cost Burden in ZIP Code 95446 (Guerneville, CA)](homeowner-cost-burden-95446.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95446>
+- [Homeowner Cost Burden in ZIP Code 95448 (Healdsburg, CA)](homeowner-cost-burden-95448.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95448>
+- [Homeowner Cost Burden in ZIP Code 95453 (Lakeport, CA)](homeowner-cost-burden-95453.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95453>
+- [Homeowner Cost Burden in ZIP Code 95457 (Lower Lake, CA)](homeowner-cost-burden-95457.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95457>
+- [Homeowner Cost Burden in ZIP Code 95461 (Middletown, CA)](homeowner-cost-burden-95461.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95461>
+- [Homeowner Cost Burden in ZIP Code 95464 (Nice, CA): 48.4% Spend 30% or More](homeowner-cost-burden-95464.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95464>
+- [Homeowner Cost Burden in ZIP Code 95467 (Hidden Valley Lake, CA)](homeowner-cost-burden-95467.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95467>
+- [Homeowner Cost Burden in ZIP Code 95472 (Sebastopol, CA)](homeowner-cost-burden-95472.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95472>
+- [Homeowner Cost Burden in ZIP Code 95476 (Sonoma, CA): 29.8% Spend 30% or More](homeowner-cost-burden-95476.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95476>
+- [Homeowner Cost Burden in ZIP Code 95485 (Upper Lake, CA)](homeowner-cost-burden-95485.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95485>
+- [Homeowner Cost Burden in ZIP Code 95492 (Windsor, CA): 30.5% Spend 30% or More](homeowner-cost-burden-95492.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95492>
+- [Homeowner Cost Burden in ZIP Code 95503 (Eureka, CA): 31.6% Spend 30% or More](homeowner-cost-burden-95503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95503>
+- [Homeowner Cost Burden in ZIP Code 95519 (Mckinleyville, CA)](homeowner-cost-burden-95519.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95519>
+- [Homeowner Cost Burden in ZIP Code 95521 (Arcata, CA): 24.7% Spend 30% or More](homeowner-cost-burden-95521.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95521>
+- [Homeowner Cost Burden in ZIP Code 95531 (Crescent City, CA)](homeowner-cost-burden-95531.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95531>
+- [Homeowner Cost Burden in ZIP Code 95536 (Ferndale, CA)](homeowner-cost-burden-95536.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95536>
+- [Homeowner Cost Burden in ZIP Code 95542 (Garberville, CA)](homeowner-cost-burden-95542.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95542>
+- [Homeowner Cost Burden in ZIP Code 95562 (Rio Dell, CA)](homeowner-cost-burden-95562.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95562>
+- [Homeowner Cost Burden in ZIP Code 95602 (Auburn, CA): 32.4% Spend 30% or More](homeowner-cost-burden-95602.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95602>
+- [Homeowner Cost Burden in ZIP Code 95603 (Auburn, CA): 33.5% Spend 30% or More](homeowner-cost-burden-95603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95603>
+- [Homeowner Cost Burden in ZIP Code 95605 (West Sacramento, CA)](homeowner-cost-burden-95605.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95605>
+- [Homeowner Cost Burden in ZIP Code 95610 (Citrus Heights, CA)](homeowner-cost-burden-95610.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95610>
+- [Homeowner Cost Burden in ZIP Code 95614 (Cool, CA): 33.3% Spend 30% or More](homeowner-cost-burden-95614.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95614>
+- [Homeowner Cost Burden in ZIP Code 95618 (Davis, CA): 22.8% Spend 30% or More](homeowner-cost-burden-95618.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95618>
+- [Homeowner Cost Burden in ZIP Code 95620 (Dixon, CA): 35.0% Spend 30% or More](homeowner-cost-burden-95620.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95620>
+- [Homeowner Cost Burden in ZIP Code 95626 (Elverta, CA): 26.0% Spend 30% or More](homeowner-cost-burden-95626.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95626>
+- [Homeowner Cost Burden in ZIP Code 95627 (Esparto, CA): 20.2% Spend 30% or More](homeowner-cost-burden-95627.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95627>
+- [Homeowner Cost Burden in ZIP Code 95628 (Fair Oaks, CA)](homeowner-cost-burden-95628.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95628>
+- [Homeowner Cost Burden in ZIP Code 95630 (Folsom, CA): 24.9% Spend 30% or More](homeowner-cost-burden-95630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95630>
+- [Homeowner Cost Burden in ZIP Code 95632 (Galt, CA): 23.0% Spend 30% or More](homeowner-cost-burden-95632.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95632>
+- [Homeowner Cost Burden in ZIP Code 95633 (Garden Valley, CA)](homeowner-cost-burden-95633.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95633>
+- [Homeowner Cost Burden in ZIP Code 95638 (Herald, CA): 38.3% Spend 30% or More](homeowner-cost-burden-95638.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95638>
+- [Homeowner Cost Burden in ZIP Code 95641 (Isleton, CA): 37.5% Spend 30% or More](homeowner-cost-burden-95641.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95641>
+- [Homeowner Cost Burden in ZIP Code 95650 (Loomis, CA): 39.6% Spend 30% or More](homeowner-cost-burden-95650.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95650>
+- [Homeowner Cost Burden in ZIP Code 95655 (Mather, CA): 17.3% Spend 30% or More](homeowner-cost-burden-95655.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95655>
+- [Homeowner Cost Burden in ZIP Code 95658 (Newcastle, CA)](homeowner-cost-burden-95658.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95658>
+- [Homeowner Cost Burden in ZIP Code 95661 (Roseville, CA)](homeowner-cost-burden-95661.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95661>
+- [Homeowner Cost Burden in ZIP Code 95662 (Orangevale, CA)](homeowner-cost-burden-95662.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95662>
+- [Homeowner Cost Burden in ZIP Code 95664 (Pilot Hill, CA)](homeowner-cost-burden-95664.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95664>
+- [Homeowner Cost Burden in ZIP Code 95666 (Pioneer, CA): 38.8% Spend 30% or More](homeowner-cost-burden-95666.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95666>
+- [Homeowner Cost Burden in ZIP Code 95670 (Rancho Cordova, CA)](homeowner-cost-burden-95670.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95670>
+- [Homeowner Cost Burden in ZIP Code 95672 (Rescue, CA): 35.2% Spend 30% or More](homeowner-cost-burden-95672.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95672>
+- [Homeowner Cost Burden in ZIP Code 95673 (Rio Linda, CA)](homeowner-cost-burden-95673.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95673>
+- [Homeowner Cost Burden in ZIP Code 95678 (Roseville, CA)](homeowner-cost-burden-95678.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95678>
+- [Homeowner Cost Burden in ZIP Code 95682 (Shingle Springs, CA)](homeowner-cost-burden-95682.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95682>
+- [Homeowner Cost Burden in ZIP Code 95684 (Somerset, CA)](homeowner-cost-burden-95684.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95684>
+- [Homeowner Cost Burden in ZIP Code 95687 (Vacaville, CA)](homeowner-cost-burden-95687.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95687>
+- [Homeowner Cost Burden in ZIP Code 95688 (Vacaville, CA)](homeowner-cost-burden-95688.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95688>
+- [Homeowner Cost Burden in ZIP Code 95692 (Wheatland, CA)](homeowner-cost-burden-95692.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95692>
+- [Homeowner Cost Burden in ZIP Code 95693 (Wilton, CA): 24.6% Spend 30% or More](homeowner-cost-burden-95693.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95693>
+- [Homeowner Cost Burden in ZIP Code 95694 (Winters, CA): 28.2% Spend 30% or More](homeowner-cost-burden-95694.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95694>
+- [Homeowner Cost Burden in ZIP Code 95703 (Applegate, CA)](homeowner-cost-burden-95703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95703>
+- [Homeowner Cost Burden in ZIP Code 95709 (Camino, CA): 33.8% Spend 30% or More](homeowner-cost-burden-95709.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95709>
+- [Homeowner Cost Burden in ZIP Code 95722 (Meadow Vista, CA)](homeowner-cost-burden-95722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95722>
+- [Homeowner Cost Burden in ZIP Code 95742 (Rancho Cordova, CA)](homeowner-cost-burden-95742.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95742>
+- [Homeowner Cost Burden in ZIP Code 95758 (Elk Grove, CA)](homeowner-cost-burden-95758.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95758>
+- [Homeowner Cost Burden in ZIP Code 95762 (El Dorado Hills, CA)](homeowner-cost-burden-95762.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95762>
+- [Homeowner Cost Burden in ZIP Code 95765 (Rocklin, CA): 23.1% Spend 30% or More](homeowner-cost-burden-95765.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95765>
+- [Homeowner Cost Burden in ZIP Code 95811 (Sacramento, CA)](homeowner-cost-burden-95811.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95811>
+- [Homeowner Cost Burden in ZIP Code 95814 (Sacramento, CA)](homeowner-cost-burden-95814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95814>
+- [Homeowner Cost Burden in ZIP Code 95816 (Sacramento, CA)](homeowner-cost-burden-95816.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95816>
+- [Homeowner Cost Burden in ZIP Code 95818 (Sacramento, CA)](homeowner-cost-burden-95818.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95818>
+- [Homeowner Cost Burden in ZIP Code 95821 (Sacramento, CA)](homeowner-cost-burden-95821.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95821>
+- [Homeowner Cost Burden in ZIP Code 95822 (Sacramento, CA)](homeowner-cost-burden-95822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95822>
+- [Homeowner Cost Burden in ZIP Code 95824 (Sacramento, CA)](homeowner-cost-burden-95824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95824>
+- [Homeowner Cost Burden in ZIP Code 95826 (Sacramento, CA)](homeowner-cost-burden-95826.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95826>
+- [Homeowner Cost Burden in ZIP Code 95827 (Sacramento, CA)](homeowner-cost-burden-95827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95827>
+- [Homeowner Cost Burden in ZIP Code 95829 (Sacramento, CA)](homeowner-cost-burden-95829.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95829>
+- [Homeowner Cost Burden in ZIP Code 95832 (Sacramento, CA)](homeowner-cost-burden-95832.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95832>
+- [Homeowner Cost Burden in ZIP Code 95835 (Sacramento, CA)](homeowner-cost-burden-95835.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95835>
+- [Homeowner Cost Burden in ZIP Code 95838 (Sacramento, CA)](homeowner-cost-burden-95838.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95838>
+- [Homeowner Cost Burden in ZIP Code 95841 (Sacramento, CA)](homeowner-cost-burden-95841.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95841>
+- [Homeowner Cost Burden in ZIP Code 95843 (Antelope, CA)](homeowner-cost-burden-95843.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95843>
+- [Homeowner Cost Burden in ZIP Code 95864 (Sacramento, CA)](homeowner-cost-burden-95864.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95864>
+- [Homeowner Cost Burden in ZIP Code 95912 (Arbuckle, CA)](homeowner-cost-burden-95912.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95912>
+- [Homeowner Cost Burden in ZIP Code 95918 (Browns Valley, CA)](homeowner-cost-burden-95918.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95918>
+- [Homeowner Cost Burden in ZIP Code 95932 (Colusa, CA): 28.6% Spend 30% or More](homeowner-cost-burden-95932.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95932>
+- [Homeowner Cost Burden in ZIP Code 95938 (Durham, CA): 17.5% Spend 30% or More](homeowner-cost-burden-95938.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95938>
+- [Homeowner Cost Burden in ZIP Code 95942 (Forest Ranch, CA)](homeowner-cost-burden-95942.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95942>
+- [Homeowner Cost Burden in ZIP Code 95946 (Penn Valley, CA)](homeowner-cost-burden-95946.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95946>
+- [Homeowner Cost Burden in ZIP Code 95947 (Greenville, CA)](homeowner-cost-burden-95947.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95947>
+- [Homeowner Cost Burden in ZIP Code 95949 (Grass Valley, CA)](homeowner-cost-burden-95949.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95949>
+- [Homeowner Cost Burden in ZIP Code 95953 (Live Oak, CA)](homeowner-cost-burden-95953.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95953>
+- [Homeowner Cost Burden in ZIP Code 95961 (Olivehurst, CA)](homeowner-cost-burden-95961.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95961>
+- [Homeowner Cost Burden in ZIP Code 95963 (Orland, CA): 25.3% Spend 30% or More](homeowner-cost-burden-95963.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95963>
+- [Homeowner Cost Burden in ZIP Code 95965 (Oroville, CA)](homeowner-cost-burden-95965.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95965>
+- [Homeowner Cost Burden in ZIP Code 95969 (Paradise, CA)](homeowner-cost-burden-95969.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95969>
+- [Homeowner Cost Burden in ZIP Code 95971 (Quincy, CA): 34.6% Spend 30% or More](homeowner-cost-burden-95971.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95971>
+- [Homeowner Cost Burden in ZIP Code 95977 (Smartsville, CA)](homeowner-cost-burden-95977.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95977>
+- [Homeowner Cost Burden in ZIP Code 95987 (Williams, CA)](homeowner-cost-burden-95987.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95987>
+- [Homeowner Cost Burden in ZIP Code 95993 (Yuba City, CA)](homeowner-cost-burden-95993.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/95993>
+- [Homeowner Cost Burden in ZIP Code 96001 (Redding, CA): 28.4% Spend 30% or More](homeowner-cost-burden-96001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96001>
+- [Homeowner Cost Burden in ZIP Code 96002 (Redding, CA): 27.5% Spend 30% or More](homeowner-cost-burden-96002.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96002>
+- [Homeowner Cost Burden in ZIP Code 96007 (Anderson, CA)](homeowner-cost-burden-96007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96007>
+- [Homeowner Cost Burden in ZIP Code 96013 (Burney, CA): 25.4% Spend 30% or More](homeowner-cost-burden-96013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96013>
+- [Homeowner Cost Burden in ZIP Code 96020 (Chester, CA): 23.3% Spend 30% or More](homeowner-cost-burden-96020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96020>
+- [Homeowner Cost Burden in ZIP Code 96022 (Cottonwood, CA)](homeowner-cost-burden-96022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96022>
+- [Homeowner Cost Burden in ZIP Code 96032 (Fort Jones, CA)](homeowner-cost-burden-96032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96032>
+- [Homeowner Cost Burden in ZIP Code 96035 (Gerber, CA): 35.9% Spend 30% or More](homeowner-cost-burden-96035.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96035>
+- [Homeowner Cost Burden in ZIP Code 96041 (Hayfork, CA): 21.3% Spend 30% or More](homeowner-cost-burden-96041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96041>
+- [Homeowner Cost Burden in ZIP Code 96056 (Mcarthur, CA)](homeowner-cost-burden-96056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96056>
+- [Homeowner Cost Burden in ZIP Code 96064 (Montague, CA)](homeowner-cost-burden-96064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96064>
+- [Homeowner Cost Burden in ZIP Code 96073 (Palo Cedro, CA)](homeowner-cost-burden-96073.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96073>
+- [Homeowner Cost Burden in ZIP Code 96088 (Shingletown, CA)](homeowner-cost-burden-96088.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96088>
+- [Homeowner Cost Burden in ZIP Code 96097 (Yreka, CA): 27.2% Spend 30% or More](homeowner-cost-burden-96097.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96097>
+- [Homeowner Cost Burden in ZIP Code 96101 (Alturas, CA): 18.6% Spend 30% or More](homeowner-cost-burden-96101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96101>
+- [Homeowner Cost Burden in ZIP Code 96114 (Janesville, CA)](homeowner-cost-burden-96114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96114>
+- [Homeowner Cost Burden in ZIP Code 96130 (Susanville, CA)](homeowner-cost-burden-96130.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96130>
+- [Homeowner Cost Burden in ZIP Code 96134 (Tulelake, CA)](homeowner-cost-burden-96134.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96134>
+- [Homeowner Cost Burden in ZIP Code 96143 (Kings Beach, CA)](homeowner-cost-burden-96143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96143>
+- [Homeowner Cost Burden in ZIP Code 96150 (South Lake Tahoe, CA)](homeowner-cost-burden-96150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96150>
+- [Homeowner Cost Burden in ZIP Code 96703 (Anahola, HI): 13.6% Spend 30% or More](homeowner-cost-burden-96703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96703>
+- [Homeowner Cost Burden in ZIP Code 96704 (Captain Cook, HI)](homeowner-cost-burden-96704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96704>
+- [Homeowner Cost Burden in ZIP Code 96705 (Eleele, HI): 20.0% Spend 30% or More](homeowner-cost-burden-96705.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96705>
+- [Homeowner Cost Burden in ZIP Code 96706 (Ewa Beach, HI)](homeowner-cost-burden-96706.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96706>
+- [Homeowner Cost Burden in ZIP Code 96707 (Kapolei, HI): 33.0% Spend 30% or More](homeowner-cost-burden-96707.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96707>
+- [Homeowner Cost Burden in ZIP Code 96708 (Haiku, HI): 40.6% Spend 30% or More](homeowner-cost-burden-96708.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96708>
+- [Homeowner Cost Burden in ZIP Code 96716 (Hanapepe, HI)](homeowner-cost-burden-96716.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96716>
+- [Homeowner Cost Burden in ZIP Code 96717 (Hauula, HI): 34.2% Spend 30% or More](homeowner-cost-burden-96717.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96717>
+- [Homeowner Cost Burden in ZIP Code 96722 (Princeville, HI)](homeowner-cost-burden-96722.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96722>
+- [Homeowner Cost Burden in ZIP Code 96725 (Holualoa, HI)](homeowner-cost-burden-96725.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96725>
+- [Homeowner Cost Burden in ZIP Code 96727 (Honokaa, HI): 22.0% Spend 30% or More](homeowner-cost-burden-96727.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96727>
+- [Homeowner Cost Burden in ZIP Code 96732 (Kahului, HI): 27.2% Spend 30% or More](homeowner-cost-burden-96732.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96732>
+- [Homeowner Cost Burden in ZIP Code 96734 (Kailua, HI): 31.6% Spend 30% or More](homeowner-cost-burden-96734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96734>
+- [Homeowner Cost Burden in ZIP Code 96737 (Ocean View, HI)](homeowner-cost-burden-96737.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96737>
+- [Homeowner Cost Burden in ZIP Code 96741 (Kalaheo, HI): 36.6% Spend 30% or More](homeowner-cost-burden-96741.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96741>
+- [Homeowner Cost Burden in ZIP Code 96743 (Kamuela, HI): 40.2% Spend 30% or More](homeowner-cost-burden-96743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96743>
+- [Homeowner Cost Burden in ZIP Code 96748 (Kaunakakai, HI)](homeowner-cost-burden-96748.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96748>
+- [Homeowner Cost Burden in ZIP Code 96749 (Keaau, HI): 25.7% Spend 30% or More](homeowner-cost-burden-96749.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96749>
+- [Homeowner Cost Burden in ZIP Code 96750 (Kealakekua, HI)](homeowner-cost-burden-96750.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96750>
+- [Homeowner Cost Burden in ZIP Code 96752 (Kekaha, HI): 34.8% Spend 30% or More](homeowner-cost-burden-96752.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96752>
+- [Homeowner Cost Burden in ZIP Code 96753 (Kihei, HI): 38.1% Spend 30% or More](homeowner-cost-burden-96753.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96753>
+- [Homeowner Cost Burden in ZIP Code 96754 (Kilauea, HI): 34.4% Spend 30% or More](homeowner-cost-burden-96754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96754>
+- [Homeowner Cost Burden in ZIP Code 96755 (Kapaau, HI): 22.5% Spend 30% or More](homeowner-cost-burden-96755.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96755>
+- [Homeowner Cost Burden in ZIP Code 96760 (Kurtistown, HI)](homeowner-cost-burden-96760.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96760>
+- [Homeowner Cost Burden in ZIP Code 96761 (Lahaina, HI): 29.8% Spend 30% or More](homeowner-cost-burden-96761.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96761>
+- [Homeowner Cost Burden in ZIP Code 96771 (Mountain View, HI)](homeowner-cost-burden-96771.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96771>
+- [Homeowner Cost Burden in ZIP Code 96772 (Naalehu, HI): 29.1% Spend 30% or More](homeowner-cost-burden-96772.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96772>
+- [Homeowner Cost Burden in ZIP Code 96778 (Pahoa, HI): 32.4% Spend 30% or More](homeowner-cost-burden-96778.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96778>
+- [Homeowner Cost Burden in ZIP Code 96779 (Paia, HI): 33.4% Spend 30% or More](homeowner-cost-burden-96779.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96779>
+- [Homeowner Cost Burden in ZIP Code 96781 (Papaikou, HI)](homeowner-cost-burden-96781.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96781>
+- [Homeowner Cost Burden in ZIP Code 96782 (Pearl City, HI)](homeowner-cost-burden-96782.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96782>
+- [Homeowner Cost Burden in ZIP Code 96786 (Wahiawa, HI): 25.8% Spend 30% or More](homeowner-cost-burden-96786.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96786>
+- [Homeowner Cost Burden in ZIP Code 96789 (Mililani, HI)](homeowner-cost-burden-96789.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96789>
+- [Homeowner Cost Burden in ZIP Code 96792 (Waianae, HI): 32.5% Spend 30% or More](homeowner-cost-burden-96792.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96792>
+- [Homeowner Cost Burden in ZIP Code 96793 (Wailuku, HI): 30.4% Spend 30% or More](homeowner-cost-burden-96793.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96793>
+- [Homeowner Cost Burden in ZIP Code 96795 (Waimanalo, HI)](homeowner-cost-burden-96795.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96795>
+- [Homeowner Cost Burden in ZIP Code 96797 (Waipahu, HI): 27.8% Spend 30% or More](homeowner-cost-burden-96797.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96797>
+- [Homeowner Cost Burden in ZIP Code 96813 (Honolulu, HI)](homeowner-cost-burden-96813.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96813>
+- [Homeowner Cost Burden in ZIP Code 96814 (Honolulu, HI)](homeowner-cost-burden-96814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96814>
+- [Homeowner Cost Burden in ZIP Code 96817 (Honolulu, HI)](homeowner-cost-burden-96817.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96817>
+- [Homeowner Cost Burden in ZIP Code 96818 (Honolulu, HI)](homeowner-cost-burden-96818.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96818>
+- [Homeowner Cost Burden in ZIP Code 96822 (Honolulu, HI)](homeowner-cost-burden-96822.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96822>
+- [Homeowner Cost Burden in ZIP Code 96825 (Honolulu, HI)](homeowner-cost-burden-96825.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96825>
+- [Homeowner Cost Burden in ZIP Code 96826 (Honolulu, HI)](homeowner-cost-burden-96826.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/96826>
+- [Homeowner Cost Burden in ZIP Code 97003 (Beaverton, OR)](homeowner-cost-burden-97003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97003>
+- [Homeowner Cost Burden in ZIP Code 97004 (Beavercreek, OR)](homeowner-cost-burden-97004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97004>
+- [Homeowner Cost Burden in ZIP Code 97005 (Beaverton, OR)](homeowner-cost-burden-97005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97005>
+- [Homeowner Cost Burden in ZIP Code 97006 (Beaverton, OR)](homeowner-cost-burden-97006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97006>
+- [Homeowner Cost Burden in ZIP Code 97007 (Beaverton, OR)](homeowner-cost-burden-97007.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97007>
+- [Homeowner Cost Burden in ZIP Code 97009 (Boring, OR): 24.4% Spend 30% or More](homeowner-cost-burden-97009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97009>
+- [Homeowner Cost Burden in ZIP Code 97013 (Canby, OR): 23.5% Spend 30% or More](homeowner-cost-burden-97013.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97013>
+- [Homeowner Cost Burden in ZIP Code 97014 (Cascade Locks, OR)](homeowner-cost-burden-97014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97014>
+- [Homeowner Cost Burden in ZIP Code 97015 (Clackamas, OR)](homeowner-cost-burden-97015.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97015>
+- [Homeowner Cost Burden in ZIP Code 97017 (Colton, OR): 28.0% Spend 30% or More](homeowner-cost-burden-97017.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97017>
+- [Homeowner Cost Burden in ZIP Code 97018 (Columbia City, OR)](homeowner-cost-burden-97018.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97018>
+- [Homeowner Cost Burden in ZIP Code 97022 (Eagle Creek, OR)](homeowner-cost-burden-97022.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97022>
+- [Homeowner Cost Burden in ZIP Code 97024 (Fairview, OR)](homeowner-cost-burden-97024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97024>
+- [Homeowner Cost Burden in ZIP Code 97031 (Hood River, OR)](homeowner-cost-burden-97031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97031>
+- [Homeowner Cost Burden in ZIP Code 97032 (Hubbard, OR): 19.7% Spend 30% or More](homeowner-cost-burden-97032.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97032>
+- [Homeowner Cost Burden in ZIP Code 97034 (Lake Oswego, OR)](homeowner-cost-burden-97034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97034>
+- [Homeowner Cost Burden in ZIP Code 97041 (Mount Hood Parkdale, OR)](homeowner-cost-burden-97041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97041>
+- [Homeowner Cost Burden in ZIP Code 97042 (Mulino, OR): 33.9% Spend 30% or More](homeowner-cost-burden-97042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97042>
+- [Homeowner Cost Burden in ZIP Code 97049 (Rhododendron, OR)](homeowner-cost-burden-97049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97049>
+- [Homeowner Cost Burden in ZIP Code 97053 (Warren, OR): 13.8% Spend 30% or More](homeowner-cost-burden-97053.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97053>
+- [Homeowner Cost Burden in ZIP Code 97056 (Scappoose, OR)](homeowner-cost-burden-97056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97056>
+- [Homeowner Cost Burden in ZIP Code 97058 (The Dalles, OR)](homeowner-cost-burden-97058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97058>
+- [Homeowner Cost Burden in ZIP Code 97060 (Troutdale, OR)](homeowner-cost-burden-97060.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97060>
+- [Homeowner Cost Burden in ZIP Code 97062 (Tualatin, OR)](homeowner-cost-burden-97062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97062>
+- [Homeowner Cost Burden in ZIP Code 97064 (Vernonia, OR)](homeowner-cost-burden-97064.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97064>
+- [Homeowner Cost Burden in ZIP Code 97068 (West Linn, OR)](homeowner-cost-burden-97068.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97068>
+- [Homeowner Cost Burden in ZIP Code 97070 (Wilsonville, OR)](homeowner-cost-burden-97070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97070>
+- [Homeowner Cost Burden in ZIP Code 97071 (Woodburn, OR)](homeowner-cost-burden-97071.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97071>
+- [Homeowner Cost Burden in ZIP Code 97078 (Beaverton, OR)](homeowner-cost-burden-97078.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97078>
+- [Homeowner Cost Burden in ZIP Code 97086 (Happy Valley, OR)](homeowner-cost-burden-97086.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97086>
+- [Homeowner Cost Burden in ZIP Code 97089 (Damascus, OR)](homeowner-cost-burden-97089.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97089>
+- [Homeowner Cost Burden in ZIP Code 97101 (Amity, OR): 15.8% Spend 30% or More](homeowner-cost-burden-97101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97101>
+- [Homeowner Cost Burden in ZIP Code 97106 (Banks, OR): 33.0% Spend 30% or More](homeowner-cost-burden-97106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97106>
+- [Homeowner Cost Burden in ZIP Code 97111 (Carlton, OR): 27.3% Spend 30% or More](homeowner-cost-burden-97111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97111>
+- [Homeowner Cost Burden in ZIP Code 97114 (Dayton, OR): 26.1% Spend 30% or More](homeowner-cost-burden-97114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97114>
+- [Homeowner Cost Burden in ZIP Code 97115 (Dundee, OR): 27.2% Spend 30% or More](homeowner-cost-burden-97115.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97115>
+- [Homeowner Cost Burden in ZIP Code 97116 (Forest Grove, OR)](homeowner-cost-burden-97116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97116>
+- [Homeowner Cost Burden in ZIP Code 97119 (Gaston, OR): 19.4% Spend 30% or More](homeowner-cost-burden-97119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97119>
+- [Homeowner Cost Burden in ZIP Code 97128 (Mcminnville, OR)](homeowner-cost-burden-97128.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97128>
+- [Homeowner Cost Burden in ZIP Code 97131 (Nehalem, OR): 29.6% Spend 30% or More](homeowner-cost-burden-97131.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97131>
+- [Homeowner Cost Burden in ZIP Code 97132 (Newberg, OR): 26.2% Spend 30% or More](homeowner-cost-burden-97132.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97132>
+- [Homeowner Cost Burden in ZIP Code 97133 (North Plains, OR)](homeowner-cost-burden-97133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97133>
+- [Homeowner Cost Burden in ZIP Code 97138 (Seaside, OR): 32.0% Spend 30% or More](homeowner-cost-burden-97138.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97138>
+- [Homeowner Cost Burden in ZIP Code 97140 (Sherwood, OR)](homeowner-cost-burden-97140.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97140>
+- [Homeowner Cost Burden in ZIP Code 97146 (Warrenton, OR)](homeowner-cost-burden-97146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97146>
+- [Homeowner Cost Burden in ZIP Code 97202 (Portland, OR)](homeowner-cost-burden-97202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97202>
+- [Homeowner Cost Burden in ZIP Code 97203 (Portland, OR)](homeowner-cost-burden-97203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97203>
+- [Homeowner Cost Burden in ZIP Code 97205 (Portland, OR)](homeowner-cost-burden-97205.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97205>
+- [Homeowner Cost Burden in ZIP Code 97206 (Portland, OR)](homeowner-cost-burden-97206.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97206>
+- [Homeowner Cost Burden in ZIP Code 97210 (Portland, OR)](homeowner-cost-burden-97210.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97210>
+- [Homeowner Cost Burden in ZIP Code 97212 (Portland, OR)](homeowner-cost-burden-97212.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97212>
+- [Homeowner Cost Burden in ZIP Code 97213 (Portland, OR)](homeowner-cost-burden-97213.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97213>
+- [Homeowner Cost Burden in ZIP Code 97215 (Portland, OR)](homeowner-cost-burden-97215.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97215>
+- [Homeowner Cost Burden in ZIP Code 97218 (Portland, OR)](homeowner-cost-burden-97218.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97218>
+- [Homeowner Cost Burden in ZIP Code 97219 (Portland, OR)](homeowner-cost-burden-97219.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97219>
+- [Homeowner Cost Burden in ZIP Code 97220 (Portland, OR)](homeowner-cost-burden-97220.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97220>
+- [Homeowner Cost Burden in ZIP Code 97221 (Portland, OR)](homeowner-cost-burden-97221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97221>
+- [Homeowner Cost Burden in ZIP Code 97222 (Portland, OR)](homeowner-cost-burden-97222.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97222>
+- [Homeowner Cost Burden in ZIP Code 97223 (Portland, OR)](homeowner-cost-burden-97223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97223>
+- [Homeowner Cost Burden in ZIP Code 97224 (Portland, OR)](homeowner-cost-burden-97224.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97224>
+- [Homeowner Cost Burden in ZIP Code 97225 (Portland, OR)](homeowner-cost-burden-97225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97225>
+- [Homeowner Cost Burden in ZIP Code 97229 (Portland, OR)](homeowner-cost-burden-97229.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97229>
+- [Homeowner Cost Burden in ZIP Code 97231 (Portland, OR)](homeowner-cost-burden-97231.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97231>
+- [Homeowner Cost Burden in ZIP Code 97233 (Portland, OR)](homeowner-cost-burden-97233.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97233>
+- [Homeowner Cost Burden in ZIP Code 97236 (Portland, OR)](homeowner-cost-burden-97236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97236>
+- [Homeowner Cost Burden in ZIP Code 97239 (Portland, OR)](homeowner-cost-burden-97239.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97239>
+- [Homeowner Cost Burden in ZIP Code 97302 (Salem, OR): 25.6% Spend 30% or More](homeowner-cost-burden-97302.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97302>
+- [Homeowner Cost Burden in ZIP Code 97303 (Salem, OR): 23.5% Spend 30% or More](homeowner-cost-burden-97303.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97303>
+- [Homeowner Cost Burden in ZIP Code 97304 (Salem, OR): 22.3% Spend 30% or More](homeowner-cost-burden-97304.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97304>
+- [Homeowner Cost Burden in ZIP Code 97305 (Salem, OR): 26.4% Spend 30% or More](homeowner-cost-burden-97305.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97305>
+- [Homeowner Cost Burden in ZIP Code 97306 (Salem, OR): 22.6% Spend 30% or More](homeowner-cost-burden-97306.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97306>
+- [Homeowner Cost Burden in ZIP Code 97317 (Salem, OR): 19.8% Spend 30% or More](homeowner-cost-burden-97317.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97317>
+- [Homeowner Cost Burden in ZIP Code 97322 (Albany, OR): 26.3% Spend 30% or More](homeowner-cost-burden-97322.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97322>
+- [Homeowner Cost Burden in ZIP Code 97330 (Corvallis, OR)](homeowner-cost-burden-97330.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97330>
+- [Homeowner Cost Burden in ZIP Code 97341 (Depoe Bay, OR)](homeowner-cost-burden-97341.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97341>
+- [Homeowner Cost Burden in ZIP Code 97351 (Independence, OR)](homeowner-cost-burden-97351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97351>
+- [Homeowner Cost Burden in ZIP Code 97352 (Jefferson, OR)](homeowner-cost-burden-97352.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97352>
+- [Homeowner Cost Burden in ZIP Code 97355 (Lebanon, OR): 26.8% Spend 30% or More](homeowner-cost-burden-97355.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97355>
+- [Homeowner Cost Burden in ZIP Code 97360 (Mill City, OR)](homeowner-cost-burden-97360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97360>
+- [Homeowner Cost Burden in ZIP Code 97361 (Monmouth, OR)](homeowner-cost-burden-97361.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97361>
+- [Homeowner Cost Burden in ZIP Code 97365 (Newport, OR): 23.4% Spend 30% or More](homeowner-cost-burden-97365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97365>
+- [Homeowner Cost Burden in ZIP Code 97367 (Lincoln City, OR)](homeowner-cost-burden-97367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97367>
+- [Homeowner Cost Burden in ZIP Code 97374 (Scio, OR): 23.8% Spend 30% or More](homeowner-cost-burden-97374.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97374>
+- [Homeowner Cost Burden in ZIP Code 97378 (Sheridan, OR)](homeowner-cost-burden-97378.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97378>
+- [Homeowner Cost Burden in ZIP Code 97380 (Siletz, OR): 18.3% Spend 30% or More](homeowner-cost-burden-97380.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97380>
+- [Homeowner Cost Burden in ZIP Code 97383 (Stayton, OR): 33.3% Spend 30% or More](homeowner-cost-burden-97383.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97383>
+- [Homeowner Cost Burden in ZIP Code 97385 (Sublimity, OR)](homeowner-cost-burden-97385.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97385>
+- [Homeowner Cost Burden in ZIP Code 97391 (Toledo, OR): 15.2% Spend 30% or More](homeowner-cost-burden-97391.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97391>
+- [Homeowner Cost Burden in ZIP Code 97394 (Waldport, OR)](homeowner-cost-burden-97394.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97394>
+- [Homeowner Cost Burden in ZIP Code 97401 (Eugene, OR): 29.9% Spend 30% or More](homeowner-cost-burden-97401.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97401>
+- [Homeowner Cost Burden in ZIP Code 97402 (Eugene, OR): 33.8% Spend 30% or More](homeowner-cost-burden-97402.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97402>
+- [Homeowner Cost Burden in ZIP Code 97404 (Eugene, OR): 23.5% Spend 30% or More](homeowner-cost-burden-97404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97404>
+- [Homeowner Cost Burden in ZIP Code 97405 (Eugene, OR): 21.5% Spend 30% or More](homeowner-cost-burden-97405.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97405>
+- [Homeowner Cost Burden in ZIP Code 97408 (Eugene, OR): 22.8% Spend 30% or More](homeowner-cost-burden-97408.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97408>
+- [Homeowner Cost Burden in ZIP Code 97411 (Bandon, OR): 27.3% Spend 30% or More](homeowner-cost-burden-97411.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97411>
+- [Homeowner Cost Burden in ZIP Code 97415 (Brookings, OR)](homeowner-cost-burden-97415.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97415>
+- [Homeowner Cost Burden in ZIP Code 97420 (Coos Bay, OR)](homeowner-cost-burden-97420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97420>
+- [Homeowner Cost Burden in ZIP Code 97423 (Coquille, OR)](homeowner-cost-burden-97423.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97423>
+- [Homeowner Cost Burden in ZIP Code 97424 (Cottage Grove, OR)](homeowner-cost-burden-97424.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97424>
+- [Homeowner Cost Burden in ZIP Code 97431 (Dexter, OR): 32.7% Spend 30% or More](homeowner-cost-burden-97431.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97431>
+- [Homeowner Cost Burden in ZIP Code 97437 (Elmira, OR): 34.3% Spend 30% or More](homeowner-cost-burden-97437.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97437>
+- [Homeowner Cost Burden in ZIP Code 97443 (Glide, OR): 19.1% Spend 30% or More](homeowner-cost-burden-97443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97443>
+- [Homeowner Cost Burden in ZIP Code 97444 (Gold Beach, OR)](homeowner-cost-burden-97444.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97444>
+- [Homeowner Cost Burden in ZIP Code 97446 (Harrisburg, OR)](homeowner-cost-burden-97446.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97446>
+- [Homeowner Cost Burden in ZIP Code 97449 (Lakeside, OR)](homeowner-cost-burden-97449.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97449>
+- [Homeowner Cost Burden in ZIP Code 97452 (Lowell, OR): 25.0% Spend 30% or More](homeowner-cost-burden-97452.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97452>
+- [Homeowner Cost Burden in ZIP Code 97456 (Monroe, OR): 28.9% Spend 30% or More](homeowner-cost-burden-97456.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97456>
+- [Homeowner Cost Burden in ZIP Code 97458 (Myrtle Point, OR)](homeowner-cost-burden-97458.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97458>
+- [Homeowner Cost Burden in ZIP Code 97463 (Oakridge, OR)](homeowner-cost-burden-97463.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97463>
+- [Homeowner Cost Burden in ZIP Code 97465 (Port Orford, OR)](homeowner-cost-burden-97465.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97465>
+- [Homeowner Cost Burden in ZIP Code 97467 (Reedsport, OR)](homeowner-cost-burden-97467.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97467>
+- [Homeowner Cost Burden in ZIP Code 97470 (Roseburg, OR)](homeowner-cost-burden-97470.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97470>
+- [Homeowner Cost Burden in ZIP Code 97478 (Springfield, OR)](homeowner-cost-burden-97478.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97478>
+- [Homeowner Cost Burden in ZIP Code 97479 (Sutherlin, OR)](homeowner-cost-burden-97479.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97479>
+- [Homeowner Cost Burden in ZIP Code 97495 (Winchester, OR)](homeowner-cost-burden-97495.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97495>
+- [Homeowner Cost Burden in ZIP Code 97498 (Yachats, OR): 25.5% Spend 30% or More](homeowner-cost-burden-97498.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97498>
+- [Homeowner Cost Burden in ZIP Code 97501 (Medford, OR): 32.3% Spend 30% or More](homeowner-cost-burden-97501.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97501>
+- [Homeowner Cost Burden in ZIP Code 97520 (Ashland, OR): 23.9% Spend 30% or More](homeowner-cost-burden-97520.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97520>
+- [Homeowner Cost Burden in ZIP Code 97523 (Cave Junction, OR)](homeowner-cost-burden-97523.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97523>
+- [Homeowner Cost Burden in ZIP Code 97524 (Eagle Point, OR)](homeowner-cost-burden-97524.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97524>
+- [Homeowner Cost Burden in ZIP Code 97525 (Gold Hill, OR)](homeowner-cost-burden-97525.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97525>
+- [Homeowner Cost Burden in ZIP Code 97526 (Grants Pass, OR)](homeowner-cost-burden-97526.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97526>
+- [Homeowner Cost Burden in ZIP Code 97527 (Grants Pass, OR)](homeowner-cost-burden-97527.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97527>
+- [Homeowner Cost Burden in ZIP Code 97532 (Merlin, OR): 26.6% Spend 30% or More](homeowner-cost-burden-97532.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97532>
+- [Homeowner Cost Burden in ZIP Code 97535 (Phoenix, OR): 32.8% Spend 30% or More](homeowner-cost-burden-97535.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97535>
+- [Homeowner Cost Burden in ZIP Code 97538 (Selma, OR): 50.2% Spend 30% or More](homeowner-cost-burden-97538.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97538>
+- [Homeowner Cost Burden in ZIP Code 97540 (Talent, OR): 29.4% Spend 30% or More](homeowner-cost-burden-97540.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97540>
+- [Homeowner Cost Burden in ZIP Code 97601 (Klamath Falls, OR)](homeowner-cost-burden-97601.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97601>
+- [Homeowner Cost Burden in ZIP Code 97603 (Klamath Falls, OR)](homeowner-cost-burden-97603.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97603>
+- [Homeowner Cost Burden in ZIP Code 97623 (Bonanza, OR): 19.6% Spend 30% or More](homeowner-cost-burden-97623.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97623>
+- [Homeowner Cost Burden in ZIP Code 97624 (Chiloquin, OR)](homeowner-cost-burden-97624.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97624>
+- [Homeowner Cost Burden in ZIP Code 97630 (Lakeview, OR)](homeowner-cost-burden-97630.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97630>
+- [Homeowner Cost Burden in ZIP Code 97701 (Bend, OR): 25.6% Spend 30% or More](homeowner-cost-burden-97701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97701>
+- [Homeowner Cost Burden in ZIP Code 97702 (Bend, OR): 27.8% Spend 30% or More](homeowner-cost-burden-97702.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97702>
+- [Homeowner Cost Burden in ZIP Code 97720 (Burns, OR): 22.3% Spend 30% or More](homeowner-cost-burden-97720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97720>
+- [Homeowner Cost Burden in ZIP Code 97734 (Culver, OR): 23.1% Spend 30% or More](homeowner-cost-burden-97734.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97734>
+- [Homeowner Cost Burden in ZIP Code 97739 (La Pine, OR): 32.5% Spend 30% or More](homeowner-cost-burden-97739.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97739>
+- [Homeowner Cost Burden in ZIP Code 97753 (Powell Butte, OR)](homeowner-cost-burden-97753.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97753>
+- [Homeowner Cost Burden in ZIP Code 97754 (Prineville, OR)](homeowner-cost-burden-97754.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97754>
+- [Homeowner Cost Burden in ZIP Code 97756 (Redmond, OR): 23.4% Spend 30% or More](homeowner-cost-burden-97756.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97756>
+- [Homeowner Cost Burden in ZIP Code 97801 (Pendleton, OR)](homeowner-cost-burden-97801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97801>
+- [Homeowner Cost Burden in ZIP Code 97814 (Baker City, OR)](homeowner-cost-burden-97814.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97814>
+- [Homeowner Cost Burden in ZIP Code 97818 (Boardman, OR)](homeowner-cost-burden-97818.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97818>
+- [Homeowner Cost Burden in ZIP Code 97824 (Cove, OR): 21.0% Spend 30% or More](homeowner-cost-burden-97824.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97824>
+- [Homeowner Cost Burden in ZIP Code 97827 (Elgin, OR): 18.9% Spend 30% or More](homeowner-cost-burden-97827.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97827>
+- [Homeowner Cost Burden in ZIP Code 97844 (Irrigon, OR): 26.5% Spend 30% or More](homeowner-cost-burden-97844.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97844>
+- [Homeowner Cost Burden in ZIP Code 97846 (Joseph, OR): 19.6% Spend 30% or More](homeowner-cost-burden-97846.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97846>
+- [Homeowner Cost Burden in ZIP Code 97868 (Pilot Rock, OR)](homeowner-cost-burden-97868.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97868>
+- [Homeowner Cost Burden in ZIP Code 97875 (Stanfield, OR)](homeowner-cost-burden-97875.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97875>
+- [Homeowner Cost Burden in ZIP Code 97882 (Umatilla, OR)](homeowner-cost-burden-97882.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97882>
+- [Homeowner Cost Burden in ZIP Code 97913 (Nyssa, OR): 12.9% Spend 30% or More](homeowner-cost-burden-97913.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97913>
+- [Homeowner Cost Burden in ZIP Code 97914 (Ontario, OR): 29.2% Spend 30% or More](homeowner-cost-burden-97914.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/97914>
+- [Homeowner Cost Burden in ZIP Code 98003 (Federal Way, WA)](homeowner-cost-burden-98003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98003>
+- [Homeowner Cost Burden in ZIP Code 98004 (Bellevue, WA)](homeowner-cost-burden-98004.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98004>
+- [Homeowner Cost Burden in ZIP Code 98005 (Bellevue, WA)](homeowner-cost-burden-98005.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98005>
+- [Homeowner Cost Burden in ZIP Code 98006 (Bellevue, WA)](homeowner-cost-burden-98006.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98006>
+- [Homeowner Cost Burden in ZIP Code 98008 (Bellevue, WA)](homeowner-cost-burden-98008.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98008>
+- [Homeowner Cost Burden in ZIP Code 98012 (Bothell, WA): 24.0% Spend 30% or More](homeowner-cost-burden-98012.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98012>
+- [Homeowner Cost Burden in ZIP Code 98014 (Carnation, WA)](homeowner-cost-burden-98014.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98014>
+- [Homeowner Cost Burden in ZIP Code 98019 (Duvall, WA): 16.7% Spend 30% or More](homeowner-cost-burden-98019.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98019>
+- [Homeowner Cost Burden in ZIP Code 98020 (Edmonds, WA): 21.3% Spend 30% or More](homeowner-cost-burden-98020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98020>
+- [Homeowner Cost Burden in ZIP Code 98021 (Bothell, WA): 17.1% Spend 30% or More](homeowner-cost-burden-98021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98021>
+- [Homeowner Cost Burden in ZIP Code 98023 (Federal Way, WA)](homeowner-cost-burden-98023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98023>
+- [Homeowner Cost Burden in ZIP Code 98024 (Fall City, WA)](homeowner-cost-burden-98024.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98024>
+- [Homeowner Cost Burden in ZIP Code 98027 (Issaquah, WA)](homeowner-cost-burden-98027.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98027>
+- [Homeowner Cost Burden in ZIP Code 98029 (Issaquah, WA)](homeowner-cost-burden-98029.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98029>
+- [Homeowner Cost Burden in ZIP Code 98030 (Kent, WA): 29.3% Spend 30% or More](homeowner-cost-burden-98030.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98030>
+- [Homeowner Cost Burden in ZIP Code 98031 (Kent, WA): 29.3% Spend 30% or More](homeowner-cost-burden-98031.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98031>
+- [Homeowner Cost Burden in ZIP Code 98034 (Kirkland, WA)](homeowner-cost-burden-98034.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98034>
+- [Homeowner Cost Burden in ZIP Code 98036 (Lynnwood, WA)](homeowner-cost-burden-98036.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98036>
+- [Homeowner Cost Burden in ZIP Code 98038 (Maple Valley, WA)](homeowner-cost-burden-98038.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98038>
+- [Homeowner Cost Burden in ZIP Code 98039 (Medina, WA): 30.0% Spend 30% or More](homeowner-cost-burden-98039.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98039>
+- [Homeowner Cost Burden in ZIP Code 98042 (Kent, WA): 26.2% Spend 30% or More](homeowner-cost-burden-98042.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98042>
+- [Homeowner Cost Burden in ZIP Code 98045 (North Bend, WA)](homeowner-cost-burden-98045.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98045>
+- [Homeowner Cost Burden in ZIP Code 98047 (Pacific, WA): 32.8% Spend 30% or More](homeowner-cost-burden-98047.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98047>
+- [Homeowner Cost Burden in ZIP Code 98051 (Ravensdale, WA)](homeowner-cost-burden-98051.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98051>
+- [Homeowner Cost Burden in ZIP Code 98052 (Redmond, WA): 18.8% Spend 30% or More](homeowner-cost-burden-98052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98052>
+- [Homeowner Cost Burden in ZIP Code 98055 (Renton, WA): 31.7% Spend 30% or More](homeowner-cost-burden-98055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98055>
+- [Homeowner Cost Burden in ZIP Code 98056 (Renton, WA): 26.0% Spend 30% or More](homeowner-cost-burden-98056.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98056>
+- [Homeowner Cost Burden in ZIP Code 98057 (Renton, WA): 30.0% Spend 30% or More](homeowner-cost-burden-98057.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98057>
+- [Homeowner Cost Burden in ZIP Code 98070 (Vashon, WA): 32.9% Spend 30% or More](homeowner-cost-burden-98070.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98070>
+- [Homeowner Cost Burden in ZIP Code 98074 (Sammamish, WA)](homeowner-cost-burden-98074.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98074>
+- [Homeowner Cost Burden in ZIP Code 98087 (Lynnwood, WA)](homeowner-cost-burden-98087.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98087>
+- [Homeowner Cost Burden in ZIP Code 98092 (Auburn, WA): 23.9% Spend 30% or More](homeowner-cost-burden-98092.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98092>
+- [Homeowner Cost Burden in ZIP Code 98101 (Seattle, WA): 17.7% Spend 30% or More](homeowner-cost-burden-98101.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98101>
+- [Homeowner Cost Burden in ZIP Code 98102 (Seattle, WA): 24.3% Spend 30% or More](homeowner-cost-burden-98102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98102>
+- [Homeowner Cost Burden in ZIP Code 98104 (Seattle, WA): 27.0% Spend 30% or More](homeowner-cost-burden-98104.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98104>
+- [Homeowner Cost Burden in ZIP Code 98107 (Seattle, WA): 20.4% Spend 30% or More](homeowner-cost-burden-98107.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98107>
+- [Homeowner Cost Burden in ZIP Code 98108 (Seattle, WA): 24.2% Spend 30% or More](homeowner-cost-burden-98108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98108>
+- [Homeowner Cost Burden in ZIP Code 98109 (Seattle, WA): 21.5% Spend 30% or More](homeowner-cost-burden-98109.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98109>
+- [Homeowner Cost Burden in ZIP Code 98112 (Seattle, WA): 20.8% Spend 30% or More](homeowner-cost-burden-98112.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98112>
+- [Homeowner Cost Burden in ZIP Code 98115 (Seattle, WA): 18.6% Spend 30% or More](homeowner-cost-burden-98115.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98115>
+- [Homeowner Cost Burden in ZIP Code 98117 (Seattle, WA): 20.1% Spend 30% or More](homeowner-cost-burden-98117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98117>
+- [Homeowner Cost Burden in ZIP Code 98118 (Seattle, WA): 23.3% Spend 30% or More](homeowner-cost-burden-98118.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98118>
+- [Homeowner Cost Burden in ZIP Code 98119 (Seattle, WA): 26.8% Spend 30% or More](homeowner-cost-burden-98119.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98119>
+- [Homeowner Cost Burden in ZIP Code 98122 (Seattle, WA): 22.4% Spend 30% or More](homeowner-cost-burden-98122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98122>
+- [Homeowner Cost Burden in ZIP Code 98125 (Seattle, WA): 24.0% Spend 30% or More](homeowner-cost-burden-98125.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98125>
+- [Homeowner Cost Burden in ZIP Code 98133 (Seattle, WA): 26.7% Spend 30% or More](homeowner-cost-burden-98133.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98133>
+- [Homeowner Cost Burden in ZIP Code 98136 (Seattle, WA): 17.8% Spend 30% or More](homeowner-cost-burden-98136.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98136>
+- [Homeowner Cost Burden in ZIP Code 98146 (Seattle, WA): 27.7% Spend 30% or More](homeowner-cost-burden-98146.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98146>
+- [Homeowner Cost Burden in ZIP Code 98148 (Seattle, WA): 28.1% Spend 30% or More](homeowner-cost-burden-98148.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98148>
+- [Homeowner Cost Burden in ZIP Code 98155 (Seattle, WA): 26.5% Spend 30% or More](homeowner-cost-burden-98155.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98155>
+- [Homeowner Cost Burden in ZIP Code 98168 (Seattle, WA): 30.6% Spend 30% or More](homeowner-cost-burden-98168.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98168>
+- [Homeowner Cost Burden in ZIP Code 98177 (Seattle, WA): 29.7% Spend 30% or More](homeowner-cost-burden-98177.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98177>
+- [Homeowner Cost Burden in ZIP Code 98178 (Seattle, WA): 34.3% Spend 30% or More](homeowner-cost-burden-98178.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98178>
+- [Homeowner Cost Burden in ZIP Code 98199 (Seattle, WA): 25.8% Spend 30% or More](homeowner-cost-burden-98199.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98199>
+- [Homeowner Cost Burden in ZIP Code 98208 (Everett, WA): 26.9% Spend 30% or More](homeowner-cost-burden-98208.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98208>
+- [Homeowner Cost Burden in ZIP Code 98221 (Anacortes, WA)](homeowner-cost-burden-98221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98221>
+- [Homeowner Cost Burden in ZIP Code 98223 (Arlington, WA)](homeowner-cost-burden-98223.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98223>
+- [Homeowner Cost Burden in ZIP Code 98225 (Bellingham, WA)](homeowner-cost-burden-98225.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98225>
+- [Homeowner Cost Burden in ZIP Code 98226 (Bellingham, WA)](homeowner-cost-burden-98226.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98226>
+- [Homeowner Cost Burden in ZIP Code 98232 (Bow, WA): 34.4% Spend 30% or More](homeowner-cost-burden-98232.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98232>
+- [Homeowner Cost Burden in ZIP Code 98233 (Burlington, WA)](homeowner-cost-burden-98233.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98233>
+- [Homeowner Cost Burden in ZIP Code 98236 (Clinton, WA): 22.7% Spend 30% or More](homeowner-cost-burden-98236.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98236>
+- [Homeowner Cost Burden in ZIP Code 98239 (Coupeville, WA)](homeowner-cost-burden-98239.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98239>
+- [Homeowner Cost Burden in ZIP Code 98240 (Custer, WA): 38.9% Spend 30% or More](homeowner-cost-burden-98240.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98240>
+- [Homeowner Cost Burden in ZIP Code 98244 (Deming, WA): 26.1% Spend 30% or More](homeowner-cost-burden-98244.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98244>
+- [Homeowner Cost Burden in ZIP Code 98247 (Everson, WA): 31.4% Spend 30% or More](homeowner-cost-burden-98247.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98247>
+- [Homeowner Cost Burden in ZIP Code 98250 (Friday Harbor, WA)](homeowner-cost-burden-98250.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98250>
+- [Homeowner Cost Burden in ZIP Code 98251 (Gold Bar, WA)](homeowner-cost-burden-98251.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98251>
+- [Homeowner Cost Burden in ZIP Code 98252 (Granite Falls, WA)](homeowner-cost-burden-98252.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98252>
+- [Homeowner Cost Burden in ZIP Code 98257 (La Conner, WA)](homeowner-cost-burden-98257.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98257>
+- [Homeowner Cost Burden in ZIP Code 98258 (Lake Stevens, WA)](homeowner-cost-burden-98258.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98258>
+- [Homeowner Cost Burden in ZIP Code 98260 (Langley, WA): 25.0% Spend 30% or More](homeowner-cost-burden-98260.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98260>
+- [Homeowner Cost Burden in ZIP Code 98264 (Lynden, WA): 21.8% Spend 30% or More](homeowner-cost-burden-98264.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98264>
+- [Homeowner Cost Burden in ZIP Code 98270 (Marysville, WA)](homeowner-cost-burden-98270.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98270>
+- [Homeowner Cost Burden in ZIP Code 98271 (Marysville, WA)](homeowner-cost-burden-98271.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98271>
+- [Homeowner Cost Burden in ZIP Code 98274 (Mount Vernon, WA)](homeowner-cost-burden-98274.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98274>
+- [Homeowner Cost Burden in ZIP Code 98275 (Mukilteo, WA)](homeowner-cost-burden-98275.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98275>
+- [Homeowner Cost Burden in ZIP Code 98276 (Nooksack, WA)](homeowner-cost-burden-98276.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98276>
+- [Homeowner Cost Burden in ZIP Code 98282 (Camano Island, WA)](homeowner-cost-burden-98282.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98282>
+- [Homeowner Cost Burden in ZIP Code 98284 (Sedro Woolley, WA)](homeowner-cost-burden-98284.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98284>
+- [Homeowner Cost Burden in ZIP Code 98290 (Snohomish, WA)](homeowner-cost-burden-98290.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98290>
+- [Homeowner Cost Burden in ZIP Code 98294 (Sultan, WA): 32.9% Spend 30% or More](homeowner-cost-burden-98294.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98294>
+- [Homeowner Cost Burden in ZIP Code 98296 (Snohomish, WA)](homeowner-cost-burden-98296.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98296>
+- [Homeowner Cost Burden in ZIP Code 98311 (Bremerton, WA)](homeowner-cost-burden-98311.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98311>
+- [Homeowner Cost Burden in ZIP Code 98312 (Bremerton, WA)](homeowner-cost-burden-98312.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98312>
+- [Homeowner Cost Burden in ZIP Code 98321 (Buckley, WA): 22.7% Spend 30% or More](homeowner-cost-burden-98321.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98321>
+- [Homeowner Cost Burden in ZIP Code 98325 (Chimacum, WA)](homeowner-cost-burden-98325.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98325>
+- [Homeowner Cost Burden in ZIP Code 98328 (Eatonville, WA)](homeowner-cost-burden-98328.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98328>
+- [Homeowner Cost Burden in ZIP Code 98329 (Gig Harbor, WA)](homeowner-cost-burden-98329.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98329>
+- [Homeowner Cost Burden in ZIP Code 98332 (Gig Harbor, WA)](homeowner-cost-burden-98332.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98332>
+- [Homeowner Cost Burden in ZIP Code 98335 (Gig Harbor, WA)](homeowner-cost-burden-98335.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98335>
+- [Homeowner Cost Burden in ZIP Code 98339 (Port Hadlock, WA)](homeowner-cost-burden-98339.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98339>
+- [Homeowner Cost Burden in ZIP Code 98340 (Hansville, WA)](homeowner-cost-burden-98340.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98340>
+- [Homeowner Cost Burden in ZIP Code 98342 (Indianola, WA)](homeowner-cost-burden-98342.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98342>
+- [Homeowner Cost Burden in ZIP Code 98349 (Lakebay, WA): 32.1% Spend 30% or More](homeowner-cost-burden-98349.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98349>
+- [Homeowner Cost Burden in ZIP Code 98351 (Longbranch, WA)](homeowner-cost-burden-98351.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98351>
+- [Homeowner Cost Burden in ZIP Code 98356 (Morton, WA): 23.9% Spend 30% or More](homeowner-cost-burden-98356.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98356>
+- [Homeowner Cost Burden in ZIP Code 98360 (Orting, WA): 18.2% Spend 30% or More](homeowner-cost-burden-98360.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98360>
+- [Homeowner Cost Burden in ZIP Code 98365 (Port Ludlow, WA)](homeowner-cost-burden-98365.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98365>
+- [Homeowner Cost Burden in ZIP Code 98367 (Port Orchard, WA)](homeowner-cost-burden-98367.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98367>
+- [Homeowner Cost Burden in ZIP Code 98368 (Port Townsend, WA)](homeowner-cost-burden-98368.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98368>
+- [Homeowner Cost Burden in ZIP Code 98371 (Puyallup, WA)](homeowner-cost-burden-98371.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98371>
+- [Homeowner Cost Burden in ZIP Code 98372 (Puyallup, WA)](homeowner-cost-burden-98372.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98372>
+- [Homeowner Cost Burden in ZIP Code 98375 (Puyallup, WA)](homeowner-cost-burden-98375.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98375>
+- [Homeowner Cost Burden in ZIP Code 98377 (Randle, WA): 17.6% Spend 30% or More](homeowner-cost-burden-98377.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98377>
+- [Homeowner Cost Burden in ZIP Code 98383 (Silverdale, WA)](homeowner-cost-burden-98383.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98383>
+- [Homeowner Cost Burden in ZIP Code 98387 (Spanaway, WA)](homeowner-cost-burden-98387.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98387>
+- [Homeowner Cost Burden in ZIP Code 98388 (Steilacoom, WA)](homeowner-cost-burden-98388.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98388>
+- [Homeowner Cost Burden in ZIP Code 98390 (Sumner, WA): 26.6% Spend 30% or More](homeowner-cost-burden-98390.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98390>
+- [Homeowner Cost Burden in ZIP Code 98391 (Bonney Lake, WA)](homeowner-cost-burden-98391.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98391>
+- [Homeowner Cost Burden in ZIP Code 98402 (Tacoma, WA): 37.0% Spend 30% or More](homeowner-cost-burden-98402.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98402>
+- [Homeowner Cost Burden in ZIP Code 98403 (Tacoma, WA): 28.4% Spend 30% or More](homeowner-cost-burden-98403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98403>
+- [Homeowner Cost Burden in ZIP Code 98404 (Tacoma, WA): 29.9% Spend 30% or More](homeowner-cost-burden-98404.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/98404>
