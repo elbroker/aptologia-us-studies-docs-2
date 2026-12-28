@@ -1,0 +1,120 @@
+---
+title: "Household Income Distribution in River Hills, WI: 53.3% Earn $200,000 or More"
+description: "In River Hills, WI, 53.3% of households earn $200,000 or more. That is 4 times the U.S. share (13.4%). River Hills has the highest share of 372 Wiscon"
+---
+
+# Household Income Distribution in River Hills, WI: 53.3% Earn $200,000 or More
+
+In River Hills, WI, 53.3% of households earn $200,000 or more. That is 4 times the U.S. share (13.4%). River Hills has the highest share of 372 Wisconsin…
+
+## Household Income Distribution in River Hills, WI
+
+In River Hills, WI, 53.3% of households earn $200,000 or more. That is 4 times the U.S. share (13.4%).
+
+River Hills has the highest share of 372 Wisconsin cities and towns.
+
+It is higher than in about 99% of U.S. cities and towns.
+
+It is the highest of the 19 cities and towns measured in Milwaukee County.
+
+It also stands out on “$25,000–$49,999”: 3.1%, against 16.7% nationwide.
+
+## How it compares
+
+River Hills 53.3% Milwaukee County 7.5% Wisconsin 9.2% United States 13.4%
+
+## The full picture in River Hills
+
+The dark line marks the U.S. share.
+
+Under $25,000 10.1% $25,000–$49,999 3.1% $50,000–$74,999 4.5% $75,000–$99,999 8.5% $100,000–$149,999 13.3% $150,000–$199,999 7.2% $200,000 or more 53.3% Group Households Share Wisconsin U.S.
+
+Under $25,000 56 10.1% 13.1% 14.6%
+
+$25,000–$49,999 17 3.1% 17.9% 16.7%
+
+$50,000–$74,999 25 4.5% 17.5% 15.5%
+
+$75,000–$99,999 47 8.5% 13.8% 12.6%
+
+$100,000–$149,999 74 13.3% 19.1% 17.5%
+
+$150,000–$199,999 40 7.2% 9.4% 9.6%
+
+$200,000 or more 296 53.3% 9.2% 13.4%
+
+## Where River Hills falls among Wisconsin cities and towns
+
+Each bar counts Wisconsin cities and towns. The purple bar is where River Hills falls. The ends group the lowest and highest 1%.
+
+## River Hills breaks a Wisconsin pattern
+
+Across 395 Wisconsin cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.86). River Hills's median home value is $699,600. Going by that alone, you would expect its share of households earning $200,000 or more to be about 35.8%. It is 53.3%, much higher than expected.
+
+↑ Share of households earning $200,000 or more (0.0% to 53.3%) Median home value ($102,500 to $699,600) → Each dot is one of the Wisconsin cities and towns; 198 of 395 are drawn. The purple dot is River Hills. Two things moving together does not mean one causes the other.
+
+## River Hills's statistical twins
+
+We compared River Hills with 395 other Wisconsin cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Maple Bluff.
+
+City or town Residents Share of households earning $200,000 or more
+
+River Hills 1,632 53.3%
+
+Maple Bluff 1,329 49.0%
+
+Mequon 25,270 36.6%
+
+Whitefish Bay 14,665 39.4%
+
+Elm Grove 6,459 33.3%
+
+Merton 3,550 39.8%
+
+## What else is unusual about River Hills
+
+Measure River Hills Against U.S. cities and towns
+
+Share of homes with nine or more rooms 56.2% higher than about 99%
+
+Share of commuters who leave before 6 a.m. 1.0% lower than about 99%
+
+Share of workers in management, science and arts 77.1% higher than about 99%
+
+Share of adults with a bachelor's degree 78.9% higher than about 99%
+
+Share of remote workers aged 25 to 44 16.9% lower than about 99%
+
+Share of one-person households 11.5% lower than about 97%
+
+## Highest and lowest in Milwaukee County
+
+City or town Share of households earning $200,000 or more
+
+River Hills 53.3%
+
+Whitefish Bay 39.4%
+
+Bayside 36.8%
+
+Fox Point 32.3%
+
+Shorewood 19.2%
+
+South Milwaukee 6.1%
+
+Cudahy 4.7%
+
+Milwaukee 4.4%
+
+West Allis 4.1%
+
+West Milwaukee 0.0%
+
+19 cities and towns in Milwaukee County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/river-hills-wi](https://www.aptologia.com/us/studies/household-income-distribution/river-hills-wi)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
