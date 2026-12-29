@@ -1,0 +1,118 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 80016 (Aurora, CO)"
+description: "In ZIP Code 80016 (Aurora, CO), 13.8% of homes are in buildings with 10 or more units. That is 0.8 percentage points below the U.S. share (14.6%). It "
+---
+
+# Houses and Apartment Buildings in ZIP Code 80016 (Aurora, CO)
+
+In ZIP Code 80016 (Aurora, CO), 13.8% of homes are in buildings with 10 or more units. That is 0.8 percentage points below the U.S. share (14.6%). It also…
+
+In ZIP Code 80016 (Aurora, CO), 13.8% of homes are in buildings with 10 or more units. That is 0.8 percentage points below the U.S. share (14.6%).
+
+It also stands out on “2–4 units”: 1.1%, against 7.7% nationwide.
+
+ZIP 80016 has the 102nd highest share of 352 Colorado ZIP codes.
+
+## How it compares
+
+ZIP 80016 13.8% Arapahoe County 23.6% Colorado 18.2% United States 14.6%
+
+## The full picture in ZIP 80016
+
+The dark line marks the U.S. share.
+
+Detached house 70.9% Attached house 9.9% 2–4 units 1.1% 5–9 units 4.2% 10–19 units 6.4% 20–49 units 4.7% 50 or more units 2.7% Mobile home under 0.1% Boat, RV or van 0.1% Group Homes Share Colorado U.S.
+
+Detached house 17,547 70.9% 61.4% 61.3%
+
+Attached house 2,462 9.9% 7.7% 6.2%
+
+2–4 units 270 1.1% 4.7% 7.7%
+
+5–9 units 1,037 4.2% 4.4% 4.5%
+
+10–19 units 1,586 6.4% 5.7% 4.3%
+
+20–49 units 1,165 4.7% 5.2% 3.8%
+
+50 or more units 660 2.7% 7.3% 6.6%
+
+Mobile home 10 under 0.1% 3.5% 5.6%
+
+Boat, RV or van 26 0.1% 0.1% 0.1%
+
+## Where ZIP 80016 falls among Colorado ZIP codes
+
+Each bar counts Colorado ZIP codes. The purple bar is where ZIP 80016 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 339 Colorado ZIP codes with 1,000 or more residents, those with a higher share of homes heated with electricity tend to have a higher share of homes in buildings with 10 or more units (correlation 0.74). ZIP 80016's share of homes heated with electricity is 24.5%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 14.3%. It is 13.8%, close to what you would expect.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 65.3%) Share of homes heated with electricity (4.6% to 55.9%) → Each dot is one of the Colorado ZIP codes; 170 of 339 are drawn. The purple dot is ZIP 80016. Two things moving together does not mean one causes the other.
+
+## ZIP 80016's statistical twins
+
+We compared ZIP 80016 with 340 other Colorado ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 80134.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 80016 68,268 13.8%
+
+ZIP 80134 80,302 14.9%
+
+ZIP 80109 28,400 6.1%
+
+ZIP 80602 44,783 0.2%
+
+ZIP 80138 36,895 13.4%
+
+ZIP 80023 27,143 16.0%
+
+## What else is unusual about ZIP 80016
+
+Measure ZIP 80016 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 18.7% lower than about 99%
+
+Share of homes built since 2010 38.3% higher than about 99%
+
+Share of households without internet 0.5% lower than about 99%
+
+Share of homes with nine or more rooms 36.1% higher than about 98%
+
+Share of households earning $200,000 or more 34.3% higher than about 96%
+
+Share of workers who work from home 29.5% higher than about 96%
+
+## Highest and lowest in Arapahoe County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 80112 41.6%
+
+ZIP 80014 38.0%
+
+ZIP 80012 32.6%
+
+ZIP 80113 32.1%
+
+ZIP 80010 29.2%
+
+ZIP 80121 8.2%
+
+ZIP 80015 5.7%
+
+ZIP 80018 2.6%
+
+ZIP 80105 1.0%
+
+ZIP 80137 0.0%
+
+17 ZIP codes in Arapahoe County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/80016](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/80016)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

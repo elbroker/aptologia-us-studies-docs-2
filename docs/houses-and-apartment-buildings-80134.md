@@ -1,0 +1,118 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 80134 (Parker, CO)"
+description: "In ZIP Code 80134 (Parker, CO), 14.9% of homes are in buildings with 10 or more units. That is about the same as the U.S. share (14.6%). It also stand"
+---
+
+# Houses and Apartment Buildings in ZIP Code 80134 (Parker, CO)
+
+In ZIP Code 80134 (Parker, CO), 14.9% of homes are in buildings with 10 or more units. That is about the same as the U.S. share (14.6%). It also stands out
+
+In ZIP Code 80134 (Parker, CO), 14.9% of homes are in buildings with 10 or more units. That is about the same as the U.S. share (14.6%).
+
+It also stands out on “Mobile home”: 0.1%, against 5.6% nationwide.
+
+ZIP 80134 has the 97th highest share of 352 Colorado ZIP codes.
+
+## How it compares
+
+ZIP 80134 14.9% Douglas County 14.1% Colorado 18.2% United States 14.6%
+
+## The full picture in ZIP 80134
+
+The dark line marks the U.S. share.
+
+Detached house 75.0% Attached house 4.6% 2–4 units 1.8% 5–9 units 3.6% 10–19 units 6.0% 20–49 units 5.1% 50 or more units 3.7% Mobile home 0.1% Boat, RV or van 0.0% Group Homes Share Colorado U.S.
+
+Detached house 21,970 75.0% 61.4% 61.3%
+
+Attached house 1,361 4.6% 7.7% 6.2%
+
+2–4 units 521 1.8% 4.7% 7.7%
+
+5–9 units 1,047 3.6% 4.4% 4.5%
+
+10–19 units 1,769 6.0% 5.7% 4.3%
+
+20–49 units 1,494 5.1% 5.2% 3.8%
+
+50 or more units 1,088 3.7% 7.3% 6.6%
+
+Mobile home 43 0.1% 3.5% 5.6%
+
+Boat, RV or van 0 0.0% 0.1% 0.1%
+
+## Where ZIP 80134 falls among Colorado ZIP codes
+
+Each bar counts Colorado ZIP codes. The purple bar is where ZIP 80134 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 339 Colorado ZIP codes with 1,000 or more residents, those with a higher share of homes heated with electricity tend to have a higher share of homes in buildings with 10 or more units (correlation 0.74). ZIP 80134's share of homes heated with electricity is 21.4%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 10.8%. It is 14.9%, close to what you would expect.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 65.3%) Share of homes heated with electricity (4.6% to 55.9%) → Each dot is one of the Colorado ZIP codes; 170 of 339 are drawn. The purple dot is ZIP 80134. Two things moving together does not mean one causes the other.
+
+## ZIP 80134's statistical twins
+
+We compared ZIP 80134 with 340 other Colorado ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 80016.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 80134 80,302 14.9%
+
+ZIP 80016 68,268 13.8%
+
+ZIP 80528 24,960 16.9%
+
+ZIP 80104 38,479 12.1%
+
+ZIP 80138 36,895 13.4%
+
+ZIP 80109 28,400 6.1%
+
+## What else is unusual about ZIP 80134
+
+Measure ZIP 80134 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 18.2% lower than about 99%
+
+Share of homes with nine or more rooms 34.3% higher than about 98%
+
+Share of households without internet 0.7% lower than about 98%
+
+Share of homes built since 2010 32.6% higher than about 97%
+
+Median household income $146,778 higher than about 96%
+
+Share of workers who work from home 27.7% higher than about 95%
+
+## Highest and lowest in Douglas County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 80124 39.5%
+
+ZIP 80129 25.3%
+
+ZIP 80134 14.9%
+
+ZIP 80138 13.4%
+
+ZIP 80104 12.1%
+
+ZIP 80130 1.3%
+
+ZIP 80125 0.3%
+
+ZIP 80116 0.0%
+
+ZIP 80118 0.0%
+
+ZIP 80135 0.0%
+
+13 ZIP codes in Douglas County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/80134](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/80134)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

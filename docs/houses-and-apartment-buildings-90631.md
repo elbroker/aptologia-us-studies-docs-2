@@ -1,0 +1,112 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 90631 (La Habra, CA)"
+description: "In ZIP Code 90631 (La Habra, CA), 20.2% of homes are in buildings with 10 or more units. That is 5.6 percentage points above the U.S. share (14.6%). I"
+---
+
+# Houses and Apartment Buildings in ZIP Code 90631 (La Habra, CA)
+
+In ZIP Code 90631 (La Habra, CA), 20.2% of homes are in buildings with 10 or more units. That is 5.6 percentage points above the U.S. share (14.6%). It is…
+
+In ZIP Code 90631 (La Habra, CA), 20.2% of homes are in buildings with 10 or more units. That is 5.6 percentage points above the U.S. share (14.6%).
+
+It is higher than in about 90% of U.S. ZIP codes.
+
+It also stands out on “Detached house”: 56.5%, against 61.3% nationwide.
+
+ZIP 90631 has the 318th highest share of 1,405 California ZIP codes.
+
+## How it compares
+
+ZIP 90631 20.2% Orange County 20.2% California 18.4% United States 14.6%
+
+## The full picture in ZIP 90631
+
+The dark line marks the U.S. share.
+
+Detached house 56.5% Attached house 8.7% 2–4 units 7.1% 5–9 units 4.6% 10–19 units 6.7% 20–49 units 5.9% 50 or more units 7.7% Mobile home 2.9% Boat, RV or van 0.0% Group Homes Share California U.S.
+
+Detached house 13,283 56.5% 57.0% 61.3%
+
+Attached house 2,046 8.7% 7.4% 6.2%
+
+2–4 units 1,676 7.1% 7.8% 7.7%
+
+5–9 units 1,072 4.6% 5.7% 4.5%
+
+10–19 units 1,567 6.7% 4.9% 4.3%
+
+20–49 units 1,376 5.9% 5.1% 3.8%
+
+50 or more units 1,814 7.7% 8.5% 6.6%
+
+Mobile home 686 2.9% 3.5% 5.6%
+
+Boat, RV or van 0 0.0% 0.1% 0.1%
+
+## Where ZIP 90631 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 90631 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,396 California ZIP codes with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of homes in buildings with 10 or more units (correlation 0.63). ZIP 90631's share of households without a car is 6.1%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 13.5%. It is 20.2%.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 85.7%) Share of households without a car (0.0% to 39.3%) → Each dot is one of the California ZIP codes; 233 of 1,396 are drawn. The purple dot is ZIP 90631. Two things moving together does not mean one causes the other.
+
+## ZIP 90631's statistical twins
+
+We compared ZIP 90631 with 1,418 other California ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 90601.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 90631 68,309 20.2%
+
+ZIP 90601 30,078 14.6%
+
+ZIP 92833 51,842 16.3%
+
+ZIP 91010 27,589 17.3%
+
+ZIP 94541 67,139 19.4%
+
+ZIP 94545 32,843 15.2%
+
+## What else is unusual about ZIP 90631
+
+Measure ZIP 90631 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 35.6% higher than about 96%
+
+Median home value $818,500 higher than about 95%
+
+## Highest and lowest in Orange County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 92612 54.0%
+
+ZIP 92701 47.1%
+
+ZIP 92868 44.9%
+
+ZIP 92617 44.6%
+
+ZIP 92614 40.9%
+
+ZIP 92661 4.1%
+
+ZIP 92624 3.7%
+
+ZIP 92679 2.5%
+
+ZIP 92861 0.5%
+
+ZIP 92662 0.0%
+
+84 ZIP codes in Orange County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/90631](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/90631)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

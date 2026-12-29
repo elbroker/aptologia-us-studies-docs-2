@@ -1,0 +1,120 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 89101 (Las Vegas, NV)"
+description: "In ZIP Code 89101 (Las Vegas, NV), 41.6% of homes are in buildings with 10 or more units. That is 2.8 times the U.S. share (14.6%). ZIP 89101 has the "
+---
+
+# Houses and Apartment Buildings in ZIP Code 89101 (Las Vegas, NV)
+
+In ZIP Code 89101 (Las Vegas, NV), 41.6% of homes are in buildings with 10 or more units. That is 2.8 times the U.S. share (14.6%). ZIP 89101 has the 6th…
+
+In ZIP Code 89101 (Las Vegas, NV), 41.6% of homes are in buildings with 10 or more units. That is 2.8 times the U.S. share (14.6%).
+
+ZIP 89101 has the 6th highest share of 127 Nevada ZIP codes.
+
+It also stands out on “50 or more units”: 23.8%, against 6.6% nationwide.
+
+It is higher than in about 97% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 89101 41.6% Clark County 16.6% Nevada 15.2% United States 14.6%
+
+## The full picture in ZIP 89101
+
+The dark line marks the U.S. share.
+
+Detached house 23.8% Attached house 3.2% 2–4 units 19.0% 5–9 units 10.7% 10–19 units 8.4% 20–49 units 9.4% 50 or more units 23.8% Mobile home 1.5% Boat, RV or van 0.3% Group Homes Share Nevada U.S.
+
+Detached house 4,301 23.8% 60.4% 61.3%
+
+Attached house 570 3.2% 5.2% 6.2%
+
+2–4 units 3,424 19.0% 7.2% 7.7%
+
+5–9 units 1,928 10.7% 6.6% 4.5%
+
+10–19 units 1,523 8.4% 4.7% 4.3%
+
+20–49 units 1,693 9.4% 3.0% 3.8%
+
+50 or more units 4,295 23.8% 7.5% 6.6%
+
+Mobile home 264 1.5% 5.2% 5.6%
+
+Boat, RV or van 52 0.3% 0.2% 0.1%
+
+## Where ZIP 89101 falls among Nevada ZIP codes
+
+Each bar counts Nevada ZIP codes. The purple bar is where ZIP 89101 falls. The ends group the lowest and highest 1%.
+
+## ZIP 89101 breaks a Nevada pattern
+
+Across 123 Nevada ZIP codes with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of homes in buildings with 10 or more units (correlation 0.82). ZIP 89101's share of households without a car is 30.1%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 55.4%. It is 41.6%, much lower than expected.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 85.8%) Share of households without a car (0.0% to 31.6%) → Each dot is one of the Nevada ZIP codes. The purple dot is ZIP 89101. Two things moving together does not mean one causes the other.
+
+## ZIP 89101's statistical twins
+
+We compared ZIP 89101 with 123 other Nevada ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 89169.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 89101 42,739 41.6%
+
+ZIP 89169 22,171 61.8%
+
+ZIP 89119 50,196 46.3%
+
+ZIP 89102 36,825 37.9%
+
+ZIP 89104 39,937 23.7%
+
+ZIP 89106 27,565 25.1%
+
+## What else is unusual about ZIP 89101
+
+Measure ZIP 89101 Against U.S. ZIP codes
+
+Share of workers in education and health care 8.9% lower than about 99%
+
+Share of homes with nine or more rooms 1.0% lower than about 99%
+
+Share of households without a car 30.1% higher than about 99%
+
+Share of households with only a smartphone 27.8% higher than about 98%
+
+Share of residents without health insurance 25.8% higher than about 98%
+
+Median household income $39,459 lower than about 97%
+
+## Highest and lowest in Clark County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 89158 98.4%
+
+ZIP 89109 85.8%
+
+ZIP 89169 61.8%
+
+ZIP 89119 46.3%
+
+ZIP 89101 41.6%
+
+ZIP 89021 0.0%
+
+ZIP 89034 0.0%
+
+ZIP 89124 0.0%
+
+ZIP 89143 0.0%
+
+ZIP 89179 0.0%
+
+66 ZIP codes in Clark County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/89101](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/89101)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

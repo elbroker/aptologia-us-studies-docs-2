@@ -1,0 +1,118 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 80104 (Castle Rock, CO)"
+description: "In ZIP Code 80104 (Castle Rock, CO), 12.1% of homes are in buildings with 10 or more units. That is 2.5 percentage points below the U.S. share (14.6%)"
+---
+
+# Houses and Apartment Buildings in ZIP Code 80104 (Castle Rock, CO)
+
+In ZIP Code 80104 (Castle Rock, CO), 12.1% of homes are in buildings with 10 or more units. That is 2.5 percentage points below the U.S. share (14.6%). It…
+
+In ZIP Code 80104 (Castle Rock, CO), 12.1% of homes are in buildings with 10 or more units. That is 2.5 percentage points below the U.S. share (14.6%).
+
+It also stands out on “Mobile home”: 0.2%, against 5.6% nationwide.
+
+ZIP 80104 has the 119th highest share of 352 Colorado ZIP codes.
+
+## How it compares
+
+ZIP 80104 12.1% Douglas County 14.1% Colorado 18.2% United States 14.6%
+
+## The full picture in ZIP 80104
+
+The dark line marks the U.S. share.
+
+Detached house 73.9% Attached house 7.6% 2–4 units 1.7% 5–9 units 4.2% 10–19 units 4.8% 20–49 units 3.5% 50 or more units 3.7% Mobile home 0.2% Boat, RV or van 0.2% Group Homes Share Colorado U.S.
+
+Detached house 11,000 73.9% 61.4% 61.3%
+
+Attached house 1,138 7.6% 7.7% 6.2%
+
+2–4 units 256 1.7% 4.7% 7.7%
+
+5–9 units 624 4.2% 4.4% 4.5%
+
+10–19 units 720 4.8% 5.7% 4.3%
+
+20–49 units 527 3.5% 5.2% 3.8%
+
+50 or more units 557 3.7% 7.3% 6.6%
+
+Mobile home 34 0.2% 3.5% 5.6%
+
+Boat, RV or van 35 0.2% 0.1% 0.1%
+
+## Where ZIP 80104 falls among Colorado ZIP codes
+
+Each bar counts Colorado ZIP codes. The purple bar is where ZIP 80104 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 339 Colorado ZIP codes with 1,000 or more residents, those with a higher share of homes heated with electricity tend to have a higher share of homes in buildings with 10 or more units (correlation 0.74). ZIP 80104's share of homes heated with electricity is 20.7%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 10.1%. It is 12.1%, close to what you would expect.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 65.3%) Share of homes heated with electricity (4.6% to 55.9%) → Each dot is one of the Colorado ZIP codes; 170 of 339 are drawn. The purple dot is ZIP 80104. Two things moving together does not mean one causes the other.
+
+## ZIP 80104's statistical twins
+
+We compared ZIP 80104 with 340 other Colorado ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 80550.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 80104 38,479 12.1%
+
+ZIP 80550 46,456 6.5%
+
+ZIP 80138 36,895 13.4%
+
+ZIP 80134 80,302 14.9%
+
+ZIP 80528 24,960 16.9%
+
+ZIP 80109 28,400 6.1%
+
+## What else is unusual about ZIP 80104
+
+Measure ZIP 80104 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 18.3% lower than about 99%
+
+Share of homes built since 2010 31.2% higher than about 97%
+
+Share of renters spending 30% or more on rent 66.7% higher than about 96%
+
+Share of households that moved in since 2020 36.5% higher than about 95%
+
+Share of homes with nine or more rooms 29.4% higher than about 95%
+
+Share of workers who work from home 27.1% higher than about 94%
+
+## Highest and lowest in Douglas County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 80124 39.5%
+
+ZIP 80129 25.3%
+
+ZIP 80134 14.9%
+
+ZIP 80138 13.4%
+
+ZIP 80104 12.1%
+
+ZIP 80130 1.3%
+
+ZIP 80125 0.3%
+
+ZIP 80116 0.0%
+
+ZIP 80118 0.0%
+
+ZIP 80135 0.0%
+
+13 ZIP codes in Douglas County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/80104](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/80104)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
