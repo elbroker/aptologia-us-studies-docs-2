@@ -84021,3 +84021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Houses and Apartment Buildings in ZIP Code 27050 (Tobaccoville, NC)](houses-and-apartment-buildings-27050.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27050>
 - [Houses and Apartment Buildings in ZIP Code 27105 (Winston-Salem, NC)](houses-and-apartment-buildings-27105.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27105>
 - [Houses and Apartment Buildings in ZIP Code 27205 (Asheboro, NC)](houses-and-apartment-buildings-27205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27205>
+- [Houses and Apartment Buildings in ZIP Code 27207 (Bear Creek, NC)](houses-and-apartment-buildings-27207.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27207>
+- [Houses and Apartment Buildings in ZIP Code 27208 (Bennett, NC)](houses-and-apartment-buildings-27208.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27208>
+- [Houses and Apartment Buildings in ZIP Code 27215 (Burlington, NC)](houses-and-apartment-buildings-27215.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27215>
+- [Houses and Apartment Buildings in ZIP Code 27217 (Burlington, NC)](houses-and-apartment-buildings-27217.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27217>
+- [Houses and Apartment Buildings in ZIP Code 27243 (Efland, NC)](houses-and-apartment-buildings-27243.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27243>
+- [Houses and Apartment Buildings in ZIP Code 27244 (Elon, NC)](houses-and-apartment-buildings-27244.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27244>
+- [Houses and Apartment Buildings in ZIP Code 27248 (Franklinville, NC)](houses-and-apartment-buildings-27248.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27248>
+- [Houses and Apartment Buildings in ZIP Code 27265 (High Point, NC)](houses-and-apartment-buildings-27265.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27265>
+- [Houses and Apartment Buildings in ZIP Code 27282 (Jamestown, NC)](houses-and-apartment-buildings-27282.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27282>
+- [Houses and Apartment Buildings in ZIP Code 27283 (Julian, NC)](houses-and-apartment-buildings-27283.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27283>
+- [Houses and Apartment Buildings in ZIP Code 27284 (Kernersville, NC)](houses-and-apartment-buildings-27284.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27284>
+- [Houses and Apartment Buildings in ZIP Code 27288 (Eden, NC)](houses-and-apartment-buildings-27288.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27288>
+- [Houses and Apartment Buildings in ZIP Code 27292 (Lexington, NC)](houses-and-apartment-buildings-27292.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27292>
+- [Houses and Apartment Buildings in ZIP Code 27295 (Lexington, NC)](houses-and-apartment-buildings-27295.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27295>
+- [Houses and Apartment Buildings in ZIP Code 27312 (Pittsboro, NC)](houses-and-apartment-buildings-27312.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27312>
+- [Houses and Apartment Buildings in ZIP Code 27313 (Pleasant Garden, NC)](houses-and-apartment-buildings-27313.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27313>
+- [Houses and Apartment Buildings in ZIP Code 27315 (Providence, NC)](houses-and-apartment-buildings-27315.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27315>
+- [Houses and Apartment Buildings in ZIP Code 27349 (Snow Camp, NC)](houses-and-apartment-buildings-27349.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27349>
+- [Houses and Apartment Buildings in ZIP Code 27350 (Sophia, NC)](houses-and-apartment-buildings-27350.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27350>
+- [Houses and Apartment Buildings in ZIP Code 27355 (Staley, NC)](houses-and-apartment-buildings-27355.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27355>
+- [Houses and Apartment Buildings in ZIP Code 27360 (Thomasville, NC)](houses-and-apartment-buildings-27360.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27360>
+- [Houses and Apartment Buildings in ZIP Code 27403 (Greensboro, NC)](houses-and-apartment-buildings-27403.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27403>
+- [Houses and Apartment Buildings in ZIP Code 27405 (Greensboro, NC)](houses-and-apartment-buildings-27405.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27405>
+- [Houses and Apartment Buildings in ZIP Code 27408 (Greensboro, NC)](houses-and-apartment-buildings-27408.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27408>
+- [Houses and Apartment Buildings in ZIP Code 27409 (Greensboro, NC)](houses-and-apartment-buildings-27409.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27409>
+- [Houses and Apartment Buildings in ZIP Code 27410 (Greensboro, NC)](houses-and-apartment-buildings-27410.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27410>
+- [Houses and Apartment Buildings in ZIP Code 27502 (Apex, NC)](houses-and-apartment-buildings-27502.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27502>
+- [Houses and Apartment Buildings in ZIP Code 27511 (Cary, NC)](houses-and-apartment-buildings-27511.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27511>
+- [Houses and Apartment Buildings in ZIP Code 27513 (Cary, NC)](houses-and-apartment-buildings-27513.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27513>
+- [Houses and Apartment Buildings in ZIP Code 27514 (Chapel Hill, NC)](houses-and-apartment-buildings-27514.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27514>
+- [Houses and Apartment Buildings in ZIP Code 27516 (Chapel Hill, NC)](houses-and-apartment-buildings-27516.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27516>
+- [Houses and Apartment Buildings in ZIP Code 27517 (Chapel Hill, NC)](houses-and-apartment-buildings-27517.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27517>
+- [Houses and Apartment Buildings in ZIP Code 27519 (Cary, NC)](houses-and-apartment-buildings-27519.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27519>
+- [Houses and Apartment Buildings in ZIP Code 27520 (Clayton, NC)](houses-and-apartment-buildings-27520.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27520>
+- [Houses and Apartment Buildings in ZIP Code 27536 (Henderson, NC)](houses-and-apartment-buildings-27536.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27536>
+- [Houses and Apartment Buildings in ZIP Code 27537 (Henderson, NC)](houses-and-apartment-buildings-27537.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27537>
+- [Houses and Apartment Buildings in ZIP Code 27539 (Apex, NC)](houses-and-apartment-buildings-27539.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27539>
+- [Houses and Apartment Buildings in ZIP Code 27540 (Holly Springs, NC)](houses-and-apartment-buildings-27540.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27540>
+- [Houses and Apartment Buildings in ZIP Code 27559 (Moncure, NC)](houses-and-apartment-buildings-27559.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27559>
+- [Houses and Apartment Buildings in ZIP Code 27560 (Morrisville, NC)](houses-and-apartment-buildings-27560.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27560>
+- [Houses and Apartment Buildings in ZIP Code 27562 (New Hill, NC)](houses-and-apartment-buildings-27562.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27562>
+- [Houses and Apartment Buildings in ZIP Code 27563 (Norlina, NC)](houses-and-apartment-buildings-27563.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27563>
+- [Houses and Apartment Buildings in ZIP Code 27581 (Stem, NC)](houses-and-apartment-buildings-27581.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27581>
+- [Houses and Apartment Buildings in ZIP Code 27583 (Timberlake, NC)](houses-and-apartment-buildings-27583.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27583>
+- [Houses and Apartment Buildings in ZIP Code 27589 (Warrenton, NC)](houses-and-apartment-buildings-27589.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27589>
+- [Houses and Apartment Buildings in ZIP Code 27604 (Raleigh, NC)](houses-and-apartment-buildings-27604.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27604>
+- [Houses and Apartment Buildings in ZIP Code 27606 (Raleigh, NC)](houses-and-apartment-buildings-27606.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27606>
+- [Houses and Apartment Buildings in ZIP Code 27610 (Raleigh, NC)](houses-and-apartment-buildings-27610.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27610>
+- [Houses and Apartment Buildings in ZIP Code 27612 (Raleigh, NC)](houses-and-apartment-buildings-27612.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27612>
+- [Houses and Apartment Buildings in ZIP Code 27613 (Raleigh, NC)](houses-and-apartment-buildings-27613.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27613>
+- [Houses and Apartment Buildings in ZIP Code 27614 (Raleigh, NC)](houses-and-apartment-buildings-27614.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27614>
+- [Houses and Apartment Buildings in ZIP Code 27615 (Raleigh, NC)](houses-and-apartment-buildings-27615.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27615>
+- [Houses and Apartment Buildings in ZIP Code 27616 (Raleigh, NC)](houses-and-apartment-buildings-27616.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27616>
+- [Houses and Apartment Buildings in ZIP Code 27617 (Raleigh, NC)](houses-and-apartment-buildings-27617.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27617>
+- [Houses and Apartment Buildings in ZIP Code 27701 (Durham, NC)](houses-and-apartment-buildings-27701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27701>
+- [Houses and Apartment Buildings in ZIP Code 27704 (Durham, NC)](houses-and-apartment-buildings-27704.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27704>
+- [Houses and Apartment Buildings in ZIP Code 27705 (Durham, NC)](houses-and-apartment-buildings-27705.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27705>
+- [Houses and Apartment Buildings in ZIP Code 27810 (Belhaven, NC)](houses-and-apartment-buildings-27810.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27810>
+- [Houses and Apartment Buildings in ZIP Code 27812 (Bethel, NC)](houses-and-apartment-buildings-27812.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27812>
+- [Houses and Apartment Buildings in ZIP Code 27814 (Blounts Creek, NC)](houses-and-apartment-buildings-27814.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27814>
+- [Houses and Apartment Buildings in ZIP Code 27831 (Garysburg, NC)](houses-and-apartment-buildings-27831.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27831>
+- [Houses and Apartment Buildings in ZIP Code 27832 (Gaston, NC)](houses-and-apartment-buildings-27832.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27832>
+- [Houses and Apartment Buildings in ZIP Code 27837 (Grimesland, NC)](houses-and-apartment-buildings-27837.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27837>
+- [Houses and Apartment Buildings in ZIP Code 27855 (Murfreesboro, NC)](houses-and-apartment-buildings-27855.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27855>
+- [Houses and Apartment Buildings in ZIP Code 27856 (Nashville, NC)](houses-and-apartment-buildings-27856.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27856>
+- [Houses and Apartment Buildings in ZIP Code 27857 (Oak City, NC)](houses-and-apartment-buildings-27857.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27857>
+- [Houses and Apartment Buildings in ZIP Code 27858 (Greenville, NC)](houses-and-apartment-buildings-27858.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27858>
+- [Houses and Apartment Buildings in ZIP Code 27878 (Sharpsburg, NC)](houses-and-apartment-buildings-27878.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27878>
+- [Houses and Apartment Buildings in ZIP Code 27880 (Sims, NC)](houses-and-apartment-buildings-27880.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27880>
+- [Houses and Apartment Buildings in ZIP Code 27882 (Spring Hope, NC)](houses-and-apartment-buildings-27882.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27882>
+- [Houses and Apartment Buildings in ZIP Code 27896 (Wilson, NC)](houses-and-apartment-buildings-27896.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27896>
+- [Houses and Apartment Buildings in ZIP Code 27897 (Woodland, NC)](houses-and-apartment-buildings-27897.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27897>
+- [Houses and Apartment Buildings in ZIP Code 27909 (Elizabeth City, NC)](houses-and-apartment-buildings-27909.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27909>
+- [Houses and Apartment Buildings in ZIP Code 27910 (Ahoskie, NC)](houses-and-apartment-buildings-27910.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27910>
+- [Houses and Apartment Buildings in ZIP Code 27928 (Creswell, NC)](houses-and-apartment-buildings-27928.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27928>
+- [Houses and Apartment Buildings in ZIP Code 27929 (Currituck, NC)](houses-and-apartment-buildings-27929.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27929>
+- [Houses and Apartment Buildings in ZIP Code 27932 (Edenton, NC)](houses-and-apartment-buildings-27932.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27932>
+- [Houses and Apartment Buildings in ZIP Code 27949 (Kitty Hawk, NC)](houses-and-apartment-buildings-27949.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27949>
+- [Houses and Apartment Buildings in ZIP Code 27950 (Knotts Island, NC)](houses-and-apartment-buildings-27950.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27950>
+- [Houses and Apartment Buildings in ZIP Code 27953 (Manns Harbor, NC)](houses-and-apartment-buildings-27953.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27953>
+- [Houses and Apartment Buildings in ZIP Code 27972 (Salvo, NC)](houses-and-apartment-buildings-27972.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27972>
+- [Houses and Apartment Buildings in ZIP Code 27976 (South Mills, NC)](houses-and-apartment-buildings-27976.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27976>
+- [Houses and Apartment Buildings in ZIP Code 27979 (Sunbury, NC)](houses-and-apartment-buildings-27979.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27979>
+- [Houses and Apartment Buildings in ZIP Code 28018 (Bostic, NC)](houses-and-apartment-buildings-28018.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28018>
+- [Houses and Apartment Buildings in ZIP Code 28020 (Casar, NC)](houses-and-apartment-buildings-28020.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28020>
+- [Houses and Apartment Buildings in ZIP Code 28021 (Cherryville, NC)](houses-and-apartment-buildings-28021.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28021>
+- [Houses and Apartment Buildings in ZIP Code 28025 (Concord, NC)](houses-and-apartment-buildings-28025.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28025>
+- [Houses and Apartment Buildings in ZIP Code 28027 (Concord, NC)](houses-and-apartment-buildings-28027.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28027>
+- [Houses and Apartment Buildings in ZIP Code 28052 (Gastonia, NC)](houses-and-apartment-buildings-28052.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28052>
+- [Houses and Apartment Buildings in ZIP Code 28054 (Gastonia, NC)](houses-and-apartment-buildings-28054.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28054>
+- [Houses and Apartment Buildings in ZIP Code 28056 (Gastonia, NC)](houses-and-apartment-buildings-28056.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28056>
+- [Houses and Apartment Buildings in ZIP Code 28071 (Gold Hill, NC)](houses-and-apartment-buildings-28071.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28071>
+- [Houses and Apartment Buildings in ZIP Code 28078 (Huntersville, NC)](houses-and-apartment-buildings-28078.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28078>
+- [Houses and Apartment Buildings in ZIP Code 28092 (Lincolnton, NC)](houses-and-apartment-buildings-28092.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28092>
+- [Houses and Apartment Buildings in ZIP Code 28097 (Locust, NC)](houses-and-apartment-buildings-28097.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28097>
+- [Houses and Apartment Buildings in ZIP Code 28098 (Lowell, NC)](houses-and-apartment-buildings-28098.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28098>
+- [Houses and Apartment Buildings in ZIP Code 28103 (Marshville, NC)](houses-and-apartment-buildings-28103.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28103>
+- [Houses and Apartment Buildings in ZIP Code 28105 (Matthews, NC)](houses-and-apartment-buildings-28105.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28105>
+- [Houses and Apartment Buildings in ZIP Code 28117 (Mooresville, NC)](houses-and-apartment-buildings-28117.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28117>
+- [Houses and Apartment Buildings in ZIP Code 28128 (Norwood, NC)](houses-and-apartment-buildings-28128.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28128>
+- [Houses and Apartment Buildings in ZIP Code 28129 (Oakboro, NC)](houses-and-apartment-buildings-28129.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28129>
+- [Houses and Apartment Buildings in ZIP Code 28133 (Peachland, NC)](houses-and-apartment-buildings-28133.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28133>
+- [Houses and Apartment Buildings in ZIP Code 28152 (Shelby, NC)](houses-and-apartment-buildings-28152.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28152>
+- [Houses and Apartment Buildings in ZIP Code 28159 (Spencer, NC)](houses-and-apartment-buildings-28159.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28159>
+- [Houses and Apartment Buildings in ZIP Code 28160 (Spindale, NC)](houses-and-apartment-buildings-28160.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28160>
+- [Houses and Apartment Buildings in ZIP Code 28173 (Waxhaw, NC)](houses-and-apartment-buildings-28173.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28173>
+- [Houses and Apartment Buildings in ZIP Code 28204 (Charlotte, NC)](houses-and-apartment-buildings-28204.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28204>
+- [Houses and Apartment Buildings in ZIP Code 28205 (Charlotte, NC)](houses-and-apartment-buildings-28205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28205>
+- [Houses and Apartment Buildings in ZIP Code 28206 (Charlotte, NC)](houses-and-apartment-buildings-28206.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28206>
+- [Houses and Apartment Buildings in ZIP Code 28207 (Charlotte, NC)](houses-and-apartment-buildings-28207.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28207>
+- [Houses and Apartment Buildings in ZIP Code 28208 (Charlotte, NC)](houses-and-apartment-buildings-28208.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28208>
+- [Houses and Apartment Buildings in ZIP Code 28210 (Charlotte, NC)](houses-and-apartment-buildings-28210.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28210>
+- [Houses and Apartment Buildings in ZIP Code 28212 (Charlotte, NC)](houses-and-apartment-buildings-28212.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28212>
+- [Houses and Apartment Buildings in ZIP Code 28215 (Charlotte, NC)](houses-and-apartment-buildings-28215.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28215>
+- [Houses and Apartment Buildings in ZIP Code 28216 (Charlotte, NC)](houses-and-apartment-buildings-28216.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28216>
+- [Houses and Apartment Buildings in ZIP Code 28262 (Charlotte, NC)](houses-and-apartment-buildings-28262.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28262>
+- [Houses and Apartment Buildings in ZIP Code 28269 (Charlotte, NC)](houses-and-apartment-buildings-28269.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28269>
+- [Houses and Apartment Buildings in ZIP Code 28273 (Charlotte, NC)](houses-and-apartment-buildings-28273.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28273>
+- [Houses and Apartment Buildings in ZIP Code 28277 (Charlotte, NC)](houses-and-apartment-buildings-28277.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28277>
+- [Houses and Apartment Buildings in ZIP Code 28306 (Fayetteville, NC)](houses-and-apartment-buildings-28306.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28306>
+- [Houses and Apartment Buildings in ZIP Code 28307 (Fort Bragg, NC)](houses-and-apartment-buildings-28307.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28307>
+- [Houses and Apartment Buildings in ZIP Code 28311 (Fayetteville, NC)](houses-and-apartment-buildings-28311.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28311>
+- [Houses and Apartment Buildings in ZIP Code 28312 (Fayetteville, NC)](houses-and-apartment-buildings-28312.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28312>
+- [Houses and Apartment Buildings in ZIP Code 28314 (Fayetteville, NC)](houses-and-apartment-buildings-28314.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28314>
+- [Houses and Apartment Buildings in ZIP Code 28337 (Elizabethtown, NC)](houses-and-apartment-buildings-28337.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28337>
+- [Houses and Apartment Buildings in ZIP Code 28338 (Ellerbe, NC)](houses-and-apartment-buildings-28338.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28338>
+- [Houses and Apartment Buildings in ZIP Code 28339 (Erwin, NC)](houses-and-apartment-buildings-28339.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28339>
+- [Houses and Apartment Buildings in ZIP Code 28352 (Laurinburg, NC)](houses-and-apartment-buildings-28352.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28352>
+- [Houses and Apartment Buildings in ZIP Code 28356 (Linden, NC)](houses-and-apartment-buildings-28356.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28356>
+- [Houses and Apartment Buildings in ZIP Code 28357 (Lumber Bridge, NC)](houses-and-apartment-buildings-28357.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28357>
+- [Houses and Apartment Buildings in ZIP Code 28374 (Pinehurst, NC)](houses-and-apartment-buildings-28374.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28374>
+- [Houses and Apartment Buildings in ZIP Code 28376 (Raeford, NC)](houses-and-apartment-buildings-28376.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28376>
+- [Houses and Apartment Buildings in ZIP Code 28377 (Red Springs, NC)](houses-and-apartment-buildings-28377.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28377>
+- [Houses and Apartment Buildings in ZIP Code 28379 (Rockingham, NC)](houses-and-apartment-buildings-28379.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28379>
+- [Houses and Apartment Buildings in ZIP Code 28393 (Turkey, NC)](houses-and-apartment-buildings-28393.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28393>
+- [Houses and Apartment Buildings in ZIP Code 28394 (Vass, NC)](houses-and-apartment-buildings-28394.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28394>
+- [Houses and Apartment Buildings in ZIP Code 28395 (Wade, NC)](houses-and-apartment-buildings-28395.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28395>
+- [Houses and Apartment Buildings in ZIP Code 28412 (Wilmington, NC)](houses-and-apartment-buildings-28412.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28412>
+- [Houses and Apartment Buildings in ZIP Code 28422 (Bolivia, NC)](houses-and-apartment-buildings-28422.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28422>
+- [Houses and Apartment Buildings in ZIP Code 28423 (Bolton, NC)](houses-and-apartment-buildings-28423.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28423>
+- [Houses and Apartment Buildings in ZIP Code 28425 (Burgaw, NC)](houses-and-apartment-buildings-28425.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28425>
+- [Houses and Apartment Buildings in ZIP Code 28439 (Fair Bluff, NC)](houses-and-apartment-buildings-28439.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28439>
+- [Houses and Apartment Buildings in ZIP Code 28441 (Garland, NC)](houses-and-apartment-buildings-28441.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28441>
+- [Houses and Apartment Buildings in ZIP Code 28442 (Hallsboro, NC)](houses-and-apartment-buildings-28442.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28442>
+- [Houses and Apartment Buildings in ZIP Code 28451 (Leland, NC)](houses-and-apartment-buildings-28451.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28451>
+- [Houses and Apartment Buildings in ZIP Code 28456 (Riegelwood, NC)](houses-and-apartment-buildings-28456.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28456>
+- [Houses and Apartment Buildings in ZIP Code 28457 (Rocky Point, NC)](houses-and-apartment-buildings-28457.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28457>
+- [Houses and Apartment Buildings in ZIP Code 28458 (Rose Hill, NC)](houses-and-apartment-buildings-28458.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28458>
+- [Houses and Apartment Buildings in ZIP Code 28469 (Ocean Isle Beach, NC)](houses-and-apartment-buildings-28469.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28469>
+- [Houses and Apartment Buildings in ZIP Code 28470 (Shallotte, NC)](houses-and-apartment-buildings-28470.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28470>
+- [Houses and Apartment Buildings in ZIP Code 28472 (Whiteville, NC)](houses-and-apartment-buildings-28472.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28472>
+- [Houses and Apartment Buildings in ZIP Code 28515 (Bayboro, NC)](houses-and-apartment-buildings-28515.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28515>
+- [Houses and Apartment Buildings in ZIP Code 28516 (Beaufort, NC)](houses-and-apartment-buildings-28516.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28516>
+- [Houses and Apartment Buildings in ZIP Code 28518 (Beulaville, NC)](houses-and-apartment-buildings-28518.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28518>
+- [Houses and Apartment Buildings in ZIP Code 28538 (Hookerton, NC)](houses-and-apartment-buildings-28538.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28538>
+- [Houses and Apartment Buildings in ZIP Code 28539 (Hubert, NC)](houses-and-apartment-buildings-28539.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28539>
+- [Houses and Apartment Buildings in ZIP Code 28543 (Tarawa Terrace, NC)](houses-and-apartment-buildings-28543.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28543>
+- [Houses and Apartment Buildings in ZIP Code 28571 (Oriental, NC)](houses-and-apartment-buildings-28571.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28571>
+- [Houses and Apartment Buildings in ZIP Code 28572 (Pink Hill, NC)](houses-and-apartment-buildings-28572.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28572>
+- [Houses and Apartment Buildings in ZIP Code 28573 (Pollocksville, NC)](houses-and-apartment-buildings-28573.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28573>
+- [Houses and Apartment Buildings in ZIP Code 28602 (Hickory, NC)](houses-and-apartment-buildings-28602.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28602>
+- [Houses and Apartment Buildings in ZIP Code 28604 (Banner Elk, NC)](houses-and-apartment-buildings-28604.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28604>
+- [Houses and Apartment Buildings in ZIP Code 28605 (Blowing Rock, NC)](houses-and-apartment-buildings-28605.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28605>
+- [Houses and Apartment Buildings in ZIP Code 28621 (Elkin, NC)](houses-and-apartment-buildings-28621.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28621>
+- [Houses and Apartment Buildings in ZIP Code 28622 (Elk Park, NC)](houses-and-apartment-buildings-28622.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28622>
+- [Houses and Apartment Buildings in ZIP Code 28623 (Ennice, NC)](houses-and-apartment-buildings-28623.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28623>
+- [Houses and Apartment Buildings in ZIP Code 28625 (Statesville, NC)](houses-and-apartment-buildings-28625.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28625>
+- [Houses and Apartment Buildings in ZIP Code 28640 (Jefferson, NC)](houses-and-apartment-buildings-28640.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28640>
+- [Houses and Apartment Buildings in ZIP Code 28642 (Jonesville, NC)](houses-and-apartment-buildings-28642.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28642>
+- [Houses and Apartment Buildings in ZIP Code 28643 (Lansing, NC)](houses-and-apartment-buildings-28643.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28643>
+- [Houses and Apartment Buildings in ZIP Code 28645 (Lenoir, NC)](houses-and-apartment-buildings-28645.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28645>
+- [Houses and Apartment Buildings in ZIP Code 28655 (Morganton, NC)](houses-and-apartment-buildings-28655.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28655>
+- [Houses and Apartment Buildings in ZIP Code 28660 (Olin, NC)](houses-and-apartment-buildings-28660.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28660>
+- [Houses and Apartment Buildings in ZIP Code 28663 (Piney Creek, NC)](houses-and-apartment-buildings-28663.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28663>
+- [Houses and Apartment Buildings in ZIP Code 28665 (Purlear, NC)](houses-and-apartment-buildings-28665.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28665>
+- [Houses and Apartment Buildings in ZIP Code 28681 (Taylorsville, NC)](houses-and-apartment-buildings-28681.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28681>
+- [Houses and Apartment Buildings in ZIP Code 28682 (Terrell, NC)](houses-and-apartment-buildings-28682.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28682>
+- [Houses and Apartment Buildings in ZIP Code 28683 (Thurmond, NC)](houses-and-apartment-buildings-28683.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28683>
+- [Houses and Apartment Buildings in ZIP Code 28701 (Alexander, NC)](houses-and-apartment-buildings-28701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28701>
+- [Houses and Apartment Buildings in ZIP Code 28704 (Arden, NC)](houses-and-apartment-buildings-28704.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28704>
+- [Houses and Apartment Buildings in ZIP Code 28705 (Bakersville, NC)](houses-and-apartment-buildings-28705.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28705>
+- [Houses and Apartment Buildings in ZIP Code 28721 (Clyde, NC)](houses-and-apartment-buildings-28721.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28721>
+- [Houses and Apartment Buildings in ZIP Code 28722 (Columbus, NC)](houses-and-apartment-buildings-28722.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28722>
+- [Houses and Apartment Buildings in ZIP Code 28723 (Cullowhee, NC)](houses-and-apartment-buildings-28723.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28723>
+- [Houses and Apartment Buildings in ZIP Code 28741 (Highlands, NC)](houses-and-apartment-buildings-28741.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28741>
+- [Houses and Apartment Buildings in ZIP Code 28742 (Horse Shoe, NC)](houses-and-apartment-buildings-28742.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28742>
+- [Houses and Apartment Buildings in ZIP Code 28743 (Hot Springs, NC)](houses-and-apartment-buildings-28743.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28743>
+- [Houses and Apartment Buildings in ZIP Code 28757 (Montreat, NC)](houses-and-apartment-buildings-28757.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28757>
+- [Houses and Apartment Buildings in ZIP Code 28759 (Mills River, NC)](houses-and-apartment-buildings-28759.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28759>
+- [Houses and Apartment Buildings in ZIP Code 28761 (Nebo, NC)](houses-and-apartment-buildings-28761.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28761>
+- [Houses and Apartment Buildings in ZIP Code 28778 (Swannanoa, NC)](houses-and-apartment-buildings-28778.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28778>
+- [Houses and Apartment Buildings in ZIP Code 28779 (Sylva, NC)](houses-and-apartment-buildings-28779.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28779>
+- [Houses and Apartment Buildings in ZIP Code 28781 (Topton, NC)](houses-and-apartment-buildings-28781.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28781>
+- [Houses and Apartment Buildings in ZIP Code 28801 (Asheville, NC)](houses-and-apartment-buildings-28801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28801>
+- [Houses and Apartment Buildings in ZIP Code 28803 (Asheville, NC)](houses-and-apartment-buildings-28803.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28803>
+- [Houses and Apartment Buildings in ZIP Code 28804 (Asheville, NC)](houses-and-apartment-buildings-28804.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28804>
+- [Houses and Apartment Buildings in ZIP Code 28806 (Asheville, NC)](houses-and-apartment-buildings-28806.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28806>
+- [Houses and Apartment Buildings in ZIP Code 29009 (Bethune, SC)](houses-and-apartment-buildings-29009.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29009>
+- [Houses and Apartment Buildings in ZIP Code 29010 (Bishopville, SC)](houses-and-apartment-buildings-29010.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29010>
+- [Houses and Apartment Buildings in ZIP Code 29014 (Blackstock, SC)](houses-and-apartment-buildings-29014.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29014>
+- [Houses and Apartment Buildings in ZIP Code 29016 (Blythewood, SC)](houses-and-apartment-buildings-29016.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29016>
+- [Houses and Apartment Buildings in ZIP Code 29036 (Chapin, SC)](houses-and-apartment-buildings-29036.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29036>
+- [Houses and Apartment Buildings in ZIP Code 29039 (Cordova, SC)](houses-and-apartment-buildings-29039.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29039>
+- [Houses and Apartment Buildings in ZIP Code 29040 (Dalzell, SC)](houses-and-apartment-buildings-29040.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29040>
+- [Houses and Apartment Buildings in ZIP Code 29042 (Denmark, SC)](houses-and-apartment-buildings-29042.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29042>
+- [Houses and Apartment Buildings in ZIP Code 29059 (Holly Hill, SC)](houses-and-apartment-buildings-29059.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29059>
+- [Houses and Apartment Buildings in ZIP Code 29061 (Hopkins, SC)](houses-and-apartment-buildings-29061.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29061>
+- [Houses and Apartment Buildings in ZIP Code 29063 (Irmo, SC)](houses-and-apartment-buildings-29063.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29063>
+- [Houses and Apartment Buildings in ZIP Code 29067 (Kershaw, SC)](houses-and-apartment-buildings-29067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29067>
+- [Houses and Apartment Buildings in ZIP Code 29072 (Lexington, SC)](houses-and-apartment-buildings-29072.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29072>
+- [Houses and Apartment Buildings in ZIP Code 29105 (Monetta, SC)](houses-and-apartment-buildings-29105.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29105>
+- [Houses and Apartment Buildings in ZIP Code 29107 (Neeses, SC)](houses-and-apartment-buildings-29107.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29107>
+- [Houses and Apartment Buildings in ZIP Code 29108 (Newberry, SC)](houses-and-apartment-buildings-29108.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29108>
+- [Houses and Apartment Buildings in ZIP Code 29128 (Rembert, SC)](houses-and-apartment-buildings-29128.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29128>
+- [Houses and Apartment Buildings in ZIP Code 29129 (Ridge Spring, SC)](houses-and-apartment-buildings-29129.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29129>
+- [Houses and Apartment Buildings in ZIP Code 29130 (Ridgeway, SC)](houses-and-apartment-buildings-29130.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29130>
+- [Houses and Apartment Buildings in ZIP Code 29150 (Sumter, SC)](houses-and-apartment-buildings-29150.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29150>
+- [Houses and Apartment Buildings in ZIP Code 29153 (Sumter, SC)](houses-and-apartment-buildings-29153.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29153>
+- [Houses and Apartment Buildings in ZIP Code 29154 (Sumter, SC)](houses-and-apartment-buildings-29154.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29154>
+- [Houses and Apartment Buildings in ZIP Code 29160 (Swansea, SC)](houses-and-apartment-buildings-29160.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29160>
+- [Houses and Apartment Buildings in ZIP Code 29161 (Timmonsville, SC)](houses-and-apartment-buildings-29161.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29161>
+- [Houses and Apartment Buildings in ZIP Code 29201 (Columbia, SC)](houses-and-apartment-buildings-29201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29201>
+- [Houses and Apartment Buildings in ZIP Code 29203 (Columbia, SC)](houses-and-apartment-buildings-29203.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29203>
+- [Houses and Apartment Buildings in ZIP Code 29204 (Columbia, SC)](houses-and-apartment-buildings-29204.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29204>
+- [Houses and Apartment Buildings in ZIP Code 29205 (Columbia, SC)](houses-and-apartment-buildings-29205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29205>
+- [Houses and Apartment Buildings in ZIP Code 29206 (Columbia, SC)](houses-and-apartment-buildings-29206.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29206>
+- [Houses and Apartment Buildings in ZIP Code 29209 (Columbia, SC)](houses-and-apartment-buildings-29209.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29209>
+- [Houses and Apartment Buildings in ZIP Code 29210 (Columbia, SC)](houses-and-apartment-buildings-29210.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29210>
+- [Houses and Apartment Buildings in ZIP Code 29229 (Columbia, SC)](houses-and-apartment-buildings-29229.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29229>
+- [Houses and Apartment Buildings in ZIP Code 29301 (Spartanburg, SC)](houses-and-apartment-buildings-29301.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29301>
+- [Houses and Apartment Buildings in ZIP Code 29334 (Duncan, SC)](houses-and-apartment-buildings-29334.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29334>
+- [Houses and Apartment Buildings in ZIP Code 29335 (Enoree, SC)](houses-and-apartment-buildings-29335.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29335>
+- [Houses and Apartment Buildings in ZIP Code 29340 (Gaffney, SC)](houses-and-apartment-buildings-29340.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29340>
+- [Houses and Apartment Buildings in ZIP Code 29349 (Inman, SC)](houses-and-apartment-buildings-29349.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29349>
+- [Houses and Apartment Buildings in ZIP Code 29376 (Roebuck, SC)](houses-and-apartment-buildings-29376.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29376>
+- [Houses and Apartment Buildings in ZIP Code 29379 (Union, SC)](houses-and-apartment-buildings-29379.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29379>
+- [Houses and Apartment Buildings in ZIP Code 29384 (Waterloo, SC)](houses-and-apartment-buildings-29384.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29384>
+- [Houses and Apartment Buildings in ZIP Code 29405 (North Charleston, SC)](houses-and-apartment-buildings-29405.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29405>
+- [Houses and Apartment Buildings in ZIP Code 29406 (Charleston, SC)](houses-and-apartment-buildings-29406.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29406>
+- [Houses and Apartment Buildings in ZIP Code 29407 (Charleston, SC)](houses-and-apartment-buildings-29407.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29407>
+- [Houses and Apartment Buildings in ZIP Code 29412 (Charleston, SC)](houses-and-apartment-buildings-29412.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29412>
+- [Houses and Apartment Buildings in ZIP Code 29414 (Charleston, SC)](houses-and-apartment-buildings-29414.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29414>
+- [Houses and Apartment Buildings in ZIP Code 29418 (North Charleston, SC)](houses-and-apartment-buildings-29418.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29418>
+- [Houses and Apartment Buildings in ZIP Code 29432 (Branchville, SC)](houses-and-apartment-buildings-29432.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29432>
+- [Houses and Apartment Buildings in ZIP Code 29435 (Cottageville, SC)](houses-and-apartment-buildings-29435.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29435>
+- [Houses and Apartment Buildings in ZIP Code 29436 (Cross, SC)](houses-and-apartment-buildings-29436.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29436>
+- [Houses and Apartment Buildings in ZIP Code 29440 (Georgetown, SC)](houses-and-apartment-buildings-29440.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29440>
+- [Houses and Apartment Buildings in ZIP Code 29445 (Goose Creek, SC)](houses-and-apartment-buildings-29445.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29445>
+- [Houses and Apartment Buildings in ZIP Code 29458 (Mc Clellanville, SC)](houses-and-apartment-buildings-29458.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29458>
+- [Houses and Apartment Buildings in ZIP Code 29464 (Mount Pleasant, SC)](houses-and-apartment-buildings-29464.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29464>
+- [Houses and Apartment Buildings in ZIP Code 29466 (Mount Pleasant, SC)](houses-and-apartment-buildings-29466.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29466>
+- [Houses and Apartment Buildings in ZIP Code 29468 (Pineville, SC)](houses-and-apartment-buildings-29468.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29468>
+- [Houses and Apartment Buildings in ZIP Code 29470 (Ravenel, SC)](houses-and-apartment-buildings-29470.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29470>
+- [Houses and Apartment Buildings in ZIP Code 29483 (Summerville, SC)](houses-and-apartment-buildings-29483.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29483>
+- [Houses and Apartment Buildings in ZIP Code 29485 (Summerville, SC)](houses-and-apartment-buildings-29485.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29485>
+- [Houses and Apartment Buildings in ZIP Code 29486 (Summerville, SC)](houses-and-apartment-buildings-29486.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29486>
+- [Houses and Apartment Buildings in ZIP Code 29488 (Walterboro, SC)](houses-and-apartment-buildings-29488.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29488>
+- [Houses and Apartment Buildings in ZIP Code 29492 (Charleston, SC)](houses-and-apartment-buildings-29492.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29492>
+- [Houses and Apartment Buildings in ZIP Code 29501 (Florence, SC)](houses-and-apartment-buildings-29501.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29501>
+- [Houses and Apartment Buildings in ZIP Code 29506 (Florence, SC)](houses-and-apartment-buildings-29506.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29506>
+- [Houses and Apartment Buildings in ZIP Code 29526 (Conway, SC)](houses-and-apartment-buildings-29526.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29526>
+- [Houses and Apartment Buildings in ZIP Code 29527 (Conway, SC)](houses-and-apartment-buildings-29527.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29527>
+- [Houses and Apartment Buildings in ZIP Code 29540 (Darlington, SC)](houses-and-apartment-buildings-29540.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29540>
+- [Houses and Apartment Buildings in ZIP Code 29541 (Effingham, SC)](houses-and-apartment-buildings-29541.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29541>
+- [Houses and Apartment Buildings in ZIP Code 29544 (Galivants Ferry, SC)](houses-and-apartment-buildings-29544.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29544>
+- [Houses and Apartment Buildings in ZIP Code 29565 (Latta, SC)](houses-and-apartment-buildings-29565.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29565>
+- [Houses and Apartment Buildings in ZIP Code 29566 (Little River, SC)](houses-and-apartment-buildings-29566.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29566>
+- [Houses and Apartment Buildings in ZIP Code 29568 (Longs, SC)](houses-and-apartment-buildings-29568.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29568>
+- [Houses and Apartment Buildings in ZIP Code 29577 (Myrtle Beach, SC)](houses-and-apartment-buildings-29577.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29577>
+- [Houses and Apartment Buildings in ZIP Code 29579 (Myrtle Beach, SC)](houses-and-apartment-buildings-29579.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29579>
+- [Houses and Apartment Buildings in ZIP Code 29583 (Pamplico, SC)](houses-and-apartment-buildings-29583.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29583>
+- [Houses and Apartment Buildings in ZIP Code 29584 (Patrick, SC)](houses-and-apartment-buildings-29584.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29584>
+- [Houses and Apartment Buildings in ZIP Code 29585 (Pawleys Island, SC)](houses-and-apartment-buildings-29585.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29585>
+- [Houses and Apartment Buildings in ZIP Code 29588 (Myrtle Beach, SC)](houses-and-apartment-buildings-29588.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29588>
+- [Houses and Apartment Buildings in ZIP Code 29605 (Greenville, SC)](houses-and-apartment-buildings-29605.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29605>
+- [Houses and Apartment Buildings in ZIP Code 29607 (Greenville, SC)](houses-and-apartment-buildings-29607.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29607>
+- [Houses and Apartment Buildings in ZIP Code 29609 (Greenville, SC)](houses-and-apartment-buildings-29609.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29609>
+- [Houses and Apartment Buildings in ZIP Code 29617 (Greenville, SC)](houses-and-apartment-buildings-29617.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29617>
+- [Houses and Apartment Buildings in ZIP Code 29621 (Anderson, SC)](houses-and-apartment-buildings-29621.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29621>
+- [Houses and Apartment Buildings in ZIP Code 29627 (Belton, SC)](houses-and-apartment-buildings-29627.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29627>
+- [Houses and Apartment Buildings in ZIP Code 29628 (Calhoun Falls, SC)](houses-and-apartment-buildings-29628.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29628>
+- [Houses and Apartment Buildings in ZIP Code 29630 (Central, SC)](houses-and-apartment-buildings-29630.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29630>
+- [Houses and Apartment Buildings in ZIP Code 29642 (Easley, SC)](houses-and-apartment-buildings-29642.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29642>
+- [Houses and Apartment Buildings in ZIP Code 29646 (Greenwood, SC)](houses-and-apartment-buildings-29646.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29646>
+- [Houses and Apartment Buildings in ZIP Code 29649 (Greenwood, SC)](houses-and-apartment-buildings-29649.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29649>
+- [Houses and Apartment Buildings in ZIP Code 29650 (Greer, SC)](houses-and-apartment-buildings-29650.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29650>
+- [Houses and Apartment Buildings in ZIP Code 29651 (Greer, SC)](houses-and-apartment-buildings-29651.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29651>
+- [Houses and Apartment Buildings in ZIP Code 29655 (Iva, SC)](houses-and-apartment-buildings-29655.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29655>
+- [Houses and Apartment Buildings in ZIP Code 29657 (Liberty, SC)](houses-and-apartment-buildings-29657.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29657>
+- [Houses and Apartment Buildings in ZIP Code 29661 (Marietta, SC)](houses-and-apartment-buildings-29661.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29661>
+- [Houses and Apartment Buildings in ZIP Code 29673 (Piedmont, SC)](houses-and-apartment-buildings-29673.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29673>
+- [Houses and Apartment Buildings in ZIP Code 29680 (Simpsonville, SC)](houses-and-apartment-buildings-29680.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29680>
+- [Houses and Apartment Buildings in ZIP Code 29682 (Six Mile, SC)](houses-and-apartment-buildings-29682.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29682>
+- [Houses and Apartment Buildings in ZIP Code 29684 (Starr, SC)](houses-and-apartment-buildings-29684.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29684>
+- [Houses and Apartment Buildings in ZIP Code 29685 (Sunset, SC)](houses-and-apartment-buildings-29685.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29685>
+- [Houses and Apartment Buildings in ZIP Code 29687 (Taylors, SC)](houses-and-apartment-buildings-29687.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29687>
+- [Houses and Apartment Buildings in ZIP Code 29690 (Travelers Rest, SC)](houses-and-apartment-buildings-29690.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29690>
+- [Houses and Apartment Buildings in ZIP Code 29706 (Chester, SC)](houses-and-apartment-buildings-29706.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29706>
+- [Houses and Apartment Buildings in ZIP Code 29709 (Chesterfield, SC)](houses-and-apartment-buildings-29709.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29709>
+- [Houses and Apartment Buildings in ZIP Code 29712 (Edgemoor, SC)](houses-and-apartment-buildings-29712.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29712>
+- [Houses and Apartment Buildings in ZIP Code 29715 (Fort Mill, SC)](houses-and-apartment-buildings-29715.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29715>
+- [Houses and Apartment Buildings in ZIP Code 29720 (Lancaster, SC)](houses-and-apartment-buildings-29720.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29720>
+- [Houses and Apartment Buildings in ZIP Code 29730 (Rock Hill, SC)](houses-and-apartment-buildings-29730.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29730>
+- [Houses and Apartment Buildings in ZIP Code 29732 (Rock Hill, SC)](houses-and-apartment-buildings-29732.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29732>
+- [Houses and Apartment Buildings in ZIP Code 29743 (Smyrna, SC)](houses-and-apartment-buildings-29743.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29743>
+- [Houses and Apartment Buildings in ZIP Code 29745 (York, SC)](houses-and-apartment-buildings-29745.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29745>
+- [Houses and Apartment Buildings in ZIP Code 29801 (Aiken, SC)](houses-and-apartment-buildings-29801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29801>
+- [Houses and Apartment Buildings in ZIP Code 29805 (Aiken, SC)](houses-and-apartment-buildings-29805.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29805>
+- [Houses and Apartment Buildings in ZIP Code 29809 (New Ellenton, SC)](houses-and-apartment-buildings-29809.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29809>
+- [Houses and Apartment Buildings in ZIP Code 29832 (Johnston, SC)](houses-and-apartment-buildings-29832.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29832>
+- [Houses and Apartment Buildings in ZIP Code 29835 (Mc Cormick, SC)](houses-and-apartment-buildings-29835.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29835>
+- [Houses and Apartment Buildings in ZIP Code 29841 (North Augusta, SC)](houses-and-apartment-buildings-29841.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29841>
+- [Houses and Apartment Buildings in ZIP Code 29842 (Beech Island, SC)](houses-and-apartment-buildings-29842.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29842>
+- [Houses and Apartment Buildings in ZIP Code 29906 (Beaufort, SC)](houses-and-apartment-buildings-29906.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29906>
+- [Houses and Apartment Buildings in ZIP Code 29911 (Brunson, SC)](houses-and-apartment-buildings-29911.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29911>
+- [Houses and Apartment Buildings in ZIP Code 29915 (Daufuskie Island, SC)](houses-and-apartment-buildings-29915.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29915>
+- [Houses and Apartment Buildings in ZIP Code 29916 (Early Branch, SC)](houses-and-apartment-buildings-29916.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29916>
+- [Houses and Apartment Buildings in ZIP Code 29926 (Hilton Head Island, SC)](houses-and-apartment-buildings-29926.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29926>
+- [Houses and Apartment Buildings in ZIP Code 29944 (Varnville, SC)](houses-and-apartment-buildings-29944.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29944>
+- [Houses and Apartment Buildings in ZIP Code 29945 (Yemassee, SC)](houses-and-apartment-buildings-29945.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29945>
+- [Houses and Apartment Buildings in ZIP Code 30002 (Avondale Estates, GA)](houses-and-apartment-buildings-30002.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30002>
+- [Houses and Apartment Buildings in ZIP Code 30004 (Alpharetta, GA)](houses-and-apartment-buildings-30004.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30004>
+- [Houses and Apartment Buildings in ZIP Code 30005 (Alpharetta, GA)](houses-and-apartment-buildings-30005.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30005>
+- [Houses and Apartment Buildings in ZIP Code 30016 (Covington, GA)](houses-and-apartment-buildings-30016.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30016>
+- [Houses and Apartment Buildings in ZIP Code 30019 (Dacula, GA)](houses-and-apartment-buildings-30019.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30019>
+- [Houses and Apartment Buildings in ZIP Code 30022 (Alpharetta, GA)](houses-and-apartment-buildings-30022.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30022>
+- [Houses and Apartment Buildings in ZIP Code 30028 (Cumming, GA)](houses-and-apartment-buildings-30028.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30028>
+- [Houses and Apartment Buildings in ZIP Code 30030 (Decatur, GA)](houses-and-apartment-buildings-30030.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30030>
+- [Houses and Apartment Buildings in ZIP Code 30033 (Decatur, GA)](houses-and-apartment-buildings-30033.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30033>
+- [Houses and Apartment Buildings in ZIP Code 30034 (Decatur, GA)](houses-and-apartment-buildings-30034.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30034>
+- [Houses and Apartment Buildings in ZIP Code 30038 (Lithonia, GA)](houses-and-apartment-buildings-30038.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30038>
+- [Houses and Apartment Buildings in ZIP Code 30041 (Cumming, GA)](houses-and-apartment-buildings-30041.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30041>
+- [Houses and Apartment Buildings in ZIP Code 30043 (Lawrenceville, GA)](houses-and-apartment-buildings-30043.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30043>
+- [Houses and Apartment Buildings in ZIP Code 30044 (Lawrenceville, GA)](houses-and-apartment-buildings-30044.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30044>
+- [Houses and Apartment Buildings in ZIP Code 30045 (Lawrenceville, GA)](houses-and-apartment-buildings-30045.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30045>
+- [Houses and Apartment Buildings in ZIP Code 30046 (Lawrenceville, GA)](houses-and-apartment-buildings-30046.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30046>
+- [Houses and Apartment Buildings in ZIP Code 30047 (Lilburn, GA)](houses-and-apartment-buildings-30047.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30047>
+- [Houses and Apartment Buildings in ZIP Code 30052 (Loganville, GA)](houses-and-apartment-buildings-30052.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30052>
+- [Houses and Apartment Buildings in ZIP Code 30062 (Marietta, GA)](houses-and-apartment-buildings-30062.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30062>
+- [Houses and Apartment Buildings in ZIP Code 30064 (Marietta, GA)](houses-and-apartment-buildings-30064.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30064>
+- [Houses and Apartment Buildings in ZIP Code 30076 (Roswell, GA)](houses-and-apartment-buildings-30076.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30076>
+- [Houses and Apartment Buildings in ZIP Code 30078 (Snellville, GA)](houses-and-apartment-buildings-30078.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30078>
+- [Houses and Apartment Buildings in ZIP Code 30080 (Smyrna, GA)](houses-and-apartment-buildings-30080.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30080>
+- [Houses and Apartment Buildings in ZIP Code 30083 (Stone Mountain, GA)](houses-and-apartment-buildings-30083.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30083>
+- [Houses and Apartment Buildings in ZIP Code 30084 (Tucker, GA)](houses-and-apartment-buildings-30084.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30084>
+- [Houses and Apartment Buildings in ZIP Code 30087 (Stone Mountain, GA)](houses-and-apartment-buildings-30087.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30087>
+- [Houses and Apartment Buildings in ZIP Code 30088 (Stone Mountain, GA)](houses-and-apartment-buildings-30088.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30088>
+- [Houses and Apartment Buildings in ZIP Code 30093 (Norcross, GA)](houses-and-apartment-buildings-30093.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30093>
+- [Houses and Apartment Buildings in ZIP Code 30096 (Duluth, GA)](houses-and-apartment-buildings-30096.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30096>
+- [Houses and Apartment Buildings in ZIP Code 30101 (Acworth, GA)](houses-and-apartment-buildings-30101.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30101>
+- [Houses and Apartment Buildings in ZIP Code 30102 (Acworth, GA)](houses-and-apartment-buildings-30102.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30102>
+- [Houses and Apartment Buildings in ZIP Code 30113 (Buchanan, GA)](houses-and-apartment-buildings-30113.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30113>
+- [Houses and Apartment Buildings in ZIP Code 30116 (Carrollton, GA)](houses-and-apartment-buildings-30116.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30116>
+- [Houses and Apartment Buildings in ZIP Code 30117 (Carrollton, GA)](houses-and-apartment-buildings-30117.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30117>
+- [Houses and Apartment Buildings in ZIP Code 30120 (Cartersville, GA)](houses-and-apartment-buildings-30120.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30120>
+- [Houses and Apartment Buildings in ZIP Code 30126 (Mableton, GA)](houses-and-apartment-buildings-30126.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30126>
+- [Houses and Apartment Buildings in ZIP Code 30127 (Powder Springs, GA)](houses-and-apartment-buildings-30127.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30127>
+- [Houses and Apartment Buildings in ZIP Code 30132 (Dallas, GA)](houses-and-apartment-buildings-30132.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30132>
+- [Houses and Apartment Buildings in ZIP Code 30134 (Douglasville, GA)](houses-and-apartment-buildings-30134.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30134>
+- [Houses and Apartment Buildings in ZIP Code 30135 (Douglasville, GA)](houses-and-apartment-buildings-30135.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30135>
+- [Houses and Apartment Buildings in ZIP Code 30147 (Lindale, GA)](houses-and-apartment-buildings-30147.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30147>
+- [Houses and Apartment Buildings in ZIP Code 30153 (Rockmart, GA)](houses-and-apartment-buildings-30153.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30153>
+- [Houses and Apartment Buildings in ZIP Code 30157 (Dallas, GA)](houses-and-apartment-buildings-30157.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30157>
+- [Houses and Apartment Buildings in ZIP Code 30161 (Rome, GA)](houses-and-apartment-buildings-30161.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30161>
+- [Houses and Apartment Buildings in ZIP Code 30165 (Rome, GA)](houses-and-apartment-buildings-30165.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30165>
+- [Houses and Apartment Buildings in ZIP Code 30183 (Waleska, GA)](houses-and-apartment-buildings-30183.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30183>
+- [Houses and Apartment Buildings in ZIP Code 30184 (White, GA)](houses-and-apartment-buildings-30184.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30184>
+- [Houses and Apartment Buildings in ZIP Code 30185 (Whitesburg, GA)](houses-and-apartment-buildings-30185.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30185>
+- [Houses and Apartment Buildings in ZIP Code 30213 (Fairburn, GA)](houses-and-apartment-buildings-30213.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30213>
+- [Houses and Apartment Buildings in ZIP Code 30218 (Gay, GA)](houses-and-apartment-buildings-30218.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30218>
+- [Houses and Apartment Buildings in ZIP Code 30220 (Grantville, GA)](houses-and-apartment-buildings-30220.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30220>
+- [Houses and Apartment Buildings in ZIP Code 30222 (Greenville, GA)](houses-and-apartment-buildings-30222.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30222>
+- [Houses and Apartment Buildings in ZIP Code 30228 (Hampton, GA)](houses-and-apartment-buildings-30228.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30228>
+- [Houses and Apartment Buildings in ZIP Code 30236 (Jonesboro, GA)](houses-and-apartment-buildings-30236.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30236>
+- [Houses and Apartment Buildings in ZIP Code 30238 (Jonesboro, GA)](houses-and-apartment-buildings-30238.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30238>
+- [Houses and Apartment Buildings in ZIP Code 30252 (Mcdonough, GA)](houses-and-apartment-buildings-30252.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30252>
+- [Houses and Apartment Buildings in ZIP Code 30253 (Mcdonough, GA)](houses-and-apartment-buildings-30253.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30253>
+- [Houses and Apartment Buildings in ZIP Code 30256 (Meansville, GA)](houses-and-apartment-buildings-30256.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30256>
+- [Houses and Apartment Buildings in ZIP Code 30257 (Milner, GA)](houses-and-apartment-buildings-30257.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30257>
+- [Houses and Apartment Buildings in ZIP Code 30258 (Molena, GA)](houses-and-apartment-buildings-30258.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30258>
+- [Houses and Apartment Buildings in ZIP Code 30263 (Newnan, GA)](houses-and-apartment-buildings-30263.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30263>
+- [Houses and Apartment Buildings in ZIP Code 30286 (Thomaston, GA)](houses-and-apartment-buildings-30286.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30286>
+- [Houses and Apartment Buildings in ZIP Code 30288 (Conley, GA)](houses-and-apartment-buildings-30288.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30288>
+- [Houses and Apartment Buildings in ZIP Code 30290 (Tyrone, GA)](houses-and-apartment-buildings-30290.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30290>
+- [Houses and Apartment Buildings in ZIP Code 30294 (Ellenwood, GA)](houses-and-apartment-buildings-30294.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30294>
+- [Houses and Apartment Buildings in ZIP Code 30307 (Atlanta, GA)](houses-and-apartment-buildings-30307.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30307>
+- [Houses and Apartment Buildings in ZIP Code 30308 (Atlanta, GA)](houses-and-apartment-buildings-30308.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30308>
+- [Houses and Apartment Buildings in ZIP Code 30309 (Atlanta, GA)](houses-and-apartment-buildings-30309.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30309>
+- [Houses and Apartment Buildings in ZIP Code 30318 (Atlanta, GA)](houses-and-apartment-buildings-30318.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30318>
+- [Houses and Apartment Buildings in ZIP Code 30326 (Atlanta, GA)](houses-and-apartment-buildings-30326.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30326>
+- [Houses and Apartment Buildings in ZIP Code 30327 (Atlanta, GA)](houses-and-apartment-buildings-30327.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30327>
+- [Houses and Apartment Buildings in ZIP Code 30328 (Atlanta, GA)](houses-and-apartment-buildings-30328.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30328>
+- [Houses and Apartment Buildings in ZIP Code 30346 (Atlanta, GA)](houses-and-apartment-buildings-30346.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30346>
+- [Houses and Apartment Buildings in ZIP Code 30350 (Atlanta, GA)](houses-and-apartment-buildings-30350.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30350>
+- [Houses and Apartment Buildings in ZIP Code 30354 (Atlanta, GA)](houses-and-apartment-buildings-30354.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30354>
+- [Houses and Apartment Buildings in ZIP Code 30421 (Collins, GA)](houses-and-apartment-buildings-30421.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30421>
+- [Houses and Apartment Buildings in ZIP Code 30425 (Garfield, GA)](houses-and-apartment-buildings-30425.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30425>
+- [Houses and Apartment Buildings in ZIP Code 30426 (Girard, GA)](houses-and-apartment-buildings-30426.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30426>
+- [Houses and Apartment Buildings in ZIP Code 30450 (Portal, GA)](houses-and-apartment-buildings-30450.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30450>
+- [Houses and Apartment Buildings in ZIP Code 30453 (Reidsville, GA)](houses-and-apartment-buildings-30453.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30453>
+- [Houses and Apartment Buildings in ZIP Code 30456 (Sardis, GA)](houses-and-apartment-buildings-30456.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30456>
+- [Houses and Apartment Buildings in ZIP Code 30458 (Statesboro, GA)](houses-and-apartment-buildings-30458.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30458>
+- [Houses and Apartment Buildings in ZIP Code 30506 (Gainesville, GA)](houses-and-apartment-buildings-30506.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30506>
+- [Houses and Apartment Buildings in ZIP Code 30507 (Gainesville, GA)](houses-and-apartment-buildings-30507.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30507>
+- [Houses and Apartment Buildings in ZIP Code 30510 (Alto, GA)](houses-and-apartment-buildings-30510.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30510>
+- [Houses and Apartment Buildings in ZIP Code 30511 (Baldwin, GA)](houses-and-apartment-buildings-30511.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30511>
+- [Houses and Apartment Buildings in ZIP Code 30518 (Buford, GA)](houses-and-apartment-buildings-30518.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30518>
+- [Houses and Apartment Buildings in ZIP Code 30519 (Buford, GA)](houses-and-apartment-buildings-30519.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30519>
+- [Houses and Apartment Buildings in ZIP Code 30527 (Clermont, GA)](houses-and-apartment-buildings-30527.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30527>
+- [Houses and Apartment Buildings in ZIP Code 30528 (Cleveland, GA)](houses-and-apartment-buildings-30528.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30528>
+- [Houses and Apartment Buildings in ZIP Code 30529 (Commerce, GA)](houses-and-apartment-buildings-30529.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30529>
+- [Houses and Apartment Buildings in ZIP Code 30541 (Epworth, GA)](houses-and-apartment-buildings-30541.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30541>
+- [Houses and Apartment Buildings in ZIP Code 30542 (Flowery Branch, GA)](houses-and-apartment-buildings-30542.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30542>
+- [Houses and Apartment Buildings in ZIP Code 30543 (Gillsville, GA)](houses-and-apartment-buildings-30543.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30543>
+- [Houses and Apartment Buildings in ZIP Code 30557 (Martin, GA)](houses-and-apartment-buildings-30557.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30557>
+- [Houses and Apartment Buildings in ZIP Code 30558 (Maysville, GA)](houses-and-apartment-buildings-30558.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30558>
+- [Houses and Apartment Buildings in ZIP Code 30559 (Mineral Bluff, GA)](houses-and-apartment-buildings-30559.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30559>
+- [Houses and Apartment Buildings in ZIP Code 30575 (Talmo, GA)](houses-and-apartment-buildings-30575.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30575>
+- [Houses and Apartment Buildings in ZIP Code 30576 (Tiger, GA)](houses-and-apartment-buildings-30576.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30576>
+- [Houses and Apartment Buildings in ZIP Code 30577 (Toccoa, GA)](houses-and-apartment-buildings-30577.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30577>
+- [Houses and Apartment Buildings in ZIP Code 30606 (Athens, GA)](houses-and-apartment-buildings-30606.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30606>
+- [Houses and Apartment Buildings in ZIP Code 30625 (Buckhead, GA)](houses-and-apartment-buildings-30625.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30625>
+- [Houses and Apartment Buildings in ZIP Code 30627 (Carlton, GA)](houses-and-apartment-buildings-30627.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30627>
+- [Houses and Apartment Buildings in ZIP Code 30628 (Colbert, GA)](houses-and-apartment-buildings-30628.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30628>
+- [Houses and Apartment Buildings in ZIP Code 30646 (Hull, GA)](houses-and-apartment-buildings-30646.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30646>
+- [Houses and Apartment Buildings in ZIP Code 30648 (Lexington, GA)](houses-and-apartment-buildings-30648.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30648>
+- [Houses and Apartment Buildings in ZIP Code 30650 (Madison, GA)](houses-and-apartment-buildings-30650.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30650>
+- [Houses and Apartment Buildings in ZIP Code 30677 (Watkinsville, GA)](houses-and-apartment-buildings-30677.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30677>
+- [Houses and Apartment Buildings in ZIP Code 30678 (White Plains, GA)](houses-and-apartment-buildings-30678.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30678>
+- [Houses and Apartment Buildings in ZIP Code 30680 (Winder, GA)](houses-and-apartment-buildings-30680.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30680>
+- [Houses and Apartment Buildings in ZIP Code 30683 (Winterville, GA)](houses-and-apartment-buildings-30683.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30683>
+- [Houses and Apartment Buildings in ZIP Code 30721 (Dalton, GA)](houses-and-apartment-buildings-30721.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30721>
+- [Houses and Apartment Buildings in ZIP Code 30733 (Plainville, GA)](houses-and-apartment-buildings-30733.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30733>
+- [Houses and Apartment Buildings in ZIP Code 30734 (Ranger, GA)](houses-and-apartment-buildings-30734.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30734>
+- [Houses and Apartment Buildings in ZIP Code 30735 (Resaca, GA)](houses-and-apartment-buildings-30735.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30735>
+- [Houses and Apartment Buildings in ZIP Code 30736 (Ringgold, GA)](houses-and-apartment-buildings-30736.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30736>
+- [Houses and Apartment Buildings in ZIP Code 30755 (Tunnel Hill, GA)](houses-and-apartment-buildings-30755.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30755>
+- [Houses and Apartment Buildings in ZIP Code 30757 (Wildwood, GA)](houses-and-apartment-buildings-30757.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30757>
+- [Houses and Apartment Buildings in ZIP Code 30802 (Appling, GA)](houses-and-apartment-buildings-30802.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30802>
+- [Houses and Apartment Buildings in ZIP Code 30815 (Hephzibah, GA)](houses-and-apartment-buildings-30815.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30815>
+- [Houses and Apartment Buildings in ZIP Code 30824 (Thomson, GA)](houses-and-apartment-buildings-30824.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30824>
+- [Houses and Apartment Buildings in ZIP Code 30828 (Warrenton, GA)](houses-and-apartment-buildings-30828.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30828>
+- [Houses and Apartment Buildings in ZIP Code 30830 (Waynesboro, GA)](houses-and-apartment-buildings-30830.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30830>
+- [Houses and Apartment Buildings in ZIP Code 30906 (Augusta, GA)](houses-and-apartment-buildings-30906.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30906>
+- [Houses and Apartment Buildings in ZIP Code 30907 (Augusta, GA)](houses-and-apartment-buildings-30907.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30907>
+- [Houses and Apartment Buildings in ZIP Code 30909 (Augusta, GA)](houses-and-apartment-buildings-30909.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30909>
+- [Houses and Apartment Buildings in ZIP Code 31009 (Cadwell, GA)](houses-and-apartment-buildings-31009.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31009>
+- [Houses and Apartment Buildings in ZIP Code 31012 (Chester, GA)](houses-and-apartment-buildings-31012.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31012>
+- [Houses and Apartment Buildings in ZIP Code 31014 (Cochran, GA)](houses-and-apartment-buildings-31014.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31014>
+- [Houses and Apartment Buildings in ZIP Code 31024 (Eatonton, GA)](houses-and-apartment-buildings-31024.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31024>
+- [Houses and Apartment Buildings in ZIP Code 31025 (Elko, GA)](houses-and-apartment-buildings-31025.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31025>
+- [Houses and Apartment Buildings in ZIP Code 31027 (East Dublin, GA)](houses-and-apartment-buildings-31027.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31027>
+- [Houses and Apartment Buildings in ZIP Code 31042 (Irwinton, GA)](houses-and-apartment-buildings-31042.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31042>
+- [Houses and Apartment Buildings in ZIP Code 31044 (Jeffersonville, GA)](houses-and-apartment-buildings-31044.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31044>
+- [Houses and Apartment Buildings in ZIP Code 31046 (Juliette, GA)](houses-and-apartment-buildings-31046.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31046>
+- [Houses and Apartment Buildings in ZIP Code 31061 (Milledgeville, GA)](houses-and-apartment-buildings-31061.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31061>
+- [Houses and Apartment Buildings in ZIP Code 31063 (Montezuma, GA)](houses-and-apartment-buildings-31063.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31063>
+- [Houses and Apartment Buildings in ZIP Code 31064 (Monticello, GA)](houses-and-apartment-buildings-31064.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31064>
+- [Houses and Apartment Buildings in ZIP Code 31065 (Montrose, GA)](houses-and-apartment-buildings-31065.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31065>
+- [Houses and Apartment Buildings in ZIP Code 31082 (Sandersville, GA)](houses-and-apartment-buildings-31082.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31082>
+- [Houses and Apartment Buildings in ZIP Code 31087 (Sparta, GA)](houses-and-apartment-buildings-31087.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31087>
+- [Houses and Apartment Buildings in ZIP Code 31088 (Warner Robins, GA)](houses-and-apartment-buildings-31088.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31088>
+- [Houses and Apartment Buildings in ZIP Code 31089 (Tennille, GA)](houses-and-apartment-buildings-31089.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31089>
+- [Houses and Apartment Buildings in ZIP Code 31210 (Macon, GA)](houses-and-apartment-buildings-31210.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31210>
+- [Houses and Apartment Buildings in ZIP Code 31211 (Macon, GA)](houses-and-apartment-buildings-31211.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31211>
+- [Houses and Apartment Buildings in ZIP Code 31216 (Macon, GA)](houses-and-apartment-buildings-31216.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31216>
+- [Houses and Apartment Buildings in ZIP Code 31315 (Fort Stewart, GA)](houses-and-apartment-buildings-31315.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31315>
+- [Houses and Apartment Buildings in ZIP Code 31316 (Ludowici, GA)](houses-and-apartment-buildings-31316.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31316>
+- [Houses and Apartment Buildings in ZIP Code 31320 (Midway, GA)](houses-and-apartment-buildings-31320.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31320>
+- [Houses and Apartment Buildings in ZIP Code 31404 (Savannah, GA)](houses-and-apartment-buildings-31404.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31404>
+- [Houses and Apartment Buildings in ZIP Code 31405 (Savannah, GA)](houses-and-apartment-buildings-31405.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31405>
+- [Houses and Apartment Buildings in ZIP Code 31406 (Savannah, GA)](houses-and-apartment-buildings-31406.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31406>
+- [Houses and Apartment Buildings in ZIP Code 31513 (Baxley, GA)](houses-and-apartment-buildings-31513.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31513>
+- [Houses and Apartment Buildings in ZIP Code 31516 (Blackshear, GA)](houses-and-apartment-buildings-31516.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31516>
+- [Houses and Apartment Buildings in ZIP Code 31519 (Broxton, GA)](houses-and-apartment-buildings-31519.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31519>
+- [Houses and Apartment Buildings in ZIP Code 31542 (Hoboken, GA)](houses-and-apartment-buildings-31542.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31542>
+- [Houses and Apartment Buildings in ZIP Code 31543 (Hortense, GA)](houses-and-apartment-buildings-31543.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31543>
+- [Houses and Apartment Buildings in ZIP Code 31545 (Jesup, GA)](houses-and-apartment-buildings-31545.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31545>
+- [Houses and Apartment Buildings in ZIP Code 31562 (Saint George, GA)](houses-and-apartment-buildings-31562.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31562>
+- [Houses and Apartment Buildings in ZIP Code 31563 (Surrency, GA)](houses-and-apartment-buildings-31563.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31563>
+- [Houses and Apartment Buildings in ZIP Code 31565 (Waverly, GA)](houses-and-apartment-buildings-31565.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31565>
+- [Houses and Apartment Buildings in ZIP Code 31624 (Axson, GA)](houses-and-apartment-buildings-31624.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31624>
+- [Houses and Apartment Buildings in ZIP Code 31626 (Boston, GA)](houses-and-apartment-buildings-31626.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31626>
+- [Houses and Apartment Buildings in ZIP Code 31629 (Dixie, GA)](houses-and-apartment-buildings-31629.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31629>
+- [Houses and Apartment Buildings in ZIP Code 31645 (Ray City, GA)](houses-and-apartment-buildings-31645.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31645>
+- [Houses and Apartment Buildings in ZIP Code 31647 (Sparks, GA)](houses-and-apartment-buildings-31647.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31647>
+- [Houses and Apartment Buildings in ZIP Code 31650 (Willacoochee, GA)](houses-and-apartment-buildings-31650.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31650>
+- [Houses and Apartment Buildings in ZIP Code 31730 (Camilla, GA)](houses-and-apartment-buildings-31730.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31730>
+- [Houses and Apartment Buildings in ZIP Code 31733 (Chula, GA)](houses-and-apartment-buildings-31733.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31733>
+- [Houses and Apartment Buildings in ZIP Code 31735 (Cobb, GA)](houses-and-apartment-buildings-31735.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31735>
+- [Houses and Apartment Buildings in ZIP Code 31768 (Moultrie, GA)](houses-and-apartment-buildings-31768.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31768>
+- [Houses and Apartment Buildings in ZIP Code 31771 (Norman Park, GA)](houses-and-apartment-buildings-31771.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31771>
+- [Houses and Apartment Buildings in ZIP Code 31773 (Ochlocknee, GA)](houses-and-apartment-buildings-31773.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31773>
+- [Houses and Apartment Buildings in ZIP Code 31789 (Sumner, GA)](houses-and-apartment-buildings-31789.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31789>
+- [Houses and Apartment Buildings in ZIP Code 31790 (Sycamore, GA)](houses-and-apartment-buildings-31790.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31790>
+- [Houses and Apartment Buildings in ZIP Code 31791 (Sylvester, GA)](houses-and-apartment-buildings-31791.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31791>
+- [Houses and Apartment Buildings in ZIP Code 31806 (Ellaville, GA)](houses-and-apartment-buildings-31806.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31806>
+- [Houses and Apartment Buildings in ZIP Code 31807 (Ellerslie, GA)](houses-and-apartment-buildings-31807.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31807>
+- [Houses and Apartment Buildings in ZIP Code 31808 (Fortson, GA)](houses-and-apartment-buildings-31808.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31808>
+- [Houses and Apartment Buildings in ZIP Code 31829 (Upatoi, GA)](houses-and-apartment-buildings-31829.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31829>
+- [Houses and Apartment Buildings in ZIP Code 31830 (Warm Springs, GA)](houses-and-apartment-buildings-31830.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31830>
+- [Houses and Apartment Buildings in ZIP Code 31831 (Waverly Hall, GA)](houses-and-apartment-buildings-31831.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31831>
+- [Houses and Apartment Buildings in ZIP Code 31907 (Columbus, GA)](houses-and-apartment-buildings-31907.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/31907>
+- [Houses and Apartment Buildings in ZIP Code 32008 (Branford, FL)](houses-and-apartment-buildings-32008.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32008>
+- [Houses and Apartment Buildings in ZIP Code 32009 (Bryceville, FL)](houses-and-apartment-buildings-32009.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32009>
+- [Houses and Apartment Buildings in ZIP Code 32011 (Callahan, FL)](houses-and-apartment-buildings-32011.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32011>
+- [Houses and Apartment Buildings in ZIP Code 32052 (Jasper, FL)](houses-and-apartment-buildings-32052.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32052>
+- [Houses and Apartment Buildings in ZIP Code 32053 (Jennings, FL)](houses-and-apartment-buildings-32053.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32053>
+- [Houses and Apartment Buildings in ZIP Code 32054 (Lake Butler, FL)](houses-and-apartment-buildings-32054.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32054>
+- [Houses and Apartment Buildings in ZIP Code 32068 (Middleburg, FL)](houses-and-apartment-buildings-32068.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32068>
+- [Houses and Apartment Buildings in ZIP Code 32071 (O Brien, FL)](houses-and-apartment-buildings-32071.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32071>
+- [Houses and Apartment Buildings in ZIP Code 32073 (Orange Park, FL)](houses-and-apartment-buildings-32073.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32073>
+- [Houses and Apartment Buildings in ZIP Code 32080 (Saint Augustine, FL)](houses-and-apartment-buildings-32080.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32080>
+- [Houses and Apartment Buildings in ZIP Code 32096 (White Springs, FL)](houses-and-apartment-buildings-32096.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32096>
+- [Houses and Apartment Buildings in ZIP Code 32097 (Yulee, FL)](houses-and-apartment-buildings-32097.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32097>
+- [Houses and Apartment Buildings in ZIP Code 32102 (Astor, FL)](houses-and-apartment-buildings-32102.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32102>
+- [Houses and Apartment Buildings in ZIP Code 32128 (Port Orange, FL)](houses-and-apartment-buildings-32128.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32128>
+- [Houses and Apartment Buildings in ZIP Code 32129 (Port Orange, FL)](houses-and-apartment-buildings-32129.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32129>
+- [Houses and Apartment Buildings in ZIP Code 32130 (De Leon Springs, FL)](houses-and-apartment-buildings-32130.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32130>
+- [Houses and Apartment Buildings in ZIP Code 32148 (Interlachen, FL)](houses-and-apartment-buildings-32148.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32148>
+- [Houses and Apartment Buildings in ZIP Code 32159 (Lady Lake, FL)](houses-and-apartment-buildings-32159.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32159>
+- [Houses and Apartment Buildings in ZIP Code 32163 (The Villages, FL)](houses-and-apartment-buildings-32163.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32163>
+- [Houses and Apartment Buildings in ZIP Code 32164 (Palm Coast, FL)](houses-and-apartment-buildings-32164.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32164>
+- [Houses and Apartment Buildings in ZIP Code 32174 (Ormond Beach, FL)](houses-and-apartment-buildings-32174.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32174>
+- [Houses and Apartment Buildings in ZIP Code 32190 (Seville, FL)](houses-and-apartment-buildings-32190.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32190>
+- [Houses and Apartment Buildings in ZIP Code 32193 (Welaka, FL)](houses-and-apartment-buildings-32193.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32193>
+- [Houses and Apartment Buildings in ZIP Code 32195 (Weirsdale, FL)](houses-and-apartment-buildings-32195.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32195>
+- [Houses and Apartment Buildings in ZIP Code 32210 (Jacksonville, FL)](houses-and-apartment-buildings-32210.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32210>
+- [Houses and Apartment Buildings in ZIP Code 32217 (Jacksonville, FL)](houses-and-apartment-buildings-32217.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32217>
+- [Houses and Apartment Buildings in ZIP Code 32218 (Jacksonville, FL)](houses-and-apartment-buildings-32218.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32218>
+- [Houses and Apartment Buildings in ZIP Code 32219 (Jacksonville, FL)](houses-and-apartment-buildings-32219.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32219>
+- [Houses and Apartment Buildings in ZIP Code 32220 (Jacksonville, FL)](houses-and-apartment-buildings-32220.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32220>
+- [Houses and Apartment Buildings in ZIP Code 32225 (Jacksonville, FL)](houses-and-apartment-buildings-32225.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32225>
+- [Houses and Apartment Buildings in ZIP Code 32244 (Jacksonville, FL)](houses-and-apartment-buildings-32244.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32244>
+- [Houses and Apartment Buildings in ZIP Code 32246 (Jacksonville, FL)](houses-and-apartment-buildings-32246.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32246>
+- [Houses and Apartment Buildings in ZIP Code 32254 (Jacksonville, FL)](houses-and-apartment-buildings-32254.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32254>
+- [Houses and Apartment Buildings in ZIP Code 32257 (Jacksonville, FL)](houses-and-apartment-buildings-32257.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32257>
+- [Houses and Apartment Buildings in ZIP Code 32258 (Jacksonville, FL)](houses-and-apartment-buildings-32258.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32258>
+- [Houses and Apartment Buildings in ZIP Code 32259 (Saint Johns, FL)](houses-and-apartment-buildings-32259.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32259>
+- [Houses and Apartment Buildings in ZIP Code 32303 (Tallahassee, FL)](houses-and-apartment-buildings-32303.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32303>
+- [Houses and Apartment Buildings in ZIP Code 32317 (Tallahassee, FL)](houses-and-apartment-buildings-32317.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32317>
+- [Houses and Apartment Buildings in ZIP Code 32320 (Apalachicola, FL)](houses-and-apartment-buildings-32320.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32320>
+- [Houses and Apartment Buildings in ZIP Code 32321 (Bristol, FL)](houses-and-apartment-buildings-32321.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32321>
+- [Houses and Apartment Buildings in ZIP Code 32340 (Madison, FL)](houses-and-apartment-buildings-32340.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32340>
+- [Houses and Apartment Buildings in ZIP Code 32343 (Midway, FL)](houses-and-apartment-buildings-32343.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32343>
+- [Houses and Apartment Buildings in ZIP Code 32344 (Monticello, FL)](houses-and-apartment-buildings-32344.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32344>
+- [Houses and Apartment Buildings in ZIP Code 32404 (Panama City, FL)](houses-and-apartment-buildings-32404.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32404>
+- [Houses and Apartment Buildings in ZIP Code 32405 (Panama City, FL)](houses-and-apartment-buildings-32405.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32405>
+- [Houses and Apartment Buildings in ZIP Code 32407 (Panama City Beach, FL)](houses-and-apartment-buildings-32407.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32407>
+- [Houses and Apartment Buildings in ZIP Code 32428 (Chipley, FL)](houses-and-apartment-buildings-32428.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32428>
+- [Houses and Apartment Buildings in ZIP Code 32431 (Cottondale, FL)](houses-and-apartment-buildings-32431.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32431>
+- [Houses and Apartment Buildings in ZIP Code 32433 (Defuniak Springs, FL)](houses-and-apartment-buildings-32433.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32433>
+- [Houses and Apartment Buildings in ZIP Code 32448 (Marianna, FL)](houses-and-apartment-buildings-32448.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32448>
+- [Houses and Apartment Buildings in ZIP Code 32455 (Ponce De Leon, FL)](houses-and-apartment-buildings-32455.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32455>
+- [Houses and Apartment Buildings in ZIP Code 32456 (Port Saint Joe, FL)](houses-and-apartment-buildings-32456.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32456>
+- [Houses and Apartment Buildings in ZIP Code 32503 (Pensacola, FL)](houses-and-apartment-buildings-32503.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32503>
+- [Houses and Apartment Buildings in ZIP Code 32504 (Pensacola, FL)](houses-and-apartment-buildings-32504.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32504>
+- [Houses and Apartment Buildings in ZIP Code 32505 (Pensacola, FL)](houses-and-apartment-buildings-32505.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32505>
+- [Houses and Apartment Buildings in ZIP Code 32536 (Crestview, FL)](houses-and-apartment-buildings-32536.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32536>
+- [Houses and Apartment Buildings in ZIP Code 32539 (Crestview, FL)](houses-and-apartment-buildings-32539.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32539>
+- [Houses and Apartment Buildings in ZIP Code 32541 (Destin, FL)](houses-and-apartment-buildings-32541.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32541>
+- [Houses and Apartment Buildings in ZIP Code 32566 (Navarre, FL)](houses-and-apartment-buildings-32566.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32566>
+- [Houses and Apartment Buildings in ZIP Code 32567 (Laurel Hill, FL)](houses-and-apartment-buildings-32567.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32567>
+- [Houses and Apartment Buildings in ZIP Code 32568 (Mc David, FL)](houses-and-apartment-buildings-32568.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32568>
+- [Houses and Apartment Buildings in ZIP Code 32603 (Gainesville, FL)](houses-and-apartment-buildings-32603.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32603>
+- [Houses and Apartment Buildings in ZIP Code 32605 (Gainesville, FL)](houses-and-apartment-buildings-32605.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32605>
+- [Houses and Apartment Buildings in ZIP Code 32606 (Gainesville, FL)](houses-and-apartment-buildings-32606.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32606>
+- [Houses and Apartment Buildings in ZIP Code 32626 (Chiefland, FL)](houses-and-apartment-buildings-32626.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32626>
+- [Houses and Apartment Buildings in ZIP Code 32628 (Cross City, FL)](houses-and-apartment-buildings-32628.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32628>
+- [Houses and Apartment Buildings in ZIP Code 32640 (Hawthorne, FL)](houses-and-apartment-buildings-32640.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32640>
+- [Houses and Apartment Buildings in ZIP Code 32680 (Old Town, FL)](houses-and-apartment-buildings-32680.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32680>
+- [Houses and Apartment Buildings in ZIP Code 32686 (Reddick, FL)](houses-and-apartment-buildings-32686.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32686>
+- [Houses and Apartment Buildings in ZIP Code 32692 (Suwannee, FL)](houses-and-apartment-buildings-32692.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32692>
+- [Houses and Apartment Buildings in ZIP Code 32712 (Apopka, FL)](houses-and-apartment-buildings-32712.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32712>
+- [Houses and Apartment Buildings in ZIP Code 32714 (Altamonte Springs, FL)](houses-and-apartment-buildings-32714.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32714>
+- [Houses and Apartment Buildings in ZIP Code 32720 (Deland, FL)](houses-and-apartment-buildings-32720.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32720>
+- [Houses and Apartment Buildings in ZIP Code 32724 (Deland, FL)](houses-and-apartment-buildings-32724.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32724>
+- [Houses and Apartment Buildings in ZIP Code 32725 (Deltona, FL)](houses-and-apartment-buildings-32725.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32725>
+- [Houses and Apartment Buildings in ZIP Code 32751 (Maitland, FL)](houses-and-apartment-buildings-32751.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32751>
+- [Houses and Apartment Buildings in ZIP Code 32754 (Mims, FL)](houses-and-apartment-buildings-32754.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32754>
+- [Houses and Apartment Buildings in ZIP Code 32757 (Mount Dora, FL)](houses-and-apartment-buildings-32757.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32757>
+- [Houses and Apartment Buildings in ZIP Code 32765 (Oviedo, FL)](houses-and-apartment-buildings-32765.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32765>
+- [Houses and Apartment Buildings in ZIP Code 32771 (Sanford, FL)](houses-and-apartment-buildings-32771.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32771>
+- [Houses and Apartment Buildings in ZIP Code 32780 (Titusville, FL)](houses-and-apartment-buildings-32780.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32780>
+- [Houses and Apartment Buildings in ZIP Code 32784 (Umatilla, FL)](houses-and-apartment-buildings-32784.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32784>
+- [Houses and Apartment Buildings in ZIP Code 32789 (Winter Park, FL)](houses-and-apartment-buildings-32789.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32789>
+- [Houses and Apartment Buildings in ZIP Code 32792 (Winter Park, FL)](houses-and-apartment-buildings-32792.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32792>
+- [Houses and Apartment Buildings in ZIP Code 32808 (Orlando, FL)](houses-and-apartment-buildings-32808.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32808>
+- [Houses and Apartment Buildings in ZIP Code 32810 (Orlando, FL)](houses-and-apartment-buildings-32810.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32810>
+- [Houses and Apartment Buildings in ZIP Code 32811 (Orlando, FL)](houses-and-apartment-buildings-32811.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32811>
+- [Houses and Apartment Buildings in ZIP Code 32812 (Orlando, FL)](houses-and-apartment-buildings-32812.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32812>
+- [Houses and Apartment Buildings in ZIP Code 32822 (Orlando, FL)](houses-and-apartment-buildings-32822.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32822>
+- [Houses and Apartment Buildings in ZIP Code 32824 (Orlando, FL)](houses-and-apartment-buildings-32824.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32824>
+- [Houses and Apartment Buildings in ZIP Code 32833 (Orlando, FL)](houses-and-apartment-buildings-32833.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32833>
+- [Houses and Apartment Buildings in ZIP Code 32835 (Orlando, FL)](houses-and-apartment-buildings-32835.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32835>
+- [Houses and Apartment Buildings in ZIP Code 32836 (Orlando, FL)](houses-and-apartment-buildings-32836.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32836>
+- [Houses and Apartment Buildings in ZIP Code 32837 (Orlando, FL)](houses-and-apartment-buildings-32837.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32837>
+- [Houses and Apartment Buildings in ZIP Code 32839 (Orlando, FL)](houses-and-apartment-buildings-32839.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32839>
+- [Houses and Apartment Buildings in ZIP Code 32925 (Patrick Afb, FL)](houses-and-apartment-buildings-32925.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32925>
+- [Houses and Apartment Buildings in ZIP Code 32926 (Cocoa, FL)](houses-and-apartment-buildings-32926.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32926>
+- [Houses and Apartment Buildings in ZIP Code 32927 (Cocoa, FL)](houses-and-apartment-buildings-32927.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32927>
+- [Houses and Apartment Buildings in ZIP Code 32940 (Melbourne, FL)](houses-and-apartment-buildings-32940.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32940>
+- [Houses and Apartment Buildings in ZIP Code 32953 (Merritt Island, FL)](houses-and-apartment-buildings-32953.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32953>
+- [Houses and Apartment Buildings in ZIP Code 32955 (Rockledge, FL)](houses-and-apartment-buildings-32955.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32955>
+- [Houses and Apartment Buildings in ZIP Code 32958 (Sebastian, FL)](houses-and-apartment-buildings-32958.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32958>
+- [Houses and Apartment Buildings in ZIP Code 33009 (Hallandale, FL)](houses-and-apartment-buildings-33009.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33009>
+- [Houses and Apartment Buildings in ZIP Code 33010 (Hialeah, FL)](houses-and-apartment-buildings-33010.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33010>
+- [Houses and Apartment Buildings in ZIP Code 33012 (Hialeah, FL)](houses-and-apartment-buildings-33012.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33012>
+- [Houses and Apartment Buildings in ZIP Code 33013 (Hialeah, FL)](houses-and-apartment-buildings-33013.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33013>
+- [Houses and Apartment Buildings in ZIP Code 33015 (Hialeah, FL)](houses-and-apartment-buildings-33015.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33015>
+- [Houses and Apartment Buildings in ZIP Code 33018 (Hialeah, FL)](houses-and-apartment-buildings-33018.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33018>
+- [Houses and Apartment Buildings in ZIP Code 33025 (Hollywood, FL)](houses-and-apartment-buildings-33025.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33025>
+- [Houses and Apartment Buildings in ZIP Code 33027 (Hollywood, FL)](houses-and-apartment-buildings-33027.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33027>
+- [Houses and Apartment Buildings in ZIP Code 33031 (Homestead, FL)](houses-and-apartment-buildings-33031.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33031>
+- [Houses and Apartment Buildings in ZIP Code 33034 (Homestead, FL)](houses-and-apartment-buildings-33034.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33034>
+- [Houses and Apartment Buildings in ZIP Code 33035 (Homestead, FL)](houses-and-apartment-buildings-33035.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33035>
+- [Houses and Apartment Buildings in ZIP Code 33056 (Miami Gardens, FL)](houses-and-apartment-buildings-33056.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33056>
+- [Houses and Apartment Buildings in ZIP Code 33060 (Pompano Beach, FL)](houses-and-apartment-buildings-33060.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33060>
+- [Houses and Apartment Buildings in ZIP Code 33062 (Pompano Beach, FL)](houses-and-apartment-buildings-33062.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33062>
+- [Houses and Apartment Buildings in ZIP Code 33063 (Pompano Beach, FL)](houses-and-apartment-buildings-33063.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33063>
+- [Houses and Apartment Buildings in ZIP Code 33064 (Pompano Beach, FL)](houses-and-apartment-buildings-33064.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33064>
+- [Houses and Apartment Buildings in ZIP Code 33065 (Pompano Beach, FL)](houses-and-apartment-buildings-33065.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33065>
+- [Houses and Apartment Buildings in ZIP Code 33068 (Pompano Beach, FL)](houses-and-apartment-buildings-33068.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33068>
+- [Houses and Apartment Buildings in ZIP Code 33125 (Miami, FL)](houses-and-apartment-buildings-33125.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33125>
+- [Houses and Apartment Buildings in ZIP Code 33126 (Miami, FL)](houses-and-apartment-buildings-33126.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33126>
+- [Houses and Apartment Buildings in ZIP Code 33127 (Miami, FL)](houses-and-apartment-buildings-33127.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33127>
+- [Houses and Apartment Buildings in ZIP Code 33128 (Miami, FL)](houses-and-apartment-buildings-33128.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33128>
+- [Houses and Apartment Buildings in ZIP Code 33138 (Miami, FL)](houses-and-apartment-buildings-33138.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33138>
+- [Houses and Apartment Buildings in ZIP Code 33139 (Miami Beach, FL)](houses-and-apartment-buildings-33139.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33139>
+- [Houses and Apartment Buildings in ZIP Code 33140 (Miami Beach, FL)](houses-and-apartment-buildings-33140.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33140>
+- [Houses and Apartment Buildings in ZIP Code 33142 (Miami, FL)](houses-and-apartment-buildings-33142.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33142>
+- [Houses and Apartment Buildings in ZIP Code 33147 (Miami, FL)](houses-and-apartment-buildings-33147.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33147>
+- [Houses and Apartment Buildings in ZIP Code 33156 (Miami, FL)](houses-and-apartment-buildings-33156.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33156>
+- [Houses and Apartment Buildings in ZIP Code 33158 (Miami, FL)](houses-and-apartment-buildings-33158.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33158>
+- [Houses and Apartment Buildings in ZIP Code 33160 (North Miami Beach, FL)](houses-and-apartment-buildings-33160.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33160>
+- [Houses and Apartment Buildings in ZIP Code 33161 (Miami, FL)](houses-and-apartment-buildings-33161.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33161>
+- [Houses and Apartment Buildings in ZIP Code 33174 (Miami, FL)](houses-and-apartment-buildings-33174.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33174>
+- [Houses and Apartment Buildings in ZIP Code 33175 (Miami, FL)](houses-and-apartment-buildings-33175.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33175>
+- [Houses and Apartment Buildings in ZIP Code 33176 (Miami, FL)](houses-and-apartment-buildings-33176.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33176>
+- [Houses and Apartment Buildings in ZIP Code 33180 (Miami, FL)](houses-and-apartment-buildings-33180.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33180>
+- [Houses and Apartment Buildings in ZIP Code 33186 (Miami, FL)](houses-and-apartment-buildings-33186.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33186>
+- [Houses and Apartment Buildings in ZIP Code 33194 (Miami, FL)](houses-and-apartment-buildings-33194.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33194>
+- [Houses and Apartment Buildings in ZIP Code 33196 (Miami, FL)](houses-and-apartment-buildings-33196.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33196>
+- [Houses and Apartment Buildings in ZIP Code 33301 (Fort Lauderdale, FL)](houses-and-apartment-buildings-33301.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33301>
+- [Houses and Apartment Buildings in ZIP Code 33304 (Fort Lauderdale, FL)](houses-and-apartment-buildings-33304.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33304>
+- [Houses and Apartment Buildings in ZIP Code 33311 (Fort Lauderdale, FL)](houses-and-apartment-buildings-33311.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33311>
+- [Houses and Apartment Buildings in ZIP Code 33312 (Fort Lauderdale, FL)](houses-and-apartment-buildings-33312.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33312>
+- [Houses and Apartment Buildings in ZIP Code 33313 (Fort Lauderdale, FL)](houses-and-apartment-buildings-33313.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33313>
+- [Houses and Apartment Buildings in ZIP Code 33319 (Fort Lauderdale, FL)](houses-and-apartment-buildings-33319.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33319>
+- [Houses and Apartment Buildings in ZIP Code 33323 (Fort Lauderdale, FL)](houses-and-apartment-buildings-33323.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33323>
+- [Houses and Apartment Buildings in ZIP Code 33324 (Fort Lauderdale, FL)](houses-and-apartment-buildings-33324.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33324>
+- [Houses and Apartment Buildings in ZIP Code 33325 (Fort Lauderdale, FL)](houses-and-apartment-buildings-33325.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33325>
+- [Houses and Apartment Buildings in ZIP Code 33326 (Fort Lauderdale, FL)](houses-and-apartment-buildings-33326.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33326>
+- [Houses and Apartment Buildings in ZIP Code 33404 (West Palm Beach, FL)](houses-and-apartment-buildings-33404.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33404>
+- [Houses and Apartment Buildings in ZIP Code 33405 (West Palm Beach, FL)](houses-and-apartment-buildings-33405.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33405>
+- [Houses and Apartment Buildings in ZIP Code 33406 (West Palm Beach, FL)](houses-and-apartment-buildings-33406.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33406>
+- [Houses and Apartment Buildings in ZIP Code 33411 (West Palm Beach, FL)](houses-and-apartment-buildings-33411.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33411>
+- [Houses and Apartment Buildings in ZIP Code 33428 (Boca Raton, FL)](houses-and-apartment-buildings-33428.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33428>
+- [Houses and Apartment Buildings in ZIP Code 33430 (Belle Glade, FL)](houses-and-apartment-buildings-33430.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33430>
+- [Houses and Apartment Buildings in ZIP Code 33431 (Boca Raton, FL)](houses-and-apartment-buildings-33431.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33431>
+- [Houses and Apartment Buildings in ZIP Code 33444 (Delray Beach, FL)](houses-and-apartment-buildings-33444.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33444>
+- [Houses and Apartment Buildings in ZIP Code 33445 (Delray Beach, FL)](houses-and-apartment-buildings-33445.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33445>
+- [Houses and Apartment Buildings in ZIP Code 33446 (Delray Beach, FL)](houses-and-apartment-buildings-33446.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33446>
+- [Houses and Apartment Buildings in ZIP Code 33458 (Jupiter, FL)](houses-and-apartment-buildings-33458.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33458>
+- [Houses and Apartment Buildings in ZIP Code 33463 (Lake Worth, FL)](houses-and-apartment-buildings-33463.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33463>
+- [Houses and Apartment Buildings in ZIP Code 33467 (Lake Worth, FL)](houses-and-apartment-buildings-33467.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33467>
+- [Houses and Apartment Buildings in ZIP Code 33473 (Boynton Beach, FL)](houses-and-apartment-buildings-33473.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33473>
+- [Houses and Apartment Buildings in ZIP Code 33476 (Pahokee, FL)](houses-and-apartment-buildings-33476.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33476>
+- [Houses and Apartment Buildings in ZIP Code 33477 (Jupiter, FL)](houses-and-apartment-buildings-33477.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33477>
+- [Houses and Apartment Buildings in ZIP Code 33510 (Brandon, FL)](houses-and-apartment-buildings-33510.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33510>
+- [Houses and Apartment Buildings in ZIP Code 33511 (Brandon, FL)](houses-and-apartment-buildings-33511.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33511>
+- [Houses and Apartment Buildings in ZIP Code 33513 (Bushnell, FL)](houses-and-apartment-buildings-33513.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33513>
+- [Houses and Apartment Buildings in ZIP Code 33514 (Center Hill, FL)](houses-and-apartment-buildings-33514.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33514>
+- [Houses and Apartment Buildings in ZIP Code 33544 (Wesley Chapel, FL)](houses-and-apartment-buildings-33544.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33544>
+- [Houses and Apartment Buildings in ZIP Code 33545 (Wesley Chapel, FL)](houses-and-apartment-buildings-33545.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33545>
+- [Houses and Apartment Buildings in ZIP Code 33547 (Lithia, FL)](houses-and-apartment-buildings-33547.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33547>
+- [Houses and Apartment Buildings in ZIP Code 33569 (Riverview, FL)](houses-and-apartment-buildings-33569.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33569>
+- [Houses and Apartment Buildings in ZIP Code 33570 (Ruskin, FL)](houses-and-apartment-buildings-33570.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33570>
+- [Houses and Apartment Buildings in ZIP Code 33572 (Apollo Beach, FL)](houses-and-apartment-buildings-33572.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33572>
+- [Houses and Apartment Buildings in ZIP Code 33578 (Riverview, FL)](houses-and-apartment-buildings-33578.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33578>
+- [Houses and Apartment Buildings in ZIP Code 33598 (Wimauma, FL)](houses-and-apartment-buildings-33598.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33598>
+- [Houses and Apartment Buildings in ZIP Code 33602 (Tampa, FL)](houses-and-apartment-buildings-33602.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33602>
+- [Houses and Apartment Buildings in ZIP Code 33603 (Tampa, FL)](houses-and-apartment-buildings-33603.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33603>
+- [Houses and Apartment Buildings in ZIP Code 33614 (Tampa, FL)](houses-and-apartment-buildings-33614.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33614>
+- [Houses and Apartment Buildings in ZIP Code 33615 (Tampa, FL)](houses-and-apartment-buildings-33615.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33615>
+- [Houses and Apartment Buildings in ZIP Code 33616 (Tampa, FL)](houses-and-apartment-buildings-33616.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33616>
+- [Houses and Apartment Buildings in ZIP Code 33635 (Tampa, FL)](houses-and-apartment-buildings-33635.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33635>
+- [Houses and Apartment Buildings in ZIP Code 33637 (Tampa, FL)](houses-and-apartment-buildings-33637.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33637>
+- [Houses and Apartment Buildings in ZIP Code 33647 (Tampa, FL)](houses-and-apartment-buildings-33647.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33647>
+- [Houses and Apartment Buildings in ZIP Code 33701 (Saint Petersburg, FL)](houses-and-apartment-buildings-33701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33701>
+- [Houses and Apartment Buildings in ZIP Code 33711 (Saint Petersburg, FL)](houses-and-apartment-buildings-33711.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33711>
+- [Houses and Apartment Buildings in ZIP Code 33712 (Saint Petersburg, FL)](houses-and-apartment-buildings-33712.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33712>
+- [Houses and Apartment Buildings in ZIP Code 33713 (Saint Petersburg, FL)](houses-and-apartment-buildings-33713.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33713>
+- [Houses and Apartment Buildings in ZIP Code 33763 (Clearwater, FL)](houses-and-apartment-buildings-33763.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33763>
+- [Houses and Apartment Buildings in ZIP Code 33764 (Clearwater, FL)](houses-and-apartment-buildings-33764.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33764>
+- [Houses and Apartment Buildings in ZIP Code 33765 (Clearwater, FL)](houses-and-apartment-buildings-33765.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33765>
+- [Houses and Apartment Buildings in ZIP Code 33781 (Pinellas Park, FL)](houses-and-apartment-buildings-33781.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33781>
+- [Houses and Apartment Buildings in ZIP Code 33782 (Pinellas Park, FL)](houses-and-apartment-buildings-33782.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33782>
+- [Houses and Apartment Buildings in ZIP Code 33785 (Indian Rocks Beach, FL)](houses-and-apartment-buildings-33785.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33785>
+- [Houses and Apartment Buildings in ZIP Code 33823 (Auburndale, FL)](houses-and-apartment-buildings-33823.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33823>
+- [Houses and Apartment Buildings in ZIP Code 33825 (Avon Park, FL)](houses-and-apartment-buildings-33825.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33825>
+- [Houses and Apartment Buildings in ZIP Code 33827 (Babson Park, FL)](houses-and-apartment-buildings-33827.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33827>
+- [Houses and Apartment Buildings in ZIP Code 33853 (Lake Wales, FL)](houses-and-apartment-buildings-33853.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33853>
+- [Houses and Apartment Buildings in ZIP Code 33854 (Lakeshore, FL)](houses-and-apartment-buildings-33854.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33854>
+- [Houses and Apartment Buildings in ZIP Code 33856 (Nalcrest, FL)](houses-and-apartment-buildings-33856.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33856>
+- [Houses and Apartment Buildings in ZIP Code 33880 (Winter Haven, FL)](houses-and-apartment-buildings-33880.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33880>
+- [Houses and Apartment Buildings in ZIP Code 33881 (Winter Haven, FL)](houses-and-apartment-buildings-33881.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33881>
+- [Houses and Apartment Buildings in ZIP Code 33884 (Winter Haven, FL)](houses-and-apartment-buildings-33884.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33884>
+- [Houses and Apartment Buildings in ZIP Code 33908 (Fort Myers, FL)](houses-and-apartment-buildings-33908.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33908>
+- [Houses and Apartment Buildings in ZIP Code 33909 (Cape Coral, FL)](houses-and-apartment-buildings-33909.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33909>
+- [Houses and Apartment Buildings in ZIP Code 33912 (Fort Myers, FL)](houses-and-apartment-buildings-33912.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33912>
+- [Houses and Apartment Buildings in ZIP Code 33928 (Estero, FL)](houses-and-apartment-buildings-33928.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33928>
+- [Houses and Apartment Buildings in ZIP Code 33931 (Fort Myers Beach, FL)](houses-and-apartment-buildings-33931.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33931>
+- [Houses and Apartment Buildings in ZIP Code 33935 (Labelle, FL)](houses-and-apartment-buildings-33935.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33935>
+- [Houses and Apartment Buildings in ZIP Code 33956 (Saint James City, FL)](houses-and-apartment-buildings-33956.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33956>
+- [Houses and Apartment Buildings in ZIP Code 33957 (Sanibel, FL)](houses-and-apartment-buildings-33957.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33957>
+- [Houses and Apartment Buildings in ZIP Code 33966 (Fort Myers, FL)](houses-and-apartment-buildings-33966.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33966>
+- [Houses and Apartment Buildings in ZIP Code 33983 (Punta Gorda, FL)](houses-and-apartment-buildings-33983.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33983>
+- [Houses and Apartment Buildings in ZIP Code 33990 (Cape Coral, FL)](houses-and-apartment-buildings-33990.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33990>
+- [Houses and Apartment Buildings in ZIP Code 33991 (Cape Coral, FL)](houses-and-apartment-buildings-33991.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33991>
+- [Houses and Apartment Buildings in ZIP Code 34113 (Naples, FL)](houses-and-apartment-buildings-34113.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34113>
+- [Houses and Apartment Buildings in ZIP Code 34114 (Naples, FL)](houses-and-apartment-buildings-34114.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34114>
+- [Houses and Apartment Buildings in ZIP Code 34116 (Naples, FL)](houses-and-apartment-buildings-34116.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34116>
+- [Houses and Apartment Buildings in ZIP Code 34202 (Bradenton, FL)](houses-and-apartment-buildings-34202.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34202>
+- [Houses and Apartment Buildings in ZIP Code 34203 (Bradenton, FL)](houses-and-apartment-buildings-34203.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34203>
+- [Houses and Apartment Buildings in ZIP Code 34205 (Bradenton, FL)](houses-and-apartment-buildings-34205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34205>
+- [Houses and Apartment Buildings in ZIP Code 34219 (Parrish, FL)](houses-and-apartment-buildings-34219.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34219>
+- [Houses and Apartment Buildings in ZIP Code 34221 (Palmetto, FL)](houses-and-apartment-buildings-34221.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34221>
+- [Houses and Apartment Buildings in ZIP Code 34222 (Ellenton, FL)](houses-and-apartment-buildings-34222.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34222>
+- [Houses and Apartment Buildings in ZIP Code 34223 (Englewood, FL)](houses-and-apartment-buildings-34223.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34223>
+- [Houses and Apartment Buildings in ZIP Code 34237 (Sarasota, FL)](houses-and-apartment-buildings-34237.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34237>
+- [Houses and Apartment Buildings in ZIP Code 34238 (Sarasota, FL)](houses-and-apartment-buildings-34238.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34238>
+- [Houses and Apartment Buildings in ZIP Code 34239 (Sarasota, FL)](houses-and-apartment-buildings-34239.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34239>
+- [Houses and Apartment Buildings in ZIP Code 34286 (North Port, FL)](houses-and-apartment-buildings-34286.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34286>
+- [Houses and Apartment Buildings in ZIP Code 34287 (North Port, FL)](houses-and-apartment-buildings-34287.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34287>
+- [Houses and Apartment Buildings in ZIP Code 34288 (North Port, FL)](houses-and-apartment-buildings-34288.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34288>
+- [Houses and Apartment Buildings in ZIP Code 34293 (Venice, FL)](houses-and-apartment-buildings-34293.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34293>
+- [Houses and Apartment Buildings in ZIP Code 34434 (Dunnellon, FL)](houses-and-apartment-buildings-34434.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34434>
+- [Houses and Apartment Buildings in ZIP Code 34436 (Floral City, FL)](houses-and-apartment-buildings-34436.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34436>
+- [Houses and Apartment Buildings in ZIP Code 34442 (Hernando, FL)](houses-and-apartment-buildings-34442.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34442>
+- [Houses and Apartment Buildings in ZIP Code 34471 (Ocala, FL)](houses-and-apartment-buildings-34471.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34471>
+- [Houses and Apartment Buildings in ZIP Code 34472 (Ocala, FL)](houses-and-apartment-buildings-34472.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34472>
+- [Houses and Apartment Buildings in ZIP Code 34473 (Ocala, FL)](houses-and-apartment-buildings-34473.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34473>
+- [Houses and Apartment Buildings in ZIP Code 34491 (Summerfield, FL)](houses-and-apartment-buildings-34491.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34491>
+- [Houses and Apartment Buildings in ZIP Code 34498 (Yankeetown, FL)](houses-and-apartment-buildings-34498.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34498>
+- [Houses and Apartment Buildings in ZIP Code 34601 (Brooksville, FL)](houses-and-apartment-buildings-34601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34601>
+- [Houses and Apartment Buildings in ZIP Code 34637 (Land O Lakes, FL)](houses-and-apartment-buildings-34637.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34637>
+- [Houses and Apartment Buildings in ZIP Code 34638 (Land O Lakes, FL)](houses-and-apartment-buildings-34638.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34638>
+- [Houses and Apartment Buildings in ZIP Code 34639 (Land O Lakes, FL)](houses-and-apartment-buildings-34639.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34639>
+- [Houses and Apartment Buildings in ZIP Code 34684 (Palm Harbor, FL)](houses-and-apartment-buildings-34684.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34684>
+- [Houses and Apartment Buildings in ZIP Code 34685 (Palm Harbor, FL)](houses-and-apartment-buildings-34685.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34685>
+- [Houses and Apartment Buildings in ZIP Code 34688 (Tarpon Springs, FL)](houses-and-apartment-buildings-34688.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34688>
+- [Houses and Apartment Buildings in ZIP Code 34734 (Gotha, FL)](houses-and-apartment-buildings-34734.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34734>
+- [Houses and Apartment Buildings in ZIP Code 34736 (Groveland, FL)](houses-and-apartment-buildings-34736.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34736>
+- [Houses and Apartment Buildings in ZIP Code 34737 (Howey In The Hills, FL)](houses-and-apartment-buildings-34737.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34737>
+- [Houses and Apartment Buildings in ZIP Code 34741 (Kissimmee, FL)](houses-and-apartment-buildings-34741.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34741>
+- [Houses and Apartment Buildings in ZIP Code 34744 (Kissimmee, FL)](houses-and-apartment-buildings-34744.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34744>
+- [Houses and Apartment Buildings in ZIP Code 34746 (Kissimmee, FL)](houses-and-apartment-buildings-34746.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34746>
+- [Houses and Apartment Buildings in ZIP Code 34762 (Okahumpka, FL)](houses-and-apartment-buildings-34762.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34762>
+- [Houses and Apartment Buildings in ZIP Code 34769 (Saint Cloud, FL)](houses-and-apartment-buildings-34769.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34769>
+- [Houses and Apartment Buildings in ZIP Code 34771 (Saint Cloud, FL)](houses-and-apartment-buildings-34771.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34771>
+- [Houses and Apartment Buildings in ZIP Code 34787 (Winter Garden, FL)](houses-and-apartment-buildings-34787.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34787>
+- [Houses and Apartment Buildings in ZIP Code 34949 (Fort Pierce, FL)](houses-and-apartment-buildings-34949.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34949>
+- [Houses and Apartment Buildings in ZIP Code 34950 (Fort Pierce, FL)](houses-and-apartment-buildings-34950.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34950>
+- [Houses and Apartment Buildings in ZIP Code 34951 (Fort Pierce, FL)](houses-and-apartment-buildings-34951.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34951>
+- [Houses and Apartment Buildings in ZIP Code 34953 (Port Saint Lucie, FL)](houses-and-apartment-buildings-34953.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34953>
+- [Houses and Apartment Buildings in ZIP Code 34986 (Port Saint Lucie, FL)](houses-and-apartment-buildings-34986.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34986>
+- [Houses and Apartment Buildings in ZIP Code 34987 (Port Saint Lucie, FL)](houses-and-apartment-buildings-34987.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34987>
+- [Houses and Apartment Buildings in ZIP Code 34990 (Palm City, FL)](houses-and-apartment-buildings-34990.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/34990>
+- [Houses and Apartment Buildings in ZIP Code 35007 (Alabaster, AL)](houses-and-apartment-buildings-35007.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35007>
+- [Houses and Apartment Buildings in ZIP Code 35010 (Alexander City, AL)](houses-and-apartment-buildings-35010.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35010>
+- [Houses and Apartment Buildings in ZIP Code 35022 (Bessemer, AL)](houses-and-apartment-buildings-35022.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35022>
+- [Houses and Apartment Buildings in ZIP Code 35023 (Bessemer, AL)](houses-and-apartment-buildings-35023.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35023>
+- [Houses and Apartment Buildings in ZIP Code 35031 (Blountsville, AL)](houses-and-apartment-buildings-35031.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35031>
+- [Houses and Apartment Buildings in ZIP Code 35033 (Bremen, AL)](houses-and-apartment-buildings-35033.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35033>
+- [Houses and Apartment Buildings in ZIP Code 35034 (Brent, AL)](houses-and-apartment-buildings-35034.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35034>
+- [Houses and Apartment Buildings in ZIP Code 35054 (Cropwell, AL)](houses-and-apartment-buildings-35054.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35054>
+- [Houses and Apartment Buildings in ZIP Code 35057 (Cullman, AL)](houses-and-apartment-buildings-35057.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35057>
+- [Houses and Apartment Buildings in ZIP Code 35058 (Cullman, AL)](houses-and-apartment-buildings-35058.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35058>
+- [Houses and Apartment Buildings in ZIP Code 35078 (Harpersville, AL)](houses-and-apartment-buildings-35078.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35078>
+- [Houses and Apartment Buildings in ZIP Code 35079 (Hayden, AL)](houses-and-apartment-buildings-35079.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35079>
+- [Houses and Apartment Buildings in ZIP Code 35083 (Holly Pond, AL)](houses-and-apartment-buildings-35083.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35083>
+- [Houses and Apartment Buildings in ZIP Code 35111 (Mc Calla, AL)](houses-and-apartment-buildings-35111.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35111>
+- [Houses and Apartment Buildings in ZIP Code 35115 (Montevallo, AL)](houses-and-apartment-buildings-35115.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35115>
+- [Houses and Apartment Buildings in ZIP Code 35116 (Morris, AL)](houses-and-apartment-buildings-35116.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35116>
+- [Houses and Apartment Buildings in ZIP Code 35117 (Mount Olive, AL)](houses-and-apartment-buildings-35117.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35117>
+- [Houses and Apartment Buildings in ZIP Code 35124 (Pelham, AL)](houses-and-apartment-buildings-35124.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35124>
+- [Houses and Apartment Buildings in ZIP Code 35126 (Pinson, AL)](houses-and-apartment-buildings-35126.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35126>
+- [Houses and Apartment Buildings in ZIP Code 35135 (Riverside, AL)](houses-and-apartment-buildings-35135.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35135>
+- [Houses and Apartment Buildings in ZIP Code 35136 (Rockford, AL)](houses-and-apartment-buildings-35136.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35136>
+- [Houses and Apartment Buildings in ZIP Code 35143 (Shelby, AL)](houses-and-apartment-buildings-35143.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35143>
+- [Houses and Apartment Buildings in ZIP Code 35160 (Talladega, AL)](houses-and-apartment-buildings-35160.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35160>
+- [Houses and Apartment Buildings in ZIP Code 35173 (Trussville, AL)](houses-and-apartment-buildings-35173.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35173>
+- [Houses and Apartment Buildings in ZIP Code 35179 (Vinemont, AL)](houses-and-apartment-buildings-35179.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35179>
+- [Houses and Apartment Buildings in ZIP Code 35180 (Warrior, AL)](houses-and-apartment-buildings-35180.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35180>
+- [Houses and Apartment Buildings in ZIP Code 35184 (West Blocton, AL)](houses-and-apartment-buildings-35184.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35184>
+- [Houses and Apartment Buildings in ZIP Code 35205 (Birmingham, AL)](houses-and-apartment-buildings-35205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35205>
+- [Houses and Apartment Buildings in ZIP Code 35211 (Birmingham, AL)](houses-and-apartment-buildings-35211.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35211>
+- [Houses and Apartment Buildings in ZIP Code 35213 (Birmingham, AL)](houses-and-apartment-buildings-35213.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35213>
+- [Houses and Apartment Buildings in ZIP Code 35214 (Birmingham, AL)](houses-and-apartment-buildings-35214.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35214>
+- [Houses and Apartment Buildings in ZIP Code 35215 (Birmingham, AL)](houses-and-apartment-buildings-35215.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35215>
+- [Houses and Apartment Buildings in ZIP Code 35217 (Birmingham, AL)](houses-and-apartment-buildings-35217.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35217>
+- [Houses and Apartment Buildings in ZIP Code 35235 (Birmingham, AL)](houses-and-apartment-buildings-35235.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35235>
+- [Houses and Apartment Buildings in ZIP Code 35242 (Birmingham, AL)](houses-and-apartment-buildings-35242.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35242>
+- [Houses and Apartment Buildings in ZIP Code 35244 (Birmingham, AL)](houses-and-apartment-buildings-35244.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35244>
+- [Houses and Apartment Buildings in ZIP Code 35401 (Tuscaloosa, AL)](houses-and-apartment-buildings-35401.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35401>
+- [Houses and Apartment Buildings in ZIP Code 35404 (Tuscaloosa, AL)](houses-and-apartment-buildings-35404.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35404>
+- [Houses and Apartment Buildings in ZIP Code 35405 (Tuscaloosa, AL)](houses-and-apartment-buildings-35405.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35405>
+- [Houses and Apartment Buildings in ZIP Code 35441 (Akron, AL)](houses-and-apartment-buildings-35441.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35441>
+- [Houses and Apartment Buildings in ZIP Code 35442 (Aliceville, AL)](houses-and-apartment-buildings-35442.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35442>
+- [Houses and Apartment Buildings in ZIP Code 35443 (Boligee, AL)](houses-and-apartment-buildings-35443.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35443>
+- [Houses and Apartment Buildings in ZIP Code 35466 (Gordo, AL)](houses-and-apartment-buildings-35466.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35466>
+- [Houses and Apartment Buildings in ZIP Code 35470 (Livingston, AL)](houses-and-apartment-buildings-35470.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35470>
+- [Houses and Apartment Buildings in ZIP Code 35473 (Northport, AL)](houses-and-apartment-buildings-35473.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35473>
+- [Houses and Apartment Buildings in ZIP Code 35541 (Arley, AL)](houses-and-apartment-buildings-35541.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35541>
+- [Houses and Apartment Buildings in ZIP Code 35542 (Bankston, AL)](houses-and-apartment-buildings-35542.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35542>
+- [Houses and Apartment Buildings in ZIP Code 35543 (Bear Creek, AL)](houses-and-apartment-buildings-35543.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35543>
+- [Houses and Apartment Buildings in ZIP Code 35565 (Haleyville, AL)](houses-and-apartment-buildings-35565.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35565>
+- [Houses and Apartment Buildings in ZIP Code 35570 (Hamilton, AL)](houses-and-apartment-buildings-35570.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35570>
+- [Houses and Apartment Buildings in ZIP Code 35572 (Houston, AL)](houses-and-apartment-buildings-35572.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35572>
+- [Houses and Apartment Buildings in ZIP Code 35586 (Sulligent, AL)](houses-and-apartment-buildings-35586.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35586>
+- [Houses and Apartment Buildings in ZIP Code 35592 (Vernon, AL)](houses-and-apartment-buildings-35592.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35592>
+- [Houses and Apartment Buildings in ZIP Code 35593 (Vina, AL)](houses-and-apartment-buildings-35593.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35593>
+- [Houses and Apartment Buildings in ZIP Code 35601 (Decatur, AL)](houses-and-apartment-buildings-35601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35601>
+- [Houses and Apartment Buildings in ZIP Code 35603 (Decatur, AL)](houses-and-apartment-buildings-35603.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35603>
+- [Houses and Apartment Buildings in ZIP Code 35630 (Florence, AL)](houses-and-apartment-buildings-35630.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35630>
+- [Houses and Apartment Buildings in ZIP Code 35633 (Florence, AL)](houses-and-apartment-buildings-35633.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35633>
+- [Houses and Apartment Buildings in ZIP Code 35634 (Florence, AL)](houses-and-apartment-buildings-35634.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35634>
+- [Houses and Apartment Buildings in ZIP Code 35640 (Hartselle, AL)](houses-and-apartment-buildings-35640.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35640>
+- [Houses and Apartment Buildings in ZIP Code 35643 (Hillsboro, AL)](houses-and-apartment-buildings-35643.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35643>
+- [Houses and Apartment Buildings in ZIP Code 35645 (Killen, AL)](houses-and-apartment-buildings-35645.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35645>
+- [Houses and Apartment Buildings in ZIP Code 35661 (Muscle Shoals, AL)](houses-and-apartment-buildings-35661.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35661>
+- [Houses and Apartment Buildings in ZIP Code 35671 (Tanner, AL)](houses-and-apartment-buildings-35671.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35671>
+- [Houses and Apartment Buildings in ZIP Code 35672 (Town Creek, AL)](houses-and-apartment-buildings-35672.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35672>
+- [Houses and Apartment Buildings in ZIP Code 35673 (Trinity, AL)](houses-and-apartment-buildings-35673.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35673>
+- [Houses and Apartment Buildings in ZIP Code 35674 (Tuscumbia, AL)](houses-and-apartment-buildings-35674.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35674>
+- [Houses and Apartment Buildings in ZIP Code 35749 (Harvest, AL)](houses-and-apartment-buildings-35749.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35749>
+- [Houses and Apartment Buildings in ZIP Code 35752 (Hollywood, AL)](houses-and-apartment-buildings-35752.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35752>
+- [Houses and Apartment Buildings in ZIP Code 35754 (Laceys Spring, AL)](houses-and-apartment-buildings-35754.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35754>
+- [Houses and Apartment Buildings in ZIP Code 35756 (Madison, AL)](houses-and-apartment-buildings-35756.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35756>
+- [Houses and Apartment Buildings in ZIP Code 35757 (Madison, AL)](houses-and-apartment-buildings-35757.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35757>
+- [Houses and Apartment Buildings in ZIP Code 35763 (Owens Cross Roads, AL)](houses-and-apartment-buildings-35763.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35763>
+- [Houses and Apartment Buildings in ZIP Code 35776 (Woodville, AL)](houses-and-apartment-buildings-35776.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35776>
+- [Houses and Apartment Buildings in ZIP Code 35801 (Huntsville, AL)](houses-and-apartment-buildings-35801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35801>
+- [Houses and Apartment Buildings in ZIP Code 35806 (Huntsville, AL)](houses-and-apartment-buildings-35806.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35806>
+- [Houses and Apartment Buildings in ZIP Code 35810 (Huntsville, AL)](houses-and-apartment-buildings-35810.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35810>
+- [Houses and Apartment Buildings in ZIP Code 35811 (Huntsville, AL)](houses-and-apartment-buildings-35811.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35811>
+- [Houses and Apartment Buildings in ZIP Code 35816 (Huntsville, AL)](houses-and-apartment-buildings-35816.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35816>
+- [Houses and Apartment Buildings in ZIP Code 35824 (Huntsville, AL)](houses-and-apartment-buildings-35824.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35824>
+- [Houses and Apartment Buildings in ZIP Code 35950 (Albertville, AL)](houses-and-apartment-buildings-35950.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35950>
+- [Houses and Apartment Buildings in ZIP Code 35954 (Attalla, AL)](houses-and-apartment-buildings-35954.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35954>
+- [Houses and Apartment Buildings in ZIP Code 35956 (Boaz, AL)](houses-and-apartment-buildings-35956.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35956>
+- [Houses and Apartment Buildings in ZIP Code 35957 (Boaz, AL)](houses-and-apartment-buildings-35957.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35957>
+- [Houses and Apartment Buildings in ZIP Code 35971 (Fyffe, AL)](houses-and-apartment-buildings-35971.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35971>
+- [Houses and Apartment Buildings in ZIP Code 35972 (Gallant, AL)](houses-and-apartment-buildings-35972.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35972>
+- [Houses and Apartment Buildings in ZIP Code 35973 (Gaylesville, AL)](houses-and-apartment-buildings-35973.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35973>
+- [Houses and Apartment Buildings in ZIP Code 35987 (Steele, AL)](houses-and-apartment-buildings-35987.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35987>
+- [Houses and Apartment Buildings in ZIP Code 35988 (Sylvania, AL)](houses-and-apartment-buildings-35988.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35988>
+- [Houses and Apartment Buildings in ZIP Code 35989 (Valley Head, AL)](houses-and-apartment-buildings-35989.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35989>
+- [Houses and Apartment Buildings in ZIP Code 36024 (Eclectic, AL)](houses-and-apartment-buildings-36024.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36024>
+- [Houses and Apartment Buildings in ZIP Code 36025 (Elmore, AL)](houses-and-apartment-buildings-36025.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36025>
+- [Houses and Apartment Buildings in ZIP Code 36026 (Equality, AL)](houses-and-apartment-buildings-36026.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36026>
+- [Houses and Apartment Buildings in ZIP Code 36042 (Honoraville, AL)](houses-and-apartment-buildings-36042.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36042>
+- [Houses and Apartment Buildings in ZIP Code 36043 (Hope Hull, AL)](houses-and-apartment-buildings-36043.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36043>
+- [Houses and Apartment Buildings in ZIP Code 36046 (Lapine, AL)](houses-and-apartment-buildings-36046.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36046>
+- [Houses and Apartment Buildings in ZIP Code 36066 (Prattville, AL)](houses-and-apartment-buildings-36066.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36066>
+- [Houses and Apartment Buildings in ZIP Code 36067 (Prattville, AL)](houses-and-apartment-buildings-36067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36067>
+- [Houses and Apartment Buildings in ZIP Code 36078 (Tallassee, AL)](houses-and-apartment-buildings-36078.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36078>
+- [Houses and Apartment Buildings in ZIP Code 36079 (Troy, AL)](houses-and-apartment-buildings-36079.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36079>
+- [Houses and Apartment Buildings in ZIP Code 36080 (Titus, AL)](houses-and-apartment-buildings-36080.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36080>
+- [Houses and Apartment Buildings in ZIP Code 36107 (Montgomery, AL)](houses-and-apartment-buildings-36107.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36107>
+- [Houses and Apartment Buildings in ZIP Code 36108 (Montgomery, AL)](houses-and-apartment-buildings-36108.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36108>
+- [Houses and Apartment Buildings in ZIP Code 36109 (Montgomery, AL)](houses-and-apartment-buildings-36109.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36109>
+- [Houses and Apartment Buildings in ZIP Code 36110 (Montgomery, AL)](houses-and-apartment-buildings-36110.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36110>
+- [Houses and Apartment Buildings in ZIP Code 36116 (Montgomery, AL)](houses-and-apartment-buildings-36116.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36116>
+- [Houses and Apartment Buildings in ZIP Code 36207 (Anniston, AL)](houses-and-apartment-buildings-36207.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36207>
+- [Houses and Apartment Buildings in ZIP Code 36260 (Eastaboga, AL)](houses-and-apartment-buildings-36260.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36260>
+- [Houses and Apartment Buildings in ZIP Code 36262 (Fruithurst, AL)](houses-and-apartment-buildings-36262.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36262>
+- [Houses and Apartment Buildings in ZIP Code 36264 (Heflin, AL)](houses-and-apartment-buildings-36264.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36264>
+- [Houses and Apartment Buildings in ZIP Code 36265 (Jacksonville, AL)](houses-and-apartment-buildings-36265.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36265>
+- [Houses and Apartment Buildings in ZIP Code 36278 (Wedowee, AL)](houses-and-apartment-buildings-36278.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36278>
+- [Houses and Apartment Buildings in ZIP Code 36279 (Wellington, AL)](houses-and-apartment-buildings-36279.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36279>
+- [Houses and Apartment Buildings in ZIP Code 36280 (Woodland, AL)](houses-and-apartment-buildings-36280.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36280>
+- [Houses and Apartment Buildings in ZIP Code 36301 (Dothan, AL)](houses-and-apartment-buildings-36301.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36301>
+- [Houses and Apartment Buildings in ZIP Code 36303 (Dothan, AL)](houses-and-apartment-buildings-36303.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36303>
+- [Houses and Apartment Buildings in ZIP Code 36322 (Daleville, AL)](houses-and-apartment-buildings-36322.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36322>
+- [Houses and Apartment Buildings in ZIP Code 36323 (Elba, AL)](houses-and-apartment-buildings-36323.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36323>
+- [Houses and Apartment Buildings in ZIP Code 36330 (Enterprise, AL)](houses-and-apartment-buildings-36330.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36330>
+- [Houses and Apartment Buildings in ZIP Code 36340 (Geneva, AL)](houses-and-apartment-buildings-36340.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36340>
+- [Houses and Apartment Buildings in ZIP Code 36360 (Ozark, AL)](houses-and-apartment-buildings-36360.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36360>
+- [Houses and Apartment Buildings in ZIP Code 36375 (Slocomb, AL)](houses-and-apartment-buildings-36375.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36375>
+- [Houses and Apartment Buildings in ZIP Code 36376 (Webb, AL)](houses-and-apartment-buildings-36376.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36376>
+- [Houses and Apartment Buildings in ZIP Code 36401 (Evergreen, AL)](houses-and-apartment-buildings-36401.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36401>
+- [Houses and Apartment Buildings in ZIP Code 36453 (Kinston, AL)](houses-and-apartment-buildings-36453.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36453>
+- [Houses and Apartment Buildings in ZIP Code 36456 (Mc Kenzie, AL)](houses-and-apartment-buildings-36456.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36456>
+- [Houses and Apartment Buildings in ZIP Code 36460 (Monroeville, AL)](houses-and-apartment-buildings-36460.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36460>
+- [Houses and Apartment Buildings in ZIP Code 36518 (Chatom, AL)](houses-and-apartment-buildings-36518.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36518>
+- [Houses and Apartment Buildings in ZIP Code 36521 (Chunchula, AL)](houses-and-apartment-buildings-36521.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36521>
+- [Houses and Apartment Buildings in ZIP Code 36522 (Citronelle, AL)](houses-and-apartment-buildings-36522.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36522>
+- [Houses and Apartment Buildings in ZIP Code 36527 (Spanish Fort, AL)](houses-and-apartment-buildings-36527.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36527>
+- [Houses and Apartment Buildings in ZIP Code 36532 (Fairhope, AL)](houses-and-apartment-buildings-36532.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36532>
+- [Houses and Apartment Buildings in ZIP Code 36549 (Lillian, AL)](houses-and-apartment-buildings-36549.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36549>
+- [Houses and Apartment Buildings in ZIP Code 36551 (Loxley, AL)](houses-and-apartment-buildings-36551.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36551>
+- [Houses and Apartment Buildings in ZIP Code 36553 (Mc Intosh, AL)](houses-and-apartment-buildings-36553.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36553>
+- [Houses and Apartment Buildings in ZIP Code 36575 (Semmes, AL)](houses-and-apartment-buildings-36575.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36575>
+- [Houses and Apartment Buildings in ZIP Code 36576 (Silverhill, AL)](houses-and-apartment-buildings-36576.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36576>
+- [Houses and Apartment Buildings in ZIP Code 36578 (Stapleton, AL)](houses-and-apartment-buildings-36578.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36578>
+- [Houses and Apartment Buildings in ZIP Code 36579 (Stockton, AL)](houses-and-apartment-buildings-36579.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36579>
+- [Houses and Apartment Buildings in ZIP Code 36582 (Theodore, AL)](houses-and-apartment-buildings-36582.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36582>
+- [Houses and Apartment Buildings in ZIP Code 36605 (Mobile, AL)](houses-and-apartment-buildings-36605.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36605>
+- [Houses and Apartment Buildings in ZIP Code 36608 (Mobile, AL)](houses-and-apartment-buildings-36608.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36608>
+- [Houses and Apartment Buildings in ZIP Code 36609 (Mobile, AL)](houses-and-apartment-buildings-36609.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36609>
+- [Houses and Apartment Buildings in ZIP Code 36612 (Mobile, AL)](houses-and-apartment-buildings-36612.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36612>
+- [Houses and Apartment Buildings in ZIP Code 36613 (Eight Mile, AL)](houses-and-apartment-buildings-36613.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36613>
+- [Houses and Apartment Buildings in ZIP Code 36617 (Mobile, AL)](houses-and-apartment-buildings-36617.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36617>
+- [Houses and Apartment Buildings in ZIP Code 36695 (Mobile, AL)](houses-and-apartment-buildings-36695.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36695>
+- [Houses and Apartment Buildings in ZIP Code 36701 (Selma, AL)](houses-and-apartment-buildings-36701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36701>
+- [Houses and Apartment Buildings in ZIP Code 36744 (Greensboro, AL)](houses-and-apartment-buildings-36744.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36744>
+- [Houses and Apartment Buildings in ZIP Code 36748 (Linden, AL)](houses-and-apartment-buildings-36748.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36748>
+- [Houses and Apartment Buildings in ZIP Code 36750 (Maplesville, AL)](houses-and-apartment-buildings-36750.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36750>
+- [Houses and Apartment Buildings in ZIP Code 36776 (Sawyerville, AL)](houses-and-apartment-buildings-36776.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36776>
+- [Houses and Apartment Buildings in ZIP Code 36782 (Sweet Water, AL)](houses-and-apartment-buildings-36782.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36782>
+- [Houses and Apartment Buildings in ZIP Code 36784 (Thomasville, AL)](houses-and-apartment-buildings-36784.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36784>
+- [Houses and Apartment Buildings in ZIP Code 36804 (Opelika, AL)](houses-and-apartment-buildings-36804.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36804>
+- [Houses and Apartment Buildings in ZIP Code 36830 (Auburn, AL)](houses-and-apartment-buildings-36830.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36830>
+- [Houses and Apartment Buildings in ZIP Code 36861 (Jacksons Gap, AL)](houses-and-apartment-buildings-36861.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36861>
+- [Houses and Apartment Buildings in ZIP Code 36862 (Lafayette, AL)](houses-and-apartment-buildings-36862.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36862>
+- [Houses and Apartment Buildings in ZIP Code 36863 (Lanett, AL)](houses-and-apartment-buildings-36863.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36863>
+- [Houses and Apartment Buildings in ZIP Code 36912 (Lisman, AL)](houses-and-apartment-buildings-36912.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36912>
+- [Houses and Apartment Buildings in ZIP Code 36919 (Silas, AL)](houses-and-apartment-buildings-36919.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36919>
+- [Houses and Apartment Buildings in ZIP Code 36921 (Toxey, AL)](houses-and-apartment-buildings-36921.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36921>
+- [Houses and Apartment Buildings in ZIP Code 37013 (Antioch, TN)](houses-and-apartment-buildings-37013.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37013>
+- [Houses and Apartment Buildings in ZIP Code 37025 (Bon Aqua, TN)](houses-and-apartment-buildings-37025.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37025>
+- [Houses and Apartment Buildings in ZIP Code 37026 (Bradyville, TN)](houses-and-apartment-buildings-37026.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37026>
+- [Houses and Apartment Buildings in ZIP Code 37027 (Brentwood, TN)](houses-and-apartment-buildings-37027.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37027>
+- [Houses and Apartment Buildings in ZIP Code 37029 (Burns, TN)](houses-and-apartment-buildings-37029.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37029>
+- [Houses and Apartment Buildings in ZIP Code 37040 (Clarksville, TN)](houses-and-apartment-buildings-37040.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37040>
+- [Houses and Apartment Buildings in ZIP Code 37042 (Clarksville, TN)](houses-and-apartment-buildings-37042.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37042>
+- [Houses and Apartment Buildings in ZIP Code 37043 (Clarksville, TN)](houses-and-apartment-buildings-37043.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37043>
+- [Houses and Apartment Buildings in ZIP Code 37047 (Cornersville, TN)](houses-and-apartment-buildings-37047.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37047>
+- [Houses and Apartment Buildings in ZIP Code 37048 (Cottontown, TN)](houses-and-apartment-buildings-37048.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37048>
+- [Houses and Apartment Buildings in ZIP Code 37049 (Cross Plains, TN)](houses-and-apartment-buildings-37049.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37049>
+- [Houses and Apartment Buildings in ZIP Code 37055 (Dickson, TN)](houses-and-apartment-buildings-37055.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37055>
+- [Houses and Apartment Buildings in ZIP Code 37066 (Gallatin, TN)](houses-and-apartment-buildings-37066.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37066>
+- [Houses and Apartment Buildings in ZIP Code 37067 (Franklin, TN)](houses-and-apartment-buildings-37067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37067>
+- [Houses and Apartment Buildings in ZIP Code 37073 (Greenbrier, TN)](houses-and-apartment-buildings-37073.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37073>
+- [Houses and Apartment Buildings in ZIP Code 37074 (Hartsville, TN)](houses-and-apartment-buildings-37074.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37074>
+- [Houses and Apartment Buildings in ZIP Code 37076 (Hermitage, TN)](houses-and-apartment-buildings-37076.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37076>
+- [Houses and Apartment Buildings in ZIP Code 37079 (Indian Mound, TN)](houses-and-apartment-buildings-37079.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37079>
+- [Houses and Apartment Buildings in ZIP Code 37086 (La Vergne, TN)](houses-and-apartment-buildings-37086.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37086>
+- [Houses and Apartment Buildings in ZIP Code 37087 (Lebanon, TN)](houses-and-apartment-buildings-37087.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37087>
+- [Houses and Apartment Buildings in ZIP Code 37098 (Lyles, TN)](houses-and-apartment-buildings-37098.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37098>
+- [Houses and Apartment Buildings in ZIP Code 37101 (Mc Ewen, TN)](houses-and-apartment-buildings-37101.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37101>
+- [Houses and Apartment Buildings in ZIP Code 37110 (Mcminnville, TN)](houses-and-apartment-buildings-37110.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37110>
+- [Houses and Apartment Buildings in ZIP Code 37115 (Madison, TN)](houses-and-apartment-buildings-37115.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37115>
+- [Houses and Apartment Buildings in ZIP Code 37122 (Mount Juliet, TN)](houses-and-apartment-buildings-37122.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37122>
+- [Houses and Apartment Buildings in ZIP Code 37127 (Murfreesboro, TN)](houses-and-apartment-buildings-37127.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37127>
+- [Houses and Apartment Buildings in ZIP Code 37130 (Murfreesboro, TN)](houses-and-apartment-buildings-37130.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37130>
+- [Houses and Apartment Buildings in ZIP Code 37146 (Pleasant View, TN)](houses-and-apartment-buildings-37146.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37146>
+- [Houses and Apartment Buildings in ZIP Code 37148 (Portland, TN)](houses-and-apartment-buildings-37148.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37148>
+- [Houses and Apartment Buildings in ZIP Code 37149 (Readyville, TN)](houses-and-apartment-buildings-37149.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37149>
+- [Houses and Apartment Buildings in ZIP Code 37160 (Shelbyville, TN)](houses-and-apartment-buildings-37160.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37160>
+- [Houses and Apartment Buildings in ZIP Code 37174 (Spring Hill, TN)](houses-and-apartment-buildings-37174.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37174>
+- [Houses and Apartment Buildings in ZIP Code 37183 (Wartrace, TN)](houses-and-apartment-buildings-37183.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37183>
+- [Houses and Apartment Buildings in ZIP Code 37184 (Watertown, TN)](houses-and-apartment-buildings-37184.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37184>
+- [Houses and Apartment Buildings in ZIP Code 37185 (Waverly, TN)](houses-and-apartment-buildings-37185.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37185>
+- [Houses and Apartment Buildings in ZIP Code 37205 (Nashville, TN)](houses-and-apartment-buildings-37205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37205>
+- [Houses and Apartment Buildings in ZIP Code 37206 (Nashville, TN)](houses-and-apartment-buildings-37206.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37206>
+- [Houses and Apartment Buildings in ZIP Code 37207 (Nashville, TN)](houses-and-apartment-buildings-37207.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37207>
+- [Houses and Apartment Buildings in ZIP Code 37208 (Nashville, TN)](houses-and-apartment-buildings-37208.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37208>
+- [Houses and Apartment Buildings in ZIP Code 37209 (Nashville, TN)](houses-and-apartment-buildings-37209.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37209>
+- [Houses and Apartment Buildings in ZIP Code 37210 (Nashville, TN)](houses-and-apartment-buildings-37210.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37210>
+- [Houses and Apartment Buildings in ZIP Code 37211 (Nashville, TN)](houses-and-apartment-buildings-37211.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37211>
+- [Houses and Apartment Buildings in ZIP Code 37214 (Nashville, TN)](houses-and-apartment-buildings-37214.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37214>
+- [Houses and Apartment Buildings in ZIP Code 37217 (Nashville, TN)](houses-and-apartment-buildings-37217.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37217>
+- [Houses and Apartment Buildings in ZIP Code 37303 (Athens, TN)](houses-and-apartment-buildings-37303.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37303>
+- [Houses and Apartment Buildings in ZIP Code 37305 (Beersheba Springs, TN)](houses-and-apartment-buildings-37305.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37305>
+- [Houses and Apartment Buildings in ZIP Code 37306 (Belvidere, TN)](houses-and-apartment-buildings-37306.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37306>
+- [Houses and Apartment Buildings in ZIP Code 37311 (Cleveland, TN)](houses-and-apartment-buildings-37311.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37311>
+- [Houses and Apartment Buildings in ZIP Code 37312 (Cleveland, TN)](houses-and-apartment-buildings-37312.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37312>
+- [Houses and Apartment Buildings in ZIP Code 37324 (Decherd, TN)](houses-and-apartment-buildings-37324.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37324>
+- [Houses and Apartment Buildings in ZIP Code 37325 (Delano, TN)](houses-and-apartment-buildings-37325.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37325>
+- [Houses and Apartment Buildings in ZIP Code 37327 (Dunlap, TN)](houses-and-apartment-buildings-37327.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37327>
+- [Houses and Apartment Buildings in ZIP Code 37338 (Graysville, TN)](houses-and-apartment-buildings-37338.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37338>
+- [Houses and Apartment Buildings in ZIP Code 37339 (Gruetli Laager, TN)](houses-and-apartment-buildings-37339.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37339>
+- [Houses and Apartment Buildings in ZIP Code 37341 (Harrison, TN)](houses-and-apartment-buildings-37341.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37341>
+- [Houses and Apartment Buildings in ZIP Code 37357 (Morrison, TN)](houses-and-apartment-buildings-37357.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37357>
+- [Houses and Apartment Buildings in ZIP Code 37359 (Mulberry, TN)](houses-and-apartment-buildings-37359.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37359>
+- [Houses and Apartment Buildings in ZIP Code 37360 (Normandy, TN)](houses-and-apartment-buildings-37360.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37360>
+- [Houses and Apartment Buildings in ZIP Code 37363 (Ooltewah, TN)](houses-and-apartment-buildings-37363.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37363>
+- [Houses and Apartment Buildings in ZIP Code 37379 (Soddy Daisy, TN)](houses-and-apartment-buildings-37379.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37379>
+- [Houses and Apartment Buildings in ZIP Code 37380 (South Pittsburg, TN)](houses-and-apartment-buildings-37380.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37380>
+- [Houses and Apartment Buildings in ZIP Code 37381 (Spring City, TN)](houses-and-apartment-buildings-37381.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37381>
+- [Houses and Apartment Buildings in ZIP Code 37385 (Tellico Plains, TN)](houses-and-apartment-buildings-37385.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37385>
+- [Houses and Apartment Buildings in ZIP Code 37388 (Tullahoma, TN)](houses-and-apartment-buildings-37388.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37388>
+- [Houses and Apartment Buildings in ZIP Code 37407 (Chattanooga, TN)](houses-and-apartment-buildings-37407.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37407>
+- [Houses and Apartment Buildings in ZIP Code 37408 (Chattanooga, TN)](houses-and-apartment-buildings-37408.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37408>
+- [Houses and Apartment Buildings in ZIP Code 37409 (Chattanooga, TN)](houses-and-apartment-buildings-37409.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37409>
+- [Houses and Apartment Buildings in ZIP Code 37421 (Chattanooga, TN)](houses-and-apartment-buildings-37421.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37421>
+- [Houses and Apartment Buildings in ZIP Code 37601 (Johnson City, TN)](houses-and-apartment-buildings-37601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37601>
