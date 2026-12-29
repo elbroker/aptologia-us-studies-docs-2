@@ -1,0 +1,96 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 63944 (Greenville, MO)"
+description: "In ZIP Code 63944 (Greenville, MO), 0.0% of homes are in buildings with 10 or more units, against 14.6% for the U.S. share. It also stands out on “Mob"
+---
+
+# Houses and Apartment Buildings in ZIP Code 63944 (Greenville, MO)
+
+In ZIP Code 63944 (Greenville, MO), 0.0% of homes are in buildings with 10 or more units, against 14.6% for the U.S. share. It also stands out on “Mobile…
+
+In ZIP Code 63944 (Greenville, MO), 0.0% of homes are in buildings with 10 or more units, against 14.6% for the U.S. share.
+
+It also stands out on “Mobile home”: 17.2%, against 5.6% nationwide.
+
+## How it compares
+
+ZIP 63944 0.0% Wayne County 0.4% Missouri 9.2% United States 14.6%
+
+## The full picture in ZIP 63944
+
+The dark line marks the U.S. share.
+
+Detached house 76.7% Attached house 0.0% 2–4 units 2.4% 5–9 units 3.8% 10–19 units 0.0% 20–49 units 0.0% 50 or more units 0.0% Mobile home 17.2% Boat, RV or van 0.0% Group Homes Share Missouri U.S.
+
+Detached house 550 76.7% 70.5% 61.3%
+
+Attached house 0 0.0% 3.7% 6.2%
+
+2–4 units 17 2.4% 7.8% 7.7%
+
+5–9 units 27 3.8% 3.6% 4.5%
+
+10–19 units 0 0.0% 3.4% 4.3%
+
+20–49 units 0 0.0% 2.4% 3.8%
+
+50 or more units 0 0.0% 3.4% 6.6%
+
+Mobile home 123 17.2% 5.2% 5.6%
+
+Boat, RV or van 0 0.0% 0.1% 0.1%
+
+## Where ZIP 63944 falls among Missouri ZIP codes
+
+Each bar counts Missouri ZIP codes. The purple bar is where ZIP 63944 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 619 Missouri ZIP codes with 1,000 or more residents, those with a higher share of one-person households tend to have a higher share of homes in buildings with 10 or more units (correlation 0.60). ZIP 63944's share of one-person households is 37.0%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 11.0%. It is 0.0%.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 62.1%) Share of one-person households (8.2% to 54.3%) → Each dot is one of the Missouri ZIP codes; 207 of 619 are drawn. The purple dot is ZIP 63944. Two things moving together does not mean one causes the other.
+
+## ZIP 63944's statistical twins
+
+We compared ZIP 63944 with 620 other Missouri ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 63670.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 63944 1,332 0.0%
+
+ZIP 63670 12,293 4.8%
+
+ZIP 63080 13,124 3.0%
+
+ZIP 63645 11,554 2.6%
+
+ZIP 63628 16,416 2.9%
+
+ZIP 63852 1,172 0.0%
+
+## What else is unusual about ZIP 63944
+
+Measure ZIP 63944 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 8.7% lower than about 99%
+
+Share of adults with a bachelor's degree 8.8% lower than about 96%
+
+## Highest and lowest in Wayne County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 63957 0.9%
+
+ZIP 63944 0.0%
+
+ZIP 63966 0.0%
+
+ZIP 63967 0.0%
+
+4 ZIP codes in Wayne County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/63944](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/63944)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
