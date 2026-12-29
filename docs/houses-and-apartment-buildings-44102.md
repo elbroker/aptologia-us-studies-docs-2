@@ -1,0 +1,118 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 44102 (Cleveland, OH)"
+description: "In ZIP Code 44102 (Cleveland, OH), 21.5% of homes are in buildings with 10 or more units. That is 6.9 percentage points above the U.S. share (14.6%). "
+---
+
+# Houses and Apartment Buildings in ZIP Code 44102 (Cleveland, OH)
+
+In ZIP Code 44102 (Cleveland, OH), 21.5% of homes are in buildings with 10 or more units. That is 6.9 percentage points above the U.S. share (14.6%). It al
+
+In ZIP Code 44102 (Cleveland, OH), 21.5% of homes are in buildings with 10 or more units. That is 6.9 percentage points above the U.S. share (14.6%). It also…
+
+In ZIP Code 44102 (Cleveland, OH), 21.5% of homes are in buildings with 10 or more units. That is 6.9 percentage points above the U.S. share (14.6%).
+
+It also stands out on “2–4 units”: 28.2%, against 7.7% nationwide.
+
+It is higher than in about 91% of U.S. ZIP codes.
+
+ZIP 44102 has the 57th highest share of 908 Ohio ZIP codes.
+
+## How it compares
+
+ZIP 44102 21.5% Cuyahoga County 19.7% Ohio 10.3% United States 14.6%
+
+## The full picture in ZIP 44102
+
+The dark line marks the U.S. share.
+
+Detached house 37.4% Attached house 8.2% 2–4 units 28.2% 5–9 units 4.4% 10–19 units 5.0% 20–49 units 4.9% 50 or more units 11.6% Mobile home 0.2% Boat, RV or van under 0.1% Group Homes Share Ohio U.S.
+
+Detached house 8,689 37.4% 68.8% 61.3%
+
+Attached house 1,906 8.2% 4.9% 6.2%
+
+2–4 units 6,570 28.2% 7.9% 7.7%
+
+5–9 units 1,031 4.4% 4.6% 4.5%
+
+10–19 units 1,162 5.0% 3.9% 4.3%
+
+20–49 units 1,137 4.9% 2.2% 3.8%
+
+50 or more units 2,705 11.6% 4.2% 6.6%
+
+Mobile home 52 0.2% 3.4% 5.6%
+
+Boat, RV or van 10 under 0.1% 0.1% 0.1%
+
+## Where ZIP 44102 falls among Ohio ZIP codes
+
+Each bar counts Ohio ZIP codes. The purple bar is where ZIP 44102 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 924 Ohio ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a higher share of homes in buildings with 10 or more units (correlation 0.69). ZIP 44102's share of households that moved in since 2020 is 36.9%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 20.7%. It is 21.5%, close to what you would expect.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 46.8%) Share of households that moved in since 2020 (4.2% to 46.7%) → Each dot is one of the Ohio ZIP codes; 231 of 924 are drawn. The purple dot is ZIP 44102. Two things moving together does not mean one causes the other.
+
+## ZIP 44102's statistical twins
+
+We compared ZIP 44102 with 927 other Ohio ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 44109.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 44102 39,952 21.5%
+
+ZIP 44109 39,428 15.8%
+
+ZIP 45216 9,569 11.0%
+
+ZIP 44310 25,496 13.1%
+
+ZIP 44123 18,050 21.9%
+
+ZIP 44132 14,633 26.1%
+
+## What else is unusual about ZIP 44102
+
+Measure ZIP 44102 Against U.S. ZIP codes
+
+Share of one-person households 47.2% higher than about 98%
+
+Share of households without a car 22.9% higher than about 97%
+
+Share of households that moved in since 2020 36.9% higher than about 95%
+
+Median household income $42,714 lower than about 95%
+
+## Highest and lowest in Cuyahoga County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 44114 83.3%
+
+ZIP 44115 71.7%
+
+ZIP 44106 49.2%
+
+ZIP 44113 46.8%
+
+ZIP 44117 39.1%
+
+ZIP 44022 4.2%
+
+ZIP 44141 3.7%
+
+ZIP 44149 2.6%
+
+ZIP 44131 1.1%
+
+ZIP 44040 0.0%
+
+51 ZIP codes in Cuyahoga County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44102](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44102)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

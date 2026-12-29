@@ -1,0 +1,98 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 46142 (Greenwood, IN)"
+description: "In ZIP Code 46142 (Greenwood, IN), 14.2% of homes are in buildings with 10 or more units. That is about the same as the U.S. share (14.6%). It is the "
+---
+
+# Houses and Apartment Buildings in ZIP Code 46142 (Greenwood, IN)
+
+In ZIP Code 46142 (Greenwood, IN), 14.2% of homes are in buildings with 10 or more units. That is about the same as the U.S. share (14.6%). It is the highe
+
+In ZIP Code 46142 (Greenwood, IN), 14.2% of homes are in buildings with 10 or more units. That is about the same as the U.S. share (14.6%). It is the highest…
+
+In ZIP Code 46142 (Greenwood, IN), 14.2% of homes are in buildings with 10 or more units. That is about the same as the U.S. share (14.6%).
+
+It is the highest of the 6 ZIP codes measured in Johnson County.
+
+It also stands out on “50 or more units”: 1.0%, against 6.6% nationwide.
+
+ZIP 46142 has the 41st highest share of 567 Indiana ZIP codes.
+
+## How it compares
+
+ZIP 46142 14.2% Johnson County 7.5% Indiana 8.4% United States 14.6%
+
+## The full picture in ZIP 46142
+
+The dark line marks the U.S. share.
+
+Detached house 70.3% Attached house 4.0% 2–4 units 3.4% 5–9 units 6.4% 10–19 units 7.1% 20–49 units 6.2% 50 or more units 1.0% Mobile home 1.6% Boat, RV or van 0.0% Group Homes Share Indiana U.S.
+
+Detached house 10,004 70.3% 72.6% 61.3%
+
+Attached house 570 4.0% 3.9% 6.2%
+
+2–4 units 480 3.4% 6.0% 7.7%
+
+5–9 units 912 6.4% 4.6% 4.5%
+
+10–19 units 1,012 7.1% 3.4% 4.3%
+
+20–49 units 877 6.2% 2.2% 3.8%
+
+50 or more units 137 1.0% 2.8% 6.6%
+
+Mobile home 229 1.6% 4.4% 5.6%
+
+Boat, RV or van 0 0.0% under 0.1% 0.1%
+
+## Where ZIP 46142 falls among Indiana ZIP codes
+
+Each bar counts Indiana ZIP codes. The purple bar is where ZIP 46142 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 585 Indiana ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a higher share of homes in buildings with 10 or more units (correlation 0.63). ZIP 46142's share of households that moved in since 2020 is 26.6%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 8.5%. It is 14.2%.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 33.8%) Share of households that moved in since 2020 (4.5% to 49.0%) → Each dot is one of the Indiana ZIP codes; 195 of 585 are drawn. The purple dot is ZIP 46142. Two things moving together does not mean one causes the other.
+
+## ZIP 46142's statistical twins
+
+We compared ZIP 46142 with 589 other Indiana ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 46804.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 46142 34,348 14.2%
+
+ZIP 46804 29,661 13.0%
+
+ZIP 46835 38,166 12.2%
+
+ZIP 46237 43,473 10.8%
+
+ZIP 47630 39,818 7.2%
+
+ZIP 46140 43,511 6.4%
+
+## Highest and lowest in Johnson County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 46142 14.2%
+
+ZIP 46143 8.4%
+
+ZIP 46131 4.9%
+
+ZIP 46106 3.4%
+
+ZIP 46181 3.3%
+
+ZIP 46184 0.0%
+
+6 ZIP codes in Johnson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46142](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46142)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -85021,3 +85021,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Houses and Apartment Buildings in ZIP Code 37409 (Chattanooga, TN)](houses-and-apartment-buildings-37409.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37409>
 - [Houses and Apartment Buildings in ZIP Code 37421 (Chattanooga, TN)](houses-and-apartment-buildings-37421.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37421>
 - [Houses and Apartment Buildings in ZIP Code 37601 (Johnson City, TN)](houses-and-apartment-buildings-37601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37601>
+- [Houses and Apartment Buildings in ZIP Code 37604 (Johnson City, TN)](houses-and-apartment-buildings-37604.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37604>
+- [Houses and Apartment Buildings in ZIP Code 37618 (Bluff City, TN)](houses-and-apartment-buildings-37618.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37618>
+- [Houses and Apartment Buildings in ZIP Code 37640 (Butler, TN)](houses-and-apartment-buildings-37640.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37640>
+- [Houses and Apartment Buildings in ZIP Code 37641 (Chuckey, TN)](houses-and-apartment-buildings-37641.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37641>
+- [Houses and Apartment Buildings in ZIP Code 37643 (Elizabethton, TN)](houses-and-apartment-buildings-37643.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37643>
+- [Houses and Apartment Buildings in ZIP Code 37659 (Jonesborough, TN)](houses-and-apartment-buildings-37659.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37659>
+- [Houses and Apartment Buildings in ZIP Code 37681 (Limestone, TN)](houses-and-apartment-buildings-37681.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37681>
+- [Houses and Apartment Buildings in ZIP Code 37683 (Mountain City, TN)](houses-and-apartment-buildings-37683.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37683>
+- [Houses and Apartment Buildings in ZIP Code 37686 (Piney Flats, TN)](houses-and-apartment-buildings-37686.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37686>
+- [Houses and Apartment Buildings in ZIP Code 37711 (Bulls Gap, TN)](houses-and-apartment-buildings-37711.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37711>
+- [Houses and Apartment Buildings in ZIP Code 37713 (Bybee, TN)](houses-and-apartment-buildings-37713.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37713>
+- [Houses and Apartment Buildings in ZIP Code 37714 (Caryville, TN)](houses-and-apartment-buildings-37714.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37714>
+- [Houses and Apartment Buildings in ZIP Code 37737 (Friendsville, TN)](houses-and-apartment-buildings-37737.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37737>
+- [Houses and Apartment Buildings in ZIP Code 37738 (Gatlinburg, TN)](houses-and-apartment-buildings-37738.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37738>
+- [Houses and Apartment Buildings in ZIP Code 37742 (Greenback, TN)](houses-and-apartment-buildings-37742.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37742>
+- [Houses and Apartment Buildings in ZIP Code 37762 (Jellico, TN)](houses-and-apartment-buildings-37762.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37762>
+- [Houses and Apartment Buildings in ZIP Code 37763 (Kingston, TN)](houses-and-apartment-buildings-37763.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37763>
+- [Houses and Apartment Buildings in ZIP Code 37764 (Kodak, TN)](houses-and-apartment-buildings-37764.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37764>
+- [Houses and Apartment Buildings in ZIP Code 37801 (Maryville, TN)](houses-and-apartment-buildings-37801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37801>
+- [Houses and Apartment Buildings in ZIP Code 37803 (Maryville, TN)](houses-and-apartment-buildings-37803.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37803>
+- [Houses and Apartment Buildings in ZIP Code 37806 (Mascot, TN)](houses-and-apartment-buildings-37806.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37806>
+- [Houses and Apartment Buildings in ZIP Code 37807 (Maynardville, TN)](houses-and-apartment-buildings-37807.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37807>
+- [Houses and Apartment Buildings in ZIP Code 37809 (Midway, TN)](houses-and-apartment-buildings-37809.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37809>
+- [Houses and Apartment Buildings in ZIP Code 37814 (Morristown, TN)](houses-and-apartment-buildings-37814.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37814>
+- [Houses and Apartment Buildings in ZIP Code 37829 (Oakdale, TN)](houses-and-apartment-buildings-37829.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37829>
+- [Houses and Apartment Buildings in ZIP Code 37830 (Oak Ridge, TN)](houses-and-apartment-buildings-37830.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37830>
+- [Houses and Apartment Buildings in ZIP Code 37840 (Oliver Springs, TN)](houses-and-apartment-buildings-37840.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37840>
+- [Houses and Apartment Buildings in ZIP Code 37841 (Oneida, TN)](houses-and-apartment-buildings-37841.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37841>
+- [Houses and Apartment Buildings in ZIP Code 37849 (Powell, TN)](houses-and-apartment-buildings-37849.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37849>
+- [Houses and Apartment Buildings in ZIP Code 37862 (Sevierville, TN)](houses-and-apartment-buildings-37862.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37862>
+- [Houses and Apartment Buildings in ZIP Code 37863 (Pigeon Forge, TN)](houses-and-apartment-buildings-37863.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37863>
+- [Houses and Apartment Buildings in ZIP Code 37865 (Seymour, TN)](houses-and-apartment-buildings-37865.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37865>
+- [Houses and Apartment Buildings in ZIP Code 37876 (Sevierville, TN)](houses-and-apartment-buildings-37876.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37876>
+- [Houses and Apartment Buildings in ZIP Code 37879 (Tazewell, TN)](houses-and-apartment-buildings-37879.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37879>
+- [Houses and Apartment Buildings in ZIP Code 37880 (Ten Mile, TN)](houses-and-apartment-buildings-37880.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37880>
+- [Houses and Apartment Buildings in ZIP Code 37881 (Thorn Hill, TN)](houses-and-apartment-buildings-37881.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37881>
+- [Houses and Apartment Buildings in ZIP Code 37909 (Knoxville, TN)](houses-and-apartment-buildings-37909.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37909>
+- [Houses and Apartment Buildings in ZIP Code 37912 (Knoxville, TN)](houses-and-apartment-buildings-37912.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37912>
+- [Houses and Apartment Buildings in ZIP Code 37914 (Knoxville, TN)](houses-and-apartment-buildings-37914.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37914>
+- [Houses and Apartment Buildings in ZIP Code 37920 (Knoxville, TN)](houses-and-apartment-buildings-37920.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37920>
+- [Houses and Apartment Buildings in ZIP Code 37921 (Knoxville, TN)](houses-and-apartment-buildings-37921.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37921>
+- [Houses and Apartment Buildings in ZIP Code 37931 (Knoxville, TN)](houses-and-apartment-buildings-37931.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37931>
+- [Houses and Apartment Buildings in ZIP Code 37934 (Knoxville, TN)](houses-and-apartment-buildings-37934.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37934>
+- [Houses and Apartment Buildings in ZIP Code 38002 (Arlington, TN)](houses-and-apartment-buildings-38002.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38002>
+- [Houses and Apartment Buildings in ZIP Code 38008 (Bolivar, TN)](houses-and-apartment-buildings-38008.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38008>
+- [Houses and Apartment Buildings in ZIP Code 38011 (Brighton, TN)](houses-and-apartment-buildings-38011.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38011>
+- [Houses and Apartment Buildings in ZIP Code 38012 (Brownsville, TN)](houses-and-apartment-buildings-38012.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38012>
+- [Houses and Apartment Buildings in ZIP Code 38016 (Cordova, TN)](houses-and-apartment-buildings-38016.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38016>
+- [Houses and Apartment Buildings in ZIP Code 38017 (Collierville, TN)](houses-and-apartment-buildings-38017.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38017>
+- [Houses and Apartment Buildings in ZIP Code 38018 (Cordova, TN)](houses-and-apartment-buildings-38018.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38018>
+- [Houses and Apartment Buildings in ZIP Code 38041 (Henning, TN)](houses-and-apartment-buildings-38041.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38041>
+- [Houses and Apartment Buildings in ZIP Code 38044 (Hornsby, TN)](houses-and-apartment-buildings-38044.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38044>
+- [Houses and Apartment Buildings in ZIP Code 38049 (Mason, TN)](houses-and-apartment-buildings-38049.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38049>
+- [Houses and Apartment Buildings in ZIP Code 38067 (Saulsbury, TN)](houses-and-apartment-buildings-38067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38067>
+- [Houses and Apartment Buildings in ZIP Code 38068 (Somerville, TN)](houses-and-apartment-buildings-38068.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38068>
+- [Houses and Apartment Buildings in ZIP Code 38069 (Stanton, TN)](houses-and-apartment-buildings-38069.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38069>
+- [Houses and Apartment Buildings in ZIP Code 38109 (Memphis, TN)](houses-and-apartment-buildings-38109.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38109>
+- [Houses and Apartment Buildings in ZIP Code 38112 (Memphis, TN)](houses-and-apartment-buildings-38112.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38112>
+- [Houses and Apartment Buildings in ZIP Code 38114 (Memphis, TN)](houses-and-apartment-buildings-38114.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38114>
+- [Houses and Apartment Buildings in ZIP Code 38115 (Memphis, TN)](houses-and-apartment-buildings-38115.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38115>
+- [Houses and Apartment Buildings in ZIP Code 38116 (Memphis, TN)](houses-and-apartment-buildings-38116.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38116>
+- [Houses and Apartment Buildings in ZIP Code 38117 (Memphis, TN)](houses-and-apartment-buildings-38117.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38117>
+- [Houses and Apartment Buildings in ZIP Code 38128 (Memphis, TN)](houses-and-apartment-buildings-38128.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38128>
+- [Houses and Apartment Buildings in ZIP Code 38134 (Memphis, TN)](houses-and-apartment-buildings-38134.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38134>
+- [Houses and Apartment Buildings in ZIP Code 38135 (Memphis, TN)](houses-and-apartment-buildings-38135.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38135>
+- [Houses and Apartment Buildings in ZIP Code 38220 (Atwood, TN)](houses-and-apartment-buildings-38220.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38220>
+- [Houses and Apartment Buildings in ZIP Code 38221 (Big Sandy, TN)](houses-and-apartment-buildings-38221.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38221>
+- [Houses and Apartment Buildings in ZIP Code 38222 (Buchanan, TN)](houses-and-apartment-buildings-38222.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38222>
+- [Houses and Apartment Buildings in ZIP Code 38242 (Paris, TN)](houses-and-apartment-buildings-38242.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38242>
+- [Houses and Apartment Buildings in ZIP Code 38251 (Puryear, TN)](houses-and-apartment-buildings-38251.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38251>
+- [Houses and Apartment Buildings in ZIP Code 38255 (Sharon, TN)](houses-and-apartment-buildings-38255.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38255>
+- [Houses and Apartment Buildings in ZIP Code 38301 (Jackson, TN)](houses-and-apartment-buildings-38301.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38301>
+- [Houses and Apartment Buildings in ZIP Code 38305 (Jackson, TN)](houses-and-apartment-buildings-38305.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38305>
+- [Houses and Apartment Buildings in ZIP Code 38316 (Bradford, TN)](houses-and-apartment-buildings-38316.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38316>
+- [Houses and Apartment Buildings in ZIP Code 38317 (Bruceton, TN)](houses-and-apartment-buildings-38317.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38317>
+- [Houses and Apartment Buildings in ZIP Code 38320 (Camden, TN)](houses-and-apartment-buildings-38320.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38320>
+- [Houses and Apartment Buildings in ZIP Code 38342 (Hollow Rock, TN)](houses-and-apartment-buildings-38342.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38342>
+- [Houses and Apartment Buildings in ZIP Code 38343 (Humboldt, TN)](houses-and-apartment-buildings-38343.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38343>
+- [Houses and Apartment Buildings in ZIP Code 38344 (Huntingdon, TN)](houses-and-apartment-buildings-38344.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38344>
+- [Houses and Apartment Buildings in ZIP Code 38367 (Ramer, TN)](houses-and-apartment-buildings-38367.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38367>
+- [Houses and Apartment Buildings in ZIP Code 38368 (Reagan, TN)](houses-and-apartment-buildings-38368.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38368>
+- [Houses and Apartment Buildings in ZIP Code 38369 (Rutherford, TN)](houses-and-apartment-buildings-38369.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38369>
+- [Houses and Apartment Buildings in ZIP Code 38388 (Wildersville, TN)](houses-and-apartment-buildings-38388.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38388>
+- [Houses and Apartment Buildings in ZIP Code 38390 (Yuma, TN)](houses-and-apartment-buildings-38390.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38390>
+- [Houses and Apartment Buildings in ZIP Code 38391 (Denmark, TN)](houses-and-apartment-buildings-38391.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38391>
+- [Houses and Apartment Buildings in ZIP Code 38401 (Columbia, TN)](houses-and-apartment-buildings-38401.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38401>
+- [Houses and Apartment Buildings in ZIP Code 38462 (Hohenwald, TN)](houses-and-apartment-buildings-38462.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38462>
+- [Houses and Apartment Buildings in ZIP Code 38463 (Iron City, TN)](houses-and-apartment-buildings-38463.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38463>
+- [Houses and Apartment Buildings in ZIP Code 38464 (Lawrenceburg, TN)](houses-and-apartment-buildings-38464.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38464>
+- [Houses and Apartment Buildings in ZIP Code 38486 (Westpoint, TN)](houses-and-apartment-buildings-38486.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38486>
+- [Houses and Apartment Buildings in ZIP Code 38487 (Williamsport, TN)](houses-and-apartment-buildings-38487.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38487>
+- [Houses and Apartment Buildings in ZIP Code 38488 (Taft, TN)](houses-and-apartment-buildings-38488.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38488>
+- [Houses and Apartment Buildings in ZIP Code 38506 (Cookeville, TN)](houses-and-apartment-buildings-38506.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38506>
+- [Houses and Apartment Buildings in ZIP Code 38555 (Crossville, TN)](houses-and-apartment-buildings-38555.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38555>
+- [Houses and Apartment Buildings in ZIP Code 38556 (Jamestown, TN)](houses-and-apartment-buildings-38556.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38556>
+- [Houses and Apartment Buildings in ZIP Code 38558 (Crossville, TN)](houses-and-apartment-buildings-38558.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38558>
+- [Houses and Apartment Buildings in ZIP Code 38574 (Monterey, TN)](houses-and-apartment-buildings-38574.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38574>
+- [Houses and Apartment Buildings in ZIP Code 38577 (Pall Mall, TN)](houses-and-apartment-buildings-38577.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38577>
+- [Houses and Apartment Buildings in ZIP Code 38579 (Quebeck, TN)](houses-and-apartment-buildings-38579.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38579>
+- [Houses and Apartment Buildings in ZIP Code 38606 (Batesville, MS)](houses-and-apartment-buildings-38606.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38606>
+- [Houses and Apartment Buildings in ZIP Code 38610 (Blue Mountain, MS)](houses-and-apartment-buildings-38610.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38610>
+- [Houses and Apartment Buildings in ZIP Code 38618 (Coldwater, MS)](houses-and-apartment-buildings-38618.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38618>
+- [Houses and Apartment Buildings in ZIP Code 38619 (Como, MS)](houses-and-apartment-buildings-38619.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38619>
+- [Houses and Apartment Buildings in ZIP Code 38632 (Hernando, MS)](houses-and-apartment-buildings-38632.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38632>
+- [Houses and Apartment Buildings in ZIP Code 38635 (Holly Springs, MS)](houses-and-apartment-buildings-38635.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38635>
+- [Houses and Apartment Buildings in ZIP Code 38637 (Horn Lake, MS)](houses-and-apartment-buildings-38637.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38637>
+- [Houses and Apartment Buildings in ZIP Code 38643 (Lambert, MS)](houses-and-apartment-buildings-38643.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38643>
+- [Houses and Apartment Buildings in ZIP Code 38646 (Marks, MS)](houses-and-apartment-buildings-38646.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38646>
+- [Houses and Apartment Buildings in ZIP Code 38650 (Myrtle, MS)](houses-and-apartment-buildings-38650.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38650>
+- [Houses and Apartment Buildings in ZIP Code 38652 (New Albany, MS)](houses-and-apartment-buildings-38652.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38652>
+- [Houses and Apartment Buildings in ZIP Code 38654 (Olive Branch, MS)](houses-and-apartment-buildings-38654.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38654>
+- [Houses and Apartment Buildings in ZIP Code 38655 (Oxford, MS)](houses-and-apartment-buildings-38655.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38655>
+- [Houses and Apartment Buildings in ZIP Code 38672 (Southaven, MS)](houses-and-apartment-buildings-38672.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38672>
+- [Houses and Apartment Buildings in ZIP Code 38673 (Taylor, MS)](houses-and-apartment-buildings-38673.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38673>
+- [Houses and Apartment Buildings in ZIP Code 38674 (Tiplersville, MS)](houses-and-apartment-buildings-38674.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38674>
+- [Houses and Apartment Buildings in ZIP Code 38676 (Tunica, MS)](houses-and-apartment-buildings-38676.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38676>
+- [Houses and Apartment Buildings in ZIP Code 38701 (Greenville, MS)](houses-and-apartment-buildings-38701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38701>
+- [Houses and Apartment Buildings in ZIP Code 38754 (Isola, MS)](houses-and-apartment-buildings-38754.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38754>
+- [Houses and Apartment Buildings in ZIP Code 38756 (Leland, MS)](houses-and-apartment-buildings-38756.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38756>
+- [Houses and Apartment Buildings in ZIP Code 38759 (Merigold, MS)](houses-and-apartment-buildings-38759.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38759>
+- [Houses and Apartment Buildings in ZIP Code 38804 (Tupelo, MS)](houses-and-apartment-buildings-38804.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38804>
+- [Houses and Apartment Buildings in ZIP Code 38826 (Belden, MS)](houses-and-apartment-buildings-38826.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38826>
+- [Houses and Apartment Buildings in ZIP Code 38827 (Belmont, MS)](houses-and-apartment-buildings-38827.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38827>
+- [Houses and Apartment Buildings in ZIP Code 38828 (Blue Springs, MS)](houses-and-apartment-buildings-38828.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38828>
+- [Houses and Apartment Buildings in ZIP Code 38829 (Booneville, MS)](houses-and-apartment-buildings-38829.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38829>
+- [Houses and Apartment Buildings in ZIP Code 38834 (Corinth, MS)](houses-and-apartment-buildings-38834.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38834>
+- [Houses and Apartment Buildings in ZIP Code 38852 (Iuka, MS)](houses-and-apartment-buildings-38852.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38852>
+- [Houses and Apartment Buildings in ZIP Code 38855 (Mantachie, MS)](houses-and-apartment-buildings-38855.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38855>
+- [Houses and Apartment Buildings in ZIP Code 38856 (Marietta, MS)](houses-and-apartment-buildings-38856.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38856>
+- [Houses and Apartment Buildings in ZIP Code 38863 (Pontotoc, MS)](houses-and-apartment-buildings-38863.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38863>
+- [Houses and Apartment Buildings in ZIP Code 38871 (Thaxton, MS)](houses-and-apartment-buildings-38871.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38871>
+- [Houses and Apartment Buildings in ZIP Code 38873 (Tishomingo, MS)](houses-and-apartment-buildings-38873.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38873>
+- [Houses and Apartment Buildings in ZIP Code 38876 (Tremont, MS)](houses-and-apartment-buildings-38876.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38876>
+- [Houses and Apartment Buildings in ZIP Code 38901 (Grenada, MS)](houses-and-apartment-buildings-38901.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38901>
+- [Houses and Apartment Buildings in ZIP Code 38929 (Gore Springs, MS)](houses-and-apartment-buildings-38929.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38929>
+- [Houses and Apartment Buildings in ZIP Code 38930 (Greenwood, MS)](houses-and-apartment-buildings-38930.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38930>
+- [Houses and Apartment Buildings in ZIP Code 38940 (Holcomb, MS)](houses-and-apartment-buildings-38940.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38940>
+- [Houses and Apartment Buildings in ZIP Code 38941 (Itta Bena, MS)](houses-and-apartment-buildings-38941.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38941>
+- [Houses and Apartment Buildings in ZIP Code 39042 (Brandon, MS)](houses-and-apartment-buildings-39042.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39042>
+- [Houses and Apartment Buildings in ZIP Code 39044 (Braxton, MS)](houses-and-apartment-buildings-39044.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39044>
+- [Houses and Apartment Buildings in ZIP Code 39045 (Camden, MS)](houses-and-apartment-buildings-39045.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39045>
+- [Houses and Apartment Buildings in ZIP Code 39047 (Brandon, MS)](houses-and-apartment-buildings-39047.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39047>
+- [Houses and Apartment Buildings in ZIP Code 39051 (Carthage, MS)](houses-and-apartment-buildings-39051.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39051>
+- [Houses and Apartment Buildings in ZIP Code 39057 (Conehatta, MS)](houses-and-apartment-buildings-39057.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39057>
+- [Houses and Apartment Buildings in ZIP Code 39086 (Hermanville, MS)](houses-and-apartment-buildings-39086.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39086>
+- [Houses and Apartment Buildings in ZIP Code 39090 (Kosciusko, MS)](houses-and-apartment-buildings-39090.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39090>
+- [Houses and Apartment Buildings in ZIP Code 39092 (Lake, MS)](houses-and-apartment-buildings-39092.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39092>
+- [Houses and Apartment Buildings in ZIP Code 39110 (Madison, MS)](houses-and-apartment-buildings-39110.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39110>
+- [Houses and Apartment Buildings in ZIP Code 39120 (Natchez, MS)](houses-and-apartment-buildings-39120.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39120>
+- [Houses and Apartment Buildings in ZIP Code 39140 (Newhebron, MS)](houses-and-apartment-buildings-39140.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39140>
+- [Houses and Apartment Buildings in ZIP Code 39145 (Pelahatchie, MS)](houses-and-apartment-buildings-39145.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39145>
+- [Houses and Apartment Buildings in ZIP Code 39146 (Pickens, MS)](houses-and-apartment-buildings-39146.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39146>
+- [Houses and Apartment Buildings in ZIP Code 39157 (Ridgeland, MS)](houses-and-apartment-buildings-39157.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39157>
+- [Houses and Apartment Buildings in ZIP Code 39175 (Utica, MS)](houses-and-apartment-buildings-39175.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39175>
+- [Houses and Apartment Buildings in ZIP Code 39176 (Vaiden, MS)](houses-and-apartment-buildings-39176.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39176>
+- [Houses and Apartment Buildings in ZIP Code 39179 (Vaughan, MS)](houses-and-apartment-buildings-39179.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39179>
+- [Houses and Apartment Buildings in ZIP Code 39180 (Vicksburg, MS)](houses-and-apartment-buildings-39180.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39180>
+- [Houses and Apartment Buildings in ZIP Code 39183 (Vicksburg, MS)](houses-and-apartment-buildings-39183.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39183>
+- [Houses and Apartment Buildings in ZIP Code 39194 (Yazoo City, MS)](houses-and-apartment-buildings-39194.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39194>
+- [Houses and Apartment Buildings in ZIP Code 39206 (Jackson, MS)](houses-and-apartment-buildings-39206.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39206>
+- [Houses and Apartment Buildings in ZIP Code 39208 (Pearl, MS)](houses-and-apartment-buildings-39208.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39208>
+- [Houses and Apartment Buildings in ZIP Code 39212 (Jackson, MS)](houses-and-apartment-buildings-39212.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39212>
+- [Houses and Apartment Buildings in ZIP Code 39213 (Jackson, MS)](houses-and-apartment-buildings-39213.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39213>
+- [Houses and Apartment Buildings in ZIP Code 39272 (Byram, MS)](houses-and-apartment-buildings-39272.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39272>
+- [Houses and Apartment Buildings in ZIP Code 39301 (Meridian, MS)](houses-and-apartment-buildings-39301.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39301>
+- [Houses and Apartment Buildings in ZIP Code 39305 (Meridian, MS)](houses-and-apartment-buildings-39305.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39305>
+- [Houses and Apartment Buildings in ZIP Code 39307 (Meridian, MS)](houses-and-apartment-buildings-39307.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39307>
+- [Houses and Apartment Buildings in ZIP Code 39320 (Bailey, MS)](houses-and-apartment-buildings-39320.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39320>
+- [Houses and Apartment Buildings in ZIP Code 39322 (Buckatunna, MS)](houses-and-apartment-buildings-39322.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39322>
+- [Houses and Apartment Buildings in ZIP Code 39325 (Collinsville, MS)](houses-and-apartment-buildings-39325.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39325>
+- [Houses and Apartment Buildings in ZIP Code 39342 (Marion, MS)](houses-and-apartment-buildings-39342.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39342>
+- [Houses and Apartment Buildings in ZIP Code 39345 (Newton, MS)](houses-and-apartment-buildings-39345.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39345>
+- [Houses and Apartment Buildings in ZIP Code 39346 (Noxapater, MS)](houses-and-apartment-buildings-39346.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39346>
+- [Houses and Apartment Buildings in ZIP Code 39367 (Waynesboro, MS)](houses-and-apartment-buildings-39367.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39367>
+- [Houses and Apartment Buildings in ZIP Code 39401 (Hattiesburg, MS)](houses-and-apartment-buildings-39401.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39401>
+- [Houses and Apartment Buildings in ZIP Code 39421 (Bassfield, MS)](houses-and-apartment-buildings-39421.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39421>
+- [Houses and Apartment Buildings in ZIP Code 39422 (Bay Springs, MS)](houses-and-apartment-buildings-39422.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39422>
+- [Houses and Apartment Buildings in ZIP Code 39423 (Beaumont, MS)](houses-and-apartment-buildings-39423.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39423>
+- [Houses and Apartment Buildings in ZIP Code 39429 (Columbia, MS)](houses-and-apartment-buildings-39429.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39429>
+- [Houses and Apartment Buildings in ZIP Code 39440 (Laurel, MS)](houses-and-apartment-buildings-39440.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39440>
+- [Houses and Apartment Buildings in ZIP Code 39443 (Laurel, MS)](houses-and-apartment-buildings-39443.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39443>
+- [Houses and Apartment Buildings in ZIP Code 39452 (Lucedale, MS)](houses-and-apartment-buildings-39452.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39452>
+- [Houses and Apartment Buildings in ZIP Code 39462 (New Augusta, MS)](houses-and-apartment-buildings-39462.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39462>
+- [Houses and Apartment Buildings in ZIP Code 39464 (Ovett, MS)](houses-and-apartment-buildings-39464.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39464>
+- [Houses and Apartment Buildings in ZIP Code 39465 (Petal, MS)](houses-and-apartment-buildings-39465.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39465>
+- [Houses and Apartment Buildings in ZIP Code 39466 (Picayune, MS)](houses-and-apartment-buildings-39466.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39466>
+- [Houses and Apartment Buildings in ZIP Code 39470 (Poplarville, MS)](houses-and-apartment-buildings-39470.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39470>
+- [Houses and Apartment Buildings in ZIP Code 39474 (Prentiss, MS)](houses-and-apartment-buildings-39474.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39474>
+- [Houses and Apartment Buildings in ZIP Code 39482 (Sumrall, MS)](houses-and-apartment-buildings-39482.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39482>
+- [Houses and Apartment Buildings in ZIP Code 39501 (Gulfport, MS)](houses-and-apartment-buildings-39501.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39501>
+- [Houses and Apartment Buildings in ZIP Code 39531 (Biloxi, MS)](houses-and-apartment-buildings-39531.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39531>
+- [Houses and Apartment Buildings in ZIP Code 39532 (Biloxi, MS)](houses-and-apartment-buildings-39532.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39532>
+- [Houses and Apartment Buildings in ZIP Code 39540 (Diberville, MS)](houses-and-apartment-buildings-39540.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39540>
+- [Houses and Apartment Buildings in ZIP Code 39553 (Gautier, MS)](houses-and-apartment-buildings-39553.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39553>
+- [Houses and Apartment Buildings in ZIP Code 39560 (Long Beach, MS)](houses-and-apartment-buildings-39560.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39560>
+- [Houses and Apartment Buildings in ZIP Code 39561 (Mc Henry, MS)](houses-and-apartment-buildings-39561.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39561>
+- [Houses and Apartment Buildings in ZIP Code 39562 (Moss Point, MS)](houses-and-apartment-buildings-39562.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39562>
+- [Houses and Apartment Buildings in ZIP Code 39563 (Moss Point, MS)](houses-and-apartment-buildings-39563.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39563>
+- [Houses and Apartment Buildings in ZIP Code 39565 (Vancleave, MS)](houses-and-apartment-buildings-39565.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39565>
+- [Houses and Apartment Buildings in ZIP Code 39567 (Pascagoula, MS)](houses-and-apartment-buildings-39567.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39567>
+- [Houses and Apartment Buildings in ZIP Code 39571 (Pass Christian, MS)](houses-and-apartment-buildings-39571.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39571>
+- [Houses and Apartment Buildings in ZIP Code 39641 (Jayess, MS)](houses-and-apartment-buildings-39641.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39641>
+- [Houses and Apartment Buildings in ZIP Code 39643 (Kokomo, MS)](houses-and-apartment-buildings-39643.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39643>
+- [Houses and Apartment Buildings in ZIP Code 39645 (Liberty, MS)](houses-and-apartment-buildings-39645.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39645>
+- [Houses and Apartment Buildings in ZIP Code 39648 (Mccomb, MS)](houses-and-apartment-buildings-39648.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39648>
+- [Houses and Apartment Buildings in ZIP Code 39666 (Summit, MS)](houses-and-apartment-buildings-39666.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39666>
+- [Houses and Apartment Buildings in ZIP Code 39667 (Tylertown, MS)](houses-and-apartment-buildings-39667.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39667>
+- [Houses and Apartment Buildings in ZIP Code 39668 (Union Church, MS)](houses-and-apartment-buildings-39668.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39668>
+- [Houses and Apartment Buildings in ZIP Code 39702 (Columbus, MS)](houses-and-apartment-buildings-39702.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39702>
+- [Houses and Apartment Buildings in ZIP Code 39705 (Columbus, MS)](houses-and-apartment-buildings-39705.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39705>
+- [Houses and Apartment Buildings in ZIP Code 39746 (Hamilton, MS)](houses-and-apartment-buildings-39746.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39746>
+- [Houses and Apartment Buildings in ZIP Code 39747 (Kilmichael, MS)](houses-and-apartment-buildings-39747.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39747>
+- [Houses and Apartment Buildings in ZIP Code 39750 (Maben, MS)](houses-and-apartment-buildings-39750.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39750>
+- [Houses and Apartment Buildings in ZIP Code 39759 (Starkville, MS)](houses-and-apartment-buildings-39759.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39759>
+- [Houses and Apartment Buildings in ZIP Code 39773 (West Point, MS)](houses-and-apartment-buildings-39773.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39773>
+- [Houses and Apartment Buildings in ZIP Code 39817 (Bainbridge, GA)](houses-and-apartment-buildings-39817.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39817>
+- [Houses and Apartment Buildings in ZIP Code 39819 (Bainbridge, GA)](houses-and-apartment-buildings-39819.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39819>
+- [Houses and Apartment Buildings in ZIP Code 39823 (Blakely, GA)](houses-and-apartment-buildings-39823.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39823>
+- [Houses and Apartment Buildings in ZIP Code 39851 (Fort Gaines, GA)](houses-and-apartment-buildings-39851.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39851>
+- [Houses and Apartment Buildings in ZIP Code 39854 (Georgetown, GA)](houses-and-apartment-buildings-39854.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39854>
+- [Houses and Apartment Buildings in ZIP Code 39859 (Iron City, GA)](houses-and-apartment-buildings-39859.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39859>
+- [Houses and Apartment Buildings in ZIP Code 40004 (Bardstown, KY)](houses-and-apartment-buildings-40004.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40004>
+- [Houses and Apartment Buildings in ZIP Code 40011 (Campbellsburg, KY)](houses-and-apartment-buildings-40011.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40011>
+- [Houses and Apartment Buildings in ZIP Code 40013 (Coxs Creek, KY)](houses-and-apartment-buildings-40013.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40013>
+- [Houses and Apartment Buildings in ZIP Code 40019 (Eminence, KY)](houses-and-apartment-buildings-40019.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40019>
+- [Houses and Apartment Buildings in ZIP Code 40047 (Mount Washington, KY)](houses-and-apartment-buildings-40047.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40047>
+- [Houses and Apartment Buildings in ZIP Code 40056 (Pewee Valley, KY)](houses-and-apartment-buildings-40056.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40056>
+- [Houses and Apartment Buildings in ZIP Code 40057 (Pleasureville, KY)](houses-and-apartment-buildings-40057.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40057>
+- [Houses and Apartment Buildings in ZIP Code 40059 (Prospect, KY)](houses-and-apartment-buildings-40059.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40059>
+- [Houses and Apartment Buildings in ZIP Code 40067 (Simpsonville, KY)](houses-and-apartment-buildings-40067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40067>
+- [Houses and Apartment Buildings in ZIP Code 40111 (Cloverport, KY)](houses-and-apartment-buildings-40111.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40111>
+- [Houses and Apartment Buildings in ZIP Code 40117 (Ekron, KY)](houses-and-apartment-buildings-40117.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40117>
+- [Houses and Apartment Buildings in ZIP Code 40118 (Fairdale, KY)](houses-and-apartment-buildings-40118.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40118>
+- [Houses and Apartment Buildings in ZIP Code 40155 (Muldraugh, KY)](houses-and-apartment-buildings-40155.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40155>
+- [Houses and Apartment Buildings in ZIP Code 40162 (Rineyville, KY)](houses-and-apartment-buildings-40162.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40162>
+- [Houses and Apartment Buildings in ZIP Code 40165 (Shepherdsville, KY)](houses-and-apartment-buildings-40165.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40165>
+- [Houses and Apartment Buildings in ZIP Code 40175 (Vine Grove, KY)](houses-and-apartment-buildings-40175.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40175>
+- [Houses and Apartment Buildings in ZIP Code 40205 (Louisville, KY)](houses-and-apartment-buildings-40205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40205>
+- [Houses and Apartment Buildings in ZIP Code 40206 (Louisville, KY)](houses-and-apartment-buildings-40206.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40206>
+- [Houses and Apartment Buildings in ZIP Code 40207 (Louisville, KY)](houses-and-apartment-buildings-40207.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40207>
+- [Houses and Apartment Buildings in ZIP Code 40211 (Louisville, KY)](houses-and-apartment-buildings-40211.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40211>
+- [Houses and Apartment Buildings in ZIP Code 40214 (Louisville, KY)](houses-and-apartment-buildings-40214.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40214>
+- [Houses and Apartment Buildings in ZIP Code 40215 (Louisville, KY)](houses-and-apartment-buildings-40215.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40215>
+- [Houses and Apartment Buildings in ZIP Code 40218 (Louisville, KY)](houses-and-apartment-buildings-40218.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40218>
+- [Houses and Apartment Buildings in ZIP Code 40219 (Louisville, KY)](houses-and-apartment-buildings-40219.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40219>
+- [Houses and Apartment Buildings in ZIP Code 40228 (Louisville, KY)](houses-and-apartment-buildings-40228.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40228>
+- [Houses and Apartment Buildings in ZIP Code 40229 (Louisville, KY)](houses-and-apartment-buildings-40229.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40229>
+- [Houses and Apartment Buildings in ZIP Code 40241 (Louisville, KY)](houses-and-apartment-buildings-40241.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40241>
+- [Houses and Apartment Buildings in ZIP Code 40242 (Louisville, KY)](houses-and-apartment-buildings-40242.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40242>
+- [Houses and Apartment Buildings in ZIP Code 40243 (Louisville, KY)](houses-and-apartment-buildings-40243.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40243>
+- [Houses and Apartment Buildings in ZIP Code 40245 (Louisville, KY)](houses-and-apartment-buildings-40245.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40245>
+- [Houses and Apartment Buildings in ZIP Code 40258 (Louisville, KY)](houses-and-apartment-buildings-40258.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40258>
+- [Houses and Apartment Buildings in ZIP Code 40272 (Louisville, KY)](houses-and-apartment-buildings-40272.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40272>
+- [Houses and Apartment Buildings in ZIP Code 40291 (Louisville, KY)](houses-and-apartment-buildings-40291.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40291>
+- [Houses and Apartment Buildings in ZIP Code 40324 (Georgetown, KY)](houses-and-apartment-buildings-40324.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40324>
+- [Houses and Apartment Buildings in ZIP Code 40330 (Harrodsburg, KY)](houses-and-apartment-buildings-40330.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40330>
+- [Houses and Apartment Buildings in ZIP Code 40353 (Mount Sterling, KY)](houses-and-apartment-buildings-40353.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40353>
+- [Houses and Apartment Buildings in ZIP Code 40356 (Nicholasville, KY)](houses-and-apartment-buildings-40356.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40356>
+- [Houses and Apartment Buildings in ZIP Code 40360 (Owingsville, KY)](houses-and-apartment-buildings-40360.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40360>
+- [Houses and Apartment Buildings in ZIP Code 40361 (Paris, KY)](houses-and-apartment-buildings-40361.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40361>
+- [Houses and Apartment Buildings in ZIP Code 40370 (Sadieville, KY)](houses-and-apartment-buildings-40370.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40370>
+- [Houses and Apartment Buildings in ZIP Code 40383 (Versailles, KY)](houses-and-apartment-buildings-40383.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40383>
+- [Houses and Apartment Buildings in ZIP Code 40391 (Winchester, KY)](houses-and-apartment-buildings-40391.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40391>
+- [Houses and Apartment Buildings in ZIP Code 40403 (Berea, KY)](houses-and-apartment-buildings-40403.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40403>
+- [Houses and Apartment Buildings in ZIP Code 40409 (Brodhead, KY)](houses-and-apartment-buildings-40409.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40409>
+- [Houses and Apartment Buildings in ZIP Code 40419 (Crab Orchard, KY)](houses-and-apartment-buildings-40419.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40419>
+- [Houses and Apartment Buildings in ZIP Code 40422 (Danville, KY)](houses-and-apartment-buildings-40422.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40422>
+- [Houses and Apartment Buildings in ZIP Code 40437 (Hustonville, KY)](houses-and-apartment-buildings-40437.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40437>
+- [Houses and Apartment Buildings in ZIP Code 40489 (Waynesburg, KY)](houses-and-apartment-buildings-40489.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40489>
+- [Houses and Apartment Buildings in ZIP Code 40503 (Lexington, KY)](houses-and-apartment-buildings-40503.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40503>
+- [Houses and Apartment Buildings in ZIP Code 40504 (Lexington, KY)](houses-and-apartment-buildings-40504.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40504>
+- [Houses and Apartment Buildings in ZIP Code 40507 (Lexington, KY)](houses-and-apartment-buildings-40507.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40507>
+- [Houses and Apartment Buildings in ZIP Code 40509 (Lexington, KY)](houses-and-apartment-buildings-40509.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40509>
+- [Houses and Apartment Buildings in ZIP Code 40511 (Lexington, KY)](houses-and-apartment-buildings-40511.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40511>
+- [Houses and Apartment Buildings in ZIP Code 40513 (Lexington, KY)](houses-and-apartment-buildings-40513.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40513>
+- [Houses and Apartment Buildings in ZIP Code 40515 (Lexington, KY)](houses-and-apartment-buildings-40515.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40515>
+- [Houses and Apartment Buildings in ZIP Code 40517 (Lexington, KY)](houses-and-apartment-buildings-40517.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40517>
+- [Houses and Apartment Buildings in ZIP Code 40601 (Frankfort, KY)](houses-and-apartment-buildings-40601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40601>
+- [Houses and Apartment Buildings in ZIP Code 40701 (Corbin, KY)](houses-and-apartment-buildings-40701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40701>
+- [Houses and Apartment Buildings in ZIP Code 40741 (London, KY)](houses-and-apartment-buildings-40741.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40741>
+- [Houses and Apartment Buildings in ZIP Code 40806 (Baxter, KY)](houses-and-apartment-buildings-40806.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40806>
+- [Houses and Apartment Buildings in ZIP Code 40810 (Bledsoe, KY)](houses-and-apartment-buildings-40810.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40810>
+- [Houses and Apartment Buildings in ZIP Code 40815 (Cawood, KY)](houses-and-apartment-buildings-40815.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40815>
+- [Houses and Apartment Buildings in ZIP Code 40972 (Oneida, KY)](houses-and-apartment-buildings-40972.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40972>
+- [Houses and Apartment Buildings in ZIP Code 40977 (Pineville, KY)](houses-and-apartment-buildings-40977.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40977>
+- [Houses and Apartment Buildings in ZIP Code 41001 (Alexandria, KY)](houses-and-apartment-buildings-41001.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41001>
+- [Houses and Apartment Buildings in ZIP Code 41005 (Burlington, KY)](houses-and-apartment-buildings-41005.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41005>
+- [Houses and Apartment Buildings in ZIP Code 41011 (Covington, KY)](houses-and-apartment-buildings-41011.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41011>
+- [Houses and Apartment Buildings in ZIP Code 41030 (Crittenden, KY)](houses-and-apartment-buildings-41030.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41030>
+- [Houses and Apartment Buildings in ZIP Code 41031 (Cynthiana, KY)](houses-and-apartment-buildings-41031.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41031>
+- [Houses and Apartment Buildings in ZIP Code 41033 (De Mossville, KY)](houses-and-apartment-buildings-41033.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41033>
+- [Houses and Apartment Buildings in ZIP Code 41042 (Florence, KY)](houses-and-apartment-buildings-41042.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41042>
+- [Houses and Apartment Buildings in ZIP Code 41051 (Independence, KY)](houses-and-apartment-buildings-41051.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41051>
+- [Houses and Apartment Buildings in ZIP Code 41055 (Mayslick, KY)](houses-and-apartment-buildings-41055.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41055>
+- [Houses and Apartment Buildings in ZIP Code 41056 (Maysville, KY)](houses-and-apartment-buildings-41056.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41056>
+- [Houses and Apartment Buildings in ZIP Code 41059 (Melbourne, KY)](houses-and-apartment-buildings-41059.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41059>
+- [Houses and Apartment Buildings in ZIP Code 41071 (Newport, KY)](houses-and-apartment-buildings-41071.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41071>
+- [Houses and Apartment Buildings in ZIP Code 41091 (Union, KY)](houses-and-apartment-buildings-41091.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41091>
+- [Houses and Apartment Buildings in ZIP Code 41092 (Verona, KY)](houses-and-apartment-buildings-41092.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41092>
+- [Houses and Apartment Buildings in ZIP Code 41093 (Wallingford, KY)](houses-and-apartment-buildings-41093.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41093>
+- [Houses and Apartment Buildings in ZIP Code 41094 (Walton, KY)](houses-and-apartment-buildings-41094.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41094>
+- [Houses and Apartment Buildings in ZIP Code 41102 (Ashland, KY)](houses-and-apartment-buildings-41102.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41102>
+- [Houses and Apartment Buildings in ZIP Code 41144 (Greenup, KY)](houses-and-apartment-buildings-41144.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41144>
+- [Houses and Apartment Buildings in ZIP Code 41164 (Olive Hill, KY)](houses-and-apartment-buildings-41164.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41164>
+- [Houses and Apartment Buildings in ZIP Code 41168 (Rush, KY)](houses-and-apartment-buildings-41168.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41168>
+- [Houses and Apartment Buildings in ZIP Code 41224 (Inez, KY)](houses-and-apartment-buildings-41224.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41224>
+- [Houses and Apartment Buildings in ZIP Code 41230 (Louisa, KY)](houses-and-apartment-buildings-41230.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41230>
+- [Houses and Apartment Buildings in ZIP Code 41231 (Lovely, KY)](houses-and-apartment-buildings-41231.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41231>
+- [Houses and Apartment Buildings in ZIP Code 41339 (Jackson, KY)](houses-and-apartment-buildings-41339.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41339>
+- [Houses and Apartment Buildings in ZIP Code 41348 (Lost Creek, KY)](houses-and-apartment-buildings-41348.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41348>
+- [Houses and Apartment Buildings in ZIP Code 41425 (Ezel, KY)](houses-and-apartment-buildings-41425.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41425>
+- [Houses and Apartment Buildings in ZIP Code 41501 (Pikeville, KY)](houses-and-apartment-buildings-41501.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41501>
+- [Houses and Apartment Buildings in ZIP Code 41562 (Shelbiana, KY)](houses-and-apartment-buildings-41562.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41562>
+- [Houses and Apartment Buildings in ZIP Code 41572 (Virgie, KY)](houses-and-apartment-buildings-41572.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41572>
+- [Houses and Apartment Buildings in ZIP Code 41603 (Banner, KY)](houses-and-apartment-buildings-41603.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41603>
+- [Houses and Apartment Buildings in ZIP Code 41727 (Chavies, KY)](houses-and-apartment-buildings-41727.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41727>
+- [Houses and Apartment Buildings in ZIP Code 41731 (Cornettsville, KY)](houses-and-apartment-buildings-41731.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41731>
+- [Houses and Apartment Buildings in ZIP Code 41749 (Hyden, KY)](houses-and-apartment-buildings-41749.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41749>
+- [Houses and Apartment Buildings in ZIP Code 42003 (Paducah, KY)](houses-and-apartment-buildings-42003.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42003>
+- [Houses and Apartment Buildings in ZIP Code 42024 (Barlow, KY)](houses-and-apartment-buildings-42024.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42024>
+- [Houses and Apartment Buildings in ZIP Code 42025 (Benton, KY)](houses-and-apartment-buildings-42025.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42025>
+- [Houses and Apartment Buildings in ZIP Code 42027 (Boaz, KY)](houses-and-apartment-buildings-42027.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42027>
+- [Houses and Apartment Buildings in ZIP Code 42029 (Calvert City, KY)](houses-and-apartment-buildings-42029.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42029>
+- [Houses and Apartment Buildings in ZIP Code 42050 (Hickman, KY)](houses-and-apartment-buildings-42050.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42050>
+- [Houses and Apartment Buildings in ZIP Code 42051 (Hickory, KY)](houses-and-apartment-buildings-42051.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42051>
+- [Houses and Apartment Buildings in ZIP Code 42053 (Kevil, KY)](houses-and-apartment-buildings-42053.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42053>
+- [Houses and Apartment Buildings in ZIP Code 42082 (Symsonia, KY)](houses-and-apartment-buildings-42082.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42082>
+- [Houses and Apartment Buildings in ZIP Code 42086 (West Paducah, KY)](houses-and-apartment-buildings-42086.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42086>
+- [Houses and Apartment Buildings in ZIP Code 42087 (Wickliffe, KY)](houses-and-apartment-buildings-42087.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42087>
+- [Houses and Apartment Buildings in ZIP Code 42101 (Bowling Green, KY)](houses-and-apartment-buildings-42101.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42101>
+- [Houses and Apartment Buildings in ZIP Code 42103 (Bowling Green, KY)](houses-and-apartment-buildings-42103.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42103>
+- [Houses and Apartment Buildings in ZIP Code 42104 (Bowling Green, KY)](houses-and-apartment-buildings-42104.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42104>
+- [Houses and Apartment Buildings in ZIP Code 42134 (Franklin, KY)](houses-and-apartment-buildings-42134.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42134>
+- [Houses and Apartment Buildings in ZIP Code 42141 (Glasgow, KY)](houses-and-apartment-buildings-42141.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42141>
+- [Houses and Apartment Buildings in ZIP Code 42160 (Park City, KY)](houses-and-apartment-buildings-42160.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42160>
+- [Houses and Apartment Buildings in ZIP Code 42164 (Scottsville, KY)](houses-and-apartment-buildings-42164.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42164>
+- [Houses and Apartment Buildings in ZIP Code 42166 (Summer Shade, KY)](houses-and-apartment-buildings-42166.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42166>
+- [Houses and Apartment Buildings in ZIP Code 42217 (Crofton, KY)](houses-and-apartment-buildings-42217.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42217>
+- [Houses and Apartment Buildings in ZIP Code 42220 (Elkton, KY)](houses-and-apartment-buildings-42220.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42220>
+- [Houses and Apartment Buildings in ZIP Code 42223 (Fort Campbell, TN)](houses-and-apartment-buildings-42223.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42223>
+- [Houses and Apartment Buildings in ZIP Code 42240 (Hopkinsville, KY)](houses-and-apartment-buildings-42240.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42240>
+- [Houses and Apartment Buildings in ZIP Code 42320 (Beaver Dam, KY)](houses-and-apartment-buildings-42320.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42320>
+- [Houses and Apartment Buildings in ZIP Code 42324 (Belton, KY)](houses-and-apartment-buildings-42324.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42324>
+- [Houses and Apartment Buildings in ZIP Code 42325 (Bremen, KY)](houses-and-apartment-buildings-42325.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42325>
+- [Houses and Apartment Buildings in ZIP Code 42351 (Lewisport, KY)](houses-and-apartment-buildings-42351.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42351>
+- [Houses and Apartment Buildings in ZIP Code 42352 (Livermore, KY)](houses-and-apartment-buildings-42352.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42352>
+- [Houses and Apartment Buildings in ZIP Code 42355 (Maceo, KY)](houses-and-apartment-buildings-42355.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42355>
+- [Houses and Apartment Buildings in ZIP Code 42410 (Earlington, KY)](houses-and-apartment-buildings-42410.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42410>
+- [Houses and Apartment Buildings in ZIP Code 42411 (Fredonia, KY)](houses-and-apartment-buildings-42411.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42411>
+- [Houses and Apartment Buildings in ZIP Code 42413 (Hanson, KY)](houses-and-apartment-buildings-42413.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42413>
+- [Houses and Apartment Buildings in ZIP Code 42420 (Henderson, KY)](houses-and-apartment-buildings-42420.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42420>
+- [Houses and Apartment Buildings in ZIP Code 42431 (Madisonville, KY)](houses-and-apartment-buildings-42431.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42431>
+- [Houses and Apartment Buildings in ZIP Code 42459 (Sturgis, KY)](houses-and-apartment-buildings-42459.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42459>
+- [Houses and Apartment Buildings in ZIP Code 42461 (Uniontown, KY)](houses-and-apartment-buildings-42461.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42461>
+- [Houses and Apartment Buildings in ZIP Code 42462 (Waverly, KY)](houses-and-apartment-buildings-42462.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42462>
+- [Houses and Apartment Buildings in ZIP Code 42602 (Albany, KY)](houses-and-apartment-buildings-42602.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42602>
+- [Houses and Apartment Buildings in ZIP Code 42629 (Jamestown, KY)](houses-and-apartment-buildings-42629.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42629>
+- [Houses and Apartment Buildings in ZIP Code 42633 (Monticello, KY)](houses-and-apartment-buildings-42633.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42633>
+- [Houses and Apartment Buildings in ZIP Code 42717 (Burkesville, KY)](houses-and-apartment-buildings-42717.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42717>
+- [Houses and Apartment Buildings in ZIP Code 42718 (Campbellsville, KY)](houses-and-apartment-buildings-42718.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42718>
+- [Houses and Apartment Buildings in ZIP Code 42721 (Caneyville, KY)](houses-and-apartment-buildings-42721.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42721>
+- [Houses and Apartment Buildings in ZIP Code 42724 (Cecilia, KY)](houses-and-apartment-buildings-42724.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42724>
+- [Houses and Apartment Buildings in ZIP Code 42749 (Horse Cave, KY)](houses-and-apartment-buildings-42749.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42749>
+- [Houses and Apartment Buildings in ZIP Code 42754 (Leitchfield, KY)](houses-and-apartment-buildings-42754.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42754>
+- [Houses and Apartment Buildings in ZIP Code 42757 (Magnolia, KY)](houses-and-apartment-buildings-42757.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/42757>
+- [Houses and Apartment Buildings in ZIP Code 43011 (Centerburg, OH)](houses-and-apartment-buildings-43011.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43011>
+- [Houses and Apartment Buildings in ZIP Code 43013 (Croton, OH)](houses-and-apartment-buildings-43013.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43013>
+- [Houses and Apartment Buildings in ZIP Code 43014 (Danville, OH)](houses-and-apartment-buildings-43014.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43014>
+- [Houses and Apartment Buildings in ZIP Code 43015 (Delaware, OH)](houses-and-apartment-buildings-43015.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43015>
+- [Houses and Apartment Buildings in ZIP Code 43016 (Dublin, OH)](houses-and-apartment-buildings-43016.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43016>
+- [Houses and Apartment Buildings in ZIP Code 43017 (Dublin, OH)](houses-and-apartment-buildings-43017.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43017>
+- [Houses and Apartment Buildings in ZIP Code 43026 (Hilliard, OH)](houses-and-apartment-buildings-43026.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43026>
+- [Houses and Apartment Buildings in ZIP Code 43035 (Lewis Center, OH)](houses-and-apartment-buildings-43035.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43035>
+- [Houses and Apartment Buildings in ZIP Code 43040 (Marysville, OH)](houses-and-apartment-buildings-43040.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43040>
+- [Houses and Apartment Buildings in ZIP Code 43046 (Millersport, OH)](houses-and-apartment-buildings-43046.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43046>
+- [Houses and Apartment Buildings in ZIP Code 43050 (Mount Vernon, OH)](houses-and-apartment-buildings-43050.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43050>
+- [Houses and Apartment Buildings in ZIP Code 43054 (New Albany, OH)](houses-and-apartment-buildings-43054.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43054>
+- [Houses and Apartment Buildings in ZIP Code 43065 (Powell, OH)](houses-and-apartment-buildings-43065.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43065>
+- [Houses and Apartment Buildings in ZIP Code 43068 (Reynoldsburg, OH)](houses-and-apartment-buildings-43068.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43068>
+- [Houses and Apartment Buildings in ZIP Code 43074 (Sunbury, OH)](houses-and-apartment-buildings-43074.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43074>
+- [Houses and Apartment Buildings in ZIP Code 43076 (Thornville, OH)](houses-and-apartment-buildings-43076.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43076>
+- [Houses and Apartment Buildings in ZIP Code 43078 (Urbana, OH)](houses-and-apartment-buildings-43078.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43078>
+- [Houses and Apartment Buildings in ZIP Code 43115 (Clarksburg, OH)](houses-and-apartment-buildings-43115.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43115>
+- [Houses and Apartment Buildings in ZIP Code 43116 (Commercial Point, OH)](houses-and-apartment-buildings-43116.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43116>
+- [Houses and Apartment Buildings in ZIP Code 43119 (Galloway, OH)](houses-and-apartment-buildings-43119.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43119>
+- [Houses and Apartment Buildings in ZIP Code 43123 (Grove City, OH)](houses-and-apartment-buildings-43123.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43123>
+- [Houses and Apartment Buildings in ZIP Code 43130 (Lancaster, OH)](houses-and-apartment-buildings-43130.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43130>
+- [Houses and Apartment Buildings in ZIP Code 43146 (Orient, OH)](houses-and-apartment-buildings-43146.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43146>
+- [Houses and Apartment Buildings in ZIP Code 43147 (Pickerington, OH)](houses-and-apartment-buildings-43147.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43147>
+- [Houses and Apartment Buildings in ZIP Code 43148 (Pleasantville, OH)](houses-and-apartment-buildings-43148.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43148>
+- [Houses and Apartment Buildings in ZIP Code 43149 (Rockbridge, OH)](houses-and-apartment-buildings-43149.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43149>
+- [Houses and Apartment Buildings in ZIP Code 43201 (Columbus, OH)](houses-and-apartment-buildings-43201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43201>
+- [Houses and Apartment Buildings in ZIP Code 43204 (Columbus, OH)](houses-and-apartment-buildings-43204.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43204>
+- [Houses and Apartment Buildings in ZIP Code 43206 (Columbus, OH)](houses-and-apartment-buildings-43206.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43206>
+- [Houses and Apartment Buildings in ZIP Code 43207 (Columbus, OH)](houses-and-apartment-buildings-43207.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43207>
+- [Houses and Apartment Buildings in ZIP Code 43209 (Columbus, OH)](houses-and-apartment-buildings-43209.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43209>
+- [Houses and Apartment Buildings in ZIP Code 43211 (Columbus, OH)](houses-and-apartment-buildings-43211.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43211>
+- [Houses and Apartment Buildings in ZIP Code 43221 (Columbus, OH)](houses-and-apartment-buildings-43221.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43221>
+- [Houses and Apartment Buildings in ZIP Code 43224 (Columbus, OH)](houses-and-apartment-buildings-43224.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43224>
+- [Houses and Apartment Buildings in ZIP Code 43230 (Columbus, OH)](houses-and-apartment-buildings-43230.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43230>
+- [Houses and Apartment Buildings in ZIP Code 43231 (Columbus, OH)](houses-and-apartment-buildings-43231.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43231>
+- [Houses and Apartment Buildings in ZIP Code 43232 (Columbus, OH)](houses-and-apartment-buildings-43232.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43232>
+- [Houses and Apartment Buildings in ZIP Code 43235 (Columbus, OH)](houses-and-apartment-buildings-43235.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43235>
+- [Houses and Apartment Buildings in ZIP Code 43240 (Columbus, OH)](houses-and-apartment-buildings-43240.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43240>
+- [Houses and Apartment Buildings in ZIP Code 43302 (Marion, OH)](houses-and-apartment-buildings-43302.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43302>
+- [Houses and Apartment Buildings in ZIP Code 43310 (Belle Center, OH)](houses-and-apartment-buildings-43310.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43310>
+- [Houses and Apartment Buildings in ZIP Code 43332 (La Rue, OH)](houses-and-apartment-buildings-43332.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43332>
+- [Houses and Apartment Buildings in ZIP Code 43334 (Marengo, OH)](houses-and-apartment-buildings-43334.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43334>
+- [Houses and Apartment Buildings in ZIP Code 43338 (Mount Gilead, OH)](houses-and-apartment-buildings-43338.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43338>
+- [Houses and Apartment Buildings in ZIP Code 43360 (Zanesfield, OH)](houses-and-apartment-buildings-43360.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43360>
+- [Houses and Apartment Buildings in ZIP Code 43402 (Bowling Green, OH)](houses-and-apartment-buildings-43402.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43402>
+- [Houses and Apartment Buildings in ZIP Code 43406 (Bradner, OH)](houses-and-apartment-buildings-43406.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43406>
+- [Houses and Apartment Buildings in ZIP Code 43440 (Lakeside Marblehead, OH)](houses-and-apartment-buildings-43440.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43440>
+- [Houses and Apartment Buildings in ZIP Code 43443 (Luckey, OH)](houses-and-apartment-buildings-43443.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43443>
+- [Houses and Apartment Buildings in ZIP Code 43447 (Millbury, OH)](houses-and-apartment-buildings-43447.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43447>
+- [Houses and Apartment Buildings in ZIP Code 43466 (Wayne, OH)](houses-and-apartment-buildings-43466.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43466>
+- [Houses and Apartment Buildings in ZIP Code 43469 (Woodville, OH)](houses-and-apartment-buildings-43469.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43469>
+- [Houses and Apartment Buildings in ZIP Code 43502 (Archbold, OH)](houses-and-apartment-buildings-43502.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43502>
+- [Houses and Apartment Buildings in ZIP Code 43526 (Hicksville, OH)](houses-and-apartment-buildings-43526.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43526>
+- [Houses and Apartment Buildings in ZIP Code 43527 (Holgate, OH)](houses-and-apartment-buildings-43527.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43527>
+- [Houses and Apartment Buildings in ZIP Code 43528 (Holland, OH)](houses-and-apartment-buildings-43528.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43528>
+- [Houses and Apartment Buildings in ZIP Code 43551 (Perrysburg, OH)](houses-and-apartment-buildings-43551.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43551>
+- [Houses and Apartment Buildings in ZIP Code 43554 (Pioneer, OH)](houses-and-apartment-buildings-43554.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43554>
+- [Houses and Apartment Buildings in ZIP Code 43556 (Sherwood, OH)](houses-and-apartment-buildings-43556.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43556>
+- [Houses and Apartment Buildings in ZIP Code 43557 (Stryker, OH)](houses-and-apartment-buildings-43557.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43557>
+- [Houses and Apartment Buildings in ZIP Code 43560 (Sylvania, OH)](houses-and-apartment-buildings-43560.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43560>
+- [Houses and Apartment Buildings in ZIP Code 43607 (Toledo, OH)](houses-and-apartment-buildings-43607.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43607>
+- [Houses and Apartment Buildings in ZIP Code 43608 (Toledo, OH)](houses-and-apartment-buildings-43608.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43608>
+- [Houses and Apartment Buildings in ZIP Code 43609 (Toledo, OH)](houses-and-apartment-buildings-43609.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43609>
+- [Houses and Apartment Buildings in ZIP Code 43623 (Toledo, OH)](houses-and-apartment-buildings-43623.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43623>
+- [Houses and Apartment Buildings in ZIP Code 43713 (Barnesville, OH)](houses-and-apartment-buildings-43713.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43713>
+- [Houses and Apartment Buildings in ZIP Code 43716 (Beallsville, OH)](houses-and-apartment-buildings-43716.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43716>
+- [Houses and Apartment Buildings in ZIP Code 43731 (Crooksville, OH)](houses-and-apartment-buildings-43731.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43731>
+- [Houses and Apartment Buildings in ZIP Code 43732 (Cumberland, OH)](houses-and-apartment-buildings-43732.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43732>
+- [Houses and Apartment Buildings in ZIP Code 43734 (Duncan Falls, OH)](houses-and-apartment-buildings-43734.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43734>
+- [Houses and Apartment Buildings in ZIP Code 43764 (New Lexington, OH)](houses-and-apartment-buildings-43764.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43764>
+- [Houses and Apartment Buildings in ZIP Code 43766 (New Straitsville, OH)](houses-and-apartment-buildings-43766.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43766>
+- [Houses and Apartment Buildings in ZIP Code 43767 (Norwich, OH)](houses-and-apartment-buildings-43767.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43767>
+- [Houses and Apartment Buildings in ZIP Code 43804 (Baltic, OH)](houses-and-apartment-buildings-43804.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43804>
+- [Houses and Apartment Buildings in ZIP Code 43812 (Coshocton, OH)](houses-and-apartment-buildings-43812.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43812>
+- [Houses and Apartment Buildings in ZIP Code 43821 (Dresden, OH)](houses-and-apartment-buildings-43821.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43821>
+- [Houses and Apartment Buildings in ZIP Code 43906 (Bellaire, OH)](houses-and-apartment-buildings-43906.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43906>
+- [Houses and Apartment Buildings in ZIP Code 43907 (Cadiz, OH)](houses-and-apartment-buildings-43907.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43907>
+- [Houses and Apartment Buildings in ZIP Code 43908 (Bergholz, OH)](houses-and-apartment-buildings-43908.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43908>
+- [Houses and Apartment Buildings in ZIP Code 43942 (Powhatan Point, OH)](houses-and-apartment-buildings-43942.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43942>
+- [Houses and Apartment Buildings in ZIP Code 43943 (Rayland, OH)](houses-and-apartment-buildings-43943.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43943>
+- [Houses and Apartment Buildings in ZIP Code 43944 (Richmond, OH)](houses-and-apartment-buildings-43944.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43944>
+- [Houses and Apartment Buildings in ZIP Code 43971 (Yorkville, OH)](houses-and-apartment-buildings-43971.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43971>
+- [Houses and Apartment Buildings in ZIP Code 43973 (Freeport, OH)](houses-and-apartment-buildings-43973.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43973>
+- [Houses and Apartment Buildings in ZIP Code 43976 (Hopedale, OH)](houses-and-apartment-buildings-43976.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43976>
+- [Houses and Apartment Buildings in ZIP Code 44017 (Berea, OH)](houses-and-apartment-buildings-44017.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44017>
+- [Houses and Apartment Buildings in ZIP Code 44021 (Burton, OH)](houses-and-apartment-buildings-44021.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44021>
+- [Houses and Apartment Buildings in ZIP Code 44022 (Chagrin Falls, OH)](houses-and-apartment-buildings-44022.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44022>
+- [Houses and Apartment Buildings in ZIP Code 44035 (Elyria, OH)](houses-and-apartment-buildings-44035.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44035>
+- [Houses and Apartment Buildings in ZIP Code 44039 (North Ridgeville, OH)](houses-and-apartment-buildings-44039.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44039>
+- [Houses and Apartment Buildings in ZIP Code 44046 (Huntsburg, OH)](houses-and-apartment-buildings-44046.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44046>
+- [Houses and Apartment Buildings in ZIP Code 44047 (Jefferson, OH)](houses-and-apartment-buildings-44047.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44047>
+- [Houses and Apartment Buildings in ZIP Code 44048 (Kingsville, OH)](houses-and-apartment-buildings-44048.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44048>
+- [Houses and Apartment Buildings in ZIP Code 44065 (Newbury, OH)](houses-and-apartment-buildings-44065.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44065>
+- [Houses and Apartment Buildings in ZIP Code 44067 (Northfield, OH)](houses-and-apartment-buildings-44067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44067>
+- [Houses and Apartment Buildings in ZIP Code 44070 (North Olmsted, OH)](houses-and-apartment-buildings-44070.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44070>
+- [Houses and Apartment Buildings in ZIP Code 44089 (Vermilion, OH)](houses-and-apartment-buildings-44089.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44089>
+- [Houses and Apartment Buildings in ZIP Code 44090 (Wellington, OH)](houses-and-apartment-buildings-44090.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44090>
+- [Houses and Apartment Buildings in ZIP Code 44092 (Wickliffe, OH)](houses-and-apartment-buildings-44092.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44092>
+- [Houses and Apartment Buildings in ZIP Code 44094 (Willoughby, OH)](houses-and-apartment-buildings-44094.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44094>
+- [Houses and Apartment Buildings in ZIP Code 44102 (Cleveland, OH)](houses-and-apartment-buildings-44102.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44102>
+- [Houses and Apartment Buildings in ZIP Code 44107 (Lakewood, OH)](houses-and-apartment-buildings-44107.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44107>
+- [Houses and Apartment Buildings in ZIP Code 44109 (Cleveland, OH)](houses-and-apartment-buildings-44109.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44109>
+- [Houses and Apartment Buildings in ZIP Code 44111 (Cleveland, OH)](houses-and-apartment-buildings-44111.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44111>
+- [Houses and Apartment Buildings in ZIP Code 44112 (Cleveland, OH)](houses-and-apartment-buildings-44112.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44112>
+- [Houses and Apartment Buildings in ZIP Code 44113 (Cleveland, OH)](houses-and-apartment-buildings-44113.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44113>
+- [Houses and Apartment Buildings in ZIP Code 44114 (Cleveland, OH)](houses-and-apartment-buildings-44114.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44114>
+- [Houses and Apartment Buildings in ZIP Code 44118 (Cleveland, OH)](houses-and-apartment-buildings-44118.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44118>
+- [Houses and Apartment Buildings in ZIP Code 44120 (Cleveland, OH)](houses-and-apartment-buildings-44120.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44120>
+- [Houses and Apartment Buildings in ZIP Code 44124 (Cleveland, OH)](houses-and-apartment-buildings-44124.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44124>
+- [Houses and Apartment Buildings in ZIP Code 44128 (Cleveland, OH)](houses-and-apartment-buildings-44128.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44128>
+- [Houses and Apartment Buildings in ZIP Code 44129 (Cleveland, OH)](houses-and-apartment-buildings-44129.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44129>
+- [Houses and Apartment Buildings in ZIP Code 44130 (Cleveland, OH)](houses-and-apartment-buildings-44130.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44130>
+- [Houses and Apartment Buildings in ZIP Code 44131 (Independence, OH)](houses-and-apartment-buildings-44131.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44131>
+- [Houses and Apartment Buildings in ZIP Code 44142 (Brookpark, OH)](houses-and-apartment-buildings-44142.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44142>
+- [Houses and Apartment Buildings in ZIP Code 44143 (Cleveland, OH)](houses-and-apartment-buildings-44143.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44143>
+- [Houses and Apartment Buildings in ZIP Code 44144 (Cleveland, OH)](houses-and-apartment-buildings-44144.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44144>
+- [Houses and Apartment Buildings in ZIP Code 44212 (Brunswick, OH)](houses-and-apartment-buildings-44212.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44212>
+- [Houses and Apartment Buildings in ZIP Code 44221 (Cuyahoga Falls, OH)](houses-and-apartment-buildings-44221.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44221>
+- [Houses and Apartment Buildings in ZIP Code 44223 (Cuyahoga Falls, OH)](houses-and-apartment-buildings-44223.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44223>
+- [Houses and Apartment Buildings in ZIP Code 44224 (Stow, OH)](houses-and-apartment-buildings-44224.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44224>
+- [Houses and Apartment Buildings in ZIP Code 44230 (Doylestown, OH)](houses-and-apartment-buildings-44230.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44230>
+- [Houses and Apartment Buildings in ZIP Code 44240 (Kent, OH)](houses-and-apartment-buildings-44240.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44240>
+- [Houses and Apartment Buildings in ZIP Code 44255 (Mantua, OH)](houses-and-apartment-buildings-44255.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44255>
+- [Houses and Apartment Buildings in ZIP Code 44256 (Medina, OH)](houses-and-apartment-buildings-44256.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44256>
+- [Houses and Apartment Buildings in ZIP Code 44260 (Mogadore, OH)](houses-and-apartment-buildings-44260.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44260>
+- [Houses and Apartment Buildings in ZIP Code 44262 (Munroe Falls, OH)](houses-and-apartment-buildings-44262.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44262>
+- [Houses and Apartment Buildings in ZIP Code 44281 (Wadsworth, OH)](houses-and-apartment-buildings-44281.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44281>
+- [Houses and Apartment Buildings in ZIP Code 44286 (Richfield, OH)](houses-and-apartment-buildings-44286.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44286>
+- [Houses and Apartment Buildings in ZIP Code 44287 (West Salem, OH)](houses-and-apartment-buildings-44287.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44287>
+- [Houses and Apartment Buildings in ZIP Code 44288 (Windham, OH)](houses-and-apartment-buildings-44288.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44288>
+- [Houses and Apartment Buildings in ZIP Code 44312 (Akron, OH)](houses-and-apartment-buildings-44312.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44312>
+- [Houses and Apartment Buildings in ZIP Code 44313 (Akron, OH)](houses-and-apartment-buildings-44313.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44313>
+- [Houses and Apartment Buildings in ZIP Code 44314 (Akron, OH)](houses-and-apartment-buildings-44314.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44314>
+- [Houses and Apartment Buildings in ZIP Code 44406 (Canfield, OH)](houses-and-apartment-buildings-44406.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44406>
+- [Houses and Apartment Buildings in ZIP Code 44408 (Columbiana, OH)](houses-and-apartment-buildings-44408.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44408>
+- [Houses and Apartment Buildings in ZIP Code 44410 (Cortland, OH)](houses-and-apartment-buildings-44410.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44410>
+- [Houses and Apartment Buildings in ZIP Code 44428 (Kinsman, OH)](houses-and-apartment-buildings-44428.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44428>
+- [Houses and Apartment Buildings in ZIP Code 44429 (Lake Milton, OH)](houses-and-apartment-buildings-44429.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44429>
+- [Houses and Apartment Buildings in ZIP Code 44430 (Leavittsburg, OH)](houses-and-apartment-buildings-44430.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44430>
+- [Houses and Apartment Buildings in ZIP Code 44444 (Newton Falls, OH)](houses-and-apartment-buildings-44444.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44444>
+- [Houses and Apartment Buildings in ZIP Code 44445 (New Waterford, OH)](houses-and-apartment-buildings-44445.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44445>
+- [Houses and Apartment Buildings in ZIP Code 44446 (Niles, OH)](houses-and-apartment-buildings-44446.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44446>
+- [Houses and Apartment Buildings in ZIP Code 44481 (Warren, OH)](houses-and-apartment-buildings-44481.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44481>
+- [Houses and Apartment Buildings in ZIP Code 44483 (Warren, OH)](houses-and-apartment-buildings-44483.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44483>
+- [Houses and Apartment Buildings in ZIP Code 44484 (Warren, OH)](houses-and-apartment-buildings-44484.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44484>
+- [Houses and Apartment Buildings in ZIP Code 44510 (Youngstown, OH)](houses-and-apartment-buildings-44510.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44510>
+- [Houses and Apartment Buildings in ZIP Code 44511 (Youngstown, OH)](houses-and-apartment-buildings-44511.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44511>
+- [Houses and Apartment Buildings in ZIP Code 44512 (Youngstown, OH)](houses-and-apartment-buildings-44512.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44512>
+- [Houses and Apartment Buildings in ZIP Code 44601 (Alliance, OH)](houses-and-apartment-buildings-44601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44601>
+- [Houses and Apartment Buildings in ZIP Code 44615 (Carrollton, OH)](houses-and-apartment-buildings-44615.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44615>
+- [Houses and Apartment Buildings in ZIP Code 44618 (Dalton, OH)](houses-and-apartment-buildings-44618.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44618>
+- [Houses and Apartment Buildings in ZIP Code 44620 (Dellroy, OH)](houses-and-apartment-buildings-44620.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44620>
+- [Houses and Apartment Buildings in ZIP Code 44634 (Homeworth, OH)](houses-and-apartment-buildings-44634.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44634>
+- [Houses and Apartment Buildings in ZIP Code 44637 (Killbuck, OH)](houses-and-apartment-buildings-44637.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44637>
+- [Houses and Apartment Buildings in ZIP Code 44638 (Lakeville, OH)](houses-and-apartment-buildings-44638.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44638>
+- [Houses and Apartment Buildings in ZIP Code 44663 (New Philadelphia, OH)](houses-and-apartment-buildings-44663.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44663>
+- [Houses and Apartment Buildings in ZIP Code 44666 (North Lawrence, OH)](houses-and-apartment-buildings-44666.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44666>
+- [Houses and Apartment Buildings in ZIP Code 44667 (Orrville, OH)](houses-and-apartment-buildings-44667.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44667>
+- [Houses and Apartment Buildings in ZIP Code 44685 (Uniontown, OH)](houses-and-apartment-buildings-44685.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44685>
+- [Houses and Apartment Buildings in ZIP Code 44688 (Waynesburg, OH)](houses-and-apartment-buildings-44688.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44688>
+- [Houses and Apartment Buildings in ZIP Code 44691 (Wooster, OH)](houses-and-apartment-buildings-44691.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44691>
+- [Houses and Apartment Buildings in ZIP Code 44695 (Bowerston, OH)](houses-and-apartment-buildings-44695.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44695>
+- [Houses and Apartment Buildings in ZIP Code 44714 (Canton, OH)](houses-and-apartment-buildings-44714.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44714>
+- [Houses and Apartment Buildings in ZIP Code 44718 (Canton, OH)](houses-and-apartment-buildings-44718.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44718>
+- [Houses and Apartment Buildings in ZIP Code 44720 (North Canton, OH)](houses-and-apartment-buildings-44720.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44720>
+- [Houses and Apartment Buildings in ZIP Code 44721 (Canton, OH)](houses-and-apartment-buildings-44721.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44721>
+- [Houses and Apartment Buildings in ZIP Code 44820 (Bucyrus, OH)](houses-and-apartment-buildings-44820.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44820>
+- [Houses and Apartment Buildings in ZIP Code 44822 (Butler, OH)](houses-and-apartment-buildings-44822.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44822>
+- [Houses and Apartment Buildings in ZIP Code 44824 (Castalia, OH)](houses-and-apartment-buildings-44824.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44824>
+- [Houses and Apartment Buildings in ZIP Code 44843 (Lucas, OH)](houses-and-apartment-buildings-44843.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44843>
+- [Houses and Apartment Buildings in ZIP Code 44846 (Milan, OH)](houses-and-apartment-buildings-44846.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44846>
+- [Houses and Apartment Buildings in ZIP Code 44847 (Monroeville, OH)](houses-and-apartment-buildings-44847.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44847>
+- [Houses and Apartment Buildings in ZIP Code 44867 (Republic, OH)](houses-and-apartment-buildings-44867.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44867>
+- [Houses and Apartment Buildings in ZIP Code 44875 (Shelby, OH)](houses-and-apartment-buildings-44875.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44875>
+- [Houses and Apartment Buildings in ZIP Code 44878 (Shiloh, OH)](houses-and-apartment-buildings-44878.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44878>
+- [Houses and Apartment Buildings in ZIP Code 44906 (Mansfield, OH)](houses-and-apartment-buildings-44906.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44906>
+- [Houses and Apartment Buildings in ZIP Code 44907 (Mansfield, OH)](houses-and-apartment-buildings-44907.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44907>
+- [Houses and Apartment Buildings in ZIP Code 45002 (Cleves, OH)](houses-and-apartment-buildings-45002.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45002>
+- [Houses and Apartment Buildings in ZIP Code 45013 (Hamilton, OH)](houses-and-apartment-buildings-45013.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45013>
+- [Houses and Apartment Buildings in ZIP Code 45014 (Fairfield, OH)](houses-and-apartment-buildings-45014.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45014>
+- [Houses and Apartment Buildings in ZIP Code 45036 (Lebanon, OH)](houses-and-apartment-buildings-45036.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45036>
+- [Houses and Apartment Buildings in ZIP Code 45040 (Mason, OH)](houses-and-apartment-buildings-45040.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45040>
+- [Houses and Apartment Buildings in ZIP Code 45044 (Middletown, OH)](houses-and-apartment-buildings-45044.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45044>
+- [Houses and Apartment Buildings in ZIP Code 45056 (Oxford, OH)](houses-and-apartment-buildings-45056.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45056>
+- [Houses and Apartment Buildings in ZIP Code 45064 (Somerville, OH)](houses-and-apartment-buildings-45064.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45064>
+- [Houses and Apartment Buildings in ZIP Code 45065 (South Lebanon, OH)](houses-and-apartment-buildings-45065.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45065>
+- [Houses and Apartment Buildings in ZIP Code 45069 (West Chester, OH)](houses-and-apartment-buildings-45069.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45069>
+- [Houses and Apartment Buildings in ZIP Code 45120 (Felicity, OH)](houses-and-apartment-buildings-45120.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45120>
+- [Houses and Apartment Buildings in ZIP Code 45121 (Georgetown, OH)](houses-and-apartment-buildings-45121.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45121>
+- [Houses and Apartment Buildings in ZIP Code 45122 (Goshen, OH)](houses-and-apartment-buildings-45122.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45122>
+- [Houses and Apartment Buildings in ZIP Code 45150 (Milford, OH)](houses-and-apartment-buildings-45150.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45150>
+- [Houses and Apartment Buildings in ZIP Code 45153 (Moscow, OH)](houses-and-apartment-buildings-45153.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45153>
+- [Houses and Apartment Buildings in ZIP Code 45154 (Mount Orab, OH)](houses-and-apartment-buildings-45154.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45154>
+- [Houses and Apartment Buildings in ZIP Code 45157 (New Richmond, OH)](houses-and-apartment-buildings-45157.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45157>
+- [Houses and Apartment Buildings in ZIP Code 45202 (Cincinnati, OH)](houses-and-apartment-buildings-45202.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45202>
+- [Houses and Apartment Buildings in ZIP Code 45203 (Cincinnati, OH)](houses-and-apartment-buildings-45203.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45203>
+- [Houses and Apartment Buildings in ZIP Code 45204 (Cincinnati, OH)](houses-and-apartment-buildings-45204.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45204>
+- [Houses and Apartment Buildings in ZIP Code 45211 (Cincinnati, OH)](houses-and-apartment-buildings-45211.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45211>
+- [Houses and Apartment Buildings in ZIP Code 45216 (Cincinnati, OH)](houses-and-apartment-buildings-45216.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45216>
+- [Houses and Apartment Buildings in ZIP Code 45217 (Cincinnati, OH)](houses-and-apartment-buildings-45217.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45217>
+- [Houses and Apartment Buildings in ZIP Code 45218 (Cincinnati, OH)](houses-and-apartment-buildings-45218.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45218>
+- [Houses and Apartment Buildings in ZIP Code 45232 (Cincinnati, OH)](houses-and-apartment-buildings-45232.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45232>
+- [Houses and Apartment Buildings in ZIP Code 45233 (Cincinnati, OH)](houses-and-apartment-buildings-45233.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45233>
+- [Houses and Apartment Buildings in ZIP Code 45236 (Cincinnati, OH)](houses-and-apartment-buildings-45236.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45236>
+- [Houses and Apartment Buildings in ZIP Code 45247 (Cincinnati, OH)](houses-and-apartment-buildings-45247.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45247>
+- [Houses and Apartment Buildings in ZIP Code 45248 (Cincinnati, OH)](houses-and-apartment-buildings-45248.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45248>
+- [Houses and Apartment Buildings in ZIP Code 45249 (Cincinnati, OH)](houses-and-apartment-buildings-45249.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45249>
+- [Houses and Apartment Buildings in ZIP Code 45309 (Brookville, OH)](houses-and-apartment-buildings-45309.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45309>
+- [Houses and Apartment Buildings in ZIP Code 45311 (Camden, OH)](houses-and-apartment-buildings-45311.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45311>
+- [Houses and Apartment Buildings in ZIP Code 45312 (Casstown, OH)](houses-and-apartment-buildings-45312.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45312>
+- [Houses and Apartment Buildings in ZIP Code 45324 (Fairborn, OH)](houses-and-apartment-buildings-45324.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45324>
+- [Houses and Apartment Buildings in ZIP Code 45327 (Germantown, OH)](houses-and-apartment-buildings-45327.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45327>
+- [Houses and Apartment Buildings in ZIP Code 45331 (Greenville, OH)](houses-and-apartment-buildings-45331.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45331>
+- [Houses and Apartment Buildings in ZIP Code 45333 (Houston, OH)](houses-and-apartment-buildings-45333.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45333>
+- [Houses and Apartment Buildings in ZIP Code 45342 (Miamisburg, OH)](houses-and-apartment-buildings-45342.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45342>
+- [Houses and Apartment Buildings in ZIP Code 45356 (Piqua, OH)](houses-and-apartment-buildings-45356.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45356>
+- [Houses and Apartment Buildings in ZIP Code 45359 (Pleasant Hill, OH)](houses-and-apartment-buildings-45359.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45359>
+- [Houses and Apartment Buildings in ZIP Code 45362 (Rossburg, OH)](houses-and-apartment-buildings-45362.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45362>
+- [Houses and Apartment Buildings in ZIP Code 45373 (Troy, OH)](houses-and-apartment-buildings-45373.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45373>
+- [Houses and Apartment Buildings in ZIP Code 45382 (West Manchester, OH)](houses-and-apartment-buildings-45382.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45382>
+- [Houses and Apartment Buildings in ZIP Code 45383 (West Milton, OH)](houses-and-apartment-buildings-45383.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45383>
+- [Houses and Apartment Buildings in ZIP Code 45385 (Xenia, OH)](houses-and-apartment-buildings-45385.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45385>
+- [Houses and Apartment Buildings in ZIP Code 45387 (Yellow Springs, OH)](houses-and-apartment-buildings-45387.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45387>
+- [Houses and Apartment Buildings in ZIP Code 45415 (Dayton, OH)](houses-and-apartment-buildings-45415.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45415>
+- [Houses and Apartment Buildings in ZIP Code 45416 (Dayton, OH)](houses-and-apartment-buildings-45416.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45416>
+- [Houses and Apartment Buildings in ZIP Code 45417 (Dayton, OH)](houses-and-apartment-buildings-45417.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45417>
+- [Houses and Apartment Buildings in ZIP Code 45424 (Dayton, OH)](houses-and-apartment-buildings-45424.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45424>
+- [Houses and Apartment Buildings in ZIP Code 45440 (Dayton, OH)](houses-and-apartment-buildings-45440.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45440>
+- [Houses and Apartment Buildings in ZIP Code 45449 (Dayton, OH)](houses-and-apartment-buildings-45449.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45449>
+- [Houses and Apartment Buildings in ZIP Code 45458 (Dayton, OH)](houses-and-apartment-buildings-45458.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45458>
+- [Houses and Apartment Buildings in ZIP Code 45459 (Dayton, OH)](houses-and-apartment-buildings-45459.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45459>
+- [Houses and Apartment Buildings in ZIP Code 45601 (Chillicothe, OH)](houses-and-apartment-buildings-45601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45601>
+- [Houses and Apartment Buildings in ZIP Code 45619 (Chesapeake, OH)](houses-and-apartment-buildings-45619.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45619>
+- [Houses and Apartment Buildings in ZIP Code 45623 (Crown City, OH)](houses-and-apartment-buildings-45623.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45623>
+- [Houses and Apartment Buildings in ZIP Code 45628 (Frankfort, OH)](houses-and-apartment-buildings-45628.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45628>
+- [Houses and Apartment Buildings in ZIP Code 45651 (Mc Arthur, OH)](houses-and-apartment-buildings-45651.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45651>
+- [Houses and Apartment Buildings in ZIP Code 45652 (Mc Dermott, OH)](houses-and-apartment-buildings-45652.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45652>
+- [Houses and Apartment Buildings in ZIP Code 45653 (Minford, OH)](houses-and-apartment-buildings-45653.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45653>
+- [Houses and Apartment Buildings in ZIP Code 45672 (Ray, OH)](houses-and-apartment-buildings-45672.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45672>
+- [Houses and Apartment Buildings in ZIP Code 45678 (Scottown, OH)](houses-and-apartment-buildings-45678.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45678>
+- [Houses and Apartment Buildings in ZIP Code 45679 (Seaman, OH)](houses-and-apartment-buildings-45679.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45679>
+- [Houses and Apartment Buildings in ZIP Code 45697 (Winchester, OH)](houses-and-apartment-buildings-45697.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45697>
+- [Houses and Apartment Buildings in ZIP Code 45710 (Albany, OH)](houses-and-apartment-buildings-45710.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45710>
+- [Houses and Apartment Buildings in ZIP Code 45711 (Amesville, OH)](houses-and-apartment-buildings-45711.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45711>
+- [Houses and Apartment Buildings in ZIP Code 45744 (Lowell, OH)](houses-and-apartment-buildings-45744.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45744>
+- [Houses and Apartment Buildings in ZIP Code 45745 (Lower Salem, OH)](houses-and-apartment-buildings-45745.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45745>
+- [Houses and Apartment Buildings in ZIP Code 45750 (Marietta, OH)](houses-and-apartment-buildings-45750.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45750>
+- [Houses and Apartment Buildings in ZIP Code 45775 (Rutland, OH)](houses-and-apartment-buildings-45775.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45775>
+- [Houses and Apartment Buildings in ZIP Code 45778 (Stewart, OH)](houses-and-apartment-buildings-45778.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45778>
+- [Houses and Apartment Buildings in ZIP Code 45780 (The Plains, OH)](houses-and-apartment-buildings-45780.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45780>
+- [Houses and Apartment Buildings in ZIP Code 45813 (Antwerp, OH)](houses-and-apartment-buildings-45813.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45813>
+- [Houses and Apartment Buildings in ZIP Code 45814 (Arlington, OH)](houses-and-apartment-buildings-45814.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45814>
+- [Houses and Apartment Buildings in ZIP Code 45817 (Bluffton, OH)](houses-and-apartment-buildings-45817.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45817>
+- [Houses and Apartment Buildings in ZIP Code 45840 (Findlay, OH)](houses-and-apartment-buildings-45840.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45840>
+- [Houses and Apartment Buildings in ZIP Code 45843 (Forest, OH)](houses-and-apartment-buildings-45843.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45843>
+- [Houses and Apartment Buildings in ZIP Code 45844 (Fort Jennings, OH)](houses-and-apartment-buildings-45844.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45844>
+- [Houses and Apartment Buildings in ZIP Code 45845 (Fort Loramie, OH)](houses-and-apartment-buildings-45845.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45845>
+- [Houses and Apartment Buildings in ZIP Code 45869 (New Bremen, OH)](houses-and-apartment-buildings-45869.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45869>
+- [Houses and Apartment Buildings in ZIP Code 45871 (New Knoxville, OH)](houses-and-apartment-buildings-45871.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45871>
+- [Houses and Apartment Buildings in ZIP Code 45872 (North Baltimore, OH)](houses-and-apartment-buildings-45872.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45872>
+- [Houses and Apartment Buildings in ZIP Code 45885 (Saint Marys, OH)](houses-and-apartment-buildings-45885.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45885>
+- [Houses and Apartment Buildings in ZIP Code 45887 (Spencerville, OH)](houses-and-apartment-buildings-45887.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45887>
+- [Houses and Apartment Buildings in ZIP Code 45889 (Van Buren, OH)](houses-and-apartment-buildings-45889.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/45889>
+- [Houses and Apartment Buildings in ZIP Code 46030 (Arcadia, IN)](houses-and-apartment-buildings-46030.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46030>
+- [Houses and Apartment Buildings in ZIP Code 46031 (Atlanta, IN)](houses-and-apartment-buildings-46031.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46031>
+- [Houses and Apartment Buildings in ZIP Code 46032 (Carmel, IN)](houses-and-apartment-buildings-46032.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46032>
+- [Houses and Apartment Buildings in ZIP Code 46034 (Cicero, IN)](houses-and-apartment-buildings-46034.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46034>
+- [Houses and Apartment Buildings in ZIP Code 46055 (Mccordsville, IN)](houses-and-apartment-buildings-46055.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46055>
+- [Houses and Apartment Buildings in ZIP Code 46056 (Markleville, IN)](houses-and-apartment-buildings-46056.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46056>
+- [Houses and Apartment Buildings in ZIP Code 46057 (Michigantown, IN)](houses-and-apartment-buildings-46057.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46057>
+- [Houses and Apartment Buildings in ZIP Code 46060 (Noblesville, IN)](houses-and-apartment-buildings-46060.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46060>
+- [Houses and Apartment Buildings in ZIP Code 46062 (Noblesville, IN)](houses-and-apartment-buildings-46062.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46062>
+- [Houses and Apartment Buildings in ZIP Code 46074 (Westfield, IN)](houses-and-apartment-buildings-46074.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46074>
+- [Houses and Apartment Buildings in ZIP Code 46076 (Windfall, IN)](houses-and-apartment-buildings-46076.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46076>
+- [Houses and Apartment Buildings in ZIP Code 46077 (Zionsville, IN)](houses-and-apartment-buildings-46077.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46077>
+- [Houses and Apartment Buildings in ZIP Code 46104 (Arlington, IN)](houses-and-apartment-buildings-46104.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46104>
+- [Houses and Apartment Buildings in ZIP Code 46105 (Bainbridge, IN)](houses-and-apartment-buildings-46105.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46105>
+- [Houses and Apartment Buildings in ZIP Code 46112 (Brownsburg, IN)](houses-and-apartment-buildings-46112.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46112>
+- [Houses and Apartment Buildings in ZIP Code 46123 (Avon, IN)](houses-and-apartment-buildings-46123.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46123>
+- [Houses and Apartment Buildings in ZIP Code 46126 (Fairland, IN)](houses-and-apartment-buildings-46126.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46126>
+- [Houses and Apartment Buildings in ZIP Code 46128 (Fillmore, IN)](houses-and-apartment-buildings-46128.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46128>
+- [Houses and Apartment Buildings in ZIP Code 46130 (Fountaintown, IN)](houses-and-apartment-buildings-46130.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46130>
+- [Houses and Apartment Buildings in ZIP Code 46140 (Greenfield, IN)](houses-and-apartment-buildings-46140.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46140>
+- [Houses and Apartment Buildings in ZIP Code 46142 (Greenwood, IN)](houses-and-apartment-buildings-46142.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46142>
+- [Houses and Apartment Buildings in ZIP Code 46163 (New Palestine, IN)](houses-and-apartment-buildings-46163.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46163>
+- [Houses and Apartment Buildings in ZIP Code 46164 (Nineveh, IN)](houses-and-apartment-buildings-46164.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46164>
+- [Houses and Apartment Buildings in ZIP Code 46165 (North Salem, IN)](houses-and-apartment-buildings-46165.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46165>
+- [Houses and Apartment Buildings in ZIP Code 46168 (Plainfield, IN)](houses-and-apartment-buildings-46168.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46168>
+- [Houses and Apartment Buildings in ZIP Code 46176 (Shelbyville, IN)](houses-and-apartment-buildings-46176.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46176>
+- [Houses and Apartment Buildings in ZIP Code 46201 (Indianapolis, IN)](houses-and-apartment-buildings-46201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46201>
+- [Houses and Apartment Buildings in ZIP Code 46202 (Indianapolis, IN)](houses-and-apartment-buildings-46202.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46202>
+- [Houses and Apartment Buildings in ZIP Code 46203 (Indianapolis, IN)](houses-and-apartment-buildings-46203.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46203>
+- [Houses and Apartment Buildings in ZIP Code 46204 (Indianapolis, IN)](houses-and-apartment-buildings-46204.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46204>
+- [Houses and Apartment Buildings in ZIP Code 46205 (Indianapolis, IN)](houses-and-apartment-buildings-46205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46205>
+- [Houses and Apartment Buildings in ZIP Code 46208 (Indianapolis, IN)](houses-and-apartment-buildings-46208.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46208>
+- [Houses and Apartment Buildings in ZIP Code 46217 (Indianapolis, IN)](houses-and-apartment-buildings-46217.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46217>
+- [Houses and Apartment Buildings in ZIP Code 46220 (Indianapolis, IN)](houses-and-apartment-buildings-46220.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46220>
+- [Houses and Apartment Buildings in ZIP Code 46222 (Indianapolis, IN)](houses-and-apartment-buildings-46222.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46222>
+- [Houses and Apartment Buildings in ZIP Code 46227 (Indianapolis, IN)](houses-and-apartment-buildings-46227.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46227>
+- [Houses and Apartment Buildings in ZIP Code 46229 (Indianapolis, IN)](houses-and-apartment-buildings-46229.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46229>
+- [Houses and Apartment Buildings in ZIP Code 46234 (Indianapolis, IN)](houses-and-apartment-buildings-46234.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46234>
+- [Houses and Apartment Buildings in ZIP Code 46235 (Indianapolis, IN)](houses-and-apartment-buildings-46235.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46235>
+- [Houses and Apartment Buildings in ZIP Code 46237 (Indianapolis, IN)](houses-and-apartment-buildings-46237.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46237>
+- [Houses and Apartment Buildings in ZIP Code 46239 (Indianapolis, IN)](houses-and-apartment-buildings-46239.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46239>
+- [Houses and Apartment Buildings in ZIP Code 46241 (Indianapolis, IN)](houses-and-apartment-buildings-46241.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46241>
+- [Houses and Apartment Buildings in ZIP Code 46256 (Indianapolis, IN)](houses-and-apartment-buildings-46256.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46256>
+- [Houses and Apartment Buildings in ZIP Code 46259 (Indianapolis, IN)](houses-and-apartment-buildings-46259.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46259>
+- [Houses and Apartment Buildings in ZIP Code 46260 (Indianapolis, IN)](houses-and-apartment-buildings-46260.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46260>
+- [Houses and Apartment Buildings in ZIP Code 46268 (Indianapolis, IN)](houses-and-apartment-buildings-46268.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46268>
+- [Houses and Apartment Buildings in ZIP Code 46304 (Chesterton, IN)](houses-and-apartment-buildings-46304.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46304>
+- [Houses and Apartment Buildings in ZIP Code 46321 (Munster, IN)](houses-and-apartment-buildings-46321.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46321>
+- [Houses and Apartment Buildings in ZIP Code 46322 (Highland, IN)](houses-and-apartment-buildings-46322.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46322>
+- [Houses and Apartment Buildings in ZIP Code 46323 (Hammond, IN)](houses-and-apartment-buildings-46323.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46323>
+- [Houses and Apartment Buildings in ZIP Code 46360 (Michigan City, IN)](houses-and-apartment-buildings-46360.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46360>
+- [Houses and Apartment Buildings in ZIP Code 46368 (Portage, IN)](houses-and-apartment-buildings-46368.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46368>
+- [Houses and Apartment Buildings in ZIP Code 46371 (Rolling Prairie, IN)](houses-and-apartment-buildings-46371.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46371>
+- [Houses and Apartment Buildings in ZIP Code 46373 (Saint John, IN)](houses-and-apartment-buildings-46373.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46373>
+- [Houses and Apartment Buildings in ZIP Code 46374 (San Pierre, IN)](houses-and-apartment-buildings-46374.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46374>
+- [Houses and Apartment Buildings in ZIP Code 46383 (Valparaiso, IN)](houses-and-apartment-buildings-46383.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46383>
+- [Houses and Apartment Buildings in ZIP Code 46385 (Valparaiso, IN)](houses-and-apartment-buildings-46385.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46385>
+- [Houses and Apartment Buildings in ZIP Code 46405 (Lake Station, IN)](houses-and-apartment-buildings-46405.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46405>
+- [Houses and Apartment Buildings in ZIP Code 46406 (Gary, IN)](houses-and-apartment-buildings-46406.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46406>
+- [Houses and Apartment Buildings in ZIP Code 46407 (Gary, IN)](houses-and-apartment-buildings-46407.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46407>
+- [Houses and Apartment Buildings in ZIP Code 46410 (Merrillville, IN)](houses-and-apartment-buildings-46410.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46410>
+- [Houses and Apartment Buildings in ZIP Code 46514 (Elkhart, IN)](houses-and-apartment-buildings-46514.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46514>
+- [Houses and Apartment Buildings in ZIP Code 46524 (Etna Green, IN)](houses-and-apartment-buildings-46524.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46524>
+- [Houses and Apartment Buildings in ZIP Code 46526 (Goshen, IN)](houses-and-apartment-buildings-46526.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46526>
+- [Houses and Apartment Buildings in ZIP Code 46528 (Goshen, IN)](houses-and-apartment-buildings-46528.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46528>
+- [Houses and Apartment Buildings in ZIP Code 46530 (Granger, IN)](houses-and-apartment-buildings-46530.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46530>
+- [Houses and Apartment Buildings in ZIP Code 46531 (Grovertown, IN)](houses-and-apartment-buildings-46531.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46531>
+- [Houses and Apartment Buildings in ZIP Code 46550 (Nappanee, IN)](houses-and-apartment-buildings-46550.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46550>
+- [Houses and Apartment Buildings in ZIP Code 46552 (New Carlisle, IN)](houses-and-apartment-buildings-46552.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46552>
+- [Houses and Apartment Buildings in ZIP Code 46553 (New Paris, IN)](houses-and-apartment-buildings-46553.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46553>
+- [Houses and Apartment Buildings in ZIP Code 46574 (Walkerton, IN)](houses-and-apartment-buildings-46574.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46574>
+- [Houses and Apartment Buildings in ZIP Code 46580 (Warsaw, IN)](houses-and-apartment-buildings-46580.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46580>
+- [Houses and Apartment Buildings in ZIP Code 46582 (Warsaw, IN)](houses-and-apartment-buildings-46582.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46582>
+- [Houses and Apartment Buildings in ZIP Code 46628 (South Bend, IN)](houses-and-apartment-buildings-46628.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46628>
+- [Houses and Apartment Buildings in ZIP Code 46701 (Albion, IN)](houses-and-apartment-buildings-46701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46701>
+- [Houses and Apartment Buildings in ZIP Code 46702 (Andrews, IN)](houses-and-apartment-buildings-46702.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46702>
+- [Houses and Apartment Buildings in ZIP Code 46703 (Angola, IN)](houses-and-apartment-buildings-46703.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46703>
+- [Houses and Apartment Buildings in ZIP Code 46732 (Cromwell, IN)](houses-and-apartment-buildings-46732.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46732>
+- [Houses and Apartment Buildings in ZIP Code 46733 (Decatur, IN)](houses-and-apartment-buildings-46733.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46733>
+- [Houses and Apartment Buildings in ZIP Code 46737 (Fremont, IN)](houses-and-apartment-buildings-46737.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46737>
+- [Houses and Apartment Buildings in ZIP Code 46750 (Huntington, IN)](houses-and-apartment-buildings-46750.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46750>
+- [Houses and Apartment Buildings in ZIP Code 46755 (Kendallville, IN)](houses-and-apartment-buildings-46755.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46755>
+- [Houses and Apartment Buildings in ZIP Code 46760 (Kimmell, IN)](houses-and-apartment-buildings-46760.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46760>
+- [Houses and Apartment Buildings in ZIP Code 46761 (Lagrange, IN)](houses-and-apartment-buildings-46761.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46761>
+- [Houses and Apartment Buildings in ZIP Code 46777 (Ossian, IN)](houses-and-apartment-buildings-46777.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46777>
+- [Houses and Apartment Buildings in ZIP Code 46779 (Pleasant Lake, IN)](houses-and-apartment-buildings-46779.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46779>
+- [Houses and Apartment Buildings in ZIP Code 46783 (Roanoke, IN)](houses-and-apartment-buildings-46783.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46783>
+- [Houses and Apartment Buildings in ZIP Code 46797 (Woodburn, IN)](houses-and-apartment-buildings-46797.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46797>
+- [Houses and Apartment Buildings in ZIP Code 46802 (Fort Wayne, IN)](houses-and-apartment-buildings-46802.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46802>
+- [Houses and Apartment Buildings in ZIP Code 46803 (Fort Wayne, IN)](houses-and-apartment-buildings-46803.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46803>
+- [Houses and Apartment Buildings in ZIP Code 46804 (Fort Wayne, IN)](houses-and-apartment-buildings-46804.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46804>
+- [Houses and Apartment Buildings in ZIP Code 46815 (Fort Wayne, IN)](houses-and-apartment-buildings-46815.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46815>
+- [Houses and Apartment Buildings in ZIP Code 46825 (Fort Wayne, IN)](houses-and-apartment-buildings-46825.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46825>
+- [Houses and Apartment Buildings in ZIP Code 46835 (Fort Wayne, IN)](houses-and-apartment-buildings-46835.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46835>
+- [Houses and Apartment Buildings in ZIP Code 46902 (Kokomo, IN)](houses-and-apartment-buildings-46902.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46902>
+- [Houses and Apartment Buildings in ZIP Code 46910 (Akron, IN)](houses-and-apartment-buildings-46910.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46910>
+- [Houses and Apartment Buildings in ZIP Code 46911 (Amboy, IN)](houses-and-apartment-buildings-46911.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46911>
+- [Houses and Apartment Buildings in ZIP Code 46913 (Bringhurst, IN)](houses-and-apartment-buildings-46913.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46913>
+- [Houses and Apartment Buildings in ZIP Code 46936 (Greentown, IN)](houses-and-apartment-buildings-46936.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46936>
+- [Houses and Apartment Buildings in ZIP Code 46938 (Jonesboro, IN)](houses-and-apartment-buildings-46938.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46938>
+- [Houses and Apartment Buildings in ZIP Code 46939 (Kewanna, IN)](houses-and-apartment-buildings-46939.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46939>
+- [Houses and Apartment Buildings in ZIP Code 46947 (Logansport, IN)](houses-and-apartment-buildings-46947.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46947>
+- [Houses and Apartment Buildings in ZIP Code 46978 (Royal Center, IN)](houses-and-apartment-buildings-46978.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46978>
+- [Houses and Apartment Buildings in ZIP Code 46979 (Russiaville, IN)](houses-and-apartment-buildings-46979.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46979>
+- [Houses and Apartment Buildings in ZIP Code 46982 (Silver Lake, IN)](houses-and-apartment-buildings-46982.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46982>
+- [Houses and Apartment Buildings in ZIP Code 47006 (Batesville, IN)](houses-and-apartment-buildings-47006.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47006>
+- [Houses and Apartment Buildings in ZIP Code 47011 (Bennington, IN)](houses-and-apartment-buildings-47011.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47011>
+- [Houses and Apartment Buildings in ZIP Code 47012 (Brookville, IN)](houses-and-apartment-buildings-47012.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47012>
+- [Houses and Apartment Buildings in ZIP Code 47037 (Osgood, IN)](houses-and-apartment-buildings-47037.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47037>
+- [Houses and Apartment Buildings in ZIP Code 47038 (Patriot, IN)](houses-and-apartment-buildings-47038.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47038>
+- [Houses and Apartment Buildings in ZIP Code 47040 (Rising Sun, IN)](houses-and-apartment-buildings-47040.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47040>
+- [Houses and Apartment Buildings in ZIP Code 47115 (Depauw, IN)](houses-and-apartment-buildings-47115.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47115>
+- [Houses and Apartment Buildings in ZIP Code 47117 (Elizabeth, IN)](houses-and-apartment-buildings-47117.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47117>
+- [Houses and Apartment Buildings in ZIP Code 47118 (English, IN)](houses-and-apartment-buildings-47118.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47118>
+- [Houses and Apartment Buildings in ZIP Code 47138 (Lexington, IN)](houses-and-apartment-buildings-47138.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47138>
+- [Houses and Apartment Buildings in ZIP Code 47140 (Marengo, IN)](houses-and-apartment-buildings-47140.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47140>
+- [Houses and Apartment Buildings in ZIP Code 47141 (Marysville, IN)](houses-and-apartment-buildings-47141.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47141>
+- [Houses and Apartment Buildings in ZIP Code 47170 (Scottsburg, IN)](houses-and-apartment-buildings-47170.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47170>
+- [Houses and Apartment Buildings in ZIP Code 47172 (Sellersburg, IN)](houses-and-apartment-buildings-47172.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47172>
+- [Houses and Apartment Buildings in ZIP Code 47175 (Taswell, IN)](houses-and-apartment-buildings-47175.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47175>
+- [Houses and Apartment Buildings in ZIP Code 47201 (Columbus, IN)](houses-and-apartment-buildings-47201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47201>
+- [Houses and Apartment Buildings in ZIP Code 47240 (Greensburg, IN)](houses-and-apartment-buildings-47240.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47240>
+- [Houses and Apartment Buildings in ZIP Code 47243 (Hanover, IN)](houses-and-apartment-buildings-47243.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47243>
+- [Houses and Apartment Buildings in ZIP Code 47246 (Hope, IN)](houses-and-apartment-buildings-47246.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47246>
+- [Houses and Apartment Buildings in ZIP Code 47274 (Seymour, IN)](houses-and-apartment-buildings-47274.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47274>
+- [Houses and Apartment Buildings in ZIP Code 47303 (Muncie, IN)](houses-and-apartment-buildings-47303.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47303>
+- [Houses and Apartment Buildings in ZIP Code 47304 (Muncie, IN)](houses-and-apartment-buildings-47304.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47304>
+- [Houses and Apartment Buildings in ZIP Code 47305 (Muncie, IN)](houses-and-apartment-buildings-47305.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47305>
+- [Houses and Apartment Buildings in ZIP Code 47320 (Albany, IN)](houses-and-apartment-buildings-47320.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47320>
+- [Houses and Apartment Buildings in ZIP Code 47342 (Gaston, IN)](houses-and-apartment-buildings-47342.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47342>
+- [Houses and Apartment Buildings in ZIP Code 47345 (Greens Fork, IN)](houses-and-apartment-buildings-47345.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47345>
+- [Houses and Apartment Buildings in ZIP Code 47346 (Hagerstown, IN)](houses-and-apartment-buildings-47346.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47346>
+- [Houses and Apartment Buildings in ZIP Code 47362 (New Castle, IN)](houses-and-apartment-buildings-47362.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47362>
+- [Houses and Apartment Buildings in ZIP Code 47371 (Portland, IN)](houses-and-apartment-buildings-47371.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47371>
+- [Houses and Apartment Buildings in ZIP Code 47373 (Redkey, IN)](houses-and-apartment-buildings-47373.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47373>
+- [Houses and Apartment Buildings in ZIP Code 47374 (Richmond, IN)](houses-and-apartment-buildings-47374.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47374>
+- [Houses and Apartment Buildings in ZIP Code 47380 (Ridgeville, IN)](houses-and-apartment-buildings-47380.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47380>
+- [Houses and Apartment Buildings in ZIP Code 47401 (Bloomington, IN)](houses-and-apartment-buildings-47401.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47401>
+- [Houses and Apartment Buildings in ZIP Code 47403 (Bloomington, IN)](houses-and-apartment-buildings-47403.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47403>
+- [Houses and Apartment Buildings in ZIP Code 47408 (Bloomington, IN)](houses-and-apartment-buildings-47408.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47408>
+- [Houses and Apartment Buildings in ZIP Code 47424 (Bloomfield, IN)](houses-and-apartment-buildings-47424.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47424>
+- [Houses and Apartment Buildings in ZIP Code 47429 (Ellettsville, IN)](houses-and-apartment-buildings-47429.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47429>
+- [Houses and Apartment Buildings in ZIP Code 47451 (Oolitic, IN)](houses-and-apartment-buildings-47451.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47451>
+- [Houses and Apartment Buildings in ZIP Code 47452 (Orleans, IN)](houses-and-apartment-buildings-47452.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47452>
+- [Houses and Apartment Buildings in ZIP Code 47454 (Paoli, IN)](houses-and-apartment-buildings-47454.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47454>
+- [Houses and Apartment Buildings in ZIP Code 47512 (Bicknell, IN)](houses-and-apartment-buildings-47512.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47512>
+- [Houses and Apartment Buildings in ZIP Code 47513 (Birdseye, IN)](houses-and-apartment-buildings-47513.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47513>
+- [Houses and Apartment Buildings in ZIP Code 47520 (Cannelton, IN)](houses-and-apartment-buildings-47520.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47520>
+- [Houses and Apartment Buildings in ZIP Code 47562 (Odon, IN)](houses-and-apartment-buildings-47562.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47562>
+- [Houses and Apartment Buildings in ZIP Code 47564 (Otwell, IN)](houses-and-apartment-buildings-47564.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47564>
+- [Houses and Apartment Buildings in ZIP Code 47567 (Petersburg, IN)](houses-and-apartment-buildings-47567.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47567>
+- [Houses and Apartment Buildings in ZIP Code 47615 (Grandview, IN)](houses-and-apartment-buildings-47615.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47615>
+- [Houses and Apartment Buildings in ZIP Code 47619 (Lynnville, IN)](houses-and-apartment-buildings-47619.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47619>
+- [Houses and Apartment Buildings in ZIP Code 47620 (Mount Vernon, IN)](houses-and-apartment-buildings-47620.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47620>
+- [Houses and Apartment Buildings in ZIP Code 47630 (Newburgh, IN)](houses-and-apartment-buildings-47630.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47630>
+- [Houses and Apartment Buildings in ZIP Code 47665 (Owensville, IN)](houses-and-apartment-buildings-47665.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47665>
+- [Houses and Apartment Buildings in ZIP Code 47666 (Patoka, IN)](houses-and-apartment-buildings-47666.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47666>
+- [Houses and Apartment Buildings in ZIP Code 47670 (Princeton, IN)](houses-and-apartment-buildings-47670.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47670>
+- [Houses and Apartment Buildings in ZIP Code 47711 (Evansville, IN)](houses-and-apartment-buildings-47711.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47711>
+- [Houses and Apartment Buildings in ZIP Code 47807 (Terre Haute, IN)](houses-and-apartment-buildings-47807.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47807>
+- [Houses and Apartment Buildings in ZIP Code 47834 (Brazil, IN)](houses-and-apartment-buildings-47834.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47834>
+- [Houses and Apartment Buildings in ZIP Code 47838 (Carlisle, IN)](houses-and-apartment-buildings-47838.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47838>
+- [Houses and Apartment Buildings in ZIP Code 47879 (Shelburn, IN)](houses-and-apartment-buildings-47879.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47879>
+- [Houses and Apartment Buildings in ZIP Code 47882 (Sullivan, IN)](houses-and-apartment-buildings-47882.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47882>
+- [Houses and Apartment Buildings in ZIP Code 47885 (West Terre Haute, IN)](houses-and-apartment-buildings-47885.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47885>
+- [Houses and Apartment Buildings in ZIP Code 47905 (Lafayette, IN)](houses-and-apartment-buildings-47905.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47905>
+- [Houses and Apartment Buildings in ZIP Code 47906 (West Lafayette, IN)](houses-and-apartment-buildings-47906.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47906>
+- [Houses and Apartment Buildings in ZIP Code 47909 (Lafayette, IN)](houses-and-apartment-buildings-47909.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47909>
+- [Houses and Apartment Buildings in ZIP Code 47933 (Crawfordsville, IN)](houses-and-apartment-buildings-47933.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47933>
+- [Houses and Apartment Buildings in ZIP Code 47940 (Darlington, IN)](houses-and-apartment-buildings-47940.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47940>
+- [Houses and Apartment Buildings in ZIP Code 47944 (Fowler, IN)](houses-and-apartment-buildings-47944.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47944>
+- [Houses and Apartment Buildings in ZIP Code 47946 (Francesville, IN)](houses-and-apartment-buildings-47946.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47946>
+- [Houses and Apartment Buildings in ZIP Code 47968 (New Ross, IN)](houses-and-apartment-buildings-47968.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47968>
+- [Houses and Apartment Buildings in ZIP Code 47970 (Otterbein, IN)](houses-and-apartment-buildings-47970.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47970>
+- [Houses and Apartment Buildings in ZIP Code 47971 (Oxford, IN)](houses-and-apartment-buildings-47971.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47971>
+- [Houses and Apartment Buildings in ZIP Code 47995 (Wolcott, IN)](houses-and-apartment-buildings-47995.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/47995>
+- [Houses and Apartment Buildings in ZIP Code 48001 (Algonac, MI)](houses-and-apartment-buildings-48001.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48001>
+- [Houses and Apartment Buildings in ZIP Code 48002 (Allenton, MI)](houses-and-apartment-buildings-48002.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48002>
+- [Houses and Apartment Buildings in ZIP Code 48021 (Eastpointe, MI)](houses-and-apartment-buildings-48021.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48021>
+- [Houses and Apartment Buildings in ZIP Code 48025 (Franklin, MI)](houses-and-apartment-buildings-48025.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48025>
+- [Houses and Apartment Buildings in ZIP Code 48026 (Fraser, MI)](houses-and-apartment-buildings-48026.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48026>
+- [Houses and Apartment Buildings in ZIP Code 48027 (Goodells, MI)](houses-and-apartment-buildings-48027.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48027>
+- [Houses and Apartment Buildings in ZIP Code 48035 (Clinton Township, MI)](houses-and-apartment-buildings-48035.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48035>
+- [Houses and Apartment Buildings in ZIP Code 48042 (Macomb, MI)](houses-and-apartment-buildings-48042.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48042>
+- [Houses and Apartment Buildings in ZIP Code 48043 (Mount Clemens, MI)](houses-and-apartment-buildings-48043.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48043>
+- [Houses and Apartment Buildings in ZIP Code 48044 (Macomb, MI)](houses-and-apartment-buildings-48044.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48044>
+- [Houses and Apartment Buildings in ZIP Code 48045 (Harrison Township, MI)](houses-and-apartment-buildings-48045.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48045>
+- [Houses and Apartment Buildings in ZIP Code 48048 (New Haven, MI)](houses-and-apartment-buildings-48048.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48048>
+- [Houses and Apartment Buildings in ZIP Code 48066 (Roseville, MI)](houses-and-apartment-buildings-48066.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48066>
+- [Houses and Apartment Buildings in ZIP Code 48067 (Royal Oak, MI)](houses-and-apartment-buildings-48067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48067>
+- [Houses and Apartment Buildings in ZIP Code 48069 (Pleasant Ridge, MI)](houses-and-apartment-buildings-48069.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48069>
+- [Houses and Apartment Buildings in ZIP Code 48070 (Huntington Woods, MI)](houses-and-apartment-buildings-48070.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48070>
+- [Houses and Apartment Buildings in ZIP Code 48073 (Royal Oak, MI)](houses-and-apartment-buildings-48073.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48073>
+- [Houses and Apartment Buildings in ZIP Code 48083 (Troy, MI)](houses-and-apartment-buildings-48083.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48083>
+- [Houses and Apartment Buildings in ZIP Code 48084 (Troy, MI)](houses-and-apartment-buildings-48084.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48084>
+- [Houses and Apartment Buildings in ZIP Code 48085 (Troy, MI)](houses-and-apartment-buildings-48085.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48085>
+- [Houses and Apartment Buildings in ZIP Code 48089 (Warren, MI)](houses-and-apartment-buildings-48089.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48089>
+- [Houses and Apartment Buildings in ZIP Code 48101 (Allen Park, MI)](houses-and-apartment-buildings-48101.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48101>
+- [Houses and Apartment Buildings in ZIP Code 48103 (Ann Arbor, MI)](houses-and-apartment-buildings-48103.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48103>
+- [Houses and Apartment Buildings in ZIP Code 48104 (Ann Arbor, MI)](houses-and-apartment-buildings-48104.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48104>
+- [Houses and Apartment Buildings in ZIP Code 48105 (Ann Arbor, MI)](houses-and-apartment-buildings-48105.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48105>
+- [Houses and Apartment Buildings in ZIP Code 48108 (Ann Arbor, MI)](houses-and-apartment-buildings-48108.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48108>
+- [Houses and Apartment Buildings in ZIP Code 48114 (Brighton, MI)](houses-and-apartment-buildings-48114.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48114>
+- [Houses and Apartment Buildings in ZIP Code 48126 (Dearborn, MI)](houses-and-apartment-buildings-48126.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48126>
+- [Houses and Apartment Buildings in ZIP Code 48127 (Dearborn Heights, MI)](houses-and-apartment-buildings-48127.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48127>
+- [Houses and Apartment Buildings in ZIP Code 48133 (Erie, MI)](houses-and-apartment-buildings-48133.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48133>
+- [Houses and Apartment Buildings in ZIP Code 48134 (Flat Rock, MI)](houses-and-apartment-buildings-48134.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48134>
+- [Houses and Apartment Buildings in ZIP Code 48135 (Garden City, MI)](houses-and-apartment-buildings-48135.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48135>
+- [Houses and Apartment Buildings in ZIP Code 48158 (Manchester, MI)](houses-and-apartment-buildings-48158.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48158>
+- [Houses and Apartment Buildings in ZIP Code 48159 (Maybee, MI)](houses-and-apartment-buildings-48159.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48159>
+- [Houses and Apartment Buildings in ZIP Code 48160 (Milan, MI)](houses-and-apartment-buildings-48160.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48160>
+- [Houses and Apartment Buildings in ZIP Code 48170 (Plymouth, MI)](houses-and-apartment-buildings-48170.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48170>
+- [Houses and Apartment Buildings in ZIP Code 48174 (Romulus, MI)](houses-and-apartment-buildings-48174.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48174>
+- [Houses and Apartment Buildings in ZIP Code 48176 (Saline, MI)](houses-and-apartment-buildings-48176.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48176>
+- [Houses and Apartment Buildings in ZIP Code 48178 (South Lyon, MI)](houses-and-apartment-buildings-48178.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48178>
+- [Houses and Apartment Buildings in ZIP Code 48179 (South Rockwood, MI)](houses-and-apartment-buildings-48179.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48179>
+- [Houses and Apartment Buildings in ZIP Code 48180 (Taylor, MI)](houses-and-apartment-buildings-48180.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48180>
+- [Houses and Apartment Buildings in ZIP Code 48182 (Temperance, MI)](houses-and-apartment-buildings-48182.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48182>
+- [Houses and Apartment Buildings in ZIP Code 48183 (Trenton, MI)](houses-and-apartment-buildings-48183.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48183>
+- [Houses and Apartment Buildings in ZIP Code 48185 (Westland, MI)](houses-and-apartment-buildings-48185.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48185>
+- [Houses and Apartment Buildings in ZIP Code 48186 (Westland, MI)](houses-and-apartment-buildings-48186.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48186>
+- [Houses and Apartment Buildings in ZIP Code 48188 (Canton, MI)](houses-and-apartment-buildings-48188.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48188>
+- [Houses and Apartment Buildings in ZIP Code 48197 (Ypsilanti, MI)](houses-and-apartment-buildings-48197.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48197>
+- [Houses and Apartment Buildings in ZIP Code 48204 (Detroit, MI)](houses-and-apartment-buildings-48204.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48204>
+- [Houses and Apartment Buildings in ZIP Code 48206 (Detroit, MI)](houses-and-apartment-buildings-48206.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48206>
+- [Houses and Apartment Buildings in ZIP Code 48207 (Detroit, MI)](houses-and-apartment-buildings-48207.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48207>
+- [Houses and Apartment Buildings in ZIP Code 48218 (River Rouge, MI)](houses-and-apartment-buildings-48218.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48218>
+- [Houses and Apartment Buildings in ZIP Code 48219 (Detroit, MI)](houses-and-apartment-buildings-48219.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48219>
+- [Houses and Apartment Buildings in ZIP Code 48220 (Ferndale, MI)](houses-and-apartment-buildings-48220.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48220>
+- [Houses and Apartment Buildings in ZIP Code 48221 (Detroit, MI)](houses-and-apartment-buildings-48221.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48221>
+- [Houses and Apartment Buildings in ZIP Code 48223 (Detroit, MI)](houses-and-apartment-buildings-48223.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48223>
+- [Houses and Apartment Buildings in ZIP Code 48224 (Detroit, MI)](houses-and-apartment-buildings-48224.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48224>
+- [Houses and Apartment Buildings in ZIP Code 48227 (Detroit, MI)](houses-and-apartment-buildings-48227.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48227>
+- [Houses and Apartment Buildings in ZIP Code 48228 (Detroit, MI)](houses-and-apartment-buildings-48228.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48228>
+- [Houses and Apartment Buildings in ZIP Code 48234 (Detroit, MI)](houses-and-apartment-buildings-48234.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48234>
+- [Houses and Apartment Buildings in ZIP Code 48239 (Redford, MI)](houses-and-apartment-buildings-48239.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48239>
+- [Houses and Apartment Buildings in ZIP Code 48302 (Bloomfield Hills, MI)](houses-and-apartment-buildings-48302.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48302>
+- [Houses and Apartment Buildings in ZIP Code 48304 (Bloomfield Hills, MI)](houses-and-apartment-buildings-48304.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48304>
+- [Houses and Apartment Buildings in ZIP Code 48306 (Rochester, MI)](houses-and-apartment-buildings-48306.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48306>
+- [Houses and Apartment Buildings in ZIP Code 48307 (Rochester, MI)](houses-and-apartment-buildings-48307.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48307>
+- [Houses and Apartment Buildings in ZIP Code 48313 (Sterling Heights, MI)](houses-and-apartment-buildings-48313.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48313>
+- [Houses and Apartment Buildings in ZIP Code 48322 (West Bloomfield, MI)](houses-and-apartment-buildings-48322.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48322>
+- [Houses and Apartment Buildings in ZIP Code 48327 (Waterford, MI)](houses-and-apartment-buildings-48327.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48327>
+- [Houses and Apartment Buildings in ZIP Code 48328 (Waterford, MI)](houses-and-apartment-buildings-48328.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48328>
+- [Houses and Apartment Buildings in ZIP Code 48329 (Waterford, MI)](houses-and-apartment-buildings-48329.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48329>
+- [Houses and Apartment Buildings in ZIP Code 48350 (Davisburg, MI)](houses-and-apartment-buildings-48350.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48350>
+- [Houses and Apartment Buildings in ZIP Code 48353 (Hartland, MI)](houses-and-apartment-buildings-48353.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48353>
+- [Houses and Apartment Buildings in ZIP Code 48356 (Highland, MI)](houses-and-apartment-buildings-48356.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48356>
+- [Houses and Apartment Buildings in ZIP Code 48375 (Novi, MI)](houses-and-apartment-buildings-48375.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48375>
+- [Houses and Apartment Buildings in ZIP Code 48377 (Novi, MI)](houses-and-apartment-buildings-48377.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48377>
+- [Houses and Apartment Buildings in ZIP Code 48380 (Milford, MI)](houses-and-apartment-buildings-48380.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48380>
+- [Houses and Apartment Buildings in ZIP Code 48414 (Bancroft, MI)](houses-and-apartment-buildings-48414.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48414>
+- [Houses and Apartment Buildings in ZIP Code 48415 (Birch Run, MI)](houses-and-apartment-buildings-48415.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48415>
+- [Houses and Apartment Buildings in ZIP Code 48416 (Brown City, MI)](houses-and-apartment-buildings-48416.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48416>
+- [Houses and Apartment Buildings in ZIP Code 48423 (Davison, MI)](houses-and-apartment-buildings-48423.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48423>
+- [Houses and Apartment Buildings in ZIP Code 48430 (Fenton, MI)](houses-and-apartment-buildings-48430.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48430>
+- [Houses and Apartment Buildings in ZIP Code 48433 (Flushing, MI)](houses-and-apartment-buildings-48433.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48433>
+- [Houses and Apartment Buildings in ZIP Code 48435 (Fostoria, MI)](houses-and-apartment-buildings-48435.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48435>
+- [Houses and Apartment Buildings in ZIP Code 48436 (Gaines, MI)](houses-and-apartment-buildings-48436.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48436>
+- [Houses and Apartment Buildings in ZIP Code 48439 (Grand Blanc, MI)](houses-and-apartment-buildings-48439.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48439>
+- [Houses and Apartment Buildings in ZIP Code 48453 (Marlette, MI)](houses-and-apartment-buildings-48453.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48453>
+- [Houses and Apartment Buildings in ZIP Code 48454 (Melvin, MI)](houses-and-apartment-buildings-48454.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48454>
+- [Houses and Apartment Buildings in ZIP Code 48455 (Metamora, MI)](houses-and-apartment-buildings-48455.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48455>
+- [Houses and Apartment Buildings in ZIP Code 48468 (Port Hope, MI)](houses-and-apartment-buildings-48468.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48468>
+- [Houses and Apartment Buildings in ZIP Code 48469 (Port Sanilac, MI)](houses-and-apartment-buildings-48469.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48469>
+- [Houses and Apartment Buildings in ZIP Code 48471 (Sandusky, MI)](houses-and-apartment-buildings-48471.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48471>
+- [Houses and Apartment Buildings in ZIP Code 48519 (Burton, MI)](houses-and-apartment-buildings-48519.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48519>
+- [Houses and Apartment Buildings in ZIP Code 48529 (Burton, MI)](houses-and-apartment-buildings-48529.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48529>
+- [Houses and Apartment Buildings in ZIP Code 48532 (Flint, MI)](houses-and-apartment-buildings-48532.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48532>
+- [Houses and Apartment Buildings in ZIP Code 48601 (Saginaw, MI)](houses-and-apartment-buildings-48601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48601>
+- [Houses and Apartment Buildings in ZIP Code 48615 (Breckenridge, MI)](houses-and-apartment-buildings-48615.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48615>
+- [Houses and Apartment Buildings in ZIP Code 48616 (Chesaning, MI)](houses-and-apartment-buildings-48616.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48616>
+- [Houses and Apartment Buildings in ZIP Code 48617 (Clare, MI)](houses-and-apartment-buildings-48617.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48617>
+- [Houses and Apartment Buildings in ZIP Code 48631 (Kawkawlin, MI)](houses-and-apartment-buildings-48631.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48631>
+- [Houses and Apartment Buildings in ZIP Code 48632 (Lake, MI)](houses-and-apartment-buildings-48632.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48632>
+- [Houses and Apartment Buildings in ZIP Code 48634 (Linwood, MI)](houses-and-apartment-buildings-48634.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48634>
+- [Houses and Apartment Buildings in ZIP Code 48653 (Roscommon, MI)](houses-and-apartment-buildings-48653.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48653>
+- [Houses and Apartment Buildings in ZIP Code 48654 (Rose City, MI)](houses-and-apartment-buildings-48654.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48654>
+- [Houses and Apartment Buildings in ZIP Code 48655 (Saint Charles, MI)](houses-and-apartment-buildings-48655.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48655>
+- [Houses and Apartment Buildings in ZIP Code 48706 (Bay City, MI)](houses-and-apartment-buildings-48706.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48706>
+- [Houses and Apartment Buildings in ZIP Code 48708 (Bay City, MI)](houses-and-apartment-buildings-48708.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48708>
+- [Houses and Apartment Buildings in ZIP Code 48720 (Bay Port, MI)](houses-and-apartment-buildings-48720.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48720>
+- [Houses and Apartment Buildings in ZIP Code 48722 (Bridgeport, MI)](houses-and-apartment-buildings-48722.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48722>
+- [Houses and Apartment Buildings in ZIP Code 48734 (Frankenmuth, MI)](houses-and-apartment-buildings-48734.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48734>
+- [Houses and Apartment Buildings in ZIP Code 48737 (Glennie, MI)](houses-and-apartment-buildings-48737.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48737>
+- [Houses and Apartment Buildings in ZIP Code 48738 (Greenbush, MI)](houses-and-apartment-buildings-48738.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48738>
+- [Houses and Apartment Buildings in ZIP Code 48749 (Omer, MI)](houses-and-apartment-buildings-48749.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48749>
+- [Houses and Apartment Buildings in ZIP Code 48750 (Oscoda, MI)](houses-and-apartment-buildings-48750.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48750>
+- [Houses and Apartment Buildings in ZIP Code 48755 (Pigeon, MI)](houses-and-apartment-buildings-48755.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48755>
+- [Houses and Apartment Buildings in ZIP Code 48768 (Vassar, MI)](houses-and-apartment-buildings-48768.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48768>
+- [Houses and Apartment Buildings in ZIP Code 48770 (Whittemore, MI)](houses-and-apartment-buildings-48770.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48770>
+- [Houses and Apartment Buildings in ZIP Code 48801 (Alma, MI)](houses-and-apartment-buildings-48801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48801>
+- [Houses and Apartment Buildings in ZIP Code 48820 (Dewitt, MI)](houses-and-apartment-buildings-48820.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48820>
+- [Houses and Apartment Buildings in ZIP Code 48821 (Dimondale, MI)](houses-and-apartment-buildings-48821.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48821>
+- [Houses and Apartment Buildings in ZIP Code 48822 (Eagle, MI)](houses-and-apartment-buildings-48822.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48822>
+- [Houses and Apartment Buildings in ZIP Code 48823 (East Lansing, MI)](houses-and-apartment-buildings-48823.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48823>
+- [Houses and Apartment Buildings in ZIP Code 48840 (Haslett, MI)](houses-and-apartment-buildings-48840.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48840>
+- [Houses and Apartment Buildings in ZIP Code 48842 (Holt, MI)](houses-and-apartment-buildings-48842.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48842>
+- [Houses and Apartment Buildings in ZIP Code 48846 (Ionia, MI)](houses-and-apartment-buildings-48846.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48846>
+- [Houses and Apartment Buildings in ZIP Code 48861 (Mulliken, MI)](houses-and-apartment-buildings-48861.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48861>
+- [Houses and Apartment Buildings in ZIP Code 48864 (Okemos, MI)](houses-and-apartment-buildings-48864.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48864>
+- [Houses and Apartment Buildings in ZIP Code 48865 (Orleans, MI)](houses-and-apartment-buildings-48865.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48865>
+- [Houses and Apartment Buildings in ZIP Code 48880 (Saint Louis, MI)](houses-and-apartment-buildings-48880.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48880>
+- [Houses and Apartment Buildings in ZIP Code 48881 (Saranac, MI)](houses-and-apartment-buildings-48881.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48881>
+- [Houses and Apartment Buildings in ZIP Code 48883 (Shepherd, MI)](houses-and-apartment-buildings-48883.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48883>
+- [Houses and Apartment Buildings in ZIP Code 48895 (Williamston, MI)](houses-and-apartment-buildings-48895.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48895>
+- [Houses and Apartment Buildings in ZIP Code 48897 (Woodland, MI)](houses-and-apartment-buildings-48897.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48897>
+- [Houses and Apartment Buildings in ZIP Code 48906 (Lansing, MI)](houses-and-apartment-buildings-48906.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48906>
+- [Houses and Apartment Buildings in ZIP Code 48910 (Lansing, MI)](houses-and-apartment-buildings-48910.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48910>
+- [Houses and Apartment Buildings in ZIP Code 48911 (Lansing, MI)](houses-and-apartment-buildings-48911.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48911>
+- [Houses and Apartment Buildings in ZIP Code 48917 (Lansing, MI)](houses-and-apartment-buildings-48917.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48917>
+- [Houses and Apartment Buildings in ZIP Code 49009 (Kalamazoo, MI)](houses-and-apartment-buildings-49009.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49009>
+- [Houses and Apartment Buildings in ZIP Code 49010 (Allegan, MI)](houses-and-apartment-buildings-49010.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49010>
+- [Houses and Apartment Buildings in ZIP Code 49011 (Athens, MI)](houses-and-apartment-buildings-49011.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49011>
+- [Houses and Apartment Buildings in ZIP Code 49012 (Augusta, MI)](houses-and-apartment-buildings-49012.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49012>
+- [Houses and Apartment Buildings in ZIP Code 49029 (Burlington, MI)](houses-and-apartment-buildings-49029.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49029>
+- [Houses and Apartment Buildings in ZIP Code 49030 (Burr Oak, MI)](houses-and-apartment-buildings-49030.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49030>
+- [Houses and Apartment Buildings in ZIP Code 49031 (Cassopolis, MI)](houses-and-apartment-buildings-49031.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49031>
+- [Houses and Apartment Buildings in ZIP Code 49045 (Decatur, MI)](houses-and-apartment-buildings-49045.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49045>
+- [Houses and Apartment Buildings in ZIP Code 49046 (Delton, MI)](houses-and-apartment-buildings-49046.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49046>
+- [Houses and Apartment Buildings in ZIP Code 49047 (Dowagiac, MI)](houses-and-apartment-buildings-49047.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49047>
+- [Houses and Apartment Buildings in ZIP Code 49061 (Jones, MI)](houses-and-apartment-buildings-49061.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49061>
+- [Houses and Apartment Buildings in ZIP Code 49064 (Lawrence, MI)](houses-and-apartment-buildings-49064.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49064>
+- [Houses and Apartment Buildings in ZIP Code 49065 (Lawton, MI)](houses-and-apartment-buildings-49065.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49065>
+- [Houses and Apartment Buildings in ZIP Code 49080 (Plainwell, MI)](houses-and-apartment-buildings-49080.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49080>
+- [Houses and Apartment Buildings in ZIP Code 49082 (Quincy, MI)](houses-and-apartment-buildings-49082.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49082>
+- [Houses and Apartment Buildings in ZIP Code 49083 (Richland, MI)](houses-and-apartment-buildings-49083.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49083>
+- [Houses and Apartment Buildings in ZIP Code 49095 (Vandalia, MI)](houses-and-apartment-buildings-49095.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49095>
+- [Houses and Apartment Buildings in ZIP Code 49096 (Vermontville, MI)](houses-and-apartment-buildings-49096.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49096>
+- [Houses and Apartment Buildings in ZIP Code 49097 (Vicksburg, MI)](houses-and-apartment-buildings-49097.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49097>
+- [Houses and Apartment Buildings in ZIP Code 49113 (Galien, MI)](houses-and-apartment-buildings-49113.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49113>
+- [Houses and Apartment Buildings in ZIP Code 49117 (New Buffalo, MI)](houses-and-apartment-buildings-49117.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49117>
+- [Houses and Apartment Buildings in ZIP Code 49120 (Niles, MI)](houses-and-apartment-buildings-49120.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49120>
+- [Houses and Apartment Buildings in ZIP Code 49125 (Sawyer, MI)](houses-and-apartment-buildings-49125.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49125>
+- [Houses and Apartment Buildings in ZIP Code 49201 (Jackson, MI)](houses-and-apartment-buildings-49201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49201>
+- [Houses and Apartment Buildings in ZIP Code 49203 (Jackson, MI)](houses-and-apartment-buildings-49203.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49203>
+- [Houses and Apartment Buildings in ZIP Code 49228 (Blissfield, MI)](houses-and-apartment-buildings-49228.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49228>
+- [Houses and Apartment Buildings in ZIP Code 49229 (Britton, MI)](houses-and-apartment-buildings-49229.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49229>
+- [Houses and Apartment Buildings in ZIP Code 49230 (Brooklyn, MI)](houses-and-apartment-buildings-49230.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49230>
+- [Houses and Apartment Buildings in ZIP Code 49242 (Hillsdale, MI)](houses-and-apartment-buildings-49242.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49242>
+- [Houses and Apartment Buildings in ZIP Code 49245 (Homer, MI)](houses-and-apartment-buildings-49245.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49245>
+- [Houses and Apartment Buildings in ZIP Code 49246 (Horton, MI)](houses-and-apartment-buildings-49246.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49246>
+- [Houses and Apartment Buildings in ZIP Code 49259 (Munith, MI)](houses-and-apartment-buildings-49259.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49259>
+- [Houses and Apartment Buildings in ZIP Code 49262 (North Adams, MI)](houses-and-apartment-buildings-49262.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49262>
+- [Houses and Apartment Buildings in ZIP Code 49264 (Onondaga, MI)](houses-and-apartment-buildings-49264.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49264>
+- [Houses and Apartment Buildings in ZIP Code 49283 (Spring Arbor, MI)](houses-and-apartment-buildings-49283.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49283>
+- [Houses and Apartment Buildings in ZIP Code 49284 (Springport, MI)](houses-and-apartment-buildings-49284.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49284>
+- [Houses and Apartment Buildings in ZIP Code 49285 (Stockbridge, MI)](houses-and-apartment-buildings-49285.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49285>
+- [Houses and Apartment Buildings in ZIP Code 49309 (Bitely, MI)](houses-and-apartment-buildings-49309.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49309>
+- [Houses and Apartment Buildings in ZIP Code 49310 (Blanchard, MI)](houses-and-apartment-buildings-49310.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49310>
+- [Houses and Apartment Buildings in ZIP Code 49315 (Byron Center, MI)](houses-and-apartment-buildings-49315.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49315>
+- [Houses and Apartment Buildings in ZIP Code 49328 (Hopkins, MI)](houses-and-apartment-buildings-49328.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49328>
+- [Houses and Apartment Buildings in ZIP Code 49329 (Howard City, MI)](houses-and-apartment-buildings-49329.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49329>
+- [Houses and Apartment Buildings in ZIP Code 49330 (Kent City, MI)](houses-and-apartment-buildings-49330.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49330>
+- [Houses and Apartment Buildings in ZIP Code 49341 (Rockford, MI)](houses-and-apartment-buildings-49341.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49341>
+- [Houses and Apartment Buildings in ZIP Code 49343 (Sand Lake, MI)](houses-and-apartment-buildings-49343.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49343>
+- [Houses and Apartment Buildings in ZIP Code 49344 (Shelbyville, MI)](houses-and-apartment-buildings-49344.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49344>
+- [Houses and Apartment Buildings in ZIP Code 49345 (Sparta, MI)](houses-and-apartment-buildings-49345.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49345>
+- [Houses and Apartment Buildings in ZIP Code 49406 (Douglas, MI)](houses-and-apartment-buildings-49406.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49406>
+- [Houses and Apartment Buildings in ZIP Code 49408 (Fennville, MI)](houses-and-apartment-buildings-49408.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49408>
+- [Houses and Apartment Buildings in ZIP Code 49410 (Fountain, MI)](houses-and-apartment-buildings-49410.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49410>
+- [Houses and Apartment Buildings in ZIP Code 49417 (Grand Haven, MI)](houses-and-apartment-buildings-49417.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49417>
+- [Houses and Apartment Buildings in ZIP Code 49426 (Hudsonville, MI)](houses-and-apartment-buildings-49426.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49426>
+- [Houses and Apartment Buildings in ZIP Code 49435 (Marne, MI)](houses-and-apartment-buildings-49435.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49435>
+- [Houses and Apartment Buildings in ZIP Code 49436 (Mears, MI)](houses-and-apartment-buildings-49436.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49436>
+- [Houses and Apartment Buildings in ZIP Code 49437 (Montague, MI)](houses-and-apartment-buildings-49437.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49437>
+- [Houses and Apartment Buildings in ZIP Code 49441 (Muskegon, MI)](houses-and-apartment-buildings-49441.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49441>
+- [Houses and Apartment Buildings in ZIP Code 49442 (Muskegon, MI)](houses-and-apartment-buildings-49442.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49442>
+- [Houses and Apartment Buildings in ZIP Code 49453 (Saugatuck, MI)](houses-and-apartment-buildings-49453.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49453>
+- [Houses and Apartment Buildings in ZIP Code 49454 (Scottville, MI)](houses-and-apartment-buildings-49454.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49454>
+- [Houses and Apartment Buildings in ZIP Code 49455 (Shelby, MI)](houses-and-apartment-buildings-49455.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49455>
